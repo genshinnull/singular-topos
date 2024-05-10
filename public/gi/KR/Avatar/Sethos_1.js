@@ -24,7 +24,11 @@ var _AvatarDataConfig_ = {
             }
         ],
         "WindZoneList": [],
-        "OtherDataList": []
+        "OtherDataList": [
+            "Particle Generation:<br>- When E opening DMG hits a monster, generates 2 particles.",
+            "ICD:<br>- E opening DMG 1GU, independent<br>- Shadowpiercing Shot 2GU, independent<br>- Q Normal ATKs 1GU, default ICD (3 hits / 2.5s)",
+            "Interruption Resistance:<br>- During Elem Skill Animation 0.6"
+        ]
     }
 }
 
@@ -1276,7 +1280,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
@@ -1303,7 +1307,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
@@ -1330,7 +1334,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
@@ -1357,7 +1361,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
