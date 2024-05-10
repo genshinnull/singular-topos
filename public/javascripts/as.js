@@ -569,7 +569,7 @@ $(function () {
                 }
             })
         })
-        $('.u_b_b').render({
+        $('.u_b_b').empty().render({
             p: txt.Choose_One[lang3],
             style: {
                 'line-height': '1.7',
@@ -608,7 +608,7 @@ $(function () {
                 }
             })
         })
-        $('.l_b_b').render({
+        $('.l_b_b').empty().render({
             p: txt.Choose_One[lang3],
             style: {
                 'line-height': '1.7',

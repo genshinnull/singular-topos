@@ -33,10 +33,11 @@ var _AvatarDataConfig_ = {
         ],
         "WindZoneList": [],
         "OtherDataList": [
-            "Upgraded Bubblebalm's 5% DMG increase is added to the <b>DMG Bonus multiplier</b><br>One stack of Passive's teammate E DMG increase is consumed for every enemy hit",
+            "<b>Interaction with Furina</b><br>Sigewinne's Passive buffs Furina, Furina buffs herself by *140% by consuming teammates' HP. The eventual DMG is:<br><b>[ (Salon member base DMG) * 1.4 + (Sigewinne Buff) ]</b>",
             "<b>Particle Generation:</b><br>- Bubblebalm hits a monster, generate 4 Hydro Particles.<br>- Every Bubblebalm can trigger this once.",
             "<b>ICD:</b><br>- Q applies 1GU, hits once every 0.4s, applies once every 1.9s, so applies 1 per 5 hits<br>- Bubblebalm 1GU, can apply only once every 2s<br>- Mini-Stration Bubble 1GU, shares default ICD (3 hits / 2.5s) with fully charged aim",
-            "<b>Interruption Resistance:</b><br>- E aiming without shield: 0.3 = Xingqiu Q<br>- E aiming with shield: 0 = cannot be intrerupted<br>- Q spraying: 0 = cannot be intrerupted"
+            "<b>Interruption Resistance:</b><br>- E aiming without shield: 0.3 = Xingqiu Q<br>- E aiming with shield: 0 = cannot be intrerupted<br>- Q spraying: 0 = cannot be intrerupted",
+            "Upgraded Bubblebalm's 5% DMG increase is added to the <b>DMG Bonus multiplier</b><br>One stack of Passive's teammate E DMG increase is consumed for every enemy hit"
         ]
     }
 }
