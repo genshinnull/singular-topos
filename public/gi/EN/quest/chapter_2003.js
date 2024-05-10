@@ -607,7 +607,7 @@ var _sq = {
         "Talk": []
     },
     "48409": {
-        "Desc": "",
+        "Desc": "Discuss the details of hunting down \"Raptor\" with Amber",
         "Talk": [
             [
                 {
@@ -630,7 +630,7 @@ var _sq = {
         ]
     },
     "48410": {
-        "Desc": "",
+        "Desc": "Discuss the details of hunting down \"Raptor\" with Amber",
         "Talk": [
             [
                 {

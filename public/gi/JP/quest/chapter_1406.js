@@ -65,7 +65,7 @@ var _mq = {
     ],
     "Num": "",
     "Title": "",
-    "IT": "",
+    "IT": "旅人JP0G",
     "Tab": "UI_LegendQuestImg_Lvren",
     "Icon": "",
     "Intro": "",
