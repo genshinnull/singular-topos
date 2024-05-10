@@ -572,7 +572,7 @@ var _chapter = [
         "_id": 1406,
         "Num": "",
         "Title": "",
-        "IT": "Traveler",
+        "IT": "旅人JP0G",
         "Tab": "UI_LegendQuestImg_Lvren",
         "Icon": "",
         "Intro": ""

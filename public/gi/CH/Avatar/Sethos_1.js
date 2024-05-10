@@ -24,7 +24,11 @@ var _AvatarDataConfig_ = {
             }
         ],
         "WindZoneList": [],
-        "OtherDataList": []
+        "OtherDataList": [
+            "产球：<br>- 开启元素战技的伤害命中，产 2 雷元素微粒。",
+            "附着：<br>- 元素战技开启伤害 1 元素量独立<br>- 贯影箭 2 元素量独立<br>- 大招普攻箭 1 元素量，默认附着 CD（3次/2.5s）",
+            "抗打断：<br>- 元素战技动作期间 0.6"
+        ]
     }
 }
 
@@ -1276,7 +1280,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
@@ -1303,7 +1307,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
@@ -1330,7 +1334,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
@@ -1357,7 +1361,7 @@ var _AvatarAttackConfig_ = {
                 "BeHalt": false,
                 "CanInfuse": false,
                 "StrikeType": "Default",
-                "AttackType": "Melee",
+                "AttackType": "Default",
                 "RetreatType": "ByAttacker"
             },
             {
