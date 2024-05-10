@@ -150,8 +150,11 @@ $(function () {
 
     var ojb = document.getElementsByClassName("scroller")
     ojb[0].addEventListener("scroll", update)
+    begun = 0
 
     function begin() {
+
+        begun = 1
 
         $.session.set('AvatarInfoConfig', JSON.stringify(__AvatarInfoConfig))
 
@@ -175,40 +178,58 @@ $(function () {
                                     click: function (p) {
                                         hn_show = 0
                                         $('.hn_all').hide()
+                                        $('.hn_schedule').css('background-color', "#fff")
+                                        $('.hn_schedule').css('color', "#000")
                                         cl_show = 1 - cl_show
                                         if (cl_show) {
                                             $('.cl_all').show()
+                                            $('.cl_schedule').css('background-color', "#27363E")
+                                            $('.cl_schedule').css('color', "#ddd")
                                             renderCL($('.changelog select').val())
                                         } else {
                                             $('.cl_all').hide()
+                                            $('.cl_schedule').css('background-color', "#fff")
+                                            $('.cl_schedule').css('color', "#000")
                                         }
                                     },
                                     style: {
                                         width: 'max-content',
                                         padding: '10px 20px',
                                         'font-weight': 'bold',
-                                        border: '2px solid #df903b'
-                                    }
+                                        border: '2px solid #df903b',
+                                        'background-color': cl_show ? '#27363E' : '#fff',
+                                        'color': cl_show ? '#ddd' : '#000',
+                                    },
+                                    class: 'cl_schedule'
                                 },
                                 {
                                     schedule: computer_.MiscText.Avatar_Data_Other[lang2],
                                     click: function (p) {
                                         cl_show = 0
                                         $('.cl_all').hide()
+                                        $('.cl_schedule').css('background-color', "#fff")
+                                        $('.cl_schedule').css('color', "#000")
                                         hn_show = 1 - hn_show
                                         if (hn_show) {
                                             $('.hn_all').show()
+                                            $('.hn_schedule').css('background-color', "#27363E")
+                                            $('.hn_schedule').css('color', "#ddd")
                                             renderHN()
                                         } else {
                                             $('.hn_all').hide()
+                                            $('.hn_schedule').css('background-color', "#fff")
+                                            $('.hn_schedule').css('color', "#000")
                                         }
                                     },
                                     style: {
                                         width: 'max-content',
                                         padding: '10px 20px',
                                         'font-weight': 'bold',
-                                        border: '2px solid #df903b'
-                                    }
+                                        border: '2px solid #df903b',
+                                        'background-color': hn_show ? '#27363E' : '#fff',
+                                        'color': hn_show ? '#ddd' : '#000',
+                                    },
+                                    class: 'hn_schedule'
                                 },
                             ],
                             class: 'cl'
@@ -636,6 +657,9 @@ $(function () {
             if (avid == 'update' || avid == 'change') {
                 cl_show = 1
                 $('.cl_all').show()
+                renderCL($('.changelog select').val())
+                $('.cl_schedule').css('background-color', "#27363E")
+                $('.cl_schedule').css('color', "#ddd")
             }
             var come_id = avid.replaceAll('_', '').replaceAll(' ', '').replaceAll("-", "").replaceAll("'", "").replaceAll("·", "").toUpperCase()
             try {
@@ -4265,7 +4289,12 @@ $(function () {
         $('.scroller').scrollTop($('h3').height())
         window.location.hash = ''
         $('h3 .tlsub').html(computer_.MiscText.Translate_.replaceAll("'>", `${window.location.hash}'>`));
-        $('.changelog select').val(clvers(_VS, 1)[1])
+        var tim = setInterval(function () {
+            if (begun) {
+                $('.changelog select').val(clvers(_VS, 1)[1])
+                clearInterval(tim)
+            }
+        }, 200)
     }
     
     window.onhashchange = function() {

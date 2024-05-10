@@ -25,9 +25,9 @@ var _AvatarDataConfig_ = {
         ],
         "WindZoneList": [],
         "OtherDataList": [
-            "Particle Generation:<br>- When E opening DMG hits a monster, generates 2 particles.",
-            "ICD:<br>- E opening DMG 1GU, independent<br>- Shadowpiercing Shot 2GU, independent<br>- Q Normal ATKs 1GU, default ICD (3 hits / 2.5s)",
-            "Interruption Resistance:<br>- During Elem Skill Animation 0.6"
+            "<b>Particle Generation:</b><br>- When E opening DMG hits a monster, generates 2 particles.",
+            "<b>ICD:</b><br>- E opening DMG 1GU, independent<br>- Shadowpiercing Shot 2GU, independent<br>- Q Normal ATKs 1GU, default ICD (3 hits / 2.5s)",
+            "<b>Interruption Resistance:</b><br>- During Elem Skill Animation 0.6"
         ]
     }
 }

@@ -2,21 +2,41 @@
 
 var _AvatarDataConfig_ = {
     "Sigewinne": {
-        "BallList": [],
-        "EndureList": [],
-        "WindZoneList": [
+        "BallList": [
             {
-                "Skill": "元素爆发动画气场",
-                "Target": "怪物和草地，重量≤250",
-                "Duration": 2.0,
-                "Radius": 3.0,
-                "Inner": 0.0,
-                "Strength": -3.0,
-                "Attenuation": 2.0,
-                "Reverse": false
+                "When": "E 激愈水球命中怪物",
+                "DropArray": [
+                    {
+                        "Num": 4,
+                        "Chance": 1
+                    }
+                ]
+            },
+            {
+                "When": "冷却：每个激愈水球只能触发一次",
+                "CD": 0.0
             }
         ],
-        "OtherDataList": []
+        "EndureList": [
+            {
+                "Skill": "E 瞄准（无盾）",
+                "Endure": 0.3
+            },
+            {
+                "Skill": "E 瞄准（盾）",
+                "Endure": 0
+            },
+            {
+                "Skill": "Q 喷水",
+                "Endure": 0
+            }
+        ],
+        "WindZoneList": [],
+        "OtherDataList": [
+            "<b>产球：</b><br>- 激愈水球命中怪物，产 4 水元素微粒，每个激愈水球只能触发一次。",
+            "<b>附着：</b><br>- 元素爆发 1 元素量，每 0.4s 一次伤害，每 1.9s 至多附着一次，即 5 伤害 1 附着<br>- 激愈水球 1 元素量，每 2s 至多附着一次<br>- 小小关心气泡 1 元素量，和满蓄力重击共享默认附着 CD （3次/2.5s）",
+            "<b>抗打断：</b><br>- E 蓄力无盾 0.3 = 行秋大招<br>- E 蓄力带盾 0 = 不可打断<br>- 大招喷水 0 = 不可打断"
+        ]
     }
 }
 
@@ -1366,5 +1386,422 @@ var _AvatarSkillPConfig_ = {
 }
 
 var _AvatarAttackConfig_ = {
-    "Sigewinne": {}
+    "Sigewinne": {
+        "AttackList": [
+            {
+                "Skill": "元素爆发",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "元素爆发",
+                "AttTag": "大招组",
+                "AttGrp": "每1.9s至多1次",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E 激愈水球 Lv1",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "元素战技",
+                "AttTag": "战技组",
+                "AttGrp": "每2s至多1次",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E 激愈水球 Lv2",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "元素战技",
+                "AttTag": "战技组",
+                "AttGrp": "每2s至多1次",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 150.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E 激愈水球 Lv3",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "元素战技",
+                "AttTag": "战技组",
+                "AttGrp": "每2s至多1次",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 200.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "小小关心气泡",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "重击",
+                "AttTag": "重击组",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 20.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "满蓄力瞄准",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "重击",
+                "AttTag": "重击组",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 20.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "流涌之刃",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        3.0
+                    ]
+                },
+                "AtkTag": "元素战技",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Water",
+                "GU": 0.0,
+                "Poise": 50.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": -1.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "普通攻击1",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 18.354,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击2",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "普通攻击2",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 17.816,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "普通攻击3",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "普通攻击3",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 27.311,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "瞄准射击",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "重击",
+                "AttTag": "重击",
+                "AttGrp": "2.5s / 3次",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "下坠期间",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "下落攻击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 0.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "低空下坠",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "下落攻击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 50.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "高空下坠",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.5,
+                        2.0
+                    ]
+                },
+                "AtkTag": "下落攻击",
+                "AttTag": "",
+                "AttGrp": "独立",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            }
+        ]
+    }
 }

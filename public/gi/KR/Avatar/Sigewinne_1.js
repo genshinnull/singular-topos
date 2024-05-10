@@ -2,21 +2,41 @@
 
 var _AvatarDataConfig_ = {
     "Sigewinne": {
-        "BallList": [],
-        "EndureList": [],
-        "WindZoneList": [
+        "BallList": [
             {
-                "Skill": "Burst Casting Push",
-                "Target": "Monsters and the Grass, weight ≤ 250",
-                "Duration": 2.0,
-                "Radius": 3.0,
-                "Inner": 0.0,
-                "Strength": -3.0,
-                "Attenuation": 2.0,
-                "Reverse": false
+                "When": "E Bubblebalm hit monster",
+                "DropArray": [
+                    {
+                        "Num": 4,
+                        "Chance": 1
+                    }
+                ]
+            },
+            {
+                "When": "CD: Every Bubblebalm can trigger once",
+                "CD": 0.0
             }
         ],
-        "OtherDataList": []
+        "EndureList": [
+            {
+                "Skill": "E Hold Aiming (No Shield)",
+                "Endure": 0.3
+            },
+            {
+                "Skill": "E Hold Aiming (Shielded)",
+                "Endure": 0
+            },
+            {
+                "Skill": "Q Spraying",
+                "Endure": 0
+            }
+        ],
+        "WindZoneList": [],
+        "OtherDataList": [
+            "<b>Particle Generation:</b><br>- Bubblebalm hits a monster, generate 4 Hydro Particles.<br>- Every Bubblebalm can trigger this once.",
+            "<b>ICD:</b><br>- Q applies 1GU, hits once every 0.4s, applies once every 1.9s, so applies 1 per 5 hits<br>- Bubblebalm 1GU, can apply only once every 2s<br>- Mini-Stration Bubble 1GU, shares default ICD (3 hits / 2.5s) with fully charged aim",
+            "<b>Interruption Resistance:</b><br>- E aiming without shield: 0.3 = Xingqiu Q<br>- E aiming with shield: 0 = cannot be intrerupted<br>- Q spraying: 0 = cannot be intrerupted"
+        ]
     }
 }
 
@@ -1366,5 +1386,422 @@ var _AvatarSkillPConfig_ = {
 }
 
 var _AvatarAttackConfig_ = {
-    "Sigewinne": {}
+    "Sigewinne": {
+        "AttackList": [
+            {
+                "Skill": "Elem Burst",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Elem Burst",
+                "AttTag": "Q Group",
+                "AttGrp": "Once every 1.9s",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E Bubblebalm Lv1",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "E Group",
+                "AttGrp": "Once every 2s",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E Bubblebalm Lv2",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "E Group",
+                "AttGrp": "Once every 2s",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 150.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E Bubblebalm Lv3",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "E Group",
+                "AttGrp": "Once every 2s",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 200.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Mini-Stration Bubble",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "CA Group",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 20.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Full Charge Aim",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "CA Group",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Water",
+                "GU": 1.0,
+                "Poise": 20.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Surging Blade",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        3.0
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Water",
+                "GU": 0.0,
+                "Poise": 50.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": -1.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Normal ATK 1",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 18.354,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 2",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 2",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 17.816,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 3",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 3",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 27.311,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Aimed Shot",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        1.0,
+                        0.1,
+                        0.1
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "Charged ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 4.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Plunging",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 0.0,
+                "Poise": 10.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Low Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 50.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "High Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.5,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Pierce",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            }
+        ]
+    }
 }

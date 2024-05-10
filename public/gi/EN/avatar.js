@@ -4840,28 +4840,10 @@ var __AvatarInfoConfig = [
 ]
 
 var _changelog = {
-    "Sigewinne": {
-        "v2": [
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m.",
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m.",
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
-        ]
-    },
-    "Clorinde": {
-        "v2": [
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m.",
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m.",
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
-        ]
-    },
+    "Sigewinne": {},
+    "Clorinde": {},
     "Sethos": {},
-    "15513": {
-        "v2": [
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m.",
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m.",
-            "Overworld shoot distance @40m → 15m#<br>Reference: March 7th 14.4m, Bronya 14m, Qingque 12m."
-        ]
-    }
+    "15513": {}
 }
 
 var _WeaponConfig = [
