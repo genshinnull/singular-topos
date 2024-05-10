@@ -341,6 +341,9 @@ button {
 .cl_data div {
     margin: 8px 0;
 }
+.hn_data div {
+    margin: 8px 0;
+}
 .up_data div {
     margin: 8px 0;
 }
@@ -348,11 +351,14 @@ button {
 .cl_all .a_section div {
     margin: 15px;
 }
+.hn_all .a_section div {
+    margin: 15px;
+}
 .up_all .a_section div {
     margin: 15px;
 }
 
-.cl_data, .up_data {
+.cl_data, .up_data, .hn_data {
     justify-content: space-evenly;
     display: flex;
     flex-wrap: wrap;

@@ -136,6 +136,7 @@ $(function () {
 
     cl_show = 0 
     if ($("#UPDATE").val()) cl_show = 1
+    hn_show = 0
 
     let script_computer = document.createElement('script')
     script_computer.src = '/gi/' + lang3 + '/avatar.js'
@@ -172,12 +173,34 @@ $(function () {
                                 {
                                     schedule: computer_.MiscText.Changelog[lang2],
                                     click: function (p) {
+                                        hn_show = 0
+                                        $('.hn_all').hide()
                                         cl_show = 1 - cl_show
                                         if (cl_show) {
                                             $('.cl_all').show()
                                             renderCL($('.changelog select').val())
                                         } else {
                                             $('.cl_all').hide()
+                                        }
+                                    },
+                                    style: {
+                                        width: 'max-content',
+                                        padding: '10px 20px',
+                                        'font-weight': 'bold',
+                                        border: '2px solid #df903b'
+                                    }
+                                },
+                                {
+                                    schedule: computer_.MiscText.Avatar_Data_Other[lang2],
+                                    click: function (p) {
+                                        cl_show = 0
+                                        $('.cl_all').hide()
+                                        hn_show = 1 - hn_show
+                                        if (hn_show) {
+                                            $('.hn_all').show()
+                                            renderHN()
+                                        } else {
+                                            $('.hn_all').hide()
                                         }
                                     },
                                     style: {
@@ -211,6 +234,18 @@ $(function () {
                             class: 'cl_all',
                             style: {
                                 display: cl_show ? '' : 'none'
+                            }
+                        },
+                        {
+                            div: [
+                                {
+                                    div: [],
+                                    class: 'hn_data',
+                                }
+                            ],
+                            class: 'hn_all',
+                            style: {
+                                display: hn_show ? '' : 'none'
                             }
                         },
                         {
@@ -394,6 +429,7 @@ $(function () {
 
         $('.changelog select').val(clvers(_VS, 1)[1])
         if (cl_show) renderCL($('.changelog select').val())
+        if (hn_show) renderHN()
 
         $('.sort').hide()
 
@@ -2863,6 +2899,41 @@ $(function () {
         }
     }
 
+    function renderHN() {
+        $('.hn_data').empty()
+        _NA.forEach(function (u) {
+            if (!loaded_a_1.includes(u)) {
+                let script_computer_2 = document.createElement('script')
+                script_computer_2.src = `/gi/${lang3}/Avatar/${u}_1.js`
+                document.head.append(script_computer_2)
+                script_computer_2.onload = function () {
+                    _AvatarDataConfig = {..._AvatarDataConfig, ..._AvatarDataConfig_}
+                    _AvatarSkillPConfig = {..._AvatarSkillPConfig, ..._AvatarSkillPConfig_}
+                    _AvatarAttackConfig = {..._AvatarAttackConfig, ..._AvatarAttackConfig_}
+                    loaded_a_1.push(u)
+                    hn_write_avatar(u)
+                }
+            } else {
+                hn_write_avatar(u)
+            }
+        })
+        /*_NW.forEach(function (u) {
+            if (!loaded_w.includes(u)) {
+                let script_computer_2 = document.createElement('script')
+                script_computer_2.src = `/gi/${lang3}/Weapon/${u}.js`
+                document.head.append(script_computer_2)
+                script_computer_2.onload = function () {
+                    _WeaponAffixPConfig = {..._WeaponAffixPConfig, ..._WeaponAffixPConfig_}
+                    weapon_story_cache = {...weapon_story_cache, ...weapon_story_cache_}
+                    loaded_w.push(u)
+                    hn_write_weapon(u)
+                }
+            } else {
+                hn_write_weapon(u)
+            }
+        })*/
+    }
+
     function renderCL(v) {
         $('.cl_data').empty()
         _NA.forEach(function (u) {
@@ -2933,6 +3004,52 @@ $(function () {
                 class: 'a_section delete'
             })
         })
+        var v2_ver = "v" + v2
+        if (v2 == "L") {
+            var v2_ver = "Live"
+        }
+        if (_changelog[u]) {
+            if (_changelog[u][v2_ver] && _changelog[u][v2_ver].length) {
+                $('.cl_data').render({
+                    div: [
+                        {
+                            div: [
+                                {
+                                    img: imgpre + `homdgcat-res/Avatar/UI_AvatarIcon_${u}.png`,
+                                    class: 'head_left',
+                                    event: {
+                                        error: function (d) {
+                                            $(d.sender).hide()
+                                        }
+                                    }
+                                },
+                                {
+                                    p: computer_.MiscText.ChangeLog_Other[lang2] + ' +',
+                                    class: 'head_right hr_1'
+                                }
+                            ],
+                            class: 'a_section_head head_withimg'
+                        },
+                        {
+                            div: {
+                                p: function (h) {
+                                    return h.data.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>")
+                                },
+                                data: _changelog[u][v2_ver],
+                                style: {
+                                    'margin': '10px 0'
+                                }
+                            },
+                            class: 'a_section_content',
+                            style: {
+                                display: 'none'
+                            }
+                        }
+                    ],
+                    class: 'a_section delete'
+                })
+            }
+        }
     }
 
     function cl_write_weapon(v, v1, v2) {
@@ -2961,7 +3078,18 @@ $(function () {
             }
         })
         if (_old == _new) desc_change = ""
-        if (desc_change.length) {
+        var show_others = 0
+        var v2_ver = "v" + v2
+        if (v2 == "L") {
+            var v2_ver = "Live"
+        }
+        if (_changelog[o_this._id]) {
+            var cl_this = _changelog[o_this._id]
+            if (cl_this[v2_ver] && cl_this[v2_ver].length) {
+                show_others = 1
+            }
+        }
+        if (desc_change.length || show_others) {
             $('.cl_data').render({
                 div: [
                     {
@@ -2983,7 +3111,24 @@ $(function () {
                         class: 'a_section_head head_withimg'
                     },
                     {
-                        div: "<b><color style='color:#f29e38;'>" + o_this.EquipAffixName + "</color></b><br>" + desc_change.replaceAll("@", "<color style='color:#99FFFFFF'>").replaceAll("$", "</color>"),
+                        div: function (h) {
+                            var ret_0 = []
+                            if (show_others) {
+                                cl_this[v2_ver].forEach(function (g) {
+                                    ret_0.push({
+                                        p: g.replaceAll("#", "</color>").replaceAll("@", "<color style='color:#f29e38;'>"),
+                                        style: {
+                                            'margin': '10px 0'
+                                        }
+                                    })
+                                })
+                            }
+                            ret_0.push({
+                                p: "<b><color style='color:#f29e38;'>" + o_this.EquipAffixName + "</color></b><br>" + desc_change.replaceAll("@", "<color style='color:#99FFFFFF'>").replaceAll("$", "</color>"),
+                                when: desc_change.length > 0
+                            })
+                            $(h.container).render(ret_0)
+                        },
                         class: 'a_section_content',
                         style: {
                             display: 'none'
@@ -2995,6 +3140,58 @@ $(function () {
         }
     }
 
+    function hn_write_avatar(u) {
+        o_this = 0
+        for (const i in __AvatarInfoConfig) {
+            if (__AvatarInfoConfig[i]._name == u) {
+                o_this = __AvatarInfoConfig[i]
+                break
+            }
+        }
+        $('.hn_data').render({
+            div: [
+                {
+                    div: [
+                        {
+                            img: imgpre + `homdgcat-res/Avatar/UI_AvatarIcon_${u}.png`,
+                            class: 'head_left',
+                            event: {
+                                error: function (d) {
+                                    $(d.sender).hide()
+                                }
+                            }
+                        },
+                        {
+                            p: `<color style='color:${colors[o_this.Element]}'>` + o_this.Name + '</color><span style="font-size:0.87em">+' + _AvatarDataConfig[u].OtherDataList.length + '</span>',
+                            class: 'head_right hr_1'
+                        }
+                    ],
+                    class: 'a_section_head head_withimg'
+                },
+                {
+                    div: function (h) {
+                        var ret_1 = []
+                        _AvatarDataConfig[u].OtherDataList.forEach(function (g) {
+                            ret_1.push({
+                                p: g,
+                                style: {
+                                    margin: '10px 0'
+                                }
+                            })
+                        })
+                        $(h.container).render(ret_1)
+                    },
+                    class: 'a_section_content',
+                    style: {
+                        display: 'none'
+                    }
+                }
+            ],
+            class: 'a_section delete'
+        })
+
+    }
+ 
     $('body').on('change', '.changelog select', function () {
         renderCL($('.changelog select').val())
     })

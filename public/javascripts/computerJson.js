@@ -679,6 +679,11 @@ var computer_ = {
             "EN": "HomDGCat's Notes",
             "RU": "Заметки HomDGCat"
         },
+        "ChangeLog_Other": {
+            "CH": "其他",
+            "EN": "Other",
+            "RU": "Другой"
+        },
         "Avatar_WindZone_Header": [
             {
                 "CH": "技能",
