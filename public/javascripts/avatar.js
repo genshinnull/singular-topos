@@ -152,6 +152,11 @@ $(function () {
     ojb[0].addEventListener("scroll", update)
     begun = 0
 
+    var diffChinese = new Diff.Diff()
+    diffChinese.tokenize = function (v) {
+        return v.split(/([^\x00-\x7F])/)
+    }
+
     function begin() {
 
         begun = 1
@@ -3087,7 +3092,7 @@ $(function () {
         _old = _WeaponAffixPConfig[o_this.EquipAffixID].Ver[v1].Affix.join("<br>").replaceAll("<color style='color:#99FFFFFF'>", "@").replaceAll("</color>", "$").replaceAll("<br> ", "")
         _new = _WeaponAffixPConfig[o_this.EquipAffixID].Ver[v2].Affix.join("<br>").replaceAll("<color style='color:#99FFFFFF'>", "@").replaceAll("</color>", "$").replaceAll("<br> ", "")
         if (lang3 == "CH" || lang3 == "JP") {
-            desc_diff = Diff.diffWords(_old, _new)
+            desc_diff = diffChinese.diff(_old, _new)
         } else {
             desc_diff = Diff.diffWords(_old, _new)
         }
@@ -4366,7 +4371,7 @@ $(function () {
                 param_change = c_o.join("<br>") + "<br><color style='color:#f29e38'>↓↓</color><br>" + c_n.join("<br>")
             }
             if (lang3 == "CH" || lang3 == "JP") {
-                desc_diff = Diff.diffChars(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
+                desc_diff = diffChinese.diff(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
             } else {
                 desc_diff = Diff.diffWords(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
             }
@@ -4402,7 +4407,7 @@ $(function () {
         for (const j in passive_new) {
             passive_change = ""
             if (lang3 == "CH" || lang3 == "JP") {
-                passive_diff = Diff.diffChars(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
+                passive_diff = diffChinese.diff(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
             } else {
                 passive_diff = Diff.diffWords(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
             }
@@ -4435,7 +4440,7 @@ $(function () {
         for (const j in const_new) {
             const_change = ""
             if (lang3 == "CH" || lang3 == "JP") {
-                const_diff = Diff.diffChars(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
+                const_diff = diffChinese.diff(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
             } else {
                 const_diff = Diff.diffWords(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
             }
