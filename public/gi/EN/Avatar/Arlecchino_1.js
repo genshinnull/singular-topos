@@ -545,5 +545,819 @@ var _AvatarSkillPConfig_ = {
 }
 
 var _AvatarAttackConfig_ = {
-    "Arlecchino": {}
+    "Arlecchino": {
+        "AttackList": [
+            {
+                "Skill": "Elem Burst",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        6.5,
+                        5.0
+                    ]
+                },
+                "AtkTag": "Elem Burst",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 250.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "C2 Damage",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        6.5,
+                        5.0
+                    ]
+                },
+                "AtkTag": "C2 Damage",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 150.0,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Default",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E Blood-Debt",
+                "Shape": {
+                    "Type": "Single",
+                    "Size": []
+                },
+                "AtkTag": "Elem Skill Extra",
+                "AttTag": "E Group",
+                "AttGrp": "Once every 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 25.0,
+                "ForceType": 0,
+                "Force": [
+                    0.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E Spike",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        0.5,
+                        2.2
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "E Group",
+                "AttGrp": "Once every 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 25.0,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Default",
+                "AttackType": "Range",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "E Cleave",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        6.0,
+                        3.5
+                    ]
+                },
+                "AtkTag": "Elem Skill",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 120.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Spear",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        4.2,
+                        1.9,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 1",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 43.8,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Spear",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 2",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.1,
+                        3.1,
+                        300.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 2",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 48.1,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 3",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        5.6,
+                        3.4,
+                        3.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 3",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 60.3,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttackerInverse"
+            },
+            {
+                "Skill": "Normal ATK 4-1",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.3,
+                        1.7
+                    ]
+                },
+                "AtkTag": "Normal ATK 4",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 33.2,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 4-2",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.3,
+                        1.7
+                    ]
+                },
+                "AtkTag": "Normal ATK 4",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 33.2,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 5",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        2.8,
+                        1.5
+                    ]
+                },
+                "AtkTag": "Normal ATK 5",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 65.9,
+                "ForceType": 3,
+                "Force": [
+                    200.0,
+                    600.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 6",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.7,
+                        1.8
+                    ]
+                },
+                "AtkTag": "Normal ATK 6",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 78.9,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Charged ATK",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        4.0,
+                        3.2
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 1",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        3.0,
+                        1.9,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 1",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 43.8,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": true,
+                "StrikeType": "Spear",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 2",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        2.6,
+                        2.9,
+                        300.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 2",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 48.1,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 3",
+                "Shape": {
+                    "Type": "Cuboid",
+                    "Size": [
+                        4.0,
+                        1.9,
+                        3.0
+                    ]
+                },
+                "AtkTag": "Normal ATK 3",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 60.3,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttackerInverse"
+            },
+            {
+                "Skill": "Normal ATK 4-1",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        2.8,
+                        1.7
+                    ]
+                },
+                "AtkTag": "Normal ATK 4",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 33.2,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 4-2",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        2.8,
+                        1.7
+                    ]
+                },
+                "AtkTag": "Normal ATK 4",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 33.2,
+                "ForceType": 2,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 5",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        2.5,
+                        1.5
+                    ]
+                },
+                "AtkTag": "Normal ATK 5",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 65.9,
+                "ForceType": 3,
+                "Force": [
+                    200.0,
+                    600.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Normal ATK 6",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        1.8
+                    ]
+                },
+                "AtkTag": "Normal ATK 6",
+                "AttTag": "Normal ATK",
+                "AttGrp": "2.5s / 3 hits",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 78.9,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Charged ATK",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        4.0,
+                        3.2
+                    ]
+                },
+                "AtkTag": "Charged ATK",
+                "AttTag": "Charged ATK",
+                "AttGrp": "Avatar_Pole_ExtraAttack",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.02,
+                "HScale": 0.0,
+                "BeHalt": true,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Plunging",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 0.0,
+                "Poise": 25.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": true,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Plunging",
+                "Shape": {
+                    "Type": "Sphere",
+                    "Size": [
+                        1.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 0.0,
+                "Poise": 25.0,
+                "ForceType": 1,
+                "Force": [
+                    200.0,
+                    0.0
+                ],
+                "Blunt": false,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Slash",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Low Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": true,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": true,
+                "StrikeType": "Blunt",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "Low Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        5.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Phys",
+                "GU": 1.0,
+                "Poise": 150.0,
+                "ForceType": 3,
+                "Force": [
+                    0.0,
+                    800.0
+                ],
+                "Blunt": true,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": true,
+                "StrikeType": "Blunt",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "High Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        3.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 100.0,
+                "ForceType": 2,
+                "Force": [
+                    800.0,
+                    0.0
+                ],
+                "Blunt": true,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Blunt",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            },
+            {
+                "Skill": "High Plunge",
+                "Shape": {
+                    "Type": "Cylinder",
+                    "Size": [
+                        5.0,
+                        2.0
+                    ]
+                },
+                "AtkTag": "Plunge ATK",
+                "AttTag": "",
+                "AttGrp": "Independent",
+                "Element": "Fire",
+                "GU": 1.0,
+                "Poise": 150.0,
+                "ForceType": 3,
+                "Force": [
+                    0.0,
+                    800.0
+                ],
+                "Blunt": true,
+                "Arkhe": 0.0,
+                "HTime": 0.0,
+                "HScale": 0.0,
+                "BeHalt": false,
+                "CanInfuse": false,
+                "StrikeType": "Blunt",
+                "AttackType": "Melee",
+                "RetreatType": "ByAttacker"
+            }
+        ]
+    }
 }
