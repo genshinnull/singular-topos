@@ -637,8 +637,8 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "4.7v2",
-        "Show": "4.7v2",
+        "Name": "4.7v3",
+        "Show": "4.7v3",
         "Generation": 4,
         "OpenTime": "2024/06/16 - 2024/08/16",
         "Phases": [
@@ -1195,7 +1195,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 1819982
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 1827431
             }
         ]
@@ -1327,7 +1327,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 21419867
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 21023277
             }
         ]
@@ -1460,7 +1460,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3835673
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 3544192
             }
         ]
@@ -1593,7 +1593,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3448789
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 4468445
             }
         ]
@@ -1726,7 +1726,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3944822
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 4619065
             }
         ]
@@ -13031,7 +13031,8 @@ var _SpiralAbyssFloorConfig = {
         "Disorder": "All party members receive a 60% Hydro DMG Bonus.<br>All party members receive a 60% Electro DMG Bonus.",
         "ShowVers": [
             1,
-            2
+            2,
+            3
         ],
         "Chambers": [
             {
@@ -13279,7 +13280,8 @@ var _SpiralAbyssFloorConfig = {
         "Disorder": "For this floor only, the ley line flow will be normal.",
         "ShowVers": [
             1,
-            2
+            2,
+            3
         ],
         "Chambers": [
             {

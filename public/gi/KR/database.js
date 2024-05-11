@@ -637,8 +637,8 @@ var _SpiralAbyssSchedule = [
         ]
     },
     {
-        "Name": "4.7v2",
-        "Show": "4.7v2",
+        "Name": "4.7v3",
+        "Show": "4.7v3",
         "Generation": 4,
         "OpenTime": "2024/06/16 - 2024/08/16",
         "Phases": [
@@ -1195,7 +1195,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 1819982
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 1827431
             }
         ]
@@ -1327,7 +1327,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 21419867
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 21023277
             }
         ]
@@ -1460,7 +1460,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3835673
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 3544192
             }
         ]
@@ -1593,7 +1593,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3448789
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 4468445
             }
         ]
@@ -1726,7 +1726,7 @@ var _SpiralAbyssDPSData = [
                 "DPS": 3944822
             },
             {
-                "Ver": "4.7v2",
+                "Ver": "4.7v3",
                 "DPS": 4619065
             }
         ]
@@ -3459,7 +3459,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Large Dendro Slime"
+        "Name": "거대 풀 슬라임"
     },
     "105": {
         "Color": "Elec",
@@ -3469,7 +3469,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Electro Slime"
+        "Name": "번개 슬라임"
     },
     "106": {
         "Color": "Elec",
@@ -3479,7 +3479,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Large Electro Slime"
+        "Name": "거대 번개 슬라임"
     },
     "107": {
         "Color": "Elec",
@@ -3489,7 +3489,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Mutated Electro Slime"
+        "Name": "돌연변이 번개 슬라임"
     },
     "108": {
         "Color": "Ice",
@@ -3499,7 +3499,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Cryo Slime"
+        "Name": "얼음 슬라임"
     },
     "109": {
         "Color": "Ice",
@@ -3509,7 +3509,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Large Cryo Slime"
+        "Name": "거대 얼음 슬라임"
     },
     "110": {
         "Color": "Water",
@@ -3519,7 +3519,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Hydro Slime"
+        "Name": "물 슬라임"
     },
     "111": {
         "Color": "Water",
@@ -3529,7 +3529,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Large Hydro Slime"
+        "Name": "거대 물 슬라임"
     },
     "112": {
         "Color": "Fire",
@@ -3539,7 +3539,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Pyro Slime"
+        "Name": "화염 슬라임"
     },
     "113": {
         "Color": "Fire",
@@ -3549,7 +3549,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Large Pyro Slime"
+        "Name": "거대 화염 슬라임"
     },
     "115": {
         "Color": "Rock",
@@ -3559,7 +3559,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Large Geo Slime"
+        "Name": "거대 바위 슬라임"
     },
     "201": {
         "Color": "Wind",
@@ -3569,7 +3569,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Eye of the Storm"
+        "Name": "광풍의 핵"
     },
     "404": {
         "Color": "Water",
@@ -3579,7 +3579,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Hydro Hypostasis"
+        "Name": "무상의 물"
     },
     "405": {
         "Color": "Ice",
@@ -3589,7 +3589,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Cryo Hypostasis"
+        "Name": "무상의 얼음"
     },
     "4051": {
         "Color": "Ice",
@@ -3599,7 +3599,7 @@ var _Monsters = {
         ],
         "HP": 4.5,
         "HPCurve": 2,
-        "Name": "Sonata of the Snowy Path"
+        "Name": "주명곡·매서운 서리의 진영"
     },
     "406": {
         "Color": "Fire",
@@ -3609,7 +3609,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Pyro Hypostasis"
+        "Name": "무상의 불"
     },
     "407": {
         "Color": "Grass",
@@ -3619,7 +3619,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Dendro Hypostasis"
+        "Name": "무상의 풀"
     },
     "5020": {
         "Color": "Water",
@@ -3629,7 +3629,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Boar"
+        "Name": "환형 돼지·물"
     },
     "5021": {
         "Color": "Water",
@@ -3639,7 +3639,7 @@ var _Monsters = {
         ],
         "HP": 3.4,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Boar (Enhanced)"
+        "Name": "환형 돼지·물"
     },
     "503": {
         "Color": "Water",
@@ -3649,7 +3649,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Crane"
+        "Name": "환형 학·물"
     },
     "5040": {
         "Color": "Water",
@@ -3659,7 +3659,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Crab"
+        "Name": "환형 게·물"
     },
     "5041": {
         "Color": "Water",
@@ -3669,7 +3669,7 @@ var _Monsters = {
         ],
         "HP": 0.6,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Crab (Enhanced)"
+        "Name": "환형 게·물"
     },
     "505": {
         "Color": "Water",
@@ -3679,7 +3679,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Finch"
+        "Name": "환형 참새·물"
     },
     "506": {
         "Color": "Water",
@@ -3689,7 +3689,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Mallard"
+        "Name": "환형 물새·물"
     },
     "5070": {
         "Color": "Water",
@@ -3699,7 +3699,7 @@ var _Monsters = {
         ],
         "HP": 1.4,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Squirrel"
+        "Name": "환형 다람쥐·물"
     },
     "5071": {
         "Color": "Water",
@@ -3709,7 +3709,7 @@ var _Monsters = {
         ],
         "HP": 3.4,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Squirrel (Enhanced)"
+        "Name": "환형 다람쥐·물"
     },
     "508": {
         "Color": "Water",
@@ -3719,7 +3719,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Frog"
+        "Name": "환형 개구리·물"
     },
     "509": {
         "Color": "Water",
@@ -3729,7 +3729,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Hydro Mimic Raptor"
+        "Name": "환형 솔개·물"
     },
     "510": {
         "Color": "Water",
@@ -3739,7 +3739,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Tainted Water-Splitting Phantasm"
+        "Name": "탁한 물의 분쇄 환령"
     },
     "5102": {
         "Color": "Water",
@@ -3749,7 +3749,7 @@ var _Monsters = {
         ],
         "HP": 7.3,
         "HPCurve": 2,
-        "Name": "Veteran Tainted Water-Splitting Phantasm"
+        "Name": "노련한 탁한 물의 분쇄 환령"
     },
     "511": {
         "Color": "Water",
@@ -3759,7 +3759,7 @@ var _Monsters = {
         ],
         "HP": 2,
         "HPCurve": 2,
-        "Name": "Tainted Water-Spouting Phantasm"
+        "Name": "탁한 물의 분사 환령"
     },
     "5112": {
         "Color": "Water",
@@ -3769,7 +3769,7 @@ var _Monsters = {
         ],
         "HP": 6.52,
         "HPCurve": 2,
-        "Name": "Veteran Tainted Water-Spouting Phantasm"
+        "Name": "노련한 탁한 물의 분사 환령"
     },
     "512": {
         "Color": "Water",
@@ -3779,7 +3779,7 @@ var _Monsters = {
         ],
         "HP": 11,
         "HPCurve": 2,
-        "Name": "Hydro Tulpa"
+        "Name": "물의 환인간"
     },
     "513": {
         "Color": "Water",
@@ -3789,7 +3789,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Half-Tulpa"
+        "Name": "불완전한 환인간"
     },
     "601": {
         "Color": "Water",
@@ -3799,7 +3799,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Hydro Specter"
+        "Name": "떠도는 물의 정령"
     },
     "602": {
         "Color": "Rock",
@@ -3809,7 +3809,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Geo Specter"
+        "Name": "떠도는 바위의 정령"
     },
     "603": {
         "Color": "Wind",
@@ -3819,7 +3819,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Anemo Specter"
+        "Name": "떠도는 바람의 정령"
     },
     "604": {
         "Color": "Ice",
@@ -3829,7 +3829,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Cryo Specter"
+        "Name": "떠도는 얼음의 정령"
     },
     "605": {
         "Color": "Elec",
@@ -3839,7 +3839,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Electro Specter"
+        "Name": "떠도는 번개의 정령"
     },
     "606": {
         "Color": "Fire",
@@ -3849,7 +3849,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Pyro Specter"
+        "Name": "떠도는 불의 정령"
     },
     "607": {
         "Color": "Grass",
@@ -3859,7 +3859,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Dendro Specter"
+        "Name": "떠도는 풀의 정령"
     },
     "701": {
         "Color": "Elec",
@@ -3869,7 +3869,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 2,
-        "Name": "Thunder Manifestation"
+        "Name": "뇌음의 권현"
     },
     "10101": {
         "_id": 10101,
@@ -3878,7 +3878,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Hilichurl"
+        "Name": "츄츄족"
     },
     "10102": {
         "_id": 10102,
@@ -3887,7 +3887,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Hilichurl Fighter"
+        "Name": "츄츄 싸움꾼"
     },
     "10103": {
         "Color": "Wood",
@@ -3897,7 +3897,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Wooden Shield Hilichurl Guard"
+        "Name": "나무방패 츄츄"
     },
     "10105": {
         "Color": "Fire",
@@ -3907,7 +3907,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Pyro Hilichurl Shooter"
+        "Name": "츄츄 화염 궁수"
     },
     "10106": {
         "Color": "Fire",
@@ -3917,7 +3917,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Hilichurl Grenadier"
+        "Name": "화염탄 츄츄"
     },
     "10107": {
         "Color": "Fire",
@@ -3927,7 +3927,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Hilichurl Berserker"
+        "Name": "츄츄 돌격병"
     },
     "10109": {
         "Color": "Ice",
@@ -3937,7 +3937,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Cryo Hilichurl Shooter"
+        "Name": "츄츄 얼음 궁수"
     },
     "10110": {
         "Color": "Elec",
@@ -3947,7 +3947,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Electro Hilichurl Shooter"
+        "Name": "츄츄 번개 궁수"
     },
     "10112": {
         "Color": "Rock",
@@ -3957,7 +3957,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Rock Shield Hilichurl Guard"
+        "Name": "돌방패 츄츄"
     },
     "10113": {
         "Color": "Ice",
@@ -3967,7 +3967,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 1,
-        "Name": "Cryo Hilichurl Grenadier"
+        "Name": "얼음탄 츄츄"
     },
     "10114": {
         "Color": "Ice",
@@ -3977,7 +3977,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Ice Shield Hilichurl Guard"
+        "Name": "얼음방패 츄츄"
     },
     "10116": {
         "Color": "Elec",
@@ -3987,7 +3987,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Electro Hilichurl Grenadier"
+        "Name": "번개탄 츄츄"
     },
     "10201": {
         "Color": "Wood",
@@ -3997,7 +3997,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Wooden Shieldwall Mitachurl"
+        "Name": "나무방패 츄츄 폭도"
     },
     "10202": {
         "Color": "Fire",
@@ -4007,7 +4007,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Blazing Axe Mitachurl"
+        "Name": "불도끼 츄츄 폭도"
     },
     "10203": {
         "Color": "Rock",
@@ -4017,7 +4017,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Rock Shieldwall Mitachurl"
+        "Name": "돌방패 츄츄 폭도"
     },
     "10204": {
         "Color": "Ice",
@@ -4027,7 +4027,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Frostarm Lawachurl"
+        "Name": "츄츄 서리왕"
     },
     "10205": {
         "Color": "Rock",
@@ -4037,7 +4037,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Stonehide Lawachurl"
+        "Name": "츄츄 바위왕"
     },
     "10206": {
         "Color": "Ice",
@@ -4047,7 +4047,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Ice Shieldwall Mitachurl"
+        "Name": "얼음방패 츄츄 폭도"
     },
     "10207": {
         "Color": "Elec",
@@ -4057,7 +4057,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Crackling Axe Mitachurl"
+        "Name": "번개도끼 츄츄 폭도"
     },
     "10208": {
         "Color": "Elec",
@@ -4067,7 +4067,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Thunderhelm Lawachurl"
+        "Name": "츄츄 번개왕"
     },
     "10301": {
         "Color": "Water",
@@ -4077,7 +4077,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Hydro Samachurl"
+        "Name": "물 츄츄 샤먼"
     },
     "10302": {
         "Color": "Grass",
@@ -4087,7 +4087,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Dendro Samachurl"
+        "Name": "풀 츄츄 샤먼"
     },
     "10303": {
         "Color": "Wind",
@@ -4097,7 +4097,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Anemo Samachurl"
+        "Name": "바람 츄츄 샤먼"
     },
     "10304": {
         "Color": "Rock",
@@ -4107,7 +4107,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Geo Samachurl"
+        "Name": "바위 츄츄 샤먼"
     },
     "10305": {
         "Color": "Ice",
@@ -4117,7 +4117,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Cryo Samachurl"
+        "Name": "얼음 츄츄 샤먼"
     },
     "10306": {
         "Color": "Elec",
@@ -4127,7 +4127,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 1,
-        "Name": "Electro Samachurl"
+        "Name": "번개 츄츄 샤먼"
     },
     "10401": {
         "Color": "Wind",
@@ -4137,7 +4137,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Anemo Hilichurl Rogue"
+        "Name": "츄츄 바람걸음 순찰자"
     },
     "10402": {
         "Color": "Water",
@@ -4147,7 +4147,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Hydro Hilichurl Rogue"
+        "Name": "츄츄 물걸음 순찰자"
     },
     "20101": {
         "Color": "Fire",
@@ -4157,7 +4157,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Pyro Abyss Mage"
+        "Name": "화염의 심연 메이지"
     },
     "20102": {
         "Color": "Ice",
@@ -4167,7 +4167,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Cryo Abyss Mage"
+        "Name": "얼음의 심연 메이지"
     },
     "20103": {
         "Color": "Water",
@@ -4177,7 +4177,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Hydro Abyss Mage"
+        "Name": "물의 심연 메이지"
     },
     "20104": {
         "Color": "Elec",
@@ -4187,7 +4187,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Electro Abyss Mage"
+        "Name": "번개의 심연 메이지"
     },
     "20201": {
         "Color": "Water",
@@ -4197,7 +4197,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Abyss Herald: Wicked Torrents"
+        "Name": "심연 사도·격류"
     },
     "20202": {
         "Color": "Ice",
@@ -4207,7 +4207,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Abyss Herald: Frost Fall"
+        "Name": "심연 사도·서리 내림"
     },
     "20301": {
         "Color": "Elec",
@@ -4217,7 +4217,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Abyss Lector: Violet Lightning"
+        "Name": "심연 봉독자·자색 뇌전"
     },
     "20302": {
         "Color": "Fire",
@@ -4227,7 +4227,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 1,
-        "Name": "Abyss Lector: Fathomless Flames"
+        "Name": "심연 봉독자·심연의 불꽃"
     },
     "20401": {
         "Color": "Rock",
@@ -4237,7 +4237,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Rockfond Rifthound Whelp"
+        "Name": "기암·수계(獸界) 유견"
     },
     "20402": {
         "Color": "Elec",
@@ -4247,7 +4247,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Thundercraven Rifthound Whelp"
+        "Name": "기뢰·수계(獸界) 유견"
     },
     "20501": {
         "Color": "Rock",
@@ -4257,7 +4257,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Rockfond Rifthound"
+        "Name": "기암·수계(獸界) 사냥개"
     },
     "20502": {
         "Color": "Elec",
@@ -4267,7 +4267,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Thundercraven Rifthound"
+        "Name": "기뢰·수계(獸界) 사냥개"
     },
     "20601": {
         "Color": "Rock",
@@ -4277,7 +4277,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Golden Wolflord"
+        "Name": "황금 늑대왕"
     },
     "20701": {
         "Color": "Fire",
@@ -4287,7 +4287,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Shadowy Husk: Standard Bearer"
+        "Name": "암흑의 빈 갑주·기수"
     },
     "20702": {
         "Color": "Water",
@@ -4297,7 +4297,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 2,
-        "Name": "Shadowy Husk: Line Breaker"
+        "Name": "암흑의 빈 갑주·파진"
     },
     "20703": {
         "Color": "Ice",
@@ -4307,7 +4307,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Shadowy Husk: Defender"
+        "Name": "암흑의 빈 갑주·근위"
     },
     "20801": {
         "Color": "Wind",
@@ -4317,7 +4317,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Black Serpent Knight: Windcutter"
+        "Name": "흑 뱀 기사·바람을 가르는 검"
     },
     "20802": {
         "Color": "Rock",
@@ -4327,7 +4327,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 2,
-        "Name": "Black Serpent Knight: Rockbreaker Ax"
+        "Name": "흑 뱀 기사·바위를 부수는 도끼"
     },
     "21001": {
         "_id": 21001,
@@ -4337,7 +4337,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Iniquitous Baptist - Invoker of Flame, Frost, and Fulmination"
+        "Name": "죄 깊은 침례자·불 얼음 번개 사역자"
     },
     "21002": {
         "_id": 21002,
@@ -4347,7 +4347,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Iniquitous Baptist - Bringer of Frost, Flood, and Flame"
+        "Name": "죄 깊은 침례자·물 불 얼음 사역자"
     },
     "21003": {
         "_id": 21003,
@@ -4357,7 +4357,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Iniquitous Baptist - Caller of Fulmination, Flame, and Flood"
+        "Name": "죄 깊은 침례자·물 불 번개 사역자"
     },
     "21004": {
         "_id": 21004,
@@ -4367,7 +4367,7 @@ var _Monsters = {
         "HP": 5.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Iniquitous Baptist - Summoner of Flood, Frost, and Fulmination"
+        "Name": "죄 깊은 침례자·물 얼음 번개 사역자"
     },
     "21101": {
         "Color": "Rock",
@@ -4377,7 +4377,7 @@ var _Monsters = {
         ],
         "HP": 3.6,
         "HPCurve": 2,
-        "Name": "Large Shatterstone Breacher Primus"
+        "Name": "대형 균열계 자갈 원형체"
     },
     "21102": {
         "Color": "Rock",
@@ -4387,7 +4387,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Shatterstone Breacher Primus"
+        "Name": "균열계 자갈 원형체"
     },
     "21103": {
         "Color": "Grass",
@@ -4397,7 +4397,7 @@ var _Monsters = {
         ],
         "HP": 4.2,
         "HPCurve": 2,
-        "Name": "Large Overgrown Breacher Primus"
+        "Name": "대형 균열계 덩굴 원형체"
     },
     "21104": {
         "Color": "Grass",
@@ -4407,7 +4407,7 @@ var _Monsters = {
         ],
         "HP": 1.5,
         "HPCurve": 2,
-        "Name": "Overgrown Breacher Primus"
+        "Name": "균열계 덩굴 원형체"
     },
     "30101": {
         "Color": "Ice",
@@ -4417,7 +4417,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 1,
-        "Name": "Fatui Skirmisher - Cryogunner Legionnaire"
+        "Name": "우인단 선발대·얼음총 중보병"
     },
     "30102": {
         "Color": "Water",
@@ -4427,7 +4427,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Fatui Skirmisher - Hydrogunner Legionnaire"
+        "Name": "우인단 선발대·물총 중보병"
     },
     "30103": {
         "Color": "Elec",
@@ -4437,7 +4437,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 1,
-        "Name": "Fatui Skirmisher - Electrohammer Vanguard"
+        "Name": "우인단 선발대·번개 해머 돌격대"
     },
     "30104": {
         "Color": "Rock",
@@ -4447,7 +4447,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Fatui Skirmisher - Geochanter Bracer"
+        "Name": "우인단 선발대·바위 유격대"
     },
     "30105": {
         "Color": "Wind",
@@ -4457,7 +4457,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Fatui Skirmisher - Anemoboxer Vanguard"
+        "Name": "우인단 선발대·풍권 돌격대"
     },
     "30106": {
         "Color": "Fire",
@@ -4467,7 +4467,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Fatui Skirmisher - Pyroslinger Bracer"
+        "Name": "우인단 선발대·화승총 유격대"
     },
     "30201": {
         "Color": "Fire",
@@ -4477,7 +4477,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Fatui Pyro Agent"
+        "Name": "우인단·화염 채무 처리인"
     },
     "30301": {
         "Color": "Elec",
@@ -4487,7 +4487,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Fatui Electro Cicin Mage"
+        "Name": "우인단·번개 치친 술사"
     },
     "30401": {
         "Color": "Ice",
@@ -4497,7 +4497,7 @@ var _Monsters = {
         ],
         "HP": 5.0,
         "HPCurve": 1,
-        "Name": "Fatui Cryo Cicin Mage"
+        "Name": "우인단·얼음 치친 술사"
     },
     "30501": {
         "Color": "Water",
@@ -4507,7 +4507,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 2,
-        "Name": "Mirror Maiden"
+        "Name": "우인단·거울의 여인"
     },
     "30601": {
         "Color": "Ice",
@@ -4517,7 +4517,7 @@ var _Monsters = {
         ],
         "HP": 4,
         "HPCurve": 2,
-        "Name": "Frost Operative"
+        "Name": "우인단·서리 심부름꾼"
     },
     "30602": {
         "Color": "Wind",
@@ -4527,7 +4527,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Wind Operative"
+        "Name": "우인단·바람 심부름꾼"
     },
     "30603": {
         "Color": "Ice",
@@ -4537,7 +4537,7 @@ var _Monsters = {
         ],
         "HP": 33,
         "HPCurve": 2,
-        "Name": "Yseut"
+        "Name": "「이졸트」"
     },
     "30604": {
         "Color": "Wind",
@@ -4547,7 +4547,7 @@ var _Monsters = {
         ],
         "HP": 31.3,
         "HPCurve": 2,
-        "Name": "Deianeira of Snezhevna"
+        "Name": "「스네즈브나의 데이아네이라」"
     },
     "30605": {
         "Color": "Ice",
@@ -4557,7 +4557,7 @@ var _Monsters = {
         ],
         "HP": 6.6,
         "HPCurve": 2,
-        "Name": "Veteran Frost Operative"
+        "Name": "노련한 우인단·서리 심부름꾼"
     },
     "30606": {
         "Color": "Wind",
@@ -4567,7 +4567,7 @@ var _Monsters = {
         ],
         "HP": 6.26,
         "HPCurve": 2,
-        "Name": "Veteran Wind Operative"
+        "Name": "노련한 우인단·바람 심부름꾼"
     },
     "40101": {
         "_id": 40101,
@@ -4576,7 +4576,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Ruin Guard"
+        "Name": "유적 가디언"
     },
     "40102": {
         "_id": 40102,
@@ -4585,7 +4585,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 1,
-        "Name": "Ruin Hunter"
+        "Name": "유적 헌터"
     },
     "40103": {
         "_id": 40103,
@@ -4594,7 +4594,7 @@ var _Monsters = {
         ],
         "HP": 9.0,
         "HPCurve": 1,
-        "Name": "Ruin Grader"
+        "Name": "파멸의 유적 가디언"
     },
     "40104": {
         "_id": 40104,
@@ -4603,7 +4603,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "Ruin Serpent"
+        "Name": "유적의 뱀"
     },
     "40201": {
         "_id": 40201,
@@ -4612,7 +4612,7 @@ var _Monsters = {
         ],
         "HP": 1.5,
         "HPCurve": 2,
-        "Name": "Ruin Cruiser"
+        "Name": "유적 순찰자"
     },
     "40202": {
         "_id": 40202,
@@ -4621,7 +4621,7 @@ var _Monsters = {
         ],
         "HP": 1.5,
         "HPCurve": 2,
-        "Name": "Ruin Destroyer"
+        "Name": "유적 섬멸자"
     },
     "40203": {
         "_id": 40203,
@@ -4630,7 +4630,7 @@ var _Monsters = {
         ],
         "HP": 2.1,
         "HPCurve": 2,
-        "Name": "Ruin Defender"
+        "Name": "유적 방어자"
     },
     "40204": {
         "_id": 40204,
@@ -4639,7 +4639,7 @@ var _Monsters = {
         ],
         "HP": 2.1,
         "HPCurve": 2,
-        "Name": "Ruin Scout"
+        "Name": "유적 정찰자"
     },
     "40211": {
         "_id": 40211,
@@ -4648,7 +4648,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "Perpetual Mechanical Array"
+        "Name": "영구 장치 진영"
     },
     "40301": {
         "_id": 40301,
@@ -4657,7 +4657,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Ruin Drake: Skywatch"
+        "Name": "유적 드레이크·천공의 수호자"
     },
     "40302": {
         "_id": 40302,
@@ -4666,7 +4666,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Ruin Drake: Earthguard"
+        "Name": "유적 드레이크·대지의 수호자"
     },
     "40303": {
         "_id": 40303,
@@ -4675,7 +4675,7 @@ var _Monsters = {
         ],
         "HP": 8.5,
         "HPCurve": 2,
-        "Name": "Aeonblight Drake"
+        "Name": "영겁의 드레이크"
     },
     "40401": {
         "_id": 40401,
@@ -4684,7 +4684,7 @@ var _Monsters = {
         ],
         "HP": 1.7,
         "HPCurve": 2,
-        "Name": "Primal Construct: Repulsor"
+        "Name": "태고의 구조체·역장 발생기"
     },
     "40402": {
         "_id": 40402,
@@ -4693,7 +4693,7 @@ var _Monsters = {
         ],
         "HP": 1.7,
         "HPCurve": 2,
-        "Name": "Primal Construct: Reshaper"
+        "Name": "태고의 구조체·재구축기"
     },
     "40403": {
         "_id": 40403,
@@ -4702,7 +4702,7 @@ var _Monsters = {
         ],
         "HP": 1.7,
         "HPCurve": 2,
-        "Name": "Primal Construct: Prospector"
+        "Name": "태고의 구조체·탐사기"
     },
     "40501": {
         "_id": 40501,
@@ -4712,7 +4712,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 2,
         "UseCustomColorName": true,
-        "Name": "Algorithm of Semi-Intransient Matrix of Overseer Network"
+        "Name": "반영구 제어 매트릭스"
     },
     "40601": {
         "Color": "Elec",
@@ -4722,7 +4722,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Recon Log Mek - Ousia"
+        "Name": "장치·정찰 기록 타입·우시아"
     },
     "40602": {
         "_id": 40602,
@@ -4731,7 +4731,7 @@ var _Monsters = {
         ],
         "HP": 0.9,
         "HPCurve": 2,
-        "Name": "Arithmetic Enhancer Mek - Ousia"
+        "Name": "장치·연산 증폭기·우시아"
     },
     "40632": {
         "Color": "Rock",
@@ -4741,7 +4741,7 @@ var _Monsters = {
         ],
         "HP": 7.6,
         "HPCurve": 2,
-        "Name": "Automated Supercomputing Field Generator"
+        "Name": "초고속 자동연산 타입 역장 발생 장치"
     },
     "40604": {
         "Color": "Rock",
@@ -4751,7 +4751,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Geological Survey Mek - Ousia"
+        "Name": "장치·지질 조사 타입·우시아"
     },
     "40607": {
         "Color": "Rock",
@@ -4761,7 +4761,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Nimble Harvester Mek - Ousia"
+        "Name": "장치·채집 타입·우시아"
     },
     "40608": {
         "Color": "Elec",
@@ -4771,7 +4771,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Assault Specialist Mek - Ousia"
+        "Name": "돌격 특화 타입 장치·우시아"
     },
     "40609": {
         "Color": "Fire",
@@ -4781,7 +4781,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Suppression Specialist Mek - Ousia"
+        "Name": "제압 특화 타입 장치·우시아"
     },
     "40610": {
         "Color": "Water",
@@ -4791,7 +4791,7 @@ var _Monsters = {
         ],
         "HP": 2.6,
         "HPCurve": 2,
-        "Name": "Annihilation Specialist Mek - Ousia"
+        "Name": "섬멸 특화 타입 장치·우시아"
     },
     "40611": {
         "Color": "Ice",
@@ -4801,7 +4801,7 @@ var _Monsters = {
         ],
         "HP": 0.7,
         "HPCurve": 2,
-        "Name": "Area Alert Mek - Ousia"
+        "Name": "장치·구역 경비 타입·우시아"
     },
     "40612": {
         "Color": "Ice",
@@ -4811,7 +4811,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Construction Specialist Mek - Ousia"
+        "Name": "건설 특화 타입·우시아"
     },
     "40651": {
         "Color": "Elec",
@@ -4821,7 +4821,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Recon Log Mek - Pneuma"
+        "Name": "장치·정찰 기록 타입·프뉴마"
     },
     "40652": {
         "_id": 40652,
@@ -4830,7 +4830,7 @@ var _Monsters = {
         ],
         "HP": 0.9,
         "HPCurve": 2,
-        "Name": "Arithmetic Enhancer Mek - Pneuma"
+        "Name": "장치·연산 증폭기·프뉴마"
     },
     "40654": {
         "Color": "Water",
@@ -4840,7 +4840,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Geological Survey Mek - Pneuma"
+        "Name": "장치·지질 조사 타입·프뉴마"
     },
     "40657": {
         "Color": "Wind",
@@ -4850,7 +4850,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 2,
-        "Name": "Nimble Harvester Mek - Pneuma"
+        "Name": "장치·채집 타입·프뉴마"
     },
     "40658": {
         "Color": "Fire",
@@ -4860,7 +4860,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Assault Specialist Mek - Pneuma"
+        "Name": "돌격 특화 타입 장치·프뉴마"
     },
     "40659": {
         "Color": "Grass",
@@ -4870,7 +4870,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Suppression Specialist Mek - Pneuma"
+        "Name": "제압 특화 타입 장치·프뉴마"
     },
     "40660": {
         "Color": "Elec",
@@ -4880,7 +4880,7 @@ var _Monsters = {
         ],
         "HP": 2.6,
         "HPCurve": 2,
-        "Name": "Annihilation Specialist Mek - Pneuma"
+        "Name": "섬멸 특화 타입 장치·프뉴마"
     },
     "40662": {
         "Color": "Fire",
@@ -4890,7 +4890,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Construction Specialist Mek - Pneuma"
+        "Name": "건설 특화 타입 장치·프뉴마"
     },
     "40701": {
         "Color": "Ice",
@@ -4900,7 +4900,7 @@ var _Monsters = {
         ],
         "HP": 7.5,
         "HPCurve": 2,
-        "Name": "Icewind Suite: Nemesis of Coppelius"
+        "Name": "얼음 바람 모음곡·코펠리우스의 겁벌"
     },
     "40702": {
         "Color": "Wind",
@@ -4910,7 +4910,7 @@ var _Monsters = {
         ],
         "HP": 7.5,
         "HPCurve": 2,
-        "Name": "Icewind Suite: Dirge of Coppelia"
+        "Name": "얼음 바람 모음곡·코펠리아의 장송"
     },
     "40801": {
         "Color": "Rock",
@@ -4920,7 +4920,7 @@ var _Monsters = {
         ],
         "HP": 7.85,
         "HPCurve": 2,
-        "Name": "Experimental Field Generator"
+        "Name": "실험성 역장 발생 장치"
     },
     "50102": {
         "_id": 50102,
@@ -4929,7 +4929,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Scout"
+        "Name": "보물 사냥단·척후병"
     },
     "50103": {
         "Color": "Fire",
@@ -4939,7 +4939,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Pyro Potioneer"
+        "Name": "보물 사냥단·불의 약제사"
     },
     "50104": {
         "Color": "Water",
@@ -4949,7 +4949,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Hydro Potioneer"
+        "Name": "보물 사냥단·물의 약제사"
     },
     "50105": {
         "Color": "Elec",
@@ -4959,7 +4959,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Electro Potioneer"
+        "Name": "보물 사냥단·번개의 약제사"
     },
     "50106": {
         "Color": "Ice",
@@ -4969,7 +4969,7 @@ var _Monsters = {
         ],
         "HP": 1.6,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Cryo Potioneer"
+        "Name": "보물 사냥단·얼음의 약제사"
     },
     "50107": {
         "_id": 50107,
@@ -4978,7 +4978,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Handyman"
+        "Name": "보물 사냥단·허드레꾼"
     },
     "50108": {
         "_id": 50108,
@@ -4987,7 +4987,7 @@ var _Monsters = {
         ],
         "HP": 30.5,
         "HPCurve": 2,
-        "Name": "Liam"
+        "Name": "「리암」"
     },
     "50202": {
         "_id": 50202,
@@ -4996,7 +4996,7 @@ var _Monsters = {
         ],
         "HP": 1.2,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Marksman"
+        "Name": "보물 사냥단·신궁"
     },
     "50302": {
         "_id": 50302,
@@ -5005,7 +5005,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Gravedigger"
+        "Name": "보물 사냥단·무덤 도굴자"
     },
     "50303": {
         "_id": 50303,
@@ -5014,7 +5014,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Seaman"
+        "Name": "보물 사냥단·바다의 남아"
     },
     "50601": {
         "_id": 50601,
@@ -5023,7 +5023,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Pugilist"
+        "Name": "보물 사냥단·권술사"
     },
     "50602": {
         "_id": 50602,
@@ -5032,7 +5032,7 @@ var _Monsters = {
         ],
         "HP": 32,
         "HPCurve": 2,
-        "Name": "Rocky Avildsen"
+        "Name": "「록키·아빌드센」"
     },
     "50701": {
         "_id": 50701,
@@ -5041,7 +5041,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 1,
-        "Name": "Treasure Hoarders: Crusher"
+        "Name": "보물 사냥단·분쇄자"
     },
     "50801": {
         "_id": 50801,
@@ -5050,7 +5050,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Nobushi: Jintouban"
+        "Name": "노부시·칼잡이"
     },
     "50802": {
         "Color": "Fire",
@@ -5060,7 +5060,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Nobushi: Hitsukeban"
+        "Name": "「노부시·방화범」"
     },
     "50803": {
         "Color": "Elec",
@@ -5070,7 +5070,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Nobushi: Kikouban"
+        "Name": "「노부시·잔재주꾼」"
     },
     "50901": {
         "_id": 50901,
@@ -5079,7 +5079,7 @@ var _Monsters = {
         ],
         "HP": 20.0,
         "HPCurve": 1,
-        "Name": "Maguu Kenki"
+        "Name": "꼭두각시 검귀"
     },
     "50902": {
         "Color": "Wind",
@@ -5089,7 +5089,7 @@ var _Monsters = {
         ],
         "HP": 16.0,
         "HPCurve": 1,
-        "Name": "Maguu Kenki: Lone Gale"
+        "Name": "꼭두각시 검귀·고독한 바람"
     },
     "50903": {
         "Color": "Ice",
@@ -5099,7 +5099,7 @@ var _Monsters = {
         ],
         "HP": 16.0,
         "HPCurve": 1,
-        "Name": "Maguu Kenki: Galloping Frost"
+        "Name": "꼭두각시 검귀·흩날리는 서리"
     },
     "50904": {
         "_id": 50904,
@@ -5108,7 +5108,7 @@ var _Monsters = {
         ],
         "HP": 16.0,
         "HPCurve": 1,
-        "Name": "Maguu Kenki: Mask of Terror"
+        "Name": "꼭두각시 검귀·흉악한 가면"
     },
     "51001": {
         "Color": "Elec",
@@ -5118,7 +5118,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Kairagi: Dancing Thunder"
+        "Name": "해란귀·뇌무"
     },
     "51002": {
         "Color": "Fire",
@@ -5128,7 +5128,7 @@ var _Monsters = {
         ],
         "HP": 2.4,
         "HPCurve": 2,
-        "Name": "Kairagi: Fiery Might"
+        "Name": "해란귀·염위"
     },
     "51004": {
         "Color": "Elec",
@@ -5138,7 +5138,7 @@ var _Monsters = {
         ],
         "HP": 5.4,
         "HPCurve": 2,
-        "Name": "Midnight Masanori"
+        "Name": "「마사노리」"
     },
     "52101": {
         "_id": 52101,
@@ -5147,7 +5147,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Eremite Axe Vanguard"
+        "Name": "도금 여단·선봉 부월수"
     },
     "52102": {
         "_id": 52102,
@@ -5156,7 +5156,7 @@ var _Monsters = {
         ],
         "HP": 0.6,
         "HPCurve": 2,
-        "Name": "Eremite Crossbow"
+        "Name": "도금 여단·석궁병"
     },
     "52103": {
         "_id": 52103,
@@ -5165,7 +5165,7 @@ var _Monsters = {
         ],
         "HP": 0.6,
         "HPCurve": 2,
-        "Name": "Eremite Revenbeak Halberdier"
+        "Name": "도금 여단·까마귀 부리 창병"
     },
     "52104": {
         "_id": 52104,
@@ -5174,7 +5174,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Eremite Linebreaker"
+        "Name": "도금 여단·진의 파괴자"
     },
     "52105": {
         "_id": 52105,
@@ -5183,7 +5183,7 @@ var _Monsters = {
         ],
         "HP": 0.8,
         "HPCurve": 2,
-        "Name": "Eremite Sword-Dancer"
+        "Name": "도금 여단·춤추는 칼"
     },
     "53101": {
         "Color": "Water",
@@ -5193,7 +5193,7 @@ var _Monsters = {
         ],
         "HP": 1.8,
         "HPCurve": 2,
-        "Name": "Eremite Desert Clearwater"
+        "Name": "도금 여단·사막의 물"
     },
     "53102": {
         "Color": "Ice",
@@ -5203,7 +5203,7 @@ var _Monsters = {
         ],
         "HP": 1.8,
         "HPCurve": 2,
-        "Name": "Eremite Sunfrost"
+        "Name": "도금 여단·태양의 서리"
     },
     "53103": {
         "Color": "Elec",
@@ -5213,7 +5213,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Eremite Daythunder"
+        "Name": "도금 여단·낮을 밝히는 번개"
     },
     "54101": {
         "Color": "Rock",
@@ -5223,7 +5223,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Eremite Stone Enchanter"
+        "Name": "도금 여단·마암역사"
     },
     "54102": {
         "Color": "Wind",
@@ -5233,7 +5233,7 @@ var _Monsters = {
         ],
         "HP": 2.2,
         "HPCurve": 2,
-        "Name": "Eremite Galehunter"
+        "Name": "도금 여단·바람 사냥꾼"
     },
     "54103": {
         "Color": "Fire",
@@ -5243,7 +5243,7 @@ var _Monsters = {
         ],
         "HP": 2.2,
         "HPCurve": 2,
-        "Name": "Eremite Scorching Loremaster"
+        "Name": "도금 여단·모래의 이야기꾼"
     },
     "54104": {
         "Color": "Grass",
@@ -5253,7 +5253,7 @@ var _Monsters = {
         ],
         "HP": 2.5,
         "HPCurve": 2,
-        "Name": "Eremite Floral Ring-Dancer"
+        "Name": "도금 여단·풀고리 무용수"
     },
     "60101": {
         "Color": "Ice",
@@ -5263,7 +5263,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Cryo Whopperflower"
+        "Name": "얼어붙은 구라구라꽃"
     },
     "60102": {
         "Color": "Fire",
@@ -5273,7 +5273,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Pyro Whopperflower"
+        "Name": "뜨거운 구라구라꽃"
     },
     "60103": {
         "Color": "Elec",
@@ -5283,7 +5283,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Electro Whopperflower"
+        "Name": "전기 구라구라꽃"
     },
     "60203": {
         "Color": "Elec",
@@ -5293,7 +5293,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 1,
-        "Name": "Electro Regisvine"
+        "Name": "번개 나무"
     },
     "60301": {
         "Color": "Rock",
@@ -5303,7 +5303,7 @@ var _Monsters = {
         ],
         "HP": 3.0,
         "HPCurve": 1,
-        "Name": "Geovishap Hatchling"
+        "Name": "새끼 바위 용 도마뱀"
     },
     "60401": {
         "_id": 60401,
@@ -5313,7 +5313,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Hydro Geovishap"
+        "Name": "바위 용 도마뱀"
     },
     "60402": {
         "_id": 60402,
@@ -5323,7 +5323,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Pyro Geovishap"
+        "Name": "바위 용 도마뱀"
     },
     "60403": {
         "_id": 60403,
@@ -5333,7 +5333,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Cryo Geovishap"
+        "Name": "바위 용 도마뱀"
     },
     "60404": {
         "_id": 60404,
@@ -5343,7 +5343,7 @@ var _Monsters = {
         "HP": 8.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Electro Geovishap"
+        "Name": "바위 용 도마뱀"
     },
     "60406": {
         "Color": "Fire",
@@ -5353,7 +5353,7 @@ var _Monsters = {
         ],
         "HP": 23.9,
         "HPCurve": 2,
-        "Name": "Ruler of the Chizhang Mountains: Yiji"
+        "Name": "적장순악부군·이즉"
     },
     "60407": {
         "Color": "Ice",
@@ -5363,7 +5363,7 @@ var _Monsters = {
         ],
         "HP": 23.9,
         "HPCurve": 2,
-        "Name": "Ruler of the Chizhang Mountains: Tianyu"
+        "Name": "적장순악부군·천우"
     },
     "60410": {
         "Color": "Fire",
@@ -5373,7 +5373,7 @@ var _Monsters = {
         ],
         "HP": 7.17,
         "HPCurve": 2,
-        "Name": "Ruler of the Chizhang Mountains: Yiji"
+        "Name": "적장순악부군·이즉"
     },
     "60411": {
         "Color": "Ice",
@@ -5383,7 +5383,7 @@ var _Monsters = {
         ],
         "HP": 7.17,
         "HPCurve": 2,
-        "Name": "Ruler of the Chizhang Mountains: Tianyu"
+        "Name": "적장순악부군·천우"
     },
     "60502": {
         "_id": 60502,
@@ -5393,7 +5393,7 @@ var _Monsters = {
         "HP": 30.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Pyro Primo Geovishap"
+        "Name": "고대 바위 용 도마뱀"
     },
     "60503": {
         "_id": 60503,
@@ -5403,7 +5403,7 @@ var _Monsters = {
         "HP": 30.0,
         "HPCurve": 1,
         "UseCustomColorName": true,
-        "Name": "Cryo Primo Geovishap"
+        "Name": "고대 바위 용 도마뱀"
     },
     "60506": {
         "Color": "Water",
@@ -5413,7 +5413,7 @@ var _Monsters = {
         ],
         "HP": 4.0,
         "HPCurve": 2,
-        "Name": "Primordial Bathysmal Vishap"
+        "Name": "심해 용 도마뱀·원종"
     },
     "60507": {
         "Color": "Ice",
@@ -5423,7 +5423,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Rimebiter Bathysmal Vishap"
+        "Name": "얼음을 짓씹는 심해 용 도마뱀"
     },
     "60508": {
         "Color": "Elec",
@@ -5433,7 +5433,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Bolteater Bathysmal Vishap"
+        "Name": "번개를 삼키는 심해 용 도마뱀"
     },
     "60509": {
         "Color": "Water",
@@ -5443,7 +5443,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Primordial Bathysmal Vishap Hatchling"
+        "Name": "새끼 심해 용 도마뱀·원종"
     },
     "60510": {
         "Color": "Ice",
@@ -5453,7 +5453,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Rimebiter Bathysmal Vishap Hatchling"
+        "Name": "얼음을 짓씹는 새끼 심해 용 도마뱀"
     },
     "60511": {
         "Color": "Elec",
@@ -5463,7 +5463,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Bolteater Bathysmal Vishap Hatchling"
+        "Name": "번개를 삼키는 새끼 심해 용 도마뱀"
     },
     "60513": {
         "Color": "Water",
@@ -5473,7 +5473,7 @@ var _Monsters = {
         ],
         "HP": 5.4,
         "HPCurve": 2,
-        "Name": "Local Legend: Cinius"
+        "Name": "키네아스"
     },
     "60601": {
         "Color": "Elec",
@@ -5483,7 +5483,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 1,
-        "Name": "Electro Cicin"
+        "Name": "번개 치친"
     },
     "60602": {
         "Color": "Water",
@@ -5493,7 +5493,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 1,
-        "Name": "Hydro Cicin"
+        "Name": "물 치친"
     },
     "60603": {
         "Color": "Ice",
@@ -5503,7 +5503,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 1,
-        "Name": "Cryo Cicin"
+        "Name": "얼음 치친"
     },
     "60901": {
         "Color": "Water",
@@ -5513,7 +5513,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Floating Hydro Fungus"
+        "Name": "둥실 물 버섯몬"
     },
     "60902": {
         "Color": "Grass",
@@ -5523,7 +5523,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Floating Dendro Fungus"
+        "Name": "둥실 풀 버섯몬"
     },
     "60903": {
         "Color": "Wind",
@@ -5533,7 +5533,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Floating Anemo Fungus"
+        "Name": "둥실 바람 버섯몬"
     },
     "60904": {
         "Color": "Elec",
@@ -5543,7 +5543,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Whirling Electro Fungus"
+        "Name": "빙글 번개 버섯몬"
     },
     "60905": {
         "Color": "Ice",
@@ -5553,7 +5553,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Whirling Cryo Fungus"
+        "Name": "빙글 얼음 버섯몬"
     },
     "60906": {
         "Color": "Fire",
@@ -5563,7 +5563,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Whirling Pyro Fungus"
+        "Name": "빙글 불 버섯몬"
     },
     "60907": {
         "Color": "Fire",
@@ -5583,7 +5583,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Stretchy Anemo Fungus"
+        "Name": "쭉쭉 바람 버섯몬"
     },
     "60909": {
         "Color": "Rock",
@@ -5593,7 +5593,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Stretchy Geo Fungus"
+        "Name": "쭉쭉 바위 버섯몬"
     },
     "60910": {
         "Color": "Elec",
@@ -5603,7 +5603,7 @@ var _Monsters = {
         ],
         "HP": 0.5,
         "HPCurve": 2,
-        "Name": "Stretchy Electro Fungus"
+        "Name": "쭉쭉 번개 버섯몬"
     },
     "61001": {
         "Color": "Water",
@@ -5613,7 +5613,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Consecrated Horned Crocodile"
+        "Name": "창류·성해 뿔 악어"
     },
     "61002": {
         "Color": "Grass",
@@ -5623,7 +5623,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Consecrated Fanged Beast"
+        "Name": "광만·성해 검치호"
     },
     "61003": {
         "Color": "Fire",
@@ -5633,7 +5633,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Consecrated Red Vulture"
+        "Name": "적염·성해 붉은 독수리"
     },
     "61004": {
         "Color": "Elec",
@@ -5643,7 +5643,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Consecrated Scorpion"
+        "Name": "창뢰·성해 독전갈"
     },
     "61005": {
         "Color": "Wind",
@@ -5653,7 +5653,7 @@ var _Monsters = {
         ],
         "HP": 3.5,
         "HPCurve": 2,
-        "Name": "Consecrated Flying Serpent"
+        "Name": "어풍·성해 날뱀"
     },
     "61101": {
         "Color": "Grass",
@@ -5663,7 +5663,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 2,
-        "Name": "Jadeplume Terrorshroom"
+        "Name": "공포의 취령 버섯"
     },
     "61201": {
         "Color": "Grass",
@@ -5673,7 +5673,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Winged Dendroshroom"
+        "Name": "포롱 풀 버섯몬"
     },
     "61202": {
         "Color": "Ice",
@@ -5683,7 +5683,7 @@ var _Monsters = {
         ],
         "HP": 1.4,
         "HPCurve": 2,
-        "Name": "Winged Cryoshroom"
+        "Name": "포롱 얼음 버섯몬"
     },
     "61203": {
         "Color": "Water",
@@ -5693,7 +5693,7 @@ var _Monsters = {
         ],
         "HP": 1.0,
         "HPCurve": 2,
-        "Name": "Grounded Hydroshroom"
+        "Name": "뚜벅 물 버섯몬"
     },
     "61204": {
         "Color": "Rock",
@@ -5703,7 +5703,7 @@ var _Monsters = {
         ],
         "HP": 1.4,
         "HPCurve": 2,
-        "Name": "Grounded Geoshroom"
+        "Name": "뚜벅 바위 버섯몬"
     },
     "61301": {
         "Color": "Wind",
@@ -5713,7 +5713,7 @@ var _Monsters = {
         ],
         "HP": 7.0,
         "HPCurve": 2,
-        "Name": "Setekh Wenut"
+        "Name": "바람 침식 모래 벌레"
     },
     "61401": {
         "Color": "Rock",
@@ -5723,7 +5723,7 @@ var _Monsters = {
         ],
         "HP": 8.0,
         "HPCurve": 2,
-        "Name": "\"Statue of Marble and Brass\""
+        "Name": "「황동 대리석 조각상」"
     },
     "61402": {
         "Color": "Rock",
@@ -5733,7 +5733,7 @@ var _Monsters = {
         ],
         "HP": 2.0,
         "HPCurve": 2,
-        "Name": "Praetorian Golem"
+        "Name": "골렘 근위대"
     },
     "61601": {
         "Color": "Fire",
@@ -5743,7 +5743,7 @@ var _Monsters = {
         ],
         "HP": 1.3,
         "HPCurve": 2,
-        "Name": "Sternshield Crab"
+        "Name": "방패 중갑 게"
     },
     "61602": {
         "Color": "Ice",
@@ -5753,7 +5753,7 @@ var _Monsters = {
         ],
         "HP": 1.3,
         "HPCurve": 2,
-        "Name": "Cherubic Sea Hare"
+        "Name": "큰 천사 군소"
     },
     "61603": {
         "Color": "Elec",
@@ -5763,7 +5763,7 @@ var _Monsters = {
         ],
         "HP": 1.3,
         "HPCurve": 2,
-        "Name": "Bubbler Seahorse"
+        "Name": "수컷 방울 해마"
     },
     "61701": {
         "Color": "Fire",
@@ -5773,7 +5773,7 @@ var _Monsters = {
         ],
         "HP": 6.0,
         "HPCurve": 2,
-        "Name": "Emperor of Fire and Iron"
+        "Name": "용암철갑 제왕"
     },
     "61801": {
         "Color": "Elec",
@@ -5783,7 +5783,7 @@ var _Monsters = {
         ],
         "HP": 5.5,
         "HPCurve": 2,
-        "Name": "Millennial Pearl Seahorse"
+        "Name": "천년 묵은 진주 기린"
     },
     "61901": {
         "_id": 61901,
@@ -5792,7 +5792,7 @@ var _Monsters = {
         ],
         "HP": 8.3,
         "HPCurve": 2,
-        "Name": "Solitary Suanni"
+        "Name": "은둔 산예"
     },
     "61902": {
         "_id": 61902,
@@ -5801,7 +5801,7 @@ var _Monsters = {
         ],
         "HP": 2.1,
         "HPCurve": 2,
-        "Name": "Xuanwen Beast"
+        "Name": "현문 야수"
     },
     "80203": {
         "Color": "Ice",
@@ -5811,7 +5811,7 @@ var _Monsters = {
         ],
         "HP": 11.0,
         "HPCurve": 1,
-        "Name": "The Great Snowboar King"
+        "Name": "설산 멧돼지 왕"
     },
     "4201": {
         "Color": "Fire",
@@ -5881,7 +5881,7 @@ var _Monsters = {
         ],
         "HP": 53.82,
         "HPCurve": 2,
-        "Name": "Metastable Jadeplume Terrorshroom"
+        "Name": "준안정 상태 공포의 취령 버섯"
     }
 }
 
@@ -13031,7 +13031,8 @@ var _SpiralAbyssFloorConfig = {
         "Disorder": "All party members receive a 60% Hydro DMG Bonus.<br>All party members receive a 60% Electro DMG Bonus.",
         "ShowVers": [
             1,
-            2
+            2,
+            3
         ],
         "Chambers": [
             {
@@ -13279,7 +13280,8 @@ var _SpiralAbyssFloorConfig = {
         "Disorder": "For this floor only, the ley line flow will be normal.",
         "ShowVers": [
             1,
-            2
+            2,
+            3
         ],
         "Chambers": [
             {
