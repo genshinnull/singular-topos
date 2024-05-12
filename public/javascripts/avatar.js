@@ -152,9 +152,23 @@ $(function () {
     ojb[0].addEventListener("scroll", update)
     begun = 0
 
-    var diffChinese = new Diff.Diff()
-    diffChinese.tokenize = function (v) {
-        return v.split(/([^\x00-\x7F])/)
+    var diffCH = new Diff.Diff()
+    diffCH.tokenize = function (v) {
+        return v.split(/([^\x00-\x7F×])|(<br>)/)
+    }
+    var diffEN = new Diff.Diff()
+    diffEN.tokenize = function (v) {
+        return v.split(/( )|(<br>)/)
+    }
+
+    function dif(a, b) {
+        var aa = a.replaceAll("color style", "colorstyle")
+        var bb = b.replaceAll("color style", "colorstyle")
+        if (lang3 == "CH" || lang3 == "JP") {
+            return diffCH.diff(aa, bb)
+        } else {
+            return diffEN.diff(aa, bb)
+        }
     }
 
     function begin() {
@@ -3091,11 +3105,7 @@ $(function () {
         }
         _old = _WeaponAffixPConfig[o_this.EquipAffixID].Ver[v1].Affix.join("<br>").replaceAll("<color style='color:#99FFFFFF'>", "@").replaceAll("</color>", "$").replaceAll("<br> ", "")
         _new = _WeaponAffixPConfig[o_this.EquipAffixID].Ver[v2].Affix.join("<br>").replaceAll("<color style='color:#99FFFFFF'>", "@").replaceAll("</color>", "$").replaceAll("<br> ", "")
-        if (lang3 == "CH" || lang3 == "JP") {
-            desc_diff = diffChinese.diff(_old, _new)
-        } else {
-            desc_diff = Diff.diffWords(_old, _new)
-        }
+        desc_diff = dif(_old, _new)
         desc_change = ""
         desc_diff.forEach(function (u) {
             if (u.added) {
@@ -3107,6 +3117,7 @@ $(function () {
             }
         })
         if (_old == _new) desc_change = ""
+        desc_change.replaceAll("colorstyle", "color style")
         var show_others = 0
         var v2_ver = "v" + v2
         if (v2 == "L") {
@@ -4356,25 +4367,22 @@ $(function () {
         battle_new = _AvatarSkillPConfig[codename].Ver[v2].BattleSkills
 
         for (const j in battle_new) {
+            paramdesc_old = get_paramdesc(battle_old[j]).join("<br>")
+            paramdesc_new = get_paramdesc(battle_new[j]).join("<br>")
             param_change = ""
-            paramdesc_old = get_paramdesc(battle_old[j])
-            paramdesc_new = get_paramdesc(battle_new[j])
-            c_o = []
-            c_n = []
-            for (const k in paramdesc_old) {
-                if (paramdesc_old[k] != paramdesc_new[k]) c_o.push(paramdesc_old[k])
+            if (paramdesc_old != paramdesc_new) {
+                param_diff = dif(paramdesc_old, paramdesc_new)
+                param_diff.forEach(function (u) {
+                    if (u.added) {
+                        param_change += "<span style='background-color:#006600'>" + u.value + "</span> "
+                    } else if (u.removed) {
+                        if (param_diff.length < 20) param_change += "<span style='background-color:#880000'>" + u.value + "</span> "
+                    } else {
+                        param_change += u.value
+                    }
+                })
             }
-            for (const k in paramdesc_new) {
-                if (paramdesc_new[k] != paramdesc_old[k]) c_n.push(paramdesc_new[k])
-            }
-            if (c_o.legth || c_n.length) {
-                param_change = c_o.join("<br>") + "<br><color style='color:#f29e38'>↓↓</color><br>" + c_n.join("<br>")
-            }
-            if (lang3 == "CH" || lang3 == "JP") {
-                desc_diff = diffChinese.diff(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
-            } else {
-                desc_diff = Diff.diffWords(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
-            }
+            desc_diff = dif(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
             desc_change = ""
             desc_diff.forEach(function (u) {
                 if (u.added) {
@@ -4386,6 +4394,8 @@ $(function () {
                 }
             })
             if (battle_old[j].Desc == battle_new[j].Desc) desc_change = ""
+            param_change = param_change.replaceAll("colorstyle", "color style")
+            desc_change = desc_change.replaceAll("colorstyle", "color style")
             if (param_change.length || desc_change.length) {
                 if (param_change.length && desc_change.length) {
                     out.push({
@@ -4406,11 +4416,7 @@ $(function () {
 
         for (const j in passive_new) {
             passive_change = ""
-            if (lang3 == "CH" || lang3 == "JP") {
-                passive_diff = diffChinese.diff(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
-            } else {
-                passive_diff = Diff.diffWords(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
-            }
+            passive_diff = dif(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
             passive_diff.forEach(function (u) {
                 if (u.added) {
                     passive_change += "<span style='background-color:#006600'>" + u.value + "</span>"
@@ -4426,6 +4432,7 @@ $(function () {
                 passive_change = passive_old[j].Desc + "<br><color style='color:#f29e38'>↓↓</color><br>" + passive_new[j].Desc
             }
             if (passive_old[j].Desc == passive_new[j].Desc) passive_change = ""
+            passive_change = passive_change.replaceAll("colorstyle", "color style")
             if (passive_change.length) {
                 out.push({
                     "N": "<color style='color:#f29e38'>" + show_2[j] + "</color> " + passive_new[j].Name + " +",
@@ -4439,11 +4446,7 @@ $(function () {
 
         for (const j in const_new) {
             const_change = ""
-            if (lang3 == "CH" || lang3 == "JP") {
-                const_diff = diffChinese.diff(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
-            } else {
-                const_diff = Diff.diffWords(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
-            }
+            const_diff = dif(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
             const_diff.forEach(function (u) {
                 if (u.added) {
                     const_change += "<span style='background-color:#006600'>" + u.value + "</span>"
@@ -4459,6 +4462,7 @@ $(function () {
                 const_change = const_old[j].Desc + "<br><color style='color:#f29e38'>↓↓</color><br>" + const_new[j].Desc
             }
             if (const_old[j].Desc == const_new[j].Desc) const_change = ""
+            const_change = const_change.replaceAll("colorstyle", "color style")
             if (const_change.length) {
                 out.push({
                     "N": "<color style='color:#f29e38'>" + show_3[j] + "</color> " + const_new[j].Name + " +",
@@ -4472,16 +4476,23 @@ $(function () {
     }
 
     function get_paramdesc(skillobj) {
+        if (lang3 == "CH" || lang3 == "JP") {
+            var s1 = "："
+            var s2 = "；"
+        } else {
+            var s1 = " : "
+            var s2 = " ;"
+        }
         var out = []
         for (const j in skillobj.ParamDesc) {
             if (skillobj.ParamDesc[j].ParamLevelList.length > 9) {
-                out.push(skillobj.ParamDesc[j].Desc + " : <color style='color:#f29e38'>" + skillobj.ParamDesc[j].ParamLevelList[9] + "</color>")
+                out.push(skillobj.ParamDesc[j].Desc + s1 + skillobj.ParamDesc[j].ParamLevelList[9] + s2)
             } else {
-                out.push(skillobj.ParamDesc[j].Desc + " : <color style='color:#f29e38'>" + skillobj.ParamDesc[j].ParamLevelList[0] + "</color>")
+                out.push(skillobj.ParamDesc[j].Desc + s1 + skillobj.ParamDesc[j].ParamLevelList[0] + s2)
             }
         }
         if (skillobj.Lock) {
-            out.push(computer_.MiscText.Avatar_ExtraParamName_Lock[lang2] + " : <color style='color:#f29e38'>" + skillobj.Lock + "</color>")
+            out.push(computer_.MiscText.Avatar_ExtraParamName_Lock[lang2] + s1 + skillobj.Lock + s2)
         }
         return out
     }
