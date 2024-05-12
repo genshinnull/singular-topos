@@ -439,6 +439,28 @@ app.get('/sr/hidden', async (req, res) => {
     res.render('char', result);
 });
 
+app.get('/sr/future/', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.update = 2
+    result.imgpre = '../../';
+    result.title = 'HomDGCat Wiki';
+    res.render('char', result);
+});
+
+app.get('/sr/future', async (req, res) => {
+    let result = {};
+    let { lang = '', id = '' } = req.query;
+    result.lang = lang;
+    result.avid = id;
+    result.update = 2
+    result.imgpre = '../';
+    result.title = 'HomDGCat Wiki';
+    res.render('char', result);
+});
+
 app.get('/sr/item', async (req, res) => {
     let result = {};
     let { lang = '', id = '' } = req.query;

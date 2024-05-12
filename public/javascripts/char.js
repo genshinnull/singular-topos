@@ -750,7 +750,8 @@ $(function () {
                             {
                                 p: t.Name,
                                 style: {
-                                    color: t.Color ? ('#' + elemcolor[t.Color]) : ''
+                                    color: t.Color ? ('#' + elemcolor[t.Color]) : '',
+                                    'text-align': 'center'
                                 },
                             },
                             {

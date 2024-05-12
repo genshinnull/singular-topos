@@ -4051,6 +4051,48 @@ var _changelog_veradd = {
 
 var _hidden = [
     {
+        "Name": "Feixiao",
+        "Date": "2024/05/12",
+        "Ver": "2.3v1",
+        "Notes": [
+            {
+                "Title": "Recap of already released info",
+                "Desc": "General of Xianzhou Yaoqing: \"The Merlin's Claw\" Feixiao"
+            },
+            {
+                "Title": "Overview",
+                "Desc": "Kit is related to Weakness Break and (possibly) follow-up attacks. Has an Enhanced Skill."
+            },
+            {
+                "Title": "Technique",
+                "Desc": "Continuously fires missiles that will apply some effect upon hitting enemies. (Will not enter combat)<br>Enter a special state, greatly increasing move speed, blocking all incoming attacks, and hauls all nearby enemies towards her."
+            },
+            {
+                "Title": "Enemy",
+                "Desc": "Feixiao will become an enemy in some patch 2.x. In combat, Feixiao will summon enemies and build connections with them.<br>There will be an R assist skill in the combat."
+            }
+        ]
+    },
+    {
+        "Name": "Yunli",
+        "Date": "2024/05/12",
+        "Ver": "2.3v1",
+        "Notes": [
+            {
+                "Title": "Recap of already released info",
+                "Desc": "Granddaughter of General Huaiyan of Xianzhou Zhuming. Of similar age as Yanqing, loves collecting all manner of swords, and has studied swordsmanship since her youth."
+            },
+            {
+                "Title": "Technique",
+                "Desc": "Provides protection to the on-field character. When attacked by an enemy, the on-field character will automatically retreat one step, and Yunli's weapon will appear to block the hit."
+            },
+            {
+                "Title": "Assist",
+                "Desc": "Yunli will assist in some story battle, launching a counterattack from a defensive stance, dealing DMG to enemies."
+            }
+        ]
+    },
+    {
         "Name": "March 7th New Form",
         "Date": "2024/05/09",
         "Ver": "2.3v1",
