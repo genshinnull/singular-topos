@@ -309,7 +309,7 @@ $(function () {
                 cl_show = 1
                 show_cl()
             }
-            if (avid == "HIDDEN" || avid == "UPCOMING" || avid == "TEST") {
+            if (avid == "HIDDEN" || avid == "UPCOMING" || avid == "TEST" || avid == "FUTURE") {
                 renderUp()
                 up_show = 1
                 show_up()
