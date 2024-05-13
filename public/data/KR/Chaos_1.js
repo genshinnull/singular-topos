@@ -5141,7 +5141,7 @@ var _chaosschedule = [
     {
         "_id": 1014,
         "Name": "Dream Within Dream",
-        "Time": "2024/05/13 - 2024/06/24"
+        "Time": "2024/05/13 - 2024/06/19"
     },
     {
         "_id": 1013,
