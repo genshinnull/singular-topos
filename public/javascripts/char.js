@@ -56,6 +56,15 @@ $(function () {
 
     var loaded = []
 
+    var diffCH = new Diff.Diff()
+    diffCH.tokenize = function (v) {
+        return v.split(/([^\x00-\x7F×])|(<br>)/)
+    }
+    var diffEN = new Diff.Diff()
+    diffEN.tokenize = function (v) {
+        return v.split(/( )|(<br>)/)
+    }
+
     var ojb = document.getElementsByTagName("container")
     ojb[0].addEventListener("scroll", update)
 
@@ -600,7 +609,7 @@ $(function () {
             var odesc = av_skill_desc(oo)
             var ndesc = av_skill_desc(nn)
             if (odesc != ndesc) {
-                this_contents += '<br>' + odesc + '<br>@↓↓#<br>' + ndesc
+                this_contents += "<br>" + dif(odesc, ndesc, 20)
                 var o_splitted = splitted(oo)
                 var n_splitted = splitted(nn)
                 for (const s of n_splitted) {
@@ -619,29 +628,29 @@ $(function () {
         var o_add = av_skilltree_addprop(o_t.Add)
         var n_add = av_skilltree_addprop(n_t.Add)
         if (o_add != n_add) {
-            out.push(o_add + ' <color style="color:red">✘</color><br>' + n_add + ' <color style="color:lightgreen">✔</color><br>')
+            out.push(dif(o_add, n_add, 16))
         }
-        oo = o_t.Tree1.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
-        nn = n_t.Tree1.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        oo = o_t.Tree1.Desc
+        nn = n_t.Tree1.Desc
         if (oo != nn) {
-            out.push('<b>@' + n_t.Tree1.Name + '# T1' + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+            out.push('<b>@' + n_t.Tree1.Name + '# T1' + '</b><br>' + dif(oo, nn, 16))
         }
-        oo = o_t.Tree2.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
-        nn = n_t.Tree2.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        oo = o_t.Tree2.Desc
+        nn = n_t.Tree2.Desc
         if (oo != nn) {
-            out.push('<b>@' + n_t.Tree2.Name + '# T2' + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+            out.push('<b>@' + n_t.Tree2.Name + '# T2' + '</b><br>' + dif(oo, nn, 16))
         }
-        oo = o_t.Tree3.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
-        nn = n_t.Tree3.Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        oo = o_t.Tree3.Desc
+        nn = n_t.Tree3.Desc
         if (oo != nn) {
-            out.push('<b>@' + n_t.Tree3.Name + '# T3' + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+            out.push('<b>@' + n_t.Tree3.Name + '# T3' + '</b><br>' + dif(oo, nn, 16))
         }
         for (it in av_data.Ranks) {
             id = av_data.Ranks[it]
-            oo = _avatarrank[id][vo].Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
-            nn = _avatarrank[id][vn].Desc.replace("<color style='color:#f29e38'>", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+            oo = _avatarrank[id][vo].Desc
+            nn = _avatarrank[id][vn].Desc
             if (oo != nn) {
-                out.push('<b>@' + _avatarrank[id][vn].Name + '# E' + (parseInt(it) + 1) + '</b><br>' + oo + '<br>@↓↓#<br>' + nn)
+                out.push('<b>@' + _avatarrank[id][vn].Name + '# E' + (parseInt(it) + 1) + '</b><br>' + dif(oo, nn, 16))
             }
         }
         return out
@@ -654,7 +663,7 @@ $(function () {
         var out = param(S.Desc, S.Params ? S.Params[recommendLV - 1] : [])
         var ind = out.indexOf("<br><br><color style='color:#f29e38;'><b>")
         if (ind == -1) ind = out.length - 1
-        return out.substring(0, ind).replace("@", "").replace("#", "").replace("<color style='color:#f29e38;'>", "").replace("</color>", "")
+        return out.substring(0, ind)
     }
 
     function splitted(S) {
@@ -705,15 +714,15 @@ $(function () {
         var o_d = "-"
         var n_d = "-"
         for (i in o_s.Desc) {
-            o_d += '<br>' + o_s.Desc[i].replaceAll("<color style='color:#f29e38;'>", "<b>").replaceAll("</color>", "</b>")
+            o_d += '<br>' + o_s.Desc[i]
         }
         for (i in n_s.Desc) {
-            n_d += '<br>' + n_s.Desc[i].replaceAll("<color style='color:#f29e38;'>", "<b>").replaceAll("</color>", "</b>")
+            n_d += '<br>' + n_s.Desc[i]
         }
         o_d = o_d.replace("-<br>", "")
         n_d = n_d.replace("-<br>", "")
         if (o_d != n_d) {
-            return ['@<b>' + n_s.Name + '</b>#<br>' + o_d + '<br>@↓↓#<br>' + n_d]
+            return ['@<b>' + n_s.Name + '</b>#<br>' + dif(o_d, n_d, 16)]
         }
         return []
     }
@@ -2991,6 +3000,42 @@ $(function () {
 
     function plus(n) {
         return '<color style="font-size:0.86em;position:relative">＋' + n + '</color>'
+    }
+
+    function dif_pre(a, b) {
+        var aa = a
+        var bb = b
+        if (lang3 == "CH" || lang3 == "JP") {
+            return diffCH.diff(aa, bb)
+        } else {
+            return diffEN.diff(aa, bb)
+        }
+    }
+
+    function dif(a, b, l) {
+        var p_a = a.replaceAll("</color>", "#").replaceAll("<color style='color:#f29e38;'>", "@").replaceAll("<color style='color:#f29e38'>", "@").replaceAll("<color style=\"color:#f29e38;\">", "@").replaceAll("<color style=\"color:#f29e38\">", "@").replaceAll("<u>", "").replaceAll("</u>", "")
+        var p_b = b.replaceAll("</color>", "#").replaceAll("<color style='color:#f29e38;'>", "@").replaceAll("<color style='color:#f29e38'>", "@").replaceAll("<color style=\"color:#f29e38;\">", "@").replaceAll("<color style=\"color:#f29e38\">", "@").replaceAll("<u>", "").replaceAll("</u>", "")
+        var predif = dif_pre(p_a, p_b)
+        var o_ = 0
+        var a_ = 0
+        var d_ = 0
+        var out = ""
+        predif.forEach(function (u) {
+            if (u.added) {
+                out += "<span style='background-color:$006600'>" + u.value + "</span>"
+                a_ += u.value.replaceAll("</color>", "").replaceAll("<br>", "").replaceAll("<color style='color:#f29e38;'>", "").replaceAll("<color style='color:#f29e38'>", "").length
+            } else if (u.removed) {
+                out += "<span style='background-color:$880000'><del>" + u.value + "</del></span>"
+                d_ += u.value.replaceAll("</color>", "").replaceAll("<br>", "").replaceAll("<color style='color:#f29e38;'>", "").replaceAll("<color style='color:#f29e38'>", "").length
+            } else {
+                out += u.value
+                o_ += u.value.replaceAll("</color>", "").replaceAll("<br>", "").replaceAll("<color style='color:#f29e38;'>", "").replaceAll("<color style='color:#f29e38'>", "").length
+            }
+        })
+        if (predif.length > l || a_ > o_ || d_ > o_) {
+            out = p_a + "<br>@↓↓#<br>" + p_b
+        }
+        return out.replaceAll("#", "</color>").replaceAll("@", "<color style='color:$f29e38;'>")
     }
 
 })

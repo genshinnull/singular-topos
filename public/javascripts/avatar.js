@@ -4382,7 +4382,7 @@ $(function () {
                     }
                 })
             }
-            desc_diff = dif(battle_old[j].Desc.replaceAll("<br>", "$"), battle_new[j].Desc.replaceAll("<br>", "$"))
+            desc_diff = dif(battle_old[j].Desc, battle_new[j].Desc)
             desc_change = ""
             desc_diff.forEach(function (u) {
                 if (u.added) {
@@ -4400,12 +4400,12 @@ $(function () {
                 if (param_change.length && desc_change.length) {
                     out.push({
                         "N": "<color style='color:#f29e38'>" + show_1[j] + "</color> " + battle_new[j].Name + " +",
-                        "V": (param_change + "<br><br>" + desc_change).replaceAll("$", "<br>"),
+                        "V": (param_change + "<br><br>" + desc_change),
                     })
                 } else {
                     out.push({
                         "N": "<color style='color:#f29e38'>" + show_1[j] + "</color> " + battle_new[j].Name + " +",
-                        "V": (param_change + desc_change).replaceAll("$", "<br>"),
+                        "V": (param_change + desc_change),
                     })
                 }
             }
@@ -4416,7 +4416,7 @@ $(function () {
 
         for (const j in passive_new) {
             passive_change = ""
-            passive_diff = dif(passive_old[j].Desc.replaceAll("<br>", "$"), passive_new[j].Desc.replaceAll("<br>", "$"))
+            passive_diff = dif(passive_old[j].Desc, passive_new[j].Desc)
             passive_diff.forEach(function (u) {
                 if (u.added) {
                     passive_change += "<span style='background-color:#006600'>" + u.value + "</span>"
@@ -4436,7 +4436,7 @@ $(function () {
             if (passive_change.length) {
                 out.push({
                     "N": "<color style='color:#f29e38'>" + show_2[j] + "</color> " + passive_new[j].Name + " +",
-                    "V": passive_change.replaceAll("$", "<br>")
+                    "V": passive_change
                 })
             }
         }
@@ -4446,7 +4446,7 @@ $(function () {
 
         for (const j in const_new) {
             const_change = ""
-            const_diff = dif(const_old[j].Desc.replaceAll("<br>", "$"), const_new[j].Desc.replaceAll("<br>", "$"))
+            const_diff = dif(const_old[j].Desc, const_new[j].Desc)
             const_diff.forEach(function (u) {
                 if (u.added) {
                     const_change += "<span style='background-color:#006600'>" + u.value + "</span>"
@@ -4466,7 +4466,7 @@ $(function () {
             if (const_change.length) {
                 out.push({
                     "N": "<color style='color:#f29e38'>" + show_3[j] + "</color> " + const_new[j].Name + " +",
-                    "V": const_change.replaceAll("$", "<br>")
+                    "V": const_change
                 })
             }
         }
