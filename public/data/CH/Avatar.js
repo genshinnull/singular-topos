@@ -4051,7 +4051,7 @@ var _changelog_veradd = {
 
 var _hidden = [
     {
-        "Name": "飞宵",
+        "Name": "飞霄",
         "Date": "2024/05/12",
         "Ver": "2.3v1",
         "Notes": [
