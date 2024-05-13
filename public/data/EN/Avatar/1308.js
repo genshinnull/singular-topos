@@ -4151,7 +4151,7 @@ var _voice_ = {
         },
         {
             "Title": "Something to Share: Weapon",
-            "Voice": "Curious about this blade? When unsheathed, it unveils the memories stored within — every instance I've swung it, in the beginning, the end... and nothingness."
+            "Voice": "Curious about this blade? When unsheathed, every memory of having used it is unveiled... from <i>Origin</i>, to <i>End</i>... then <i>Naught</i>."
         },
         {
             "Title": "Knowledge: Black Holes",
@@ -4220,6 +4220,14 @@ var _voice_ = {
         {
             "Title": "Added to Team With Welt",
             "Voice": "Even before the abyss of a black hole... we still have a choice."
+        },
+        {
+            "Title": "About Boothill",
+            "Voice": "Galaxy Ranger... His affiliation with the organization is merely a cover. It's evident that he lives only for himself, and that is exactly why I have faith in him."
+        },
+        {
+            "Title": "Added to Team With Boothill",
+            "Voice": "You're fast... hand at the holster already?"
         },
         {
             "Title": "Battle Begins: Weakness Break",

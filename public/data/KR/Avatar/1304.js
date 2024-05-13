@@ -2494,23 +2494,23 @@ var _story_ = {
     "1304": [
         {
             "_id": 1,
-            "Story": "스타피스 컴퍼니 「전략투자부」의 고위 간부로, 「10인의 스톤하트」 중 한 명이다. 초석은 「모략의 사금」.<br>개성 넘치고 리스크를 즐기며, 미소를 띠고 있지만 진심을 가늠하기 어렵다.<br>운명과의 도박으로 현재의 지위를 얻었다. 인생을 하이리스크 하이리턴의 투자라고 생각하며 이 투자판에서 그는 언제나 여유만만하다."
+            "Story": "Senior manager of the Strategic Investment Department at the IPC and one of the Ten Stonehearts. His Cornerstone is the \"aventurine of stratagems.\"<br>An ostentatious risk-taker, he often wears a smile that masks his true motives.<br>He won his current position by wagering against fate itself. He views life as a high-stakes, high-return investment, and he plays this particular gamble with masterful ease."
         },
         {
             "_id": 2,
-            "Story": "<i>「그 신입사원에 대해 보고드릴 게 있습니다」<br><br>「에르빈, 뭐 때문에 그렇게 걱정하는 거지?」<br><br>「공식, 비공식 가릴 것 없이 그에 대한 투서가 종이 조각마냥 제 우편함에 가득 찼습니다. 그를… 전략투자부의 일원으로 받아들이는 걸 재고해주셨으면 합니다」<br><br>「투서 내용이 뭐지?」<br><br>「주로 그의 출신에 대해서입니다. 그의 눈은……」<br>「그는 전에 츠가냐의 척박한 황토에 아직 개발되지 않은 에너지원이 있다고 시장개척부를 속였습니다. 그 후 막대한 자금을 투입해 채굴한 후에서야 그게 말도 안 되는 사기임을 알게 됐죠」<br>「그리고 끔찍한 『에기하조 어벤츄린 사건』도 있지 않습니까. 그는 지식학회가 그곳에 충황(蟲皇) 『타이츠론스』의 시체가 묻혀 있다고 믿도록 속였습니다——그 학자들은 신중을 기했지만, 결국은 상대의 술수에 말려들고 말았습니다」<br>「그리고 츠가냐 수장국의 의원에게서 편지가 왔습니다. 그의 부락이 결의를 어기고 민심을 어지럽혀 이로 인해 씨족 간의 평화 국면에 중대한 변화를 초래했고, 츠가냐와 컴퍼니 사이의 협약 체결이 계속 연기되고 있다고 비난했습니다. 그런데 지금 컴퍼니에까지 입사했으니, 상황이 심각합니다……」<br><br>「그게 다라면 더 말할 것 없어」<br><br>「…알고 계셨습니까?」<br><br>「보석은 저마다 독특한 가치가 있고, 우리의 일은 『투자』야」<br>「그 편지를 보낸 고집불통 늙은이들을 달랠 필요는 없어. 이 소문은 조만간——아니지, 이미 그의 귀에 들어갔을 거야. 마침 잘 됐어. 그가 우리를 얼마나 놀라게 할지 지켜보자고」</i>"
+            "Story": "<i>\"I have something to report to you about the new employee.\"<br><br>\"What makes you so worried, Erwin?\"<br><br>\"It's complaints about him, both formal and informal. My mailbox has been flooded with them like countless pieces of paper. I wonder... if it's worth reconsidering his inclusion in the Strategic Investment Department.\"<br><br>\"What do these complaints say?\"<br><br>\"Mostly about his origins. Those eyes of his...\"<br>\"He once deceived the Marketing Development Department by falsely claiming that there were energy sources hidden in the barren land of Sigonia, not yet effectively developed and utilized. A huge amount of funds was invested into excavating it before we realized it was all a scam.\"<br>\"And then there's the notorious Egyhazo Aventurine Case. He misled the Intelligentsia Guild into believing that the remains of Tayzzyronth the Imperator Insectorum were buried there. Despite the scholars being extremely cautious, they ultimately still fell into the trap.\"<br>\"And let's not forget the letters from the councilors of the Sigonian Sovereignty. They denounce his tribe for once breaking agreements and sowing discord, leading to significant changes in the balance of peace between the tribes, resulting in repeated delays in the signing of agreements between Sigonia and IPC. Allowing such an employee to join at the IPC would be a severe detriment to public relations...\"<br><br>\"If these are the extent of the complaints, there's no need to tell me.\"<br><br>\"...You already know it all?\"<br><br>\"Each gemstone holds unique value, and our task is to make investments.\"<br>\"We don't need to appease those stubborn old-timers who sent in complaints, as these rumors will eventually reach... No, they would already have reached his ears. Well, let's take this chance and see how big of a surprise he can bring us.\"</i>"
         },
         {
             "_id": 3,
-            "Story": "<i>「애송이, 정말 대단하군…. 귀신도 울고 갈 방법으로 내 사업을 다 쓸어가다니, 하지만 난 절대로 항복하지 않을 거야. 기껏해야 여길 전부 폭발시켜버리면 그만이지…. 네가 뭘 할 수 있는데?」</i><br>이이마니카의 「미친 소」가 부하에게 손을 놓으라는 손짓을 했다. 그는 탁자에 앉아 고개를 들고 옷깃의 먼지를 털어냈다.<br><i>「높은 곳에 계신 컴퍼니의 개들은 방랑자를 무시하지? 하지만 지금 너희는 우리 구역에 있으니 우리 룰을 따라야 해」</i><br><br>「미친 소」는 실린더를 비우고 총알 하나를 넣어 그의 발치에 던졌다.<br><i>「여섯 번, 총성이 최대 여섯 번 울리면 생사가 결정된다. 할 수 있겠어?」</i><br><br>그는 쪼그리고 앉아 총을 주웠다.<br><i>「총으로 나를 겨눈 사람은 차고도 넘쳐. 심지어 바로 방아쇠를 당긴 사람도 있었지…. 근데 내가 어떻게 아직 여기 서 있을 수 있을까?」</i><br>그는 일어서서 「미친 소」의 눈을 쏘아보며 총을 들었고, 자신의 심장을 겨누었다.<br><i>「결국 늘 총이 내 손에 들어왔기 때문이지」</i><br><br><i>「하지만 이제 이 게임은 좀 지겨워…. 6분의 1의 확률은 한참 부족해. 운명을 도발하기 위해선——」</i><br>조용한 우주선 안에서 총성이 여섯 번 연달아 울렸다. 연기가 걷힌 후, 그는 다시 총을 들고 「미친 소」를 향해 걸어갔다. 하지만 탄창 안에는 새로운 총알이 장전되어 있었다.<br><i>「먼저 스스로 주사위가 되는 법을 배워야 하지」</i><br><i>「——항복하지 않겠다고? 무슨 수로? 이따위 형편없는 확률 게임으로? 아니면……」</i><br>그는 어둠 속 어딘가로 총구를 돌렸다.<br><i>「저 여자?」</i><br><br>총구가 가리키는 방향에서 마찬가지로 권총을 든 여자가 서서히 모습을 드러냈다. 그녀를 보자마자 「미친 소」는 지푸라기라도 잡은 것 같았다.<br><i>「제이드 씨, 이건 말씀하신 거와 다르지 않습니까……」</i><br>바로 이때 두 사람이 동시에 총을 발사했다. 순간 두 사람 등 뒤에서 검은 옷을 입은 사람 둘이 쓰러졌다.<br><br><i>「컴퍼니의 적이 없는 곳이 없네, 안 그래?」</i>여자는 태연하게 총을 거두고는 거울을 꺼내 얼굴을 살폈다.<br><i>「당신과 제 목숨을 미끼로 서로를 싸우게 만들고, 이를 내분이라고 오해하게 만들어 일망타진하다니…. 정말 멋진 계략이었어요. 너무 위험하긴 했지만요」</i>그는 웃으며 상대를 반겼지만, 그의 두 손은 떨리고 있었다.<br><br><i>「계략? 아니, 그냥 테스트였을 뿐이야」</i><br>우아한 여인이 손바닥을 펴자 기이한 빛깔의 「사금석」이 나타났다.<br><i>「이상할 것 없어. 갈망의 대상이 되고, 쫓기고, 잘리고, 팔리고… 이게 보석의 숙명이야」</i><br><i>「하지만 넌 아직 할 수 있는 게 많아. 그건 전적으로 네가 스스로를 어떻게 대하느냐에 달렸어」</i>"
+            "Story": "<i>\"You're quite something else, boy... I still can't figure out how you managed to empty out my entire business. But I will never surrender. If push comes to shove, I'll just blow up this whole place... What are you gonna do about it?\"</i><br>The Mad Bull of Iymanika signals his followers to let go. He raises his head from the table, dusting off his collar.<br><i>\"You arrogant dogs from the IPC never respected us wanderers, did you? But now that you're in our territory, you'll play by our rules.\"</i><br><br>Mad Bull empties the cylinder, putting only one bullet in the revolver, and tosses it to the other man's feet.<br><i>\"Six shots. Fate will decide whether we live or die after a maximum of six shots. Do you have the nerve?\"</i><br><br>The other man bends down and picks up the revolver.<br><i>\"There are too many people who've pointed a gun at me. Some of them even just went ahead and pressed the trigger straight up... Now, guess how come I'm still standing here.\"</i><br>The man stands up, stares into the Mad Bull's eyes, raises the gun, and puts it against his own heart.<br><i>\"It's because the gun will always end up in my hand.\"</i><br><br><i>\"And now, this game is making me bored... One in six? That possibly is nowhere near enough. If you want to tempt fate...\"</i><br>Six consecutive gunshots thunder out in the starship that is wrapped in a deathly silence. After the smoke clears, the man raises the gun again and walks toward Mad Bull. The revolver is now loaded with a fresh bullet.<br><i>\"You need to learn how to turn yourself into a die first.\"</i><br><i>\"...You won't surrender, but why? Because you have this lousy game of chance? Or...\"</i><br>He points the gun into the darkness.<br><i>\"Because of her?\"</i><br><br>A woman holding a pistol emerges slowly from the direction the revolver points. The Mad Bull acts as if he found a lifeline when he sees her.<br><i>\"Madam Jade, this is not what we agreed upon...\"</i><br>At that moment, both of them opened fire simultaneously, and two figures dressed in black fall from the shadows behind each of them.<br><br><i>\"The IPC has enemies everywhere, right?\"</i> The woman calmly holsters her pistol, takes out her cosmetic mirror, and inspects her appearance.<br><i>\"You used our lives as bait, making them believe there was internal strife between us, and then you eliminated them all... A clever trick, although a bit reckless.\"</i> He greets the woman with a smile, although his hands tremble slightly.<br><br><i>\"Trick? No, it was just a test.\"</i><br>The elegant lady opens her palm, revealing a shimmering aventurine of peculiar hues.<br><i>\"There's nothing strange about it. Gemstones are destined to be... desired, sought, cut, and sold.\"</i><br><i>\"However, there's so much more you can do. It all depends on how you see yourself.\"</i>"
         },
         {
             "_id": 4,
-            "Story": "그는 복도의 가장 안쪽에 있는 방에 들어갔다. 저번에 이곳에 왔을 때, 그는 자신이 가증스러운 얼굴의 죄수였던 것을 기억하고 있다. 이제 그는 이곳에 서서 부서의 정점에 서 있는 사람들을 마주하고 있다.<br><br>그는 금발의 여성이 길고 지루한 보고서를 읽는 것을 듣는다. 그 싸늘한 숫자는 그가 생사의 경계를 걷던 아슬아슬한 위험과, 그 과정에서 그가 얼마나 많은 것을 잃고 얻었는지 전달할 수 없다. 그는 그녀가 인간인지 지능 기계인지 궁금할 뿐이다.<br><br>그 권력과 미래를 상징하는 「사금석」은 곧 공식적으로 그의 손에 들어오게 된다——그러나 목숨을 걸고 쟁취한 물건이지만, 손에 넣는 순간 그에게는 매력과 가치가 사라질 것이다.<br><br><i>「『어벤츄린』, 다른 질문 있나?」</i>회의의 마지막, 자리에 있는 사람들 중 유일하게 안면이 있는 제이드가 묻는다.<br><br><i>「츠가냐의 에브긴인들은… 그 후에 어떻게 됐죠?」</i><br><br><i>「안타깝게도 츠가냐에는 더 이상 에브긴인이 없어. 네가 최후의 행운아야」</i><br><br><i>「그럼 ██ 행성에서 절 도와줬던 사람들은요? 이제 그들에게 보답할 수 있는데」</i><br><br><i>「그들도 이제 없어」</i><br><br>……<br><br>그는 멍하니 자신의 사무실로 돌아왔다. 탁자 위에 놓인 사금석은 기이한 빛을 내뿜었다. 그를 축하하는 것 같기도 하고 조롱하는 것 같기도 하다.<br><i>「운명과 싸울 때, 행운이 정말 네 편일까?」</i>"
+            "Story": "He walks into the room at the furthest end of the corridor, remembering how he was still a grotesque prisoner the last time he came here. Now, he stands with his back straight and faces those who sit at the very top of the department.<br><br>He listens to the blond woman as she reads out the lengthy and boring report. Those cold, unfeeling numbers cannot convey the dangers that accompanied him as he walked on the thin line between life and death, nor can they communicate how much he had lost and gained during the journey. He is simply curious whether she is human or an Intellitron.<br><br>The aventurine, that symbol of power and of the future, is about to be officially handed to him — Yet it would have no more allure or value in his eyes as soon he obtains it, even though he had sought it by putting his life on the line.<br><br><i>\"Do you have any more questions, Aventurine?\"</i> Jade, the only person he knows among the presently gathered, asks at the end of the meeting.<br><br><i>\"The Avgins in Sigonia... what happened to them afterward?\"</i><br><br><i>\"Unfortunately, there are no more Avgins in Sigonia. You're the last lucky dog.\"</i><br><br><i>\"What about those people who helped me on planet ██? Now I can finally repay their kindness.\"</i><br><br><i>\"They are no more, either.\"</i><br><br>...<br><br>He returns to his office in a daze. The aventurine stone emits a peculiar glow on his desk, seemingly congratulating and mocking him at the same time.<br><i>\"Was luck truly on your side when you wrestled with fate?\"</i>"
         },
         {
             "_id": 5,
-            "Story": "<i>「페나코니… 『다이아몬드』는 드디어 거기에 손을 댈 생각인가요?」</i><br>테이블 위 미니어처 모형은 계속해서 회전하고, 투명한 기억 거품은 끝없이 미세한 거품을 뿜어냈다.<br><br><i>「이건 상상을 초월하는 역사적인 빚이야. 그러니 배후의 이익은… 경악할 정도로 많지」</i><br>앞에 있는 사람은 그를 등친 채 피어포인트의 해질녘 자홍빛 하늘을 바라보고 있다.<br><br><i>「그런데 왜 저죠?」</i><br>그 사람은 여전히 그를 등지고 있다. 그는 자신의 예리한 눈으로도 이 결정의 뒤에 숨겨져 있는 진의를 읽을 수 없다.<br><br><i>「원래는 나여야 했어. 하지만 『다이아몬드』가 가족이 아직 협력할 가치가 있다고 생각했고, 이 일을 평화롭게 해결할 여지가 있길 바랐지」</i><br><i>「아무리 생각해도 네가 적임자야」</i><br><br><i>「이번이 겨우 두 번째 대화인데, 당신이 절 그렇게나 믿는다고요?」</i><br><br><i>「아니, 난 널 믿은 적 없어——『제이드』라면 그럴지도 모르겠만 난 아니야」</i><br><i>「이번에는 행운이 네 편이 아닐지도 몰라. 넌 지금까지의 행운에 대한 대가를 치르게 될 거야」</i><br><br>앞에 있던 사람이 드디어 돌아선다. 먼 곳의 빌딩에서 오팔 같은 일곱 빛깔의 빛이 반사되고, 오르골이 울린다.<br><i>「근데 그게 네가 원하는 거 아닌가?」</i>"
+            "Story": "<i>\"Penacony... Is Diamond finally ready to do something about it?\"</i><br>The miniature model on the table continues to rotate, the crystalline memory bubble emitting tiny spheres of foam.<br><br><i>\"This historic debt is utterly unimaginable. So, the profit involved is also... shockingly high.\"</i><br>The person in front of him has their back turned to him, gazing instead at the purplish-red sky of Pier Point at sunset.<br><br><i>\"But why me?\"</i><br>The person continues to face away from him. Keen though his eyes are, he can not decipher the true intentions behind the decision.<br><br><i>\"It should have been me, but Diamond believes that The Family still had some value in cooperation and hopes this affair still has some room for a peaceful resolution.\"</i><br><i>\"So, after some thought, I've concluded that you're the best candidate.\"</i><br><br><i>\"This is only our second conversation ever. Do you trust me that much?\"</i><br><br><i>\"No, I've never trusted you. Perhaps Jade does, but I don't.\"</i><br><i>\"Maybe luck won't be on your side this time, and the bill for all your past good fortune will come due.\"</i><br><br>Finally, the person in front of him turns around. The distant skyscraper reflects a kaleidoscope of colors like an opal stone, while a music box plays on its own.<br><i>\"But isn't that what you've been longing for?\"</i>"
         }
     ]
 }
@@ -2518,216 +2518,216 @@ var _story_ = {
 var _voice_ = {
     "1304": [
         {
-            "Title": "첫 만남",
-            "Voice": "난 스타피스 컴퍼니 전략투자부 소속의 불량 자산 청산 전문가, 「어벤츄린」이라고 해. 물론… 너의 친구일 수도 있고"
+            "Title": "First Meeting",
+            "Voice": "Your humble servant \"Aventurine,\" at your disposal. Just a cog in the machine known as the IPC's Strategic Investment Department. Nevertheless, I can also play the role of \"friend\" — if needed."
         },
         {
-            "Title": "인사",
-            "Voice": "한 판 해볼래? 가장 간단한 동전 맞히기로 오늘 운이 어떤지 볼까?"
+            "Title": "Greeting",
+            "Voice": "How about a game? Nothing fancy, just a game of heads or tails to gauge today's luck."
         },
         {
-            "Title": "작별",
-            "Voice": "어때? 좀 전의 거래는 즐거웠나? 멀리 보면 이건 서로 윈윈하는 선택일 거야"
+            "Title": "Parting",
+            "Voice": "Satisfied with our transaction, I trust? Cast your eyes to the future, and you'll realize we both stand to gain from a little mutual understanding."
         },
         {
-            "Title": "자신에 대해•운",
-            "Voice": "어떻게 칩 하나로 행성 전체를 얻을 수 있을까? 전략을 세우고, 경영하고, 계산하고…. 하지만 결국 모든 건 운에 달렸어. 행운으로 강자가 되고, 운명을 거머쥘 수 있지…. 맞아, 운명은 처음부터 불공평해"
+            "Title": "About Self: Luck",
+            "Voice": "How to win a whole planet with just one chip? Strategizing, scheming, calculating... but ultimately, it hinges on luck. Good luck makes one powerful, but destiny? Inherently unjust."
         },
         {
-            "Title": "자신에 대해•거래 대상",
-            "Voice": "난 부자보다 가난한 사람들을 상대하는 게 훨씬 쉬워——부자들은 모든 걸 원하지만, 정작 자신이 진짜로 원하는 게 뭔지 몰라. 그에 비해 가난한 사람들은… 원하는 게 분명하지"
+            "Title": "About Self: Trading Partners",
+            "Voice": "I prefer the beggar over the rich man. The rich have no idea what they're after in life, but the beggar? Those folks — they know exactly what they want."
         },
         {
-            "Title": "잡담•스타피스 컴퍼니",
-            "Voice": "「부」는 세계의 초석이고, 우주는 유통과 무역을 기반으로 번영하지. 그리고 컴퍼니는 행성과 행성을 연결하고, 모든 것을 하나로 모으고 유통시켜. 봐! 부는 지식을 낳고 환락을 창조할 뿐 아니라, 파멸을 억제하고 화합을 구축하지"
+            "Title": "Chat: Interastral Peace Corporation",
+            "Voice": "\"Fortune\" forms the foundation of our world. The flourishing of the cosmos relies on exchange and commerce — the IPC facilitates such connections between planets, weaving everything and everyone together. Wealth begets Erudition, produces Elation, averts Destruction, and builds Harmony."
         },
         {
-            "Title": "잡담•이용과 배반",
-            "Voice": "날 마음껏 이용하다가 적당한 타이밍에 배반해도 좋아. 이용과 배반 모두 가치를 맞바꾸는 수단이니까. 하지만 난 밑지는 거래는 안 해. 그러니 부디… 날 실망시키지 않았으면 좋겠네"
+            "Title": "Chat: Exploitation and Betrayal",
+            "Voice": "Go ahead, use me as you wish, even stab me in the back if you see fit. Exploitation and treachery are simply tools of the trade. But remember, I don't make deals that don't pay off... So, I hope you don't disappoint me."
         },
         {
-            "Title": "취미",
-            "Voice": "그래, 맞아. 난 도박에 빠져 있어…. 승리의 순간이든, 승리 후의 기나긴 공허함이든, 오랫동안 곱씹어 볼 가치가 있지"
+            "Title": "Hobbies",
+            "Voice": "There's no denying it, my fascination is with the game of chance... be it the exhilarating rush of triumph or the extensive emptiness that follows, both are worth savoring, time and time again."
         },
         {
-            "Title": "고민",
-            "Voice": "계속 이렇게 이기기만 하면 인생이 무료하겠지?"
+            "Title": "Annoyances",
+            "Voice": "Life would be quite dull if it were just an unending series of wins, wouldn't it?"
         },
         {
-            "Title": "공유",
-            "Voice": "컴퍼니의 핵심은 수익과 확장에 있어. 일시적인 실패는 상관없지만, 제자리걸음은 절대 용납할 수 없지. 가끔은 지나치게 보수적인 처세보다 과감한 도박이 나은 법이야. 그때 「다이아몬드」 님이 나에게 거셨던 것처럼 말이지…. 하하, 우리 둘 다 도박에서 이긴 걸 축하해야겠군"
+            "Title": "Something to Share",
+            "Voice": "The heart of the IPC revolves around earnings and expansion. It can weather a loss here and there, but stagnation is impermissible. A daring gamble is better than being overly cautious — just like the wager Diamond made on me... We both deserve congratulations for that one."
         },
         {
-            "Title": "견문",
-            "Voice": "페나코니의 「시계공」은 시계 제작으로 생계를 유지하진 않지만, 페나코니에는 뛰어난 시계 장인들이 많이 있어. 봐, 이 시계는 바늘과 다이얼판에 기억 물질을 채워서 착용한 사람의 기분에 따라 모양이 바뀌지…. 난 그냥 시계를 바꿔 차는 게 더 편할 것 같지만"
+            "Title": "Knowledge",
+            "Voice": "The Watchmaker of Penacony doesn't primarily make their living from watchmaking, yet the place is a magnet for talented horologists. Look at this piece, for example. Its hands and face are imbued with memoria, artfully altering its appearance to reflect the wearer's emotions... As for me, I'd probably just prefer swapping out watches."
         },
         {
-            "Title": "토파즈에 대해",
-            "Voice": "토파즈는 늘 컴퍼니와 고객의 균형 속에서 최선책을 찾으려고 해. 하지만 이 세상에 양쪽 모두를 만족시킬 수 있는 완벽한 해결책 같은 게 어디 있겠어? 뭐, 그래도 그녀가 지금의 자리까지 온 건 사실이잖아, 안 그래?"
+            "Title": "About Topaz",
+            "Voice": "She's always searching for the optimal solution in maintaining equilibrium between the corporation and its customers. Not an easy feat if you ask me, but she's climbed the corporate ladder incredibly fast, so she must be doing something right."
         },
         {
-            "Title": "Dr. 레이시오에 대해",
-            "Voice": "지식학회 사람들은 대부분 컴퍼니와 선을 긋기에 급급해. 아마 레이시오도… 날 안 좋아하는 것 같아. 다른 어리석은 녀석들에 비하면 난 꽤 괜찮은 대화 상대인데 말이지"
+            "Title": "About Dr. Ratio",
+            "Voice": "The erudite folks of the Intelligentsia Guild are often eager to distance themselves from the IPC... and I suspect Ratio doesn't care for me much either. Unfortunately for him, I make for a more competent conversationalist than the other dimwits around here."
         },
         {
-            "Title": "블랙 스완에 대해",
-            "Voice": "기억하는 자 앞에서 자신을 숨길 수 있는 사람은 없을 거야. 그녀의 눈에 들었다는 건, 너에게 뭔가 바라는 게 있다는 뜻이겠지? 이 점을 어떻게 이용할지 잘 생각해 봐~"
+            "Title": "About Black Swan",
+            "Voice": "Nothing remains hidden from a Memokeeper. If she's set her sights on you, it's clear she's after something. Consider how you might turn that to your advantage."
         },
         {
-            "Title": "아케론에 대해",
-            "Voice": "가치를 알 수 없는 칩, 패를 알 수 없는 히든카드, 하지만… 그녀가 게임의 향방을 결정짓게 될 거야"
+            "Title": "About Acheron",
+            "Voice": "A chip of unknown value, a card of unknown suit, yet... it is she who will shape the entire course of the game."
         },
         {
-            "Title": "선데이에 대해",
-            "Voice": "잔꾀로 이익을 탐하는 건 큰 문제가 아니지만, 대놓고 남의 주머니에 손을 넣는 건——폼이 좀 안 나지"
+            "Title": "About Sunday",
+            "Voice": "Taking a shortcut or two isn't a big deal, but blatantly dipping your hands into someone else's pockets — that lacks finesse."
         },
         {
-            "Title": "스파클에 대해",
-            "Voice": "우인들은 도박판에서 승리를 추구하지 않아. 그들은 도박꾼이 아닌 스릴에 미친 사람에 더 가깝지"
+            "Title": "About Sparkle",
+            "Voice": "The Fools never play to win — they're more like crazed thrill seekers."
         },
         {
-            "Title": "성혼 활성화",
-            "Voice": "주사위 하나만 주면 승부를 뒤집어줄게"
+            "Title": "Eidolon Activation",
+            "Voice": "Give me a single die, and watch me turn the tables."
         },
         {
-            "Title": "캐릭터 승급",
-            "Voice": "이게 다야? 걸기로 했으면 다 걸어야지, 올인"
+            "Title": "Character Ascension",
+            "Voice": "That's all? It's settled then — I'm going all-in."
         },
         {
-            "Title": "캐릭터 최고 레벨",
-            "Voice": "봤지? 역시 내 선택은 언제나 옳다니까?"
+            "Title": "Max Level Reached",
+            "Voice": "See? I knew I'd picked the right side."
         },
         {
-            "Title": "행적 활성화",
-            "Voice": "판은 아직 안 끝났어. 판돈 좀 더 올려봐"
+            "Title": "Trace Activation",
+            "Voice": "The game's not over yet. Let's raise the stakes, shall we?"
         },
         {
-            "Title": "파티 편성•{NICKNAME}",
-            "Voice": "스텔라론 씨, 우리 서로의 가치를 마음껏 뽐내 볼까?"
+            "Title": "Added to Team With Trailblazer",
+            "Voice": "Ah, {F#Miss}{M#Mr.} Stellaron. Time for us to reveal our true value to one another."
         },
         {
-            "Title": "파티 편성•토파즈",
-            "Voice": "또 같은 프로젝트네? 좋아, 네가 있으면 나도 한숨 돌릴 수 있지"
+            "Title": "Added to Team With Topaz",
+            "Voice": "Same project again? With you here, I've got nothing to worry about."
         },
         {
-            "Title": "파티 편성•Dr. 레이시오",
-            "Voice": "또 만났네? 기왕 이렇게 된 거 좀 도와주라고, 레이시오"
+            "Title": "Added to Team With Dr. Ratio",
+            "Voice": "Well, look who it is. How about you give me a hand this time, Ratio?"
         },
         {
-            "Title": "파티 편성•블랙 스완",
-            "Voice": "마음껏 판을 짜봐, 기억하는 자. 내가 그 소용돌이의 중심에 서줄게"
+            "Title": "Added to Team With Black Swan",
+            "Voice": "Lay out your plans, Memokeeper. I will find my place in the web of your schemes."
         },
         {
-            "Title": "파티 편성•스파클",
-            "Voice": "벼랑 끝에서 스릴을 맛보면 헤어 나올 수 없게 되지, 안 그래?"
+            "Title": "Added to Team With Sparkle",
+            "Voice": "Teetering on the precipice of danger is quite enchanting, wouldn't you agree?"
         },
         {
-            "Title": "파티 편성•아케론",
-            "Voice": "어때? 여기에 네가 칼을 뽑을 이유가 있나? 「사도」"
+            "Title": "Added to Team With Acheron",
+            "Voice": "Any justification here for you to unsheathe your blade... Emanator?"
         },
         {
-            "Title": "전투 시작•약점 격파",
-            "Voice": "이런, 내가 맞혀버렸네"
+            "Title": "Battle Begins: Weakness Break",
+            "Voice": "Looks like I've got a winning hand."
         },
         {
-            "Title": "전투 시작•위험 경보",
-            "Voice": "이번 판은 배당률이 꽤 높겠는데?"
+            "Title": "Battle Begins: Danger Alert",
+            "Voice": "High stakes, high rewards."
         },
         {
-            "Title": "턴 시작•1",
-            "Voice": "베팅 준비"
+            "Title": "Turn Begins 1",
+            "Voice": "Better hedge your bets."
         },
         {
-            "Title": "턴 시작•2",
-            "Voice": "한 판 놀아주지 뭐~"
+            "Title": "Turn Begins 2",
+            "Voice": "Alright, I'll call your bet~"
         },
         {
-            "Title": "턴 대기",
-            "Voice": "기회는 제 발로 찾아오지 않아"
+            "Title": "Turn Idling",
+            "Voice": "Opportunity doesn't knock on its own, you know."
         },
         {
-            "Title": "일반 공격",
-            "Voice": "난 안 져"
+            "Title": "Basic ATK",
+            "Voice": "Can't lose this one."
         },
         {
-            "Title": "전투 스킬•1",
-            "Voice": "올인이야. 내가 쏠게"
+            "Title": "Skill 1",
+            "Voice": "Going all in. Tab's on me."
         },
         {
-            "Title": "전투 스킬•2",
-            "Voice": "묻지 말고, 마음껏 써"
+            "Title": "Skill 2",
+            "Voice": "Don't ask. Just spend."
         },
         {
-            "Title": "약공격 피격",
-            "Voice": "편법은 쓰지 마"
+            "Title": "Hit by Light Attack",
+            "Voice": "No dirty tricks, alright?"
         },
         {
-            "Title": "강공격 피격",
-            "Voice": "날 속이려 들어?"
+            "Title": "Hit by Heavy Attack",
+            "Voice": "Trying to pull a fast one?"
         },
         {
-            "Title": "필살기•활성화",
-            "Voice": "주사위는 던져졌어"
+            "Title": "Ultimate: Activate",
+            "Voice": "The dice have been cast."
         },
         {
-            "Title": "필살기•발동",
-            "Voice": "전부 잃거나, 아니면 전부 얻거나!"
+            "Title": "Ultimate: Unleash",
+            "Voice": "Bust? Or maybe I'll take it all!"
         },
         {
-            "Title": "전투 불능",
-            "Voice": "전부 다 졌군…"
+            "Title": "Downed",
+            "Voice": "Lost it all..."
         },
         {
-            "Title": "전투 복귀",
-            "Voice": "다시 시작해 볼까?"
+            "Title": "Return to Battle",
+            "Voice": "Back in the game!"
         },
         {
-            "Title": "HP 회복",
-            "Voice": "날 믿어. 절대 손해 보지 않을 거야"
+            "Title": "Health Recovery",
+            "Voice": "Trust me, this is a guaranteed win."
         },
         {
-            "Title": "특성•1",
-            "Voice": "머리 조심~"
+            "Title": "Talent 1",
+            "Voice": "Watch your head!"
         },
         {
-            "Title": "특성•2",
-            "Voice": "올인!"
+            "Title": "Talent 2",
+            "Voice": "All in!"
         },
         {
-            "Title": "비술",
-            "Voice": "운을 좀 시험해 볼까?"
+            "Title": "Technique",
+            "Voice": "Feeling lucky?"
         },
         {
-            "Title": "전투 승리",
-            "Voice": "당연한 승리지"
+            "Title": "Battle Won",
+            "Voice": "As if victory were ever in doubt."
         },
         {
-            "Title": "전리품 오픈•1",
-            "Voice": "흥, 고작 이 정도론 입장 자격도 없어"
+            "Title": "Treasure Opening 1",
+            "Voice": "Heh, this is hardly enough for a seat at the table."
         },
         {
-            "Title": "전리품 오픈•2",
-            "Voice": "리스크 없는 보상이라, 나쁘지 않은걸?"
+            "Title": "Treasure Opening 2",
+            "Voice": "A reward with no risk? I'll take it."
         },
         {
-            "Title": "진귀한 전리품 오픈",
-            "Voice": "행운은 재물을 가져다주지. 늘 그랬듯이"
+            "Title": "Precious Treasure Opening",
+            "Voice": "Fortune follows luck, just like it always does."
         },
         {
-            "Title": "수수께끼 풀이 성공•1",
-            "Voice": "뻔한 승리군"
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "An unsurprising win."
         },
         {
-            "Title": "수수께끼 풀이 성공•2",
-            "Voice": "투자보다 수익이 더 큰 게임이라, 마음에 들어"
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "A ten-to-one payout? Music to my ears."
         },
         {
-            "Title": "적 발견",
-            "Voice": "리스크가 클수록 보상도 큰 법이지……"
+            "Title": "Enemy Target Found",
+            "Voice": "The bigger the risk, the better the reward..."
         },
         {
-            "Title": "도시로 복귀",
-            "Voice": "하아… 할 일도 없는데, 나랑 게임 한 판 안 할래?"
+            "Title": "Returning to Town",
+            "Voice": "All this free time, why not make the most of it with a game?"
         }
     ]
 }

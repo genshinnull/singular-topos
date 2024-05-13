@@ -1027,6 +1027,10 @@ var _voice_ = {
             "Voice": "Gallagher? You're here! Check it out, I can protect everyone, too!"
         },
         {
+            "Title": "Added to Team With Robin",
+            "Voice": "Oh my gosh, Miss Robin is right in front of me... I... I'll do my best!"
+        },
+        {
             "Title": "Battle Begins: Weakness Break",
             "Voice": "Come on, I can do this...!"
         },

@@ -2279,6 +2279,14 @@ var _voice_ = {
             "Voice": "Enough gallivanting, kid. Better get to bed early, or you won't grow."
         },
         {
+            "Title": "About Misha 2",
+            "Voice": "When I met Mikhail he was already grown up... but whatever the case, Misha's still here. He's spent his whole life with me, and for that, I should be glad."
+        },
+        {
+            "Title": "Added to Team With Robin",
+            "Voice": "No matter where I am in the future, I will definitely still hear your singing."
+        },
+        {
             "Title": "Battle Begins: Weakness Break",
             "Voice": "That's all you've got?"
         },

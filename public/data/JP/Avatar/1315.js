@@ -2588,11 +2588,261 @@ var _avatarrank_ = {
 }
 
 var _story_ = {
-    "1315": []
+    "1315": [
+        {
+            "_id": 1,
+            "Story": "A cyborg cowboy drifting among the stars. Extremely optimistic and unrestrained.<br>He is a member of the Galaxy Rangers who swore to punish the wretched by any and all means...<br>His flamboyant and brash actions were all to draw the attention of the Interastral Peace Corporation — the target of his revenge."
+        },
+        {
+            "_id": 2,
+            "Story": "<i>\"Graey, there's a child there in the snow!\"</i><br>Graey and Nick cautiously approached and picked up the red-faced child as he cried incessantly.<br>The child had a striking and beautiful name that in the ancient language of Aeragan-Epharshel meant \"loaded gun.\"<br><br>He grew up under the love and protection of Graey and Nick, as he played happily with his siblings. Though they all came from different places, they all now belonged to this vast continent of \"Aeragan-Epharshel.\"<br>Graey took him to learn about plants, animals, and rivers. Nick taught him how to tame horses and farm sheep. At a young age, he rode his colt across streams and followed Nick as they led their cattle to fields rich in water and greenery under the morning sun. Nick would always sing loudly as the light shone over the brilliant clouds. When he heard Nick raise his voice in song, he would open his mouth and release a clear and crisp song of his own. As he kicked at the colt's belly to take him faster, their laughter would spread further and further into the distance.<br><br>As Graey and Nick raised the children day after day, their backs began to stoop with old age.<br>Since becoming a cowboy, he mastered every skill there was to hunting. They charged through the sandy wastelands fighting bandits, making deals with merchants, and battling for places to survive with the beasts of the wilderness.<br>He had narrowly escaped death, tasted the flavor of taking revenge on a rival gang, seen friends lose their lives in the flight of a bullet and seen families fall apart in mere moments... He lost many, yet gained a lot as well. In the end, his courage earned him status and respect.<br><br>Now, he rarely sees his siblings, but he knows that they are living well.<br>In the silent night, he stares at the sky and thinks about the greater world outside, when the sound of cries resounded loud and clear through the stillness of evening.<br>Following the sound, he discovered a red-faced baby that would not stop crying. He had no idea what to do. But, he eventually picked her up as Graey had done so long ago before, and brought her home.<br><br>The sound of Nick's gruff voice resounded in his ears...<br><i>\"The water here is smooth as fine wine,<br>the cold snow is cutting like a knife,<br>this place is...<br>the perfect world.\"</i>"
+        },
+        {
+            "_id": 3,
+            "Story": "The shadow cast down by the spaceship eclipsed the moonlight across the plains.<br><br>He jumped from the speeding train as it passed by with a roar. By the time the smoke and dust had settled, he'd already made it back to his base with his bounty.<br><br>He raised his head to look up at the uninvited guests above. Well-dressed people in black walked out from the deck of the spaceship under the escort of guards armed to the teeth and onto the cowboy's land. He took something that the person in black called a \"Synesthesia Beacon,\" as great, strange visions flooded into his mind. This is the first time he learned of the endless shining worlds outside the plains, forests, streams, and tracks that he knew.<br><br>Giant excavators appeared on the horizon of the plains, completely disregarding protests from the locals. Then, black ore began to stream forth from the earth below. The heavily armed guards blasphemed against the local's beliefs, cast them out of their homes, and insulted their honor with meager compensation.<br><br>As always, he and his partners turned to guerrilla warfare to fight off the advance of the people in black. However, in the face of absolute military might, the cowboys' schemes, marksmanship, and swift mounts all seemed so primitive and laughable. As the members of his family died one after another, he realized that unless he found the person who started all of this, he would never be able to bring things to an end.<br><br>He put on a worker's uniform that he stole and snuck aboard the spaceship under the cover of night. With the instincts and sharp senses he had honed over years of hunting, he silently took down every guard that stood in his way and cleared every checkpoint and interrogation to reach the core cabin.<br><br>He saw the figure of a man who seemed to be saying something to his subordinates.<br><i>\"Aeragan-Epharshel contains crucial strategic resources. He who claims it first will take great advantage in departmental competition. As these savage and uncivilized cowboys are unwilling to cooperate with the Marketing Development Department, we have no choice but to assume administration of this world on their behalf.<br>We are running out of time. You are permitted to use military force and bring civilization to this world.\"</i><br><br>A terrifying thought rushed into his mind. He frantically ran out. Around him, the employees were still joking and laughing. He held his breath and stifled his rage and tears... His family still needed him. He could not just stop here.<br><br>Cannon fire rained down from the heavens. By the time he stumbled back to the farm that had now been reduced to ashes, the elderly Graey and Nick, as well as all the friends he'd grown up with, had already lost their lives to the sea of flames. He held on to a faint glimmer of hope that he would be able to find that tiny figure... She had only learned to walk a while ago and would gently slap at the little wooden guitar he had made for her and giggle. But no. There was nothing. The land was scorched black... he didn't even have time to erect a gravestone for the ones he'd lost.<br><br><i>\"The Interastral Peace Corporation... The Marketing Development Department...\"</i><br>This sight and these names rang through his mind like a nightmare that went on to be etched into his core. Even if he were to die and be born again, he would never forget this.<br><br>According to the planetary records of Aeragan-Epharshel, the locals who roamed and farmed the land for generations were wiped out by an unknown disaster. The survivors, mostly frail elderly and youth, now only shelter in smaller and smaller reservations. To this day, that black ore is still used in massive quantities as a rare metal to create devastating weaponry, and is shipped out to more and more planets on fleets of IPC transport ships."
+        },
+        {
+            "_id": 4,
+            "Story": "<i>\"This road doesn't suit you. Get out. Go find a job or... get an education.\"</i><br>The short doctor put down the half-eaten sandwich and wiped her hands on a white coat that was evidently a few sizes too big.<br><br>The man didn't say anything and took off his clothes instead, revealing skin completely covered in scars. The doctor didn't stop her pestering.<br><i>\"A young man like you deserves a better future. This road, on the other hand, belongs to those who have no other choice, people who can't start again anymore but still want to make evil pay...\"</i><br>The cold barrel of a gun pressed against the doctor's forehead — Rather, the part of her that could still be regarded as a forehead.<br><i>\"If I wanted a lecture, I would've gotten ma'self an education already.\"</i> The man threatened.<br><i>\"I get what you're trying to do, but guns don't work against me... never mind. Go lie down.\"</i> The doctor replied in resignation.<br><br>...<br>The lights above the operation table lit up.<br>He felt as if he had fallen into a deep sea. His flesh was wrapped up and then melted into everything around him. His body departed, leaving only his hollow thoughts struggling all alone.<br>Strangely, the emotions — terror, anxiety, loneliness, darkness, rage — didn't dissipate with his physical body. They remained in a different manner — and they were even heavier than before.<br>He smelled the scent of something being charred, and he even felt the doctor's soft breathing — She can breathe? He couldn't help but have that incongruous thought. The whirl of machinery buzzed around his ears and the new blue blood refused to flow towards his thirsty heart.<br>He really wanted to just fall asleep like this and never wake up.<br>Until he heard those crude songs and those gentle words, and memories of yore surfaced once again. The unforgettable hatred turned into a weak light in the darkness and he followed it to walk toward the end of it all, exerting every ounce of his strength to rise once again to the surface.<br>...<br><br><i>\"Congrats. You're pretty hard to kill.\"</i><br>The doctor rubbed her blood-covered hands on her white coat and picked up the half-eaten sandwich again.<br><i>\"Ya thought I was gonna die?\"</i><br>He balled his hands into fists — hands that were now made of cold iron.<br><i>\"Most people would have died,\"</i>, the doctor stated candidly, <i>\"and it won't be because I'm bad at my job.\"</i><br><i>\"Well I hav'a piece of good news for ya: I've been dead for a long time.\"</i><br><i>\"What's your name?\"</i><br>He briefly paused. Both the gentle and crude voices have disappeared. No one will ever call him by that crisp and resonating name again.<br><i>\"Boothill. Where I come from, that's what we call gunslingers who end up bite'n the dust...\"</i><br>He then smiled, revealing a mouth full of sharp teeth.<br><i>\"But this is just the start, doc. Of all the prices I hafta pay to get ma revenge, this here's the lightest toll.\"</i><br>Dragging his new body, he shambled out of the door.<br><br><i>\"Then, happy 'Hunting', Boothill the Galaxy Ranger!\"</i><br>The short doctor yelled at his retreating back.<br>Boothill couldn't help but look up at the night sky outside — Another star had been ignited in the arrays of stars above."
+        },
+        {
+            "_id": 5,
+            "Story": "He returned to Aeragan-Epharshel multiple times to investigate the man who ordered the annihilation of his whole tribe, only to discover the man's identity had already been erased from historical records.<br>He forced his way into a Garden of Recollection branch and tried to read Memory Bubbles related to Aeragan-Epharshel. The Memory Bubbles on display along the display cabinets all fall towards the ground. Those Memokeepers had no time to stop him as they rushed forward and prioritized saving rare and precious memories.<br><br>As he was kicked out of the Garden of Recollection, he finally saw that man amid the chaos in a Memory Bubble related to Aeragan-Epharshel.<br><i>\"Oswaldo Schneider, director of the Marketing Development Department in the Interastral Peace Corporation...\"</i><br><br>...<br><br><i>\"Did you hear that a mysterious cyborg has been attacking the IPC's fleets in Pier Point's interstellar port?\"</i><br><i>\"Loads of business for the Marketing Development Department got ruined cause of that. Let's all get some popcorn ready. It's about time they pay their due for being so in-your-face all the time...\"</i><br><i>\"Popcorn? I'm going back to Pier Point tomorrow and I don't want to have a gun pointed to my head...\"</i><br>Uniformed IPC workers cross the Fountain Plaza in twos and threes as they hold cups of coffee in hand.<br><br>The cowboy lowered the brim of his hat under the shade of a tree. He read the wanted notice in the newspaper as he leisurely sipped a bottle of malt fruit juice.<br><i>\"Boothill. Birthplace unknown. Galaxy Ranger. Responsible for the following crimes: 5 counts of assault against Pier Point; 3 counts of attacks against weapon warehouses belonging to the IPC's Marketing Development Department; multiple counts of attacks against IPC workers at rank P40 or above. Moreover, this person should also be responsible for the treasure theft on the Marie-Louin system, riots in the Kongea ring system, the great explosion on the planet of Galileo, and many other incidents on planets under the IPC's jurisdiction.\"</i><br><br><i>\"Son of a bench, y'all blowin' smokes over here 'bout me dodgin' them bullets and cheatin' death like a lil' shirt-for-brain at his first rodeo...\"</i><br>He tossed the paper aside and stared at the fleets entering and leaving this IPC branch office. Though the bounty on his head kept rising with every wanted notice, Oswaldo remained slippery as an eel, leaving no trail. Not only is the director untraceable through official announcements, but even the middle managers are unaware of the man's whereabouts.<br><br>The low-tier Intellitron are shipping goods in an orderly manner at the dock as plain-looking shipping vessels shuttle to and fro. When he had counted 359 shipping vessels, the workers at the dock started to take off their hats in salute as a magnificent spaceship slid out from the quay, surrounded by protective corvettes, to sail toward the Planet of Festivities. He shook his head as he looked at the pretentious luxury spaceship and kept waiting for something else.<br><br>After a few minutes, a small gray bioship silently left port together with a commercial fleet<br> — That was his real target.<br><br><i>\"Ain't no place forever ironclad, pardner. Sure, I can't track ya down, Oswaldo. But sniffin' out them yella-bellied IPC dogs who can't stand you ain't no tall order.\"</i><br><i>\"Mullin' over them varmints I sent to boot hill for backin' the wrong side... Reckon they might be yukkin' it up at me from hell 'bout now...\"</i><br>He tossed the empty bottle and showed his sharp teeth.<br><i>\"Don'cha worry. We'll be meetin' up real soon.\"</i>"
+        }
+    ]
 }
 
 var _voice_ = {
-    "1315": []
+    "1315": [
+        {
+            "Title": "First Meeting",
+            "Voice": "Name's Boothill. Those who've heard of me know what I'm about. Those who haven't... well, for the sake of your own skin, you best keep it that way."
+        },
+        {
+            "Title": "Greeting",
+            "Voice": "This is some fudgin' fine weather we're havin'. Wonder which little son of a nice lady is gonna run outta luck today."
+        },
+        {
+            "Title": "Parting",
+            "Voice": "I won't fool myself thinkin' our paths'll cross again... but if they do, let's hope I ain't pushin' up daisies."
+        },
+        {
+            "Title": "About Self: Name",
+            "Voice": "A few thousand years back, folks called those deadly gunslingers \"Boothills.\" You see, it ain't exactly a name meant for the living, and well, I guess I ain't quite what you'd call \"alive,\" ha!"
+        },
+        {
+            "Title": "About Self: Synesthesia Beacon",
+            "Voice": "So, here's the thing: Someone went and tinkered with my Synesthesia Beacon, so now every time you muddle-fudgers hear me chinwaggin' with those shirtbags, it's all a bunch of \"fudge this\" and \"fork that\"... See what I'm sayin'?"
+        },
+        {
+            "Title": "Chat: Single Malt Juice",
+            "Voice": "This here's \"Bart 17 Years\" straight from the Cuhvallun system, aged in sherry barrels, an absolute beast of peat. If Malt Juice ain't your poison, try pouring some strawberry milkshake over freshly tilled soil and voilà, classic peaty flavor! Bon appétit."
+        },
+        {
+            "Title": "Chat: Traveling",
+            "Voice": "You seen them travel brochures the IPC puts out? Places worth seein' are all marked as being \"Travel Risks\". Well, that's the upside of being a wanted man, I AM the \"RISK\"! So those places? Zero risk for me."
+        },
+        {
+            "Title": "Chat: Principles",
+            "Voice": "Might be that my pockets are filled with ill-gotten gains, but I stick to my principles! Rule one: Never use dirty money for pleasure. Rule two: Credit ain't the same as cash. And rule three: A bit of fun don't count as indulgence. I never break these rules!"
+        },
+        {
+            "Title": "Hobbies",
+            "Voice": "*excited* Nine millimeter — the eternal classic. With a little good old-fashioned phosphorus tracer, you've got yourself some popping candy — with extra pop. What's the sayin' again? \"Tracer bullets work both sides of the fence...\" meanin' they're enough to scare away the small fry... but still bring in the big fish."
+        },
+        {
+            "Title": "Annoyances",
+            "Voice": "The cosmos is like a slob's kitchen – open up any cupboard, and you'll find nests of those corporate ash-voles in 'em scurryin' about. Means this place still needs some tidyin' up."
+        },
+        {
+            "Title": "Something to Share",
+            "Voice": "In this life, you gotta believe in some things and doubt others. Believe in folks' good intentions, the value of courage, and all that other hodgepodge. But never believe that these good things will just fall into your lap – you gotta make 'em happen."
+        },
+        {
+            "Title": "Knowledge",
+            "Voice": "Ever seen The Hunt's Lux Arrow? If you ever do, make sure not to stare directly... That's how I ended up losin' my right eye and got this here body... Hahahaha, just pullin' your leg!"
+        },
+        {
+            "Title": "About Dan Heng",
+            "Voice": "I've always had a thing for those Xianzhou folks. This guy's a good one, and like me, he ain't much for talkin', preferring to express himself with his weapon. We're bound to hit it off!"
+        },
+        {
+            "Title": "About Acheron",
+            "Voice": "I ain't got no idea what her story is, nor why she's parading around as a Galaxy Ranger... but that's alright. If a fella like me can uphold the justice, it means there ain't just one road to righteousness!"
+        },
+        {
+            "Title": "About Black Swan",
+            "Voice": "Trackin' down this Memokeeper friend is only as tough as you make it for yourself. Wasting time sniffin' around for info is just like shootin' blanks. Better to just sit tight and meditate on \"come find me\" – who knows, she might just waltz on over."
+        },
+        {
+            "Title": "About Sunday",
+            "Voice": "What's that old saying again? Got it! The path to hell is paved with good intentions! That's the one!"
+        },
+        {
+            "Title": "About Argenti",
+            "Voice": "Funny how fate works, we crossed paths before. Finding someone in this vast universe with such similar taste ain't easy y'know, both of us clad in silver, both packin' heat... And the cherry on top, we're both oozing with righteousness."
+        },
+        {
+            "Title": "About Aventurine",
+            "Voice": "Ha! That guy's as notorious as they come, just like me – a madman who throws caution to the wind. Maybe I should step it up, get him out of the way quicker... Haha, double my bounty in no time!"
+        },
+        {
+            "Title": "About Topaz",
+            "Voice": "In that bunch of no-goods at the firm, she's considered one of the better ones, right? But as long as she's with the IPC, she's no different from the rest of 'em – all cut from the same cloth!"
+        },
+        {
+            "Title": "Eidolon Activation",
+            "Voice": "Remember those \"moral codes\"? Forget about them!"
+        },
+        {
+            "Title": "Character Ascension",
+            "Voice": "That's the forkin' spirit!"
+        },
+        {
+            "Title": "Max Level Reached",
+            "Voice": "Times have changed, darling."
+        },
+        {
+            "Title": "Trace Activation",
+            "Voice": "Survival will all depend on this."
+        },
+        {
+            "Title": "Added to Team With Acheron",
+            "Voice": "Ha, fortunately, you're not interested in my bounty. Otherwise, I would be dead already."
+        },
+        {
+            "Title": "Added to Team With Black Swan",
+            "Voice": "I was just thinking of you. That was fast."
+        },
+        {
+            "Title": "Added to Team With Dan Heng",
+            "Voice": "Fudge me sideways — you're finally here, brother!"
+        },
+        {
+            "Title": "Added to Team With Argenti",
+            "Voice": "\"Knights of Beauty\" and \"Galaxy Rangers,\" who will let us join forces?"
+        },
+        {
+            "Title": "Added to Team With Aventurine",
+            "Voice": "Let's deal with these thugs first, and then we'll talk about how to deal with you, shall we?"
+        },
+        {
+            "Title": "Added to Team With Topaz",
+            "Voice": "Weird, a big wanted criminal is right in front of you, but you're still so stubborn."
+        },
+        {
+            "Title": "Battle Begins: Weakness Break",
+            "Voice": "Don't worry! This one's on me."
+        },
+        {
+            "Title": "Battle Begins: Danger Alert",
+            "Voice": "Come on, let's do this."
+        },
+        {
+            "Title": "Turn Begins 1",
+            "Voice": "Waiting in line for a bullet?"
+        },
+        {
+            "Title": "Turn Begins 2",
+            "Voice": "All of you stand still!"
+        },
+        {
+            "Title": "Turn Idling",
+            "Voice": "...Still not ready yet?"
+        },
+        {
+            "Title": "Basic ATK",
+            "Voice": "Yes, run faster!"
+        },
+        {
+            "Title": "Enhanced Basic Attack: Activation 1",
+            "Voice": "Draw!"
+        },
+        {
+            "Title": "Enhanced Basic Attack: Unleash 1",
+            "Voice": "I didn't say I'd count to three!"
+        },
+        {
+            "Title": "Enhanced Basic Attack: Activation 2",
+            "Voice": "Fire!"
+        },
+        {
+            "Title": "Enhanced Basic Attack: Unleash 2",
+            "Voice": "Here's your final reward!"
+        },
+        {
+            "Title": "Skill 1",
+            "Voice": "Let's duel, fair and square!"
+        },
+        {
+            "Title": "Skill 2",
+            "Voice": "Bring it on, forker!"
+        },
+        {
+            "Title": "Hit by Light Attack",
+            "Voice": "Mm? Haven't eaten yet?"
+        },
+        {
+            "Title": "Hit by Heavy Attack",
+            "Voice": "Remember to aim for the heart!"
+        },
+        {
+            "Title": "Ultimate: Activate",
+            "Voice": "There's no reasoning with you bunch anymore."
+        },
+        {
+            "Title": "Ultimate: Unleash",
+            "Voice": "There are only two kinds of people in the world — those with a loaded gun... and those who dig their own grave!"
+        },
+        {
+            "Title": "Downed",
+            "Voice": "Haha, great marksmanship..."
+        },
+        {
+            "Title": "Return to Battle",
+            "Voice": "Phew, thought I was a goner there."
+        },
+        {
+            "Title": "Health Recovery",
+            "Voice": "I'm guessing that wasn't for free."
+        },
+        {
+            "Title": "Technique",
+            "Voice": "Locked and loaded!"
+        },
+        {
+            "Title": "Battle Won",
+            "Voice": "Remember this: When it's time to shoot, quit yappin'."
+        },
+        {
+            "Title": "Treasure Opening 1",
+            "Voice": "Hmph, this reward's not even a fraction of the bounty on my head."
+        },
+        {
+            "Title": "Treasure Opening 2",
+            "Voice": "Not bad, how many credits is this worth?"
+        },
+        {
+            "Title": "Precious Treasure Opening",
+            "Voice": "Never go crazy over money... Heh, especially if it's from the IPC."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "That's not what my neuro chip is for."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "Boring. I'd rather just be shootin' targets."
+        },
+        {
+            "Title": "Enemy Target Found",
+            "Voice": "Ha, guess who decided to show up!"
+        },
+        {
+            "Title": "Returning to Town",
+            "Voice": "You know, I'm most jealous of people who have houses to live in."
+        }
+    ]
 }
 
 var _notes_ = {

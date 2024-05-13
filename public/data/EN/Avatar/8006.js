@@ -1987,6 +1987,14 @@ var _voice_ = {
             "Voice": "I'm on it, Wel—... Ahem, Mr. Yang."
         },
         {
+            "Title": "Harmony Eidolon Activation",
+            "Voice": "Unknown to each other, yet united in purpose, we make the same choices."
+        },
+        {
+            "Title": "Harmony Trace Activation",
+            "Voice": "Before our paths diverge, savor the shared journey."
+        },
+        {
             "Title": "Battle Begins: Weakness Break (Destruction)",
             "Voice": "This is our chance."
         },
@@ -2121,6 +2129,70 @@ var _voice_ = {
         {
             "Title": "Technique (Preservation)",
             "Voice": "Will of Preservation!"
+        },
+        {
+            "Title": "Battle Begins: Weakness Break (Harmony)",
+            "Voice": "Did the rhythm get messed up?"
+        },
+        {
+            "Title": "Battle Begins: Danger Alert (Harmony)",
+            "Voice": "Time to test our rapport."
+        },
+        {
+            "Title": "Turn Begins 1 (Harmony)",
+            "Voice": "Take your positions."
+        },
+        {
+            "Title": "Turn Begins 2 (Harmony)",
+            "Voice": "Stay in step."
+        },
+        {
+            "Title": "Turn Idling (Harmony)",
+            "Voice": "Don't miss the best timing for an attack."
+        },
+        {
+            "Title": "Basic ATK (Harmony)",
+            "Voice": "It's my turn."
+        },
+        {
+            "Title": "Skill 1 (Harmony)",
+            "Voice": "Let's improvise!"
+        },
+        {
+            "Title": "Skill 2 (Harmony)",
+            "Voice": "Dreams do come true!"
+        },
+        {
+            "Title": "Hit by Light Attack (Harmony)",
+            "Voice": "Still the same old..."
+        },
+        {
+            "Title": "Hit by Heavy Attack (Harmony)",
+            "Voice": "I'll catch up."
+        },
+        {
+            "Title": "Ultimate: Activate (Harmony)",
+            "Voice": "The mood is set just right."
+        },
+        {
+            "Title": "Ultimate: Unleash (Harmony)",
+            "Voice": "Let the show begin!"
+        },
+        {
+            "Title": "Downed (Harmony)",
+            "Voice": "Not over... yet..."
+        },
+        {
+            "Title": "Return to Battle (Harmony)",
+            "Voice": "Intermission's over."
+        },
+        {
+            "Title": "Health Recovery (Harmony)",
+            "Voice": "Great teamwork."
+        },
+        {
+            "Title": "Technique (Harmony)",
+            "Voice": "Please stay tuned."
         },
         {
             "Title": "Battle Won",

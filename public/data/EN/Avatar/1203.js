@@ -547,7 +547,7 @@ var _voice_ = {
         },
         {
             "Title": "About Tingyun",
-            "Voice": "It's hard to forget anything Tingyun says. The Foxians' talent with words should be utilized to its maximum potential, no?"
+            "Voice": "It's hard to forget anything Tingyun says. The foxians' talent with words should be utilized to its maximum potential, no?"
         },
         {
             "Title": "About Sushang",

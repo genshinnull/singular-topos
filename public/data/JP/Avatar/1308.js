@@ -4066,39 +4066,39 @@ var _story_ = {
     "1308": [
         {
             "_id": 1,
-            "Story": "「巡海レンジャー」を自称する旅人、本名は不明。長い刀を携え、1人で銀河を旅している。<br><br>淡白で寡黙。その刃は紫電のように鋭いが、戦う時は常に鞘を使い、刀を抜くことはない。"
+            "Story": "A drifter claiming to be a Galaxy Ranger. Her true name is unknown, and she walks the cosmos alone, carrying with her a long sword.<br><br>Though aloof and taciturn, her blade flicks out like lashing lightning. And yet, she always strikes with her scabbard, never drawing the sword free."
         },
         {
             "_id": 2,
-            "Story": "<i>「…人が刀を選ぶのではない、刀が人を選ぶのだ。████████████████████████…あの日、私の手で鍛えた『刀』が少女の手に渡るのを見て気がついた。███████に対抗する道のりにおいて、彼女は一見明日へと続いている████████道を選んだ——あるいは、彼女のほうが選ばれたのかもしれない。今が良き時代██████████████████。今なお出雲国が脅威に晒されているとしても、人々は変わらず希望を抱いている。いずれ██はことごとく斬り捨てられ、再び自由の世が訪れるという希望を…███████████████████████████████████████████……」</i><br><br><align=\"right\">——古びた残編</align>"
+            "Story": "<i>\"...Warriors don't choose their blades, but rather their blades choose them. ██████████████████████████████████████████████████████████████████████████... On that day, as I witnessed the blade I had crafted being passed on to that girl, I realized that in the fight against ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇, she had chosen — or been chosen — to embrace the path that ▇▇▇▇▇▇▇▇▇ led her toward a new tomorrow. ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ there would be a bright future. Despite the peril looming over Izumo, its people would hold onto hope, believing that the ▇▇▇▇▇▇▇▇▇ shall one day be vanquished, and the world shall be liberated... ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇...\"</i><br><br><align=\"right\">— An Ancient Scattered Manuscript</align>"
         },
         {
             "_id": 3,
-            "Story": "<i>「…刀鍛冶が残した古い残編からは、かつて出雲が滅亡の危機に瀕していたことが窺える。国の存続のため、彼らは████を使って刀を打ち、その刀を持つ者を救国の英雄として崇めた。<br><br>残念ながら、その世界はすでに星図から消えてしまっている。歴史の真実はどこを探しても見つからず、『記憶』さえも存在しない。武装考古学派が現地に到着した時、星系には「神秘」の歌が流れるばかりであった。『終わりなき雨は████より涙のように湧き出る。朧げな雨の帳に隠れ、出雲国の生き残りは███████████消し去った故郷に背を向けた……』」</i><br><br><align=\"right\">——「執筆者」オーバーンハイム</align>"
+            "Story": "<i>\"...Through the scrolls left behind by the blade forger, we have learned that Izumo was once on the brink of destruction. In order to survive, they forged blades from the ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇, and those who wielded them were hailed as the saviors of their realm.<br><br>Unfortunately, the world has long vanished from the astral charts. The truth of history eludes us, and the Remembrance no longer holds its place. When the Armed Archaeologists arrived, the galaxy resounded solely with the melody of the Enigmata: ▇▇▇▇▇▇▇▇▇▇ tears, rain's boundless outpour. Beneath faint curtain, survivor departs from her shore. Her homeland, ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇...\"</i><br><br><align=\"right\">— Oppenheimer, the Recorder</align>"
         },
         {
             "_id": 4,
-            "Story": "<i>「製剤『アウェイク -310 』を使用した。これを飲むと、人は極めて深い眠りに落ち、記憶を追体験することができる。患者の中には、この薬で█████████████を取り戻した者もいるが、彼女は違った。彼女以前に、自力で目を覚ました者はいない。私は彼女の夢を観察したが…それは幸せな記憶とは言い難いものだった。どんよりとした空、破壊された街、荒れ果てた土地と廃墟、そして降りしきる霧雨。<br><br>その雨は永遠に降り止まないように思えた。潮は満ち、人々は溺れながら微笑んでいる…深い闇夜の中で、彼方から雷鳴が近づいてくるのがわかる。ある瞬間、稲妻が走り闇夜を切り裂いた。砕け散った空の下で、私は再び彼女を見る——色褪せ無に帰した世界の中で、彼女はそっと刀を抜くと、夢の世界を丸ごと持ち去った。<br><br>認めなければならない。この道において、彼女は我々よりもずっと深いところを歩いているのだと。捉えどころのない████が彼女を██へと向かわせる。しかし、彼女は無意識のうちにそれを手中に収めていた。彼女は旅を始めた時から、真の敵に立ち向かう覚悟ができていたのかもしれない……」</i><br><br><align=\"right\">——ある薬剤師の手記</align>"
+            "Story": "<i>\"I used the 'Revitalization-310' tincture, which induces a profound slumber, enabling individuals to relive their past memories. While some patients found ████████████████████████████, she proved an exception. No one has ever awakened from their dream state, yet she defied the odds. I closely observed her dreams... and they can hardly be called happy moments: gloomy skies, crumbling cities, ruined lands, and incessant rains.<br><br>The rain never stopped. Amidst the swelling tide, individuals wore smiles even as they were drowned, and within the engulfing darkness, I heard the distant rumble of thunder, until, at a particular moment, lightning shattered the veil of night. Below the fractured sky, I saw her once more: Within a world fading into oblivion, she elegantly swung her blade, eradicating the entire realm of dreams.<br><br>I must admit that she has ventured far beyond our progress on this path. The elusive ████████ beckons her toward █████████████████, yet she subtly holds its reins. Perhaps she was prepared to confront the true enemy from the very beginning of her journey...\"</i><br><br><align=\"right\">— A Note from a Pharmacist</align>"
         },
         {
             "_id": 5,
-            "Story": "<i>「この手紙をここに残しておこう。もし戻って来られなかったら、手紙に彼女の物語を語ってもらえばいい。彼女は██████で出会った仲間だ。理想の世界を目指す道のりはすごく険しい。私が無事でいられたのは、彼女が一緒にいてくれたおかげと言っても過言じゃない……<br><br>…私たちが出会う前から、彼女は数々の世界を旅してきたらしく、生活の知恵や技術は十分に身に付いていた。野外で一緒に料理をしたり、テントを張ったり、明日何をするか話し合ったりしたこともあれば、星の見えない夜、彼女が私の話に静かに耳を傾けてくれたこともある。でも、私たちはただ黙々と歩いていることのほうが多かった。この辺りで降る雪は赤紫色をしていて、口に含むとラズベリーのような甘酸っぱい味がする。彼女は█████████████████私の作った███████雪団子を褒めてくれた……<br><br>…彼女と知り合う前、私は長い間ずっと█████川の中を歩いていた。そして彼女が手を差し伸べてくれたから、私たちは一緒にその川を進むことにした。別れの時が来た今も、まだ岸には辿り着いていないし、この先で何が待ち受けているのかもわからない…でも、ここで立ち止まる理由はない。命はいつか行き止まる道にすぎない。その時が来るまでは、自分の足で終点へ向かう。きっと彼女も同じだと…私は信じている」</i><br><br><align=\"right\">——ある探検家が残した手紙</align>"
+            "Story": "<i>\"I am leaving this letter here. In the event that I do not return, let this letter bear witness to the tale of a companion I encountered in ██████. The journey to the other side was perilous, and it was thanks to her that I managed to navigate it through...<br><br>...She had traversed numerous worlds before our paths crossed, and she possessed a wide range of life skills. Together, we cooked and established camps amidst the wilderness. On starless nights, she lent an ear to my stories and deliberated plans for the following day. Yet, more often than not, we journeyed in silence. The snow here bears a purplish-red hue, carrying the tangy flavor of raspberries. While she ███ ██████ ████ ███ █████ ██ █████, she appreciates the ██████ snow doughnuts I prepare...<br><br>...Before meeting her, I had spent countless years wading through the river of ████████. She extended her hand to me, and together, we ventured along this river. Now, the time has come for us to part ways, and I have yet to reach the shore, uncertain of what lies ahead... Even so, I see no reason to halt my journey. Life is merely a road that eventually culminates, and until that moment arrives, I shall keep pressing forward. I am certain she would do the same.\"</i><br><br><align=\"right\">— A Note from An Adventurer</align>"
         },
         {
             "_id": 6,
-            "Story": "<i>「…人が刀を選ぶのではない、刀が人を選ぶのだ。<color=#ff3a3e>人が運命を選ぶのではなく、運命が人を選ぶように</color>…あの日、私の手で鍛えた『刀』が少女の手に渡るのを見て気がついた。<color=#ff3a3e>『八百万の神』</color>に対抗する道のりにおいて、彼女は一見明日へと続いている<color=#ff3a3e>かのように見える</color>道を選んだ——あるいは、彼女のほうが選ばれたのかもしれない。今が良き時代<color=#ff3a3e>であったなら、どんなによかったことか</color>。今なお出雲国が脅威に晒されているとしても、人々は変わらず希望を抱いている。いずれ<color=#ff3a3e>悪神</color>はことごとく斬り捨てられ、再び自由の世が訪れるという希望を…<color=#ff3a3e>そして刀の輝きが消え失せた時、ようやく気づくのだ。これは終わりなき破滅の道であり、そこに足を踏み入れた者は、二度と後戻りはできないのだと</color>……」</i><br><br><align=\"right\">——古びた残編</align>"
+            "Story": "<i>\"...Warriors don't choose their blades, but rather their blades choose them. <color=#ff3a3e>Just as people don't choose their fate, but rather their fate chooses them</color>... On that day, as I witnessed the blade I had crafted being passed on to that girl, I realized that in the fight against <color=#ff3a3e>Yaoyorozu no Kami</color>, she had chosen — or been chosen — to embrace the path that <color=#ff3a3e>seemingly</color> led her toward a new tomorrow. <color=#ff3a3e>How I wish that</color> there would be a bright future, that despite the peril looming over Izumo, its people would hold onto hope, believing that the <color=#ff3a3e>evil Kami</color> shall one day be vanquished, and the world shall be liberated... <color=#ff3a3e>However, it was only when the blade's light waned that I came to a realization: This is an impasse with no escape, and those who venture upon it have no recourse to turn back</color>...\"</i><br><br><align=\"right\">— An Ancient Scattered Manuscript</align>"
         },
         {
             "_id": 7,
-            "Story": "<i>「…刀鍛冶が残した古い残編からは、かつて出雲が滅亡の危機に瀕していたことが窺える。国の存続のため、彼らは<color=#ff3a3e>『神骸』</color>を使って刀を打ち、その刀を持つ者を救国の英雄として崇めた。<color=#ff3a3e>学会は『八百万の神』という言葉に関心を寄せている。それと国の命運との関連性は今のところ不明だが、後半の記述によると、出雲の人々の刀の持ち主に対する呼称は、次第に『人』から『鬼』へと変わっていったという。</color><br><br>残念ながら、その世界はすでに星図から消えてしまっている。歴史の真実はどこを探しても見つからず、『記憶』さえも存在しない。武装考古学派が現地に到着した時、星系には「神秘」の歌が流れるばかりであった。『終わりなき雨は<color=#ff3a3e>黒き太陽</color>より涙のように湧き出る。朧げな雨の帳に隠れ、出雲国の生き残りは<color=#ff3a3e>彼女に救われ、その手で</color>消し去った故郷に背を向けた…<color=#ff3a3e>彼女の前途には、見えない影が広がるばかりだ』</color>」</i><br><br><align=\"right\">——「執筆者」オーバーンハイム</align>"
+            "Story": "<i>\"...Through the scrolls left behind by the blade forger, we have learned that Izumo was once on the brink of destruction. In order to survive, they forged blades from the <color=#ff3a3e>remains of Kami</color>, and those who wielded them were hailed as the saviors of their realm. <color=#ff3a3e>The Guild is interested in the enigmatic Yaoyorozu no Kami mentioned in these scrolls, but the Path they are associated with remains shrouded in mystery. In later accounts, the people of Izumo ceased to refer to the wielders of the blades as 'heroes,' but rather as 'revenants.'</color><br><br>Unfortunately, the world has long vanished from the astral charts. The truth of history eludes us, and the Remembrance no longer holds its place. When the Armed Archaeologists arrived, the galaxy resounded solely with the melody of the Enigmata: <color=#ff3a3e>Dark Sun's</color> tears, rain's boundless outpour. Beneath faint curtain, survivor departs from her shore. Her homeland, <color=#ff3a3e>once saved, by her hands erased</color>... <color=#ff3a3e>Invisible shadows ahead, her vision encased.</color>\"</i><br><br><align=\"right\">— Oppenheimer, the Recorder</align>"
         },
         {
             "_id": 8,
-            "Story": "<i>「製剤『アウェイク -310 』を使用した。これを飲むと、人は極めて深い眠りに落ち、記憶を追体験することができる。患者の中には、この薬で<color=#ff3a3e>重苦しい生活に向き合う自信</color>を取り戻した者もいるが、彼女は違った。彼女以前に、自力で目を覚ました者はいない。私は彼女の夢を観察したが…それは幸せな記憶とは言い難いものだった。どんよりとした空、破壊された街、荒れ果てた土地と廃墟、そして降りしきる霧雨。<br><br>その雨は永遠に降り止まないように思えた。潮は満ち、人々は溺れながら微笑んでいる…深い闇夜の中で、彼方から雷鳴が近づいてくるのがわかる。ある瞬間、稲妻が走り闇夜を切り裂いた。砕け散った空の下で、私は再び彼女を見る——色褪せ無に帰した世界の中で、彼女はそっと刀を抜くと、夢の世界を丸ごと持ち去った。<br><br>認めなければならない。この道において、彼女は我々よりもずっと深いところを歩いているのだと。捉えどころのない<color=#ff3a3e>『虚無』</color>が彼女を<color=#ff3a3e>自滅</color>へと向かわせる。しかし、彼女は無意識のうちにそれを手中に収めていた。彼女は旅を始めた時から、真の敵に立ち向かう覚悟ができていたのかもしれない……一度、<color=#ff3a3e>『このすべてに何の意味があるのか？』と聞いたことがある。だが彼女は答えなかった。どう答えればいいかわからなかったのだろうか？それとも…彼女の中ではとっくに答えが出ていたのだろうか？</color>」</i><br><br><align=\"right\">——ある<color=#ff3a3e>混沌医師</color>の手記</align>"
+            "Story": "<i>\"I used the 'Revitalization-310' tincture, which induces a profound slumber, enabling individuals to relive their past memories. While some patients found <color=#ff3a3e>solace and rediscovered hope</color>, she proved an exception. No one has ever awakened from their dream state, yet she defied the odds. I closely observed her dreams... and they can hardly be called happy moments: gloomy skies, crumbling cities, ruined lands, and incessant rains.<br><br>The rain never stopped. Amidst the swelling tide, individuals wore smiles even as they were drowned, and within the engulfing darkness, I heard the distant rumble of thunder, until, at a particular moment, lightning shattered the veil of night. Below the fractured sky, I saw her once more: Within a world fading into oblivion, she elegantly swung her blade, eradicating the entire realm of dreams.<br><br>I must admit that she has ventured far beyond our progress on this path. The elusive <color=#ff3a3e>Nihility</color> beckons her toward <color=#ff3a3e>self-annihilation</color>, yet she subtly holds its reins. Perhaps she was prepared to confront the true enemy from the very beginning of her journey... <color=#ff3a3e>Once, I asked her about the purpose behind it all, but she remained silent. Was she at a loss for words? Or did she already have an answer in mind?</color>\"</i><br><br><align=\"right\">— A Note from a <color=#ff3a3e>Doctor of Chaos</color></align>"
         },
         {
             "_id": 9,
-            "Story": "<i>「この手紙をここに残しておこう。もし戻って来られなかったら、手紙に彼女の物語を語ってもらえばいい。彼女は<color=#ff3a3e>エオルケロン</color>で出会った仲間だ。理想の世界を目指す道のりはすごく険しい。私が無事でいられたのは、彼女が一緒にいてくれたおかげと言っても過言じゃない。<color=#ff3a3e>初めて会った時、彼女は何か使命のようなものを背負っているような気がした。それは「復讐」？きっと違う。深い憎しみを抱いているなら、ふとした瞬間にそれが露わになってしまうものだ。でも彼女は常に穏やかだった。時々、悲しげな表情を見せることを覗いて……</color><br><br>…私たちが出会う前から、彼女は数々の世界を旅してきたらしく、生活の知恵や技術は十分に身に付いていた。野外で一緒に料理をしたり、テントを張ったり、明日何をするか話し合ったりしたこともあれば、星の見えない夜、彼女が私の話に静かに耳を傾けてくれたこともある。でも、私たちはただ黙々と歩いていることのほうが多かった。この辺りで降る雪は赤紫色をしていて、口に含むとラズベリーのような甘酸っぱい味がする。彼女は<color=#ff3a3e>味覚が鈍くなっていたけど、それでも</color>私の作ったエオルケロンの雪団子を褒めてくれた……<br><br>…彼女と知り合う前、私は長い間ずっと<color=#ff3a3e>『虚無』の</color>川の中を歩いていた。そして彼女が手を差し伸べてくれたから、私たちは一緒にその川を進むことにした。別れの時が来た今も、まだ岸には辿り着いていないし、この先で何が待ち受けているのかもわからない…でも、ここで立ち止まる理由はない。命はいつか行き止まる道にすぎない。その時が来るまでは、自分の足で終点へ向かう。きっと彼女も同じだと…私は信じている」</i><br><br><align=\"right\">——<color=#ff3a3e>「フリバス」</color>が残した手紙</align>"
+            "Story": "<i>\"I am leaving this letter here. In the event that I do not return, let this letter bear witness to the tale of a companion I encountered in <color=#ff3a3e>Orkron</color>. The journey to the other side was perilous, and it was thanks to her that I managed to navigate it through. <color=#ff3a3e>When I first met her, it appeared that she was on a certain quest, possibly seeking revenge. However, I soon realized that it wasn't the case, as a person consumed by hatred would inevitably expose it, yet she remained remarkably composed, with only fleeting glimpses of sorrow...</color><br><br>...She had traversed numerous worlds before our paths crossed, and she possessed a wide range of life skills. Together, we cooked and established camps amidst the wilderness. On starless nights, she lent an ear to my stories and deliberated plans for the following day. Yet, more often than not, we journeyed in silence. The snow here bears a purplish-red hue, carrying the tangy flavor of raspberries. While <color=#ff3a3e>she has almost lost her sense of taste</color>, she appreciates the Orkron snow doughnuts I prepare...<br><br>...Before meeting her, I had spent countless years wading through the river of <color=#ff3a3e>Nihility</color>. She extended her hand to me, and together, we ventured along this river. Now, the time has come for us to part ways, and I have yet to reach the shore, uncertain of what lies ahead... Even so, I see no reason to halt my journey. Life is merely a road that eventually culminates, and until that moment arrives, I shall keep pressing forward. I am certain she would do the same.\"</i><br><br><align=\"right\">— A Note from <color=#ff3a3e>Frebass</color></align>"
         }
     ]
 }
@@ -4106,216 +4106,224 @@ var _story_ = {
 var _voice_ = {
     "1308": [
         {
-            "Title": "初対面",
-            "Voice": "「黄泉」は…ただの借り物の名前だ。だが、あなたが私の人となりと、私がしてきたことを覚えていれば…私は黄泉になる。"
+            "Title": "First Meeting",
+            "Voice": "\"Acheron...\" Merely a borrowed name. You know my nature, remember my deeds... Thus, I am Acheron."
         },
         {
-            "Title": "挨拶",
-            "Voice": "雨か…{NICKNAME}、ちょうど傘を持っているんだ。少し一緒に歩かないか？"
+            "Title": "Greeting",
+            "Voice": "It's raining... Trailblazer, care to join me for a walk? Here, I have an umbrella."
         },
         {
-            "Title": "お別れ",
-            "Voice": "そろそろ行かなければ。この世は雨のように過ぎ去り、やがて大地に帰る。次に再会する時は、晴れていることを願おう。"
+            "Title": "Parting",
+            "Voice": "Our journey begins anew. Life passes like a fleeting rain, eventually merging with the ground. May our next encounter be... under a clear sky."
         },
         {
-            "Title": "自分について・行動",
-            "Voice": "銀河を独り歩む人が渇望していることは2つ。先達の歩いた道を見つけるか、自分だけの道を見つけるかだ。しかし星神の眼差しのもとで…後者を達成できた人はほとんどいない。"
+            "Title": "About Self: Movement",
+            "Voice": "Lone voyagers in the cosmos are driven by two desires: to tread in the trails of the past, and to forge their own way. But under THEIR scrutiny... most end up adhering to the former."
         },
         {
-            "Title": "自分について・慣れ",
-            "Voice": "遠く朧げな記憶の中の故郷は、時々雷雨に見舞われていた。だから少女たちは化粧が濡れて崩れるのを嫌がって、常に化粧道具を持ち歩いていたんだ。当時と理由は違うが…今でも、それが私の習慣になっている。"
+            "Title": "About Self: Habits",
+            "Voice": "In the hazy memories of my distant hometown, there were often heavy thunderstorms. Fearing their makeup would be ruined by the rain, girls carried makeup with them wherever they went. I have no reason to do so anymore, but the habit still remains."
         },
         {
-            "Title": "自分について・身分",
-            "Voice": "夢自体に意味はなく、生命の色がそれに意味を与える。だから、その色が「無」だった場合…夢もモノクロの抜け殻になってしまうんだ。"
+            "Title": "About Self: Identity",
+            "Voice": "Dreams, in essence, are meaningless. Their purpose is painted by the backdrop of life. Yet, if that backdrop is \"emptiness\"... then dreams are reduced to colorless, hollow shells."
         },
         {
-            "Title": "世間話・雨",
-            "Voice": "紅葉から雨粒が落ち、傘に滴る音を聞いていると…心が安らぐ。"
+            "Title": "Chat: Rain",
+            "Voice": "As the raindrops tumble from the crimson leaves, their pitter-patter on my umbrella whispers gently to me. In these moments... I find brief serenity."
         },
         {
-            "Title": "世間話・刀",
-            "Voice": "刀を持っている以上、何かを斬ることは避けられない。私が刀を抜く理由は…昔から何も変わらない。"
+            "Title": "Chat: Weapon",
+            "Voice": "If one carries a blade, it's bound to be used to cut something down. My reason for drawing my sword — past, present, or future — remains singular."
         },
         {
-            "Title": "趣味・桃",
-            "Voice": "桃には生命の喜びと甘さが凝縮されていて、生命と同じように脆く儚い…消えてしまった時の悔しさは、どうにもできないものだ。"
+            "Title": "Hobbies: Peaches",
+            "Voice": "They embody life's delights and pleasures, but are equally fragile and short-lived... Such regret is inevitable, so let it be."
         },
         {
-            "Title": "悩み事",
-            "Voice": "あそこから目覚めた時、海の果ては雷鳴の残響で満ちていて、空からは血の雨が降っていた——その光景が今でも目に焼き付いている。"
+            "Title": "Annoyances",
+            "Voice": "When I awoke from that place, the sea's horizon still held faint thunder, and the falling blood rain was easing — the sight of that moment lay strikingly clear before me."
         },
         {
-            "Title": "悩み事",
-            "Voice": "彼岸から目覚めた時、海の果ては雷鳴の残響で満ちていて、空からは血の雨が降っていた——見たのは一瞬だったはずなのに、その光景は今でも目に焼き付いている。そして、それ以外の記憶は色を失い…消えていった。"
+            "Title": "Annoyances",
+            "Voice": "When I awoke from that place, the sea's horizon still held faint thunder, and the falling blood rain was easing — the sight of that moment lay strikingly clear before me. All other memories, both prior and subsequent, paled and slowly ebbed away."
         },
         {
-            "Title": "シェア・武器",
-            "Voice": "この刀が気になるのか？これを鞘から抜くと、振るっていた時の記憶が一一「{RUBY_B#はじまり}始{RUBY_E#}」から「{RUBY_B#おわり}終{RUBY_E#}」…そして「無」に至るまでの記憶が、浮かび上がってくるんだ。"
+            "Title": "Something to Share: Weapon",
+            "Voice": "Curious about this blade? When unsheathed, every memory of having used it is unveiled... from <i>Origin</i>, to <i>End</i>... then <i>Naught</i>."
         },
         {
-            "Title": "見聞・ブラックホール",
-            "Voice": "ブラックホールは壮観でもなければ、凄惨でもない。それは静謐で、孤独な視線のようにこちらを見つめている…そしてひっそりとすべてを呑み込み、冷たく静かな抱擁を与えるんだ。"
+            "Title": "Knowledge: Black Holes",
+            "Voice": "Black holes aren't spectacular, nor are they fierce. They're silent, like a lone, forlorn gaze watching over you and me... and then gently they consume everything, bestowing a frigid, silent embrace."
         },
         {
-            "Title": "見聞・運命",
-            "Voice": "探し求めるため、悟るため、そして存在するために…人は運命の道を行く。"
+            "Title": "Knowledge: Paths",
+            "Voice": "Seeking knowledge, craving revelation, striving to exist... humans traverse the path of fate."
         },
         {
-            "Title": "見聞・運命",
-            "Voice": "人は運命の道を歩むことで…探し求め、悟り、存在することができる。"
+            "Title": "Knowledge: Paths",
+            "Voice": "Humans traverse the path of fate... seeking knowledge, craving revelation, striving to exist..."
         },
         {
-            "Title": "{NICKNAME}について",
-            "Voice": "かつては私もあなたのように、人の心に深く刻まれていた。その取るに足らない瞬間は、改めて振り返ってみると、どんな言葉よりも素晴らしいものに思える…過去が今の私たちを形作っているんだ。どうしても記憶に残らないこともあれば、忘れられないこともある。"
+            "Title": "About Trailblazer",
+            "Voice": "I, too, was once kept in someone's heart like you. Those trivial moments, when looked back upon, are worth more than a thousand words... The past shapes who we are today. Some things are hard to remember, others hard to forget."
         },
         {
-            "Title": "ホタルについて",
-            "Voice": "彼女の中に山林を飛ぶ蛍を見た気がした。その光は眩しいのに、ほんの一瞬で消えてしまう。"
+            "Title": "About Firefly",
+            "Voice": "In her, I see the fireflies of the forest, dazzling and bewitching, yet shining only for a brief moment."
         },
         {
-            "Title": "ブラックスワンについて",
-            "Voice": "優雅で礼儀正しい女性だ。彼女の善意による招待を覚えている。あの舞には…親しみと懐かしさを感じた。"
+            "Title": "About Black Swan",
+            "Voice": "A lady of elegance and dignity, her benevolent offer lingers in my memory. That dance... it brought me a sense of warmth and nostalgia."
         },
         {
-            "Title": "アベンチュリンについて",
-            "Voice": "壊れた空洞の上に渇望の偽装を施している…彼の存在感は強烈だが、その下にある自我は希薄だ。"
+            "Title": "About Aventurine",
+            "Voice": "A shattered emptiness draped in the guise of desire... his existence is strikingly powerful, yet the self beneath is extraordinarily faint."
         },
         {
-            "Title": "ヴェルトについて",
-            "Voice": "「英雄」と呼ばれる存在は多くいるが、彼はその中でも最も純粋な部類だな…彼のような人とは何度も出会い、そして別れてきた。"
+            "Title": "About Welt",
+            "Voice": "There are many types of people called \"heroes,\" and he is among the most genuine... I have seen many such people come and go."
         },
         {
-            "Title": "サムについて",
-            "Voice": "紅蓮の巨人が訪れた場所は焦土となる。だが、その永遠に燃え続ける人たちこそが…炎が消えた時に頭を垂れ、孤独な手で死灰を掲げるんだ。"
+            "Title": "About Sam",
+            "Voice": "Wherever the fiery giant treads, scorched earth follows. Yet, it's those consumed by unending fire... who, after the flames vanish, quietly hold the ashes in their lonesome embrace."
         },
         {
-            "Title": "星魂覚醒",
-            "Voice": "「同じ川に二度入る」ことは…決して難しいことではない。"
+            "Title": "Eidolon Activation",
+            "Voice": "\"To cross the same river twice\" ...Hardly a hardship."
         },
         {
-            "Title": "キャラクター昇格",
-            "Voice": "振り返るな、後ろに道はない。"
+            "Title": "Character Ascension",
+            "Voice": "Never turn back — the path behind is gone."
         },
         {
-            "Title": "レベルMax",
-            "Voice": "遠くの景色はぼんやりとしか見えないが…きっと綺麗なんだろうな。"
+            "Title": "Max Level Reached",
+            "Voice": "The distant vistas are hazy... but must surely hold beauty."
         },
         {
-            "Title": "軌跡覚醒",
-            "Voice": "また一陣の雨が降り、空白が広がっていく。"
+            "Title": "Trace Activation",
+            "Voice": "Another blank canvas."
         },
         {
-            "Title": "パーティ編成・{NICKNAME}",
-            "Voice": "…お互いが存在する時間を大切にしよう。"
+            "Title": "Added to Team With Trailblazer",
+            "Voice": "So it's you... Our time spent with one another is precious."
         },
         {
-            "Title": "パーティ編成・ブラックスワン",
-            "Voice": "また会ったな。もう1曲踊るか、メモキーパー？"
+            "Title": "Added to Team With Black Swan",
+            "Voice": "Our paths cross once more... Ready for another dance, Memokeeper?"
         },
         {
-            "Title": "パーティ編成・アベンチュリン",
-            "Voice": "オール・オア・ナッシング…お手並み拝見といこう。"
+            "Title": "Added to Team With Aventurine",
+            "Voice": "All or nothing... time will tell."
         },
         {
-            "Title": "パーティ編成・ヴェルト",
-            "Voice": "ブラックホールを前にしても…選択の余地はある。"
+            "Title": "Added to Team With Welt",
+            "Voice": "Even before the abyss of a black hole... we still have a choice."
         },
         {
-            "Title": "戦闘開始・弱点撃破",
-            "Voice": "足掻く必要はなさそうだ。"
+            "Title": "About Boothill",
+            "Voice": "Galaxy Ranger... His affiliation with the organization is merely a cover. It's evident that he lives only for himself, and that is exactly why I have faith in him."
         },
         {
-            "Title": "戦闘開始・危険予知",
-            "Voice": "構わない、ここで終わらせる。"
+            "Title": "Added to Team With Boothill",
+            "Voice": "You're fast... hand at the holster already?"
         },
         {
-            "Title": "ターン・1",
-            "Voice": "ここに来たのは、あなた…それとも運命の意志か？"
+            "Title": "Battle Begins: Weakness Break",
+            "Voice": "Half the work is already done."
         },
         {
-            "Title": "ターン・2",
-            "Voice": "出発の時間だ。"
+            "Title": "Battle Begins: Danger Alert",
+            "Voice": "This is where it ends."
         },
         {
-            "Title": "戦闘中待機",
-            "Voice": "別れを告げるための時間は、そう多くないというのに。"
+            "Title": "Turn Begins 1",
+            "Voice": "Did you come here of your own volition, or was it fate?"
         },
         {
-            "Title": "通常攻撃",
-            "Voice": "どこへ行く？"
+            "Title": "Turn Begins 2",
+            "Voice": "Another journey begins."
         },
         {
-            "Title": "戦闘スキル・1",
-            "Voice": "その{RUBY_B#しょう}生{RUBY_E#}、朝露と消え失せぬ。"
+            "Title": "Turn Idling",
+            "Voice": "Hasten — we've hardly any time left to say farewell."
         },
         {
-            "Title": "戦闘スキル・2",
-            "Voice": "凪いだ渡り川で、引導を渡そう。"
+            "Title": "Basic ATK",
+            "Voice": "Where are you going?"
         },
         {
-            "Title": "攻撃を受ける",
-            "Voice": "またか。"
+            "Title": "Skill 1",
+            "Voice": "Existence is fleeting as the dawn's dew, destined for oblivion."
         },
         {
-            "Title": "重撃を受ける",
-            "Voice": "懐かしい感覚だ…"
+            "Title": "Skill 2",
+            "Voice": "On the still waters of oblivion, I guide the wandering souls."
         },
         {
-            "Title": "必殺技・アクティブ",
-            "Voice": "{RUBY_B#なみだあめ}涙雨{RUBY_E#} …"
+            "Title": "Hit by Light Attack",
+            "Voice": "Again?"
         },
         {
-            "Title": "必殺技・発動",
-            "Voice": "降りて溢るる、渡り川…"
+            "Title": "Hit by Heavy Attack",
+            "Voice": "How familiar..."
         },
         {
-            "Title": "戦闘不能",
-            "Voice": "塵は…いずれ大地へ還る…"
+            "Title": "Ultimate: Activate",
+            "Voice": "I weep for the departed..."
         },
         {
-            "Title": "戦闘に戻る",
-            "Voice": "もう少し一緒に行こう。"
+            "Title": "Ultimate: Unleash",
+            "Voice": "Dusk's rain... it too shall fall."
         },
         {
-            "Title": "HP回復",
-            "Voice": "軽傷だ、面倒をかけたな。"
+            "Title": "Downed",
+            "Voice": "All will eventually rest upon the earth..."
         },
         {
-            "Title": "秘技",
-            "Voice": "迸れ…過去の電閃。"
+            "Title": "Return to Battle",
+            "Voice": "I'll stay with you a little longer."
         },
         {
-            "Title": "戦闘勝利",
-            "Voice": "また罪を背負ってしまった。"
+            "Title": "Health Recovery",
+            "Voice": "Don't worry, it's just a scrape."
         },
         {
-            "Title": "戦利品を開ける・1",
-            "Voice": "探せば、見返りはある。"
+            "Title": "Technique",
+            "Voice": "Stream forth... the gleam of old blades."
         },
         {
-            "Title": "戦利品を開ける・2",
-            "Voice": "仲間と喜びを分かち合うことも忘れずにな。"
+            "Title": "Battle Won",
+            "Voice": "Another blood debt repaid."
         },
         {
-            "Title": "貴重な戦利品を開ける",
-            "Voice": "ほら、これも銀河を漫遊する意義だ。"
+            "Title": "Treasure Opening 1",
+            "Voice": "Seek, and you will find."
         },
         {
-            "Title": "謎解きに成功・1",
-            "Voice": "謎なのは…生命そのものだ。"
+            "Title": "Treasure Opening 2",
+            "Voice": "Don't forget to let your friends in on the action."
         },
         {
-            "Title": "謎解きに成功・2",
-            "Voice": "もしかすると、正解は1つだけではないかもしれない。"
+            "Title": "Precious Treasure Opening",
+            "Voice": "This is what exploring the cosmos is all about."
         },
         {
-            "Title": "敵ターゲット発見",
-            "Voice": "ひどい雨になりそうだ。"
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "Life is a puzzle in and of itself."
         },
         {
-            "Title": "町に戻る",
-            "Voice": "記憶が残る場所…触れられるのは、棘のある花ばかりだ…"
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "Perhaps there's more than one right answer."
+        },
+        {
+            "Title": "Enemy Target Found",
+            "Voice": "Storm's on the horizon."
+        },
+        {
+            "Title": "Returning to Town",
+            "Voice": "This haven of memories, every touch, every moment is like a thorned rose..."
         }
     ]
 }

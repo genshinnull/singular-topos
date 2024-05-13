@@ -2171,23 +2171,23 @@ var _story_ = {
     "1301": [
         {
             "_id": 1,
-            "Story": "ピノコニーのハウンド家の保安官であり、身なりを気にしない怠惰なバーテンダーでもある。<br>服装もドリンク作りも適当。来賓には礼儀正しく接しているが、常に強い警戒心を持っている。<br>何やら複雑な過去があるようだが、自分からそれについて言及することはない。"
+            "Story": "A security officer from the Bloodhound Family in Penacony. He is also a slovenly and indolent drinksmith.<br>Though unorganized in apparel and casual in how he makes his drinks, he is always courteous toward visiting guests but keeps his vigilance about him.<br>He seems to carry a weight of a complicated past, yet he never voluntarily divulges any details."
         },
         {
             "_id": 2,
-            "Story": "<i>「タバコ、キャンディー、安物のシャンプー——彼からは典型的な中年独身男性の匂いがする。服はそこそこ清潔にしているが、いつもシワだらけでセンスがなく、面倒臭がって身なりを整えようとしない。友人は少なく、仕事終わりの楽しみは、美しい夢のスペシャルモクテルを飲むことだ。いつもの場所、いつもの味、いつもの接客…もう年十年も変わっていない。<br><br>そんな男がハウンド家のメンバーから慕われ、尊敬を集めているのは、恐らく彼の顔の傷跡に関係があるのだろう。事故などほとんどない美しい夢の中では、大きな傷跡は保安官にとって珍しい栄誉であり、経験と名声の象徴でもあるのだ。<br><br>彼は事件に直面するたび、まずキャンディーを口に放り込むと、それをよく噛んでから、しかめっ面で調査を始める。そして深夜の酒場で、手掛かりの指す方向性についてひたすら考えるのだ。しかし若い連中とは違い、彼はもう容疑者を捕まえたくらいで喜ぶことはない。美しい夢で堕落した犯罪者たちを見る彼の目にあるのは、達成感ではなく空虚と憂鬱だけだった。<br><br>彼の気持ちは理解できる。あのくらいの年齢になると、それまでの自分の人生に何の意味があるのか疑問に思い始めるのだ。この点は、昔の私とまったく変わらない」</i><br><align=\"right\">——『手記・ハウンド家 保安長官』</align>"
+            "Story": "<i>\"The scent of tobacco, candy, and cheap shampoo... he gives off the typical smell of a middle-aged bachelor. While his clothes are tidy, they are always wrinkled and display a lack of style. He also displays no desire to look after his appearance. He doesn't have many friends, and his favorite pastime after work is enjoying a few glasses of Dreamjoy Special. Always sitting at the same spot, with the same drink, and with the same waiters... It's never changed in more than a decade.<br><br>Yet such a man won the admiration and respect of the Bloodhound Family members — this is probably related to the scar etched across his face. In a sweet dream practically devoid of any accidents, an ugly scar serves as a rare honor for a security officer, symbolizing seniority and prestige.<br><br>Whenever confronted with a case, he would first unwrap a piece of candy and put it in his mouth. When the candy is almost gone with his chewing, he dives into the investigation with furrowed brows and ponders the clues until late in the bar. However, unlike the young officers, he seems to no longer find pleasure in apprehending suspects. When he gazes into the eyes of the so-called criminals who fell so far in the sweet dream, I see no sense of accomplishment in his eyes, only a profound emptiness and melancholy.<br><br>I actually understand him. When you reach this stage of life, you'll start to doubt the meaning behind the life you've previously led. It was just like what I have experienced.\"</i><br><align=\"right\">— <i>Note: The Security Officer of the Bloodhound Family</i></align>"
         },
         {
             "_id": 3,
-            "Story": "<i>「人と人との交流は常に何らかのきっかけを必要としており、美しい夢のさまざまな特製ドリンクは、化学反応の触媒のようなものだ。<br><br>私は周囲を見回して、すぐに万事を解決することに慣れている人物像を見つけた。<br><br>美しい夢の特製ドリンクの名を借り、彼はシロップとスラーダの歴史から語り始め、シェイクする時間と完成品の風味の関係性について触れた後、特製ドリンクの香りと人の性格の適合度、さらには材料の配合のコツを掴む秘訣について説明していく…周りの人たちの顔は暗く沈んでいる。彼は悲しみや喜びの話に耳を傾けつつ、交錯するグラスの間から、人々の心を冷ややかに見つめていた。<br><br>客が1人、また1人と店を去っていく中、彼は銀製のゴブレットを磨く手を止めないまま、ドアの外を眺める。来る日も来る日も、彼は二度と戻らぬ人を待ち続けているのだ——ひいては、その人が永遠の嘘によって長い運命を終わらせてくれることを。<br><br>すべての明かりが消えると、彼は1人、長い影を落として街を歩く——<br>もしかしたら、いずれは私も彼と同じ運命を辿ることになるのかもしれない」</i><br><align=\"right\">——『手記・美しい夢のバーテンダー』</align>"
+            "Story": "<i>\"People need an opportunity to connect with each other, and the diverse special mixes within the Dreamscape serve as catalysts for such reactions.<br><br>As I check out my surroundings, I soon notice an individual who's used to suavely navigating through life.<br><br>Using the Dreamjoy Special's fame as a starting point, he starts the conversation with the history of syrups and SoulGlad, explaining to the guests the connection between the time spent shaking the drink and the flavor of the final product. Then, he talks about the degrees of fit between the special mix's aroma with an individual's personality, and how to master the secret of matching the right ingredients... The surrounding faces drown in darkness. He listens to the whispers of sorrow or joy, all the while coldly observing the hearts of the masses as the drinking party continues.<br><br>He waits for all the guests to depart, then polishes the silver cups on his own until they gleam while gazing out the door. Day after day, he waits for someone who will never return, waiting for that person to give him an eternal lie that will end such a never-ending destiny.<br><br>He walks alone down the street as lights go out one after another, and he casts a long shadow behind him —<br>Perhaps I, too, will step on to the same predetermined path as he is on.\"</i><br><align=\"right\">— <i>Note: Dreamjoy Drinksmith</i></align>"
         },
         {
             "_id": 4,
-            "Story": "<i>「美しい夢には喜びしかない、それこそが最大の悲しみなのだ。<br><br>この美しい夢の中にいる失意に沈んだ者たちは、ファミリーに追放されることを恐れ、まるで幽霊のように夢境の辺境へと赴く。そして自分の感情を必死に隠しながら、悲しくほろ苦い記憶を避ける。特製ドリンクを飲む瞬間だけ、彼らは痩せ我慢をやめるのだ。まるで生涯の残りの言葉をすべて吐き出すかのように——<br><br>『私を見下す奴はごまんといるが、対等に接してくれる人は…はあ、どんどん減ってるんだ……』<br>『みんな白昼夢を見てる。俺が君くらいの時は、星間アウトローになることを夢見たものさ。でも結果は明らかだ…ほら——白昼夢は砕け散った』<br>『ネクタイが乱れてたって自分には見えないだろ？ピノコニーでは誰も他人の服装なんか気にしない。それどころか、相手が「人間」かどうかすら気にしないんだ』<br>……<br><br>彼らの言葉は本心ではなく、舌足らずで意を尽くせていない。彼らは決して胸の内を明かしたりはしない——そうでなければ、物語は本物にならないのだ」</i><br><align=\"right\">——『手記・夢の中で失意に沈む者』</align>"
+            "Story": "<i>\"There is only happiness in the sweet dream, which forms its greatest misfortune.<br><br>These disillusioned individuals in the dream are terrified of The Family chasing them away. They wander like specters on the fringes of the Dreamscape, carefully concealing their emotions and avoiding memories that smell sour or bitter. Their defenses will only crumble during the brief moments after they imbibe the special mix as if they want to say everything they would ever want to say in the rest of their lives...<br><br>'If people who look down on me lined up, the queue be long enough to go around The Reverie three times. But those who are willing to treat me with respect... *sigh* there's one less of them every time one of them dies...'<br>'Everyone daydreams. When I was your age, I aspired to become an intergalactic outlaw. The result is clear: The daydream shattered.'<br>'You won't notice it when your tie is askew. In Penacony, no one cares about what others were. They don't even care if others are *human* or not.'<br>...<br><br>Their words ring hollow, often insincere and perfunctory, never revealing their true thoughts. However, that's the only way the story can feel real.\"</i><br><align=\"right\">— <i>Note: Disillusioned Ones in the Dreamscape</i></align>"
         },
         {
             "_id": 5,
-            "Story": "<i>「彼は経験豊富で、仕事中に何が起きても冷静でいられる保安官だ。栄光の時代は過ぎ去り、彼の手も柔らかくなり、野心と志も白昼夢の消滅と共に色褪せてしまった。仕事が終わると、彼は古いバーに行って長い夜を過ごし、自分と旧友のために自らモクテルを作る。グラス同士をぶつけた瞬間、言葉が泡のように湧き上がったが、すぐさま消えていく。<br><br>彼は自分の黄金時代を思い出しているのだ——その頃の彼は監禁されても自由を望んでいた。命を託した仲間と共に抑圧に抗い、自由な土地を夢に見る。いつ死んでもおかしくなかったが、数々の素晴らしい明日を手にしているかのようだった。しかし結局は多勢に無勢、自分の知る者たちが次々と亡くなり、理想は打ち砕かれ、不条理で埋め尽くされるようになったのである——<br><br>『それはあなたが経験したことですか？さすがに…冗談ですよね？』客が彼の静かな独り言を遮った。<br>『もちろん、本当のわけがないだろ？』彼は笑いながら、手元の作業を続ける。<br><br>——ギャラガーは俺にとって最も真実に近い嘘だ。時々、彼と自分の境界線さえわからなくなることがある」</i><br><align=\"right\">——『手記・ギャラガー』</align>"
+            "Story": "<i>\"During working hours, he presents himself as a seasoned and composed security officer. His prime has passed, he is more lenient, and his ambitions and aspirations have faded with the shattering of his dreams. After work, he would head to the familiar lounge to spend the long nights, mixing drinks for himself and longtime friends. As glasses clink, those conversations flow and fizzle like foams, then instantly disappear.<br><br>He reminisces about the golden years when he yearned for freedom despite his captivity. Together, they fought against oppression, entrusting their lives to one another. They dreamed of a free land. They might die any moment, yet acted as if they already held countless wonderful tomorrows within their grasp. However, there were not enough of them to fight back. Familiar friends perished one by one. Ideals crumbled, and atrocities prevailed...<br><br>'Is that something you lived through? You... you must be kidding, right?' The guest interrupts his gloomy soliloquy.<br>'Of course not. How can it possibly be true?' He smiles and resumes his work.<br><br>...Gallagher is my most truthful lie. Sometimes, I can't even distinguish between him and myself.\"</i><br><align=\"right\">— <i>Note: Gallagher</i></align>"
         }
     ]
 }
@@ -2195,188 +2195,196 @@ var _story_ = {
 var _voice_ = {
     "1301": [
         {
-            "Title": "初対面",
-            "Voice": "俺はギャラガー、ここの「ハウンド」の1人だ。夢の地「ピノコニー」へようこそ、新人ナナシビト。"
+            "Title": "First Meeting",
+            "Voice": "Gallagher's the name, I'm one of the local \"Hounds\" around here. Step into Penacony, the Land of Dreams, Nameless one."
         },
         {
-            "Title": "挨拶",
-            "Voice": "いい夜だな、人気者。1杯飲んでくか？"
+            "Title": "Greeting",
+            "Voice": "Evenin'. Someone's been workin' hard. Fancy a drink?"
         },
         {
-            "Title": "お別れ",
-            "Voice": "もういいだろ、大人には仕事があるんだ。1人で遊んでこい。"
+            "Title": "Parting",
+            "Voice": "Alright, grown-ups got jobs to do. Off you go, make the best of it."
         },
         {
-            "Title": "自分について・ネクタイ",
-            "Voice": "ネクタイが乱れてようが自分には見えないだろ。ピノコニーじゃあ誰も他人の服装なんか気にしない。それどころか、相手が本当に「人」かどうかも気にしてないな。"
+            "Title": "About Self: Tie",
+            "Voice": "Tie's all messed up, not that you'd notice. Around Penacony, no one gives a hoot what you're wearing. They don't even care if the person they're talking to is actually real."
         },
         {
-            "Title": "自分について・身分",
-            "Voice": "「ハウンド家」の名前は確かに聞こえがいいとは言えない。俺がなんて呼ばれてるかって？「駄犬」？能はなくても口は一丁前だな。"
+            "Title": "About Self: Identity",
+            "Voice": "\"Bloodhound Family\" doesn't exactly roll off the tongue. What do they call me? Lapdog? Can't say they're a talented bunch, but they sure do have sharp tongues."
         },
         {
-            "Title": "世間話・スラーダ",
-            "Voice": "どれだけ時間が経とうが、スラーダの味は変わらない…これこそ添加物の魅力だな。"
+            "Title": "Chat: SoulGlad",
+            "Voice": "All these years, and SoulGlad's flavor never changes... Ah, the magic of additives."
         },
         {
-            "Title": "世間話・白昼夢",
-            "Voice": "俺はピノコニーの街をぶらつくのが好きなんだ。ここの連中はどいつもこいつも白昼夢を見てる…昔は俺も星間アウトローになって大暴れして、カンパニーの牢屋に入ってやろうと思ってたんだが…はは、今でも考えてるぞ。"
+            "Title": "Chat: Daydreams",
+            "Voice": "I love strolling the streets of Penacony, watching everyone here lost in their own daydreams... I've toyed with the idea of being an interstellar villain, creating chaos throughout the universe. Worst-case scenario would be a stint in the IPC's prison. Heh, that's an idea I'm still entertaining!"
         },
         {
-            "Title": "趣味",
-            "Voice": "ドリンク作りは感性がものをいう技術だ。夢の中でサイダーを作る時は、その時の気持ちを少し混ぜる。イライラしてたら濃い目に、楽しい気分だったら甘くなる…ドリンクを作るのは、人生を生きるのと同じなのさ。"
+            "Title": "Hobbies",
+            "Voice": "Making a drink is a sensory skill. In dreams, creating fizzy concoctions requires adding a bit of your mood. Heavier if you're troubled, a touch sweeter if you're in high spirits... It's not just about mixing beverages. It's about mixing the experiences of life."
         },
         {
-            "Title": "悩み事",
-            "Voice": "不味いドリンクやデザートはよくチョコレートで味を誤魔化そうとするが、俺の舌は騙せない…俺はチョコレートが何より嫌いだからな。"
+            "Title": "Annoyances",
+            "Voice": "Subpar beverages and desserts usually hide behind chocolate to cover up their inferior flavor, but they don't get past me... It's probably because I can't stand chocolate."
         },
         {
-            "Title": "シェア",
-            "Voice": "五大クランの中で、「ハウンド家」は故郷を守る役割を担っている。つまり…犯罪者どもはみんなうちが処理するってことだな。1人の人間を消すのは、何もないところから出現させるよりずっと簡単なんだ。"
+            "Title": "Something to Share",
+            "Voice": "Among the five great families, the \"Hounds\" bear the responsibility of safeguarding the land. So... usually it falls to me to handle anyone who steps out of line. Come to think of it, it's much easier to make someone vanish than to make them materialize."
         },
         {
-            "Title": "見聞",
-            "Voice": "狂ったティーポット、あるいはあちこち這い回る電話ボックスを見かけたら——十中八九「ナイトメア劇団」のポルターガイストだ。心配しなくても死にはしない、ちょっとひどい目に遭うだけだ。"
+            "Title": "Knowledge",
+            "Voice": "If you ever spot a crazed teapot, or a phone booth scuttling around, chances are you've bumped into one of the troublemakers from the \"Dreamjolt Troupe.\" No cause for alarm, though — you won't die, just maybe lose a layer of skin."
         },
         {
-            "Title": "ナナシビトについて",
-            "Voice": "星々の間に通り道があった頃は、この世界にもナナシビトの足跡が残ってた。残念ながら、ピノコニーはどのナナシビトの名も後世に残すことができなかったがな。"
+            "Title": "About the Nameless",
+            "Voice": "Back when the stars were still connected, this world too saw the footprints of Nameless wanderers. Sadly, Penacony never managed to remember any of their names."
         },
         {
-            "Title": "ミーシャについて",
-            "Voice": "ミーシャは物分かりのいい子だ。俺があいつぐらいの年齢だった頃は、あちこちで喧嘩しまくってたぞ。"
+            "Title": "About Misha",
+            "Voice": "Misha is a sensible kid. Me? At his age I was just a little terror, biting everyone in sight."
         },
         {
-            "Title": "サンデーについて",
-            "Voice": "あいつの気配は「調和の歌」に似ているが、俺は隠された…より真実に近い一面を嗅ぎ取った。"
+            "Title": "About Sunday",
+            "Voice": "He reminds me of the \"Odes of Harmony,\" but I caught a whiff of something behind the facade he puts on... something real."
         },
         {
-            "Title": "ロビンについて",
-            "Voice": "ピノコニーに来るよそ者は多いが、ピノコニーから離れる地元の人間は少ない…彼女の選択には、きっと何かしらの事情が隠されてるんだろう。"
+            "Title": "About Robin",
+            "Voice": "We've seen many outsiders come to Penacony, but locals leaving? That's rare... She must have had her reasons."
         },
         {
-            "Title": "星魂覚醒",
-            "Voice": "気をつけろ、美しい夢にハマりすぎないようにな。"
+            "Title": "Eidolon Activation",
+            "Voice": "Careful, don't get too lost in those sweet dreams."
         },
         {
-            "Title": "キャラクター昇格",
-            "Voice": "直感、本能…どちらも訓練で研ぎ澄ませることができる。"
+            "Title": "Character Ascension",
+            "Voice": "Intuition, instinct... training can sharpen them both."
         },
         {
-            "Title": "レベルMax",
-            "Voice": "もう時間がないな。"
+            "Title": "Max Level Reached",
+            "Voice": "Time is slipping away fast."
         },
         {
-            "Title": "軌跡覚醒",
-            "Voice": "まだ言うか？俺は自分の経験を信じるに決まってるだろ。"
+            "Title": "Trace Activation",
+            "Voice": "Need I say more? Muscle memory never lies."
         },
         {
-            "Title": "パーティ編成・{NICKNAME}",
-            "Voice": "俺に「開拓」の力とやらを見せてくれ。"
+            "Title": "Added to Team With Trailblazer",
+            "Voice": "Show me some of that Trailblazing strength again."
         },
         {
-            "Title": "パーティ編成・ミーシャ",
-            "Voice": "子供は早く帰って寝ないと、デカくなれないぞ。"
+            "Title": "Added to Team With Misha",
+            "Voice": "Enough gallivanting, kid. Better get to bed early, or you won't grow."
         },
         {
-            "Title": "戦闘開始・弱点撃破",
-            "Voice": "この程度か？"
+            "Title": "About Misha 2",
+            "Voice": "When I met Mikhail he was already grown up... but whatever the case, Misha's still here. He's spent his whole life with me, and for that, I should be glad."
         },
         {
-            "Title": "戦闘開始・危険予知",
-            "Voice": "お、本気を出してきたな。"
+            "Title": "Added to Team With Robin",
+            "Voice": "No matter where I am in the future, I will definitely still hear your singing."
         },
         {
-            "Title": "ターン・1",
-            "Voice": "なんだ？またお仕置きされたいのか？"
+            "Title": "Battle Begins: Weakness Break",
+            "Voice": "That's all you've got?"
         },
         {
-            "Title": "ターン・2",
-            "Voice": "ほら、よく見せてくれ。"
+            "Title": "Battle Begins: Danger Alert",
+            "Voice": "Decided to play your ace, huh?"
         },
         {
-            "Title": "戦闘中待機",
-            "Voice": "まだやるか？やらないなら俺は寝るぞ。"
+            "Title": "Turn Begins 1",
+            "Voice": "So? In the mood for another beating?"
         },
         {
-            "Title": "通常攻撃",
-            "Voice": "お前からでいい。"
+            "Title": "Turn Begins 2",
+            "Voice": "You've arrived, eh? Step up, let's see you."
         },
         {
-            "Title": "強化通常攻撃",
-            "Voice": "まだ終わってない。"
+            "Title": "Turn Idling",
+            "Voice": "Gonna keep going? If not, I'll catch my breath for a while."
         },
         {
-            "Title": "戦闘スキル・1",
-            "Voice": "少し休んどけ。"
+            "Title": "Basic ATK",
+            "Voice": "Let's kick things off with you."
         },
         {
-            "Title": "戦闘スキル・2",
-            "Voice": "飲んでみろ。"
+            "Title": "Enhanced Basic Attack",
+            "Voice": "It ain't over yet."
         },
         {
-            "Title": "攻撃を受ける",
-            "Voice": "自信があるみたいだな？"
+            "Title": "Skill 1",
+            "Voice": "Time to mix things up."
         },
         {
-            "Title": "重撃を受ける",
-            "Voice": "…気にするな。"
+            "Title": "Skill 2",
+            "Voice": "How's this taste?"
         },
         {
-            "Title": "必殺技・アクティブ",
-            "Voice": "生命は美酒と同じだ。"
+            "Title": "Hit by Light Attack",
+            "Voice": "I like that confidence."
         },
         {
-            "Title": "必殺技・発動",
-            "Voice": "さあ、存分に味わえ！"
+            "Title": "Hit by Heavy Attack",
+            "Voice": "...It's nothing."
         },
         {
-            "Title": "戦闘不能",
-            "Voice": "やり直せるなら……"
+            "Title": "Ultimate: Activate",
+            "Voice": "Life's like a good brew – full-bodied and sweet."
         },
         {
-            "Title": "戦闘に戻る",
-            "Voice": "まだやるべきことがある…"
+            "Title": "Ultimate: Unleash",
+            "Voice": "My friends, indulge yourselves!"
         },
         {
-            "Title": "HP回復",
-            "Voice": "ありがとな。"
+            "Title": "Downed",
+            "Voice": "If I could do it all again..."
         },
         {
-            "Title": "秘技",
-            "Voice": "よく見とけ。"
+            "Title": "Return to Battle",
+            "Voice": "My mission isn't over..."
         },
         {
-            "Title": "戦闘勝利",
-            "Voice": "お前ら、大丈夫か？"
+            "Title": "Health Recovery",
+            "Voice": "Thanks, pal."
         },
         {
-            "Title": "戦利品を開ける・1",
-            "Voice": "悪くない。"
+            "Title": "Technique",
+            "Voice": "Watch yourself."
         },
         {
-            "Title": "戦利品を開ける・2",
-            "Voice": "はは、ツイてるな。"
+            "Title": "Battle Won",
+            "Voice": "Everyone holding up okay?"
         },
         {
-            "Title": "貴重な戦利品を開ける",
-            "Voice": "人生は素晴らしい。"
+            "Title": "Treasure Opening 1",
+            "Voice": "Now this smells good."
         },
         {
-            "Title": "謎解きに成功・1",
-            "Voice": "人生ってのは謎に満ちてるもんだ。"
+            "Title": "Treasure Opening 2",
+            "Voice": "Haha, finders keepers."
         },
         {
-            "Title": "謎解きに成功・2",
-            "Voice": "俺にこんなことができるとはな。"
+            "Title": "Precious Treasure Opening",
+            "Voice": "Life... is just so beautiful."
         },
         {
-            "Title": "敵ターゲット発見",
-            "Voice": "俺が先に行こう。"
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "Life is just full of puzzles."
         },
         {
-            "Title": "町に戻る",
-            "Voice": "疲れたならどっかで休むか。"
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "Who knew I'd be so good at this."
+        },
+        {
+            "Title": "Enemy Target Found",
+            "Voice": "I'll be taking point."
+        },
+        {
+            "Title": "Returning to Town",
+            "Voice": "If you're tired, just find a place to sit down for a while."
         }
     ]
 }

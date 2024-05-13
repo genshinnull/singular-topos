@@ -434,7 +434,7 @@ var _story_ = {
     "1106": [
         {
             "_id": 1,
-            "Story": "The meticulous Intelligence Officer of the Silvermane Guards. While young, she is undeniably brilliant.<br>Whether it relates to maneuvering troops, distributing supplies, or the analyzing terrain, Pela can answer any problems with calm certainty.<br>As for her phone case... \"It has nothing to do with work, captain.\""
+            "Story": "The meticulous Intelligence Officer of the Silvermane Guards. While young, she is undeniably brilliant.<br>Whether it relates to maneuvering troops, distributing supplies, or analyzing terrain, Pela can answer any problems with calm certainty.<br>As for her phone case... \"It has nothing to do with work, captain.\""
         },
         {
             "_id": 2,

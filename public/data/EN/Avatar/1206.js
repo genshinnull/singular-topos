@@ -506,7 +506,7 @@ var _voice_ = {
         },
         {
             "Title": "Hobbies",
-            "Voice": "When I was a kid, I was mesmerized by the Foxian gents on the streets telling the stories of the Cloud Knight martyrs. If my Ma didn't drag me away, I would have listened to them all day!"
+            "Voice": "When I was a kid, I was mesmerized by the foxian gents on the streets telling the stories of the Cloud Knight martyrs. If my Ma didn't drag me away, I would have listened to them all day!"
         },
         {
             "Title": "Annoyances",

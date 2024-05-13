@@ -546,7 +546,7 @@ var _voice_ = {
         },
         {
             "Title": "About Dan Heng 2",
-            "Voice": "There is a quote I like very much that I would like to share with him: \"The cosmos is vast beyond compare, containing an infinite number of possibilities. An individual's fate shouldn't be limited to a single path ordained by heaven.\""
+            "Voice": "There is a quote I like very much that I would like to share with him: \"The galaxy is vast beyond compare, containing an infinite number of possibilities. An individual's fate shouldn't be limited to a single path ordained by heaven.\""
         },
         {
             "Title": "Eidolon Activation",

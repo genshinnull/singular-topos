@@ -1289,6 +1289,30 @@ var _voice_ = {
             "Voice": "As we reunite in this venture, let's hope the fates grant us both what we seek."
         },
         {
+            "Title": "About Misha",
+            "Voice": "His being yet again demonstrates that... there are those who, despite being offered countless choices, will always choose the same path."
+        },
+        {
+            "Title": "About Robin",
+            "Voice": "Maybe it's because she left home early she realizes that dreams, while enchanting, are ultimately just that — dreams."
+        },
+        {
+            "Title": "About Boothill",
+            "Voice": "He cast aside his physical form in order to etch the memories of rage and sadness deeper into his being."
+        },
+        {
+            "Title": "Added to Team With Misha",
+            "Voice": "As expected, your journey began long ago."
+        },
+        {
+            "Title": "Added to Team With Robin",
+            "Voice": "If the price of giving up my body was not being able to hear Miss Robin sing, I would probably have some hesitations."
+        },
+        {
+            "Title": "Added to Team With Boothill",
+            "Voice": "I've worked with the IPC before. If you need my help, just let me know."
+        },
+        {
             "Title": "Battle Begins: Weakness Break",
             "Voice": "Destiny's course is becoming apparent."
         },

@@ -2226,11 +2226,217 @@ var _avatarrank_ = {
 }
 
 var _story_ = {
-    "1309": []
+    "1309": [
+        {
+            "_id": 1,
+            "Story": "A Halovian singer who was born in Penacony and has risen to cosmic fame. An elegant and demure young lady.<br>This time, she has been invited home by The Family to grace everyone with song during the Charmony Festival.<br>She can use the power of \"Harmony\" to broadcast her music, manifesting \"resonance\" among not only her fans but all manner of lifeforms."
+        },
+        {
+            "_id": 2,
+            "Story": "<i>\"She describes her life as a song. The beginning of this song is dark and solemn.<br><br>When she was but an infant, a Stellaron descended upon her hometown.<br>'Grief, lamentation, prayer... Those are the first sounds in my memory. We prayed for salvation through mournful songs, yet the eye of the Gods never fell upon us...'<br><br>The ever-smiling songstress falls into a rare moment of silence.<br><br>'So, would you say that is your musical inspiration?'<br><br>'I was far too young back then, I don't remember the majority of the songs we sang. But I still remember when the Stellaron began to devour the Dreamscape... My mother held my brother and myself in her arms and tried to use her song to ease our fears...'<br><br>'Do you still remember the song your mother sang?'<br>Seeing the suffering in her expression, I planned to skip this question. However, she gave me an answer after a brief pause.<br><br>'I couldn't hear... Every other sound around me was so loud and terrifying. I could only see my mother's lips moving. She held us tight as her chest raised and fell. My brother was next to me, holding my hand tight. Behind my mother, frozen stars came falling down quickly, then... She melted into the vortex of the Memory Zone. My brother and I fell to the ground like birds with broken wings...<br><br>If birds are destined to fall to the ground, why do they still insist on flying into the sky?'<br><br>I did not reply. There was nothing I could say. This was not a question meant for me. What's more, the answer is already inside her heart.\"</i><br><br><align=\"right\">Excerpt from <i>Birds and the Sky: Exclusive Interview with Robin</i></align>"
+        },
+        {
+            "_id": 3,
+            "Story": "<i>\"Fortunately, this sullen atmosphere did not last long. After we shared two cups of berry ice cream, she returned to her usual, lively self.<br><br>After the Stellaron disaster, The Family offered aid to the survivors. She and her brother received protection and the finest education. It was at this moment that she gradually began to display an exceptional talent for music.<br><br>'It's still the same taste as when I had it as a child. Back then, to preserve my voice, I could only eat ice cream secretly while my brother covered me.'<br>She said as she placed the cup back down with satisfaction.<br><br>'When a hobby becomes a job, it becomes a lot more difficult. I not only had to learn the science of singing, I had to learn instruments, composing, songwriting, etiquette... I thought about quitting many times, but with the help and encouragement of those around me, I managed to persevere.'<br><br>She spoke of the first song she ever wrote. There is a special notation on the album cover for this song that reads: 'Dedicated to all those that have lost hope.' The inspiration for this song came from the universe's planet of dreams — 'Penacony.'<br><br>'A dream within a void, it is something that seems impossible, dreams coming true in the wondrous Memory Zone... Back then I held a naïve hope, that people who wandered lost and aimless like myself would be able to find a shelter, but...'<br><br>She let out a sigh and turned to look out of the window. The heavy rain painted the streets a dull gray as children wearing brightly-colored raincoats frolicked and played. She turned her head and solemnly added...<br>'But no matter how the world changes, my wishes will never change.'\"</i><br><br><align=\"right\">Excerpt from <i>Birds and the Sky: Exclusive Interview with Robin</i></align>"
+        },
+        {
+            "_id": 4,
+            "Story": "<i>\"After the consecutive releases of her next three albums, her musical career gradually soared to its highest peak. Songs like </i>If I Can Stop One Heart From Breaking<i> and </i>On That Most Beautiful Day<i> swept the charts across the cosmos and became hugely popular singles. What no one could understand was why she chose this moment to retreat from the public eye.<br><br>When she spoke of this time, she showed us all sorts of pictures she had taken back then. Among the ruins of war, she helped those who had lost everything to rebuild their homes. She built schools for children who had no chance to receive education, she went to unknown realms in search of songs that were about to fall into extinction...<br><br>She locked her phone, sighed, and began to speak about why she made this decision.<br>'At that time, I became less and less clear on my reason for singing.'<br>'In the face of true disaster, songs have no use at all. Do we sing to placate those in power, or to cover up suffering and give people false hope?'<br><br>As the final stop of this journey of hers, she returned to the site where the Halovians' homeland fell. The once miserable ruins had been covered with a fresh growth of green grass. Bathed in the gentle breeze and scent of flowers, she lay on the rugged rocks and watched as the sky's light shone through the clouds and illuminated the ground below.<br><br>'I could not stop thinking about my mother's song. I always thought that it was a futile song, because I could not remember how it sounded in the slightest, nor could it change the destruction that ensued. It wasn't until now that I realized that what the song conveyed was not the sound itself... I still remember my mother's heartbeat, my brother trembling beside me, the warmth of us three relying on each other... Even in the face of an immutable fate, if you can still sing out without a tremble in your voice, it will definitely be felt...'<br><br>The pattering of the rain outside the window came to a halt as she fell deep into her memories of the time. Unfortunately, that enchanting silence was abruptly shattered by the ringing of a telephone. This is where our interview came to an end.<br><br>Miss Robin was required to head to Penacony immediately due to last-minute schedule alterations. Dear readers and friends, may we meet again in the kingdom of dreams.\"</i><br><br><align=\"right\">Excerpt from <i>Birds and the Sky: Exclusive Interview with Robin</i></align>"
+        },
+        {
+            "_id": 5,
+            "Story": "<i>\"A year later, we received an invitation to Penacony to continue our previous interview.<br><br>She seemed much more exhausted in our second meeting, even her voice had become far more hoarse. This time, she adorned solemn Family attire and seemed to behave with caution. However, she seemed as approachable as ever when we met. This time, we also met her older brother, an elegant leader.<br><br>'This is the only dream world in all of the cosmos, and the seat of The Family. The Family transformed a barren Dreamscape into heaven on earth...'<br>Her brother took us through the detailed history of Penacony as she helped us acclimate to the world of dreams, kindly guiding us to try some Dreamscape cuisine.<br><br>We visited various scenic spots in the dreamland. Unfortunately, we were unable to carry out a detailed interview in such loud and crowded environments.<br><br>Finally, we came to the great theater. In the upcoming Charmony Festival, she will sing upon this marvelous stage and share her song of Harmony with the entire universe.<br><br>Just when I thought this interview was about to come to an end, she looked at the magnificent theater and raised the question she had asked at the beginning of the interview.<br><br>'Do you remember the question that I asked you before? Why do birds fly toward the sky? After I returned to Penacony, I thought long and hard about it.'<br><br>She looked up into the Dreamscape's sky as artificial light filled the deep, evening sky.<br>'Perhaps birds are fated to fly as it is their dream, their home, and their irrevocable right...'<br><br>She smiled off into the distance, as she offered us an invitation.<br>'In the future, there will be a grand performance here. I will perform a song that fulfills me like none other before. I hope that people will join their hands and raise them up together through my song... Even inside the world of a dream, light will always find places to shine through.'<br><br>I don't know where it was she was looking, but it certainly wasn't the theater stage. So, which performance could it be that she was talking about?<br><br>The only thing we can be sure of, is that even in a place of luxury and indulgence, she has not given up on her conviction in 'the strong defending the weak.' This faith has been woven throughout her whole life. Her bitter intro led to an exquisite chorus, could it be that after the surging undercurrent of this interlude, what awaits us is the blooming of a glorious crescendo?\"</i><br><br><align=\"right\">Excerpt from <i>Birds and the Sky: Exclusive Interview with Robin</i></align>"
+        }
+    ]
 }
 
 var _voice_ = {
-    "1309": []
+    "1309": [
+        {
+            "Title": "First Meeting",
+            "Voice": "Hello, good evening! I'm Robin, a singer from The Family. No need for formalities, this is just a friendly off-stage chat. Can you spare me a moment?"
+        },
+        {
+            "Title": "Greeting",
+            "Voice": "Here we are again. What kind of song are you in the mood for now?"
+        },
+        {
+            "Title": "Parting",
+            "Voice": "Until our next meeting. May my songs gift you with pleasant dreams."
+        },
+        {
+            "Title": "About Self: Creative Work",
+            "Voice": "Music may have its creative secrets, but it's the emotions and resolve in the voice, not just the skill, that makes a song really move someone."
+        },
+        {
+            "Title": "About Self: Singing Voice",
+            "Voice": "There's a saying — the more demanding the diner, the stronger the skills of the chef... but no matter what others say, I'll always be demanding more from myself."
+        },
+        {
+            "Title": "Chat: Records",
+            "Voice": "In order to capture the essence of a song, those before us encapsulated music on physical records. My collection is from different worlds... some from civilizations that have faded away... But the feelings they left behind are eternal."
+        },
+        {
+            "Title": "Chat: First Song",
+            "Voice": "My brother often hummed a lullaby to help me fall asleep when I was young. That was the first piece of music I learned... Even without lyrics, it's still the melody I hold dearest."
+        },
+        {
+            "Title": "Hobbies",
+            "Voice": "Sometimes I just put on a wig, change my makeup, and slip on a pair of glasses – just like that, I can go anywhere without a worry~"
+        },
+        {
+            "Title": "Annoyances",
+            "Voice": "When I'm not on tour, I love getting away from the urban hustle to listen to nature... Unfortunately, there aren't any real forests in Penacony's Dreamscape, so I just settle for talking to the \"birds\" in my dreams."
+        },
+        {
+            "Title": "Something to Share",
+            "Voice": "Within the family of the Harmony, all are equal, everyone basks in the hymns of The Thousand Faces, sharing all hardships and joys. I hope my songs can also bring peace to everyone."
+        },
+        {
+            "Title": "Knowledge",
+            "Voice": "A label from Epsilon has produced a few albums for me and even invited me to live there for a while. The vibe of the planet feels quite similar to Penacony, but it seems that people are more interested in the massive profits that art can bring than the actual art itself..."
+        },
+        {
+            "Title": "About Sunday",
+            "Voice": "My brother seems to believe that he should shoulder more responsibilities. He always listens carefully to my problems, but hardly ever confides in me... Perhaps in his eyes, I'm still his kid sister."
+        },
+        {
+            "Title": "About Sunday 2",
+            "Voice": "My brother has always been my protector, and I've never contemplated stepping out of his shadow... Yet even though we may take different paths, I am... still his little sister."
+        },
+        {
+            "Title": "About Gallagher",
+            "Voice": "Mr. Gallagher likes to keep his softer side hidden, and even though he might seem a little disorganized at times, he's always there for his friends when it matters most."
+        },
+        {
+            "Title": "About Black Swan",
+            "Voice": "Miss Black Swan's strategies and methods are as thorough and enchanting as her dancing. I look forward to the moment when we can dance together."
+        },
+        {
+            "Title": "Eidolon Activation",
+            "Voice": "Listen, the harmonies are becoming clearer..."
+        },
+        {
+            "Title": "Character Ascension",
+            "Voice": "Only consistent practice can ensure optimum performance."
+        },
+        {
+            "Title": "Max Level Reached",
+            "Voice": "Everything is ready. It's time to step on stage."
+        },
+        {
+            "Title": "Trace Activation",
+            "Voice": "Don't slack off even if it's not music."
+        },
+        {
+            "Title": "Added to Team With Trailblazer",
+            "Voice": "Don't worry, I'll always be with you."
+        },
+        {
+            "Title": "Added to Team With Gallagher",
+            "Voice": "I'll leave the enemies behind us to you then, Mr. Gallagher."
+        },
+        {
+            "Title": "Added to Team With Black Swan",
+            "Voice": "I hope this piece of music matches the steps of Miss Black Swan's dance."
+        },
+        {
+            "Title": "Battle Begins: Weakness Break",
+            "Voice": "Listen to the final song of life."
+        },
+        {
+            "Title": "Battle Begins: Danger Alert",
+            "Voice": "Dangerous thoughts."
+        },
+        {
+            "Title": "Turn Begins 1",
+            "Voice": "May song bring us victory."
+        },
+        {
+            "Title": "Turn Begins 2",
+            "Voice": "I hope for an end to strife in the world."
+        },
+        {
+            "Title": "Turn Idling",
+            "Voice": "Time to play the next piece."
+        },
+        {
+            "Title": "Basic ATK",
+            "Voice": "Please quiet down."
+        },
+        {
+            "Title": "Skill 1",
+            "Voice": "The harmony will soon play in unison."
+        },
+        {
+            "Title": "Skill 2",
+            "Voice": "All together, resonate once more."
+        },
+        {
+            "Title": "Hit by Light Attack",
+            "Voice": "It's okay. It's okay..."
+        },
+        {
+            "Title": "Hit by Heavy Attack",
+            "Voice": "That... kinda tickles..."
+        },
+        {
+            "Title": "Ultimate: Activate",
+            "Voice": "Tonight, souls shall embrace."
+        },
+        {
+            "Title": "Ultimate: Unleash",
+            "Voice": "Tonight, the stars echo because of me."
+        },
+        {
+            "Title": "Downed",
+            "Voice": "The show... must go on..."
+        },
+        {
+            "Title": "Return to Battle",
+            "Voice": "I can still go on."
+        },
+        {
+            "Title": "Health Recovery",
+            "Voice": "Thank you, my throat is feeling much better."
+        },
+        {
+            "Title": "Technique",
+            "Voice": "Let the show begin~"
+        },
+        {
+            "Title": "Battle Won",
+            "Voice": "May you find peace in song."
+        },
+        {
+            "Title": "Treasure Opening 1",
+            "Voice": "Oh, not bad, not bad at all."
+        },
+        {
+            "Title": "Treasure Opening 2",
+            "Voice": "I do like surprises~"
+        },
+        {
+            "Title": "Precious Treasure Opening",
+            "Voice": "Perseverance pays off, doesn't it?"
+        },
+        {
+            "Title": "Successful Puzzle-Solving 1",
+            "Voice": "It's like analyzing harmony."
+        },
+        {
+            "Title": "Successful Puzzle-Solving 2",
+            "Voice": "Is there a puzzle about composing melodies..."
+        },
+        {
+            "Title": "Enemy Target Found",
+            "Voice": "I hear some disharmony."
+        },
+        {
+            "Title": "Returning to Town",
+            "Voice": "The tour is over, and it's time for some rest."
+        }
+    ]
 }
 
 var _notes_ = {
