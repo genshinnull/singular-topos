@@ -3,16 +3,16 @@
 var _tut = [
     {
         "_id": 1119,
-        "Name": "Firefly: Technique",
+        "Name": "ホタル・秘技",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_111901.png",
-                "Desc": "Firefly can use her Technique to leap into the air and @move about freely#"
+                "Desc": "ホタルは秘技を発動すると、空中にジャンプして@自由に移動#できます"
             },
             {
                 "Image": "TutorialPage_111902.png",
-                "Desc": "When free movement ends, click the Technique button again to descend, attacking all enemies within Technique range and @inflicting Fire Weakness# on them"
+                "Desc": "自由移動時間が終了または秘技を再タップすると、秘技範囲内のすべての敵に落下攻撃を行い、@炎属性弱点を付与#します"
             }
         ],
         "Type": 1,
@@ -25,11 +25,11 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_813601.png",
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#."
+                "Desc": "「折り紙の小鳥マッチ」は@マッチ3対戦ゲーム#です。@規定の歩数内#で消去を行い、小鳥の@戦闘力#を上げなくてはなりません。"
             },
             {
                 "Image": "TutorialPage_813602.png",
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win."
+                "Desc": "ターン終了時、システムは@戦闘力の差#にもとづいてダメージを精算します。<br>相手の@HPが0になる#と勝利となります。"
             },
             {
                 "Image": "TutorialPage_813603.png",
@@ -37,11 +37,11 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_813604.png",
-                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#."
+                "Desc": "@3個以上の同じ色のフルーツ#をつなげると、対応する@爆弾#を生成できます。"
             },
             {
                 "Image": "TutorialPage_813605.png",
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent."
+                "Desc": "@特定のフルーツ#を消すと小鳥にチャージをさせることができ、@上限までチャージ#した小鳥は、強力な戦闘スキルを発動して消去をサポートします。"
             }
         ],
         "Type": 3,
@@ -114,16 +114,16 @@ var _tut = [
     },
     {
         "_id": 8136,
-        "Name": "Origami Bird Clash",
+        "Name": "折り紙の小鳥マッチ",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_813601.png",
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#."
+                "Desc": "「折り紙の小鳥マッチ」は@マッチ3対戦ゲーム#です。@規定の歩数内#で消去を行い、小鳥の@戦闘力#を上げなくてはなりません。"
             },
             {
                 "Image": "TutorialPage_813602.png",
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win."
+                "Desc": "ターン終了時、システムは@戦闘力の差#にもとづいてダメージを精算します。<br>相手の@HPが0になる#と勝利となります。"
             }
         ],
         "Type": 3,
@@ -131,24 +131,24 @@ var _tut = [
     },
     {
         "_id": 8137,
-        "Name": "Origami Bird Clash",
+        "Name": "折り紙の小鳥マッチ",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_813601.png",
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#."
+                "Desc": "「折り紙の小鳥マッチ」は@マッチ3対戦ゲーム#です。@規定の歩数内#で消去を行い、小鳥の@戦闘力#を上げなくてはなりません。"
             },
             {
                 "Image": "TutorialPage_813602.png",
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win."
+                "Desc": "ターン終了時、システムは@戦闘力の差#にもとづいてダメージを精算します。<br>相手の@HPが0になる#と勝利となります。"
             },
             {
                 "Image": "TutorialPage_813604.png",
-                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#."
+                "Desc": "@3個以上の同じ色のフルーツ#をつなげると、対応する@爆弾#を生成できます。"
             },
             {
                 "Image": "TutorialPage_813605.png",
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent."
+                "Desc": "@特定のフルーツ#を消すと小鳥にチャージをさせることができ、@上限までチャージ#した小鳥は、強力な戦闘スキルを発動して消去をサポートします。"
             }
         ],
         "Type": 3,
@@ -156,24 +156,24 @@ var _tut = [
     },
     {
         "_id": 8138,
-        "Name": "Multiplayer Mayhem Mode",
+        "Name": "オンライン乱闘モード",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_813801.png",
-                "Desc": "In Multiplayer Mayhem mode, every match has @6# players participating. Players will @draw a remaining opponent# from each round to battle."
+                "Desc": "マルチ乱闘モードでは、各回に@6人#のプレイヤーが対戦に参加できます。プレイヤーは毎ターン、@残っている相手から1名#とマッチングして対戦します。"
             },
             {
                 "Image": "TutorialPage_813802.png",
-                "Desc": "Please clear within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!"
+                "Desc": "規定の@時間#と@行動回数#の中で消去を行い、小鳥の戦闘力を強化して生き延びましょう！"
             },
             {
                 "Image": "TutorialPage_813804.png",
-                "Desc": "At the start of each turn, all players' squares will have the @same field effect#."
+                "Desc": "毎ターン開始時、すべてのプレイヤーのマップボード上に@同じフィールド効果#が出現します。"
             },
             {
                 "Image": "TutorialPage_813803.png",
-                "Desc": "When the player's HP is at 0, they will enter the @Near-Death# state. Taking @DMG again# will result in @defeat#."
+                "Desc": "プレイヤーのHPが0になると、@瀕死#状態となり、さらに@ダメージを受ける#と@敗退#します。"
             }
         ],
         "Type": 3,
@@ -181,24 +181,24 @@ var _tut = [
     },
     {
         "_id": 8139,
-        "Name": "Origami Bird Clash",
+        "Name": "折り紙の小鳥マッチ",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_813601.png",
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#."
+                "Desc": "「折り紙の小鳥マッチ」は@マッチ3対戦ゲーム#です。@規定の歩数内#で消去を行い、小鳥の@戦闘力#を上げなくてはなりません。"
             },
             {
                 "Image": "TutorialPage_813602.png",
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win."
+                "Desc": "ターン終了時、システムは@戦闘力の差#にもとづいてダメージを精算します。<br>相手の@HPが0になる#と勝利となります。"
             },
             {
                 "Image": "TutorialPage_813604.png",
-                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#."
+                "Desc": "@3個以上の同じ色のフルーツ#をつなげると、対応する@爆弾#を生成できます。"
             },
             {
                 "Image": "TutorialPage_813605.png",
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent."
+                "Desc": "@特定のフルーツ#を消すと小鳥にチャージをさせることができ、@上限までチャージ#した小鳥は、強力な戦闘スキルを発動して消去をサポートします。"
             }
         ],
         "Type": 3,
@@ -206,20 +206,20 @@ var _tut = [
     },
     {
         "_id": 8147,
-        "Name": "Gameplay Rules",
+        "Name": "ルール",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_814701.png",
-                "Desc": "The stage contains action value timers. The corresponding action values will be deducted after allies and enemies take action."
+                "Desc": "ステージ内には行動値カウンターが設けられており、味方と敵の行動後、対応する行動値が引かれます。"
             },
             {
                 "Image": "TutorialPage_814702.png",
-                "Desc": "Stage finalization and score data are affected by 2 factors: The boss' @remaining HP percentage# and @remaining action value# after defeating the boss. If the boss is undefeated, only its @remaining HP percentage# is calculated."
+                "Desc": "ステージのポイントは2つの要素で計算されます。ボスの@残りHP割合#とボスを撃破した後の@残り行動値#です。ボスを撃破していない場合は、ボスの@残りHP割合#のみで計算されます。"
             },
             {
                 "Image": "TutorialPage_814703.png",
-                "Desc": "The final score will be calculated based on the @total points scored# in the Node 1 and Node 2 battles."
+                "Desc": "最終的にパート1とパート2の戦闘@ポイントの合計#で集計が行われる。"
             }
         ],
         "Type": 1,
@@ -227,20 +227,20 @@ var _tut = [
     },
     {
         "_id": 8148,
-        "Name": "Apocalyptic Shadow",
+        "Name": "終末の幻影",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_814801.png",
-                "Desc": "Apocalyptic Shadow is a series of @highly difficult challenge stages# that are @refreshed regularly#."
+                "Desc": "終末の幻影は@周期的に更新#される@高難易度挑戦ステージ#です。"
             },
             {
                 "Image": "TutorialPage_814802.png",
-                "Desc": "In Apocalyptic Shadow, Trailblazers must face materializations of the Finality and defeat @bosses# they have faced before."
+                "Desc": "「末日の幻影」では「終末」の投影に立ち向かい、かつて遭遇した@ボス#に勝つ必要があります。"
             },
             {
                 "Image": "TutorialPage_814803.png",
-                "Desc": "These formidable foe materializations will have @slight differences# between them and regular Enemy Bosses. Trailblazers can check out the details by reading about the enemies' traits when the battle begins."
+                "Desc": "これらの強敵の投影は通常のボスエネミーとは@少々異なり#、戦闘開始時にその詳細を確かめることができます。"
             }
         ],
         "Type": 2,
@@ -248,16 +248,16 @@ var _tut = [
     },
     {
         "_id": 8149,
-        "Name": "Quick Unlock",
+        "Name": "クイック解放",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_814901.png",
-                "Desc": "@The highest Apocalyptic Shadow difficulty that you passed with 3-stars# will be recorded. Whenever a new period starts, the recorded difficulty and all prior difficulties will be immediately unlocked according to your past performance. No more than the @first 3 difficulties# can be immediately unlocked in this way."
+                "Desc": "「終末の幻影」の@最高★3をクリアした#難易度は記録され、後続の周期が開始されると、記録に基づき対応する難易度とそれ以前の全難易度がクイック解放されます。最大で@最初の3つの難易度#がクイック解放されます。"
             },
             {
                 "Image": "TutorialPage_814902.png",
-                "Desc": "After performing quick unlock, you can directly challenge the highest difficulty that you passed with 3-stars. Once you have passed that difficulty with 3-stars, @all the previous difficulties will be immediately cleared with a 3-star rating, and all rewards from those difficulties will be delivered#."
+                "Desc": "クイック解放の後、記録にある★3クリアの最高難易度に直接挑戦できます。★3でクリアすると、@すべての前提難易度を★3でクリアしたと見なされ、前提難易度の全報酬を獲得できます#。"
             }
         ],
         "Type": 2,
@@ -265,16 +265,16 @@ var _tut = [
     },
     {
         "_id": 8150,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815001.png",
-                "Desc": "When @breaking# an enemy's Weakness, @action is Advanced Forward by# 100% and 1 Skill Point is recovered."
+                "Desc": "敵の弱点を@撃破#すると、@行動順が 100% 早まり#、SPが1回復します。"
             },
             {
                 "Image": "TutorialPage_815002.png",
-                "Desc": "Tip: @Sequentially break# enemy Weaknesses for a chance to @take consecutive actions#."
+                "Desc": "ヒント：敵の弱点を@順次撃破#していくと、@何回も連続して行動#できるチャンスを得ます。"
             }
         ],
         "Type": 3,
@@ -282,16 +282,16 @@ var _tut = [
     },
     {
         "_id": 8151,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815101.png",
-                "Desc": "All enemies in each wave @have Shared HP#."
+                "Desc": "各ウェーブのすべての敵は@HPを共有#します。"
             },
             {
                 "Image": "TutorialPage_815102.png",
-                "Desc": "When enemies are @debuffed# or acting, they will receive 1 stack of @Ultimate Vulnerability#.<br>Focus your attacks on the enemy that has the @most Vulnerability stacks# to deal more DMG to all enemies."
+                "Desc": "敵は@デバフ#状態中または行動時に@必殺技被ダメージアップ#を1層獲得します。<br>@被ダメージアップの層数が最も多い#敵を集中攻撃すれば、敵全体により大きなダメージを与えられます。"
             }
         ],
         "Type": 3,
@@ -299,16 +299,16 @@ var _tut = [
     },
     {
         "_id": 8152,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815202.png",
-                "Desc": "When the @Bundle# on the action bar takes action, @breaks# all enemy Weaknesses and greatly increases ally @ATK# until the effect ends.<br>When the @Bundle#'s effect is active, @go all out and# attack the enemy to deal more DMG!"
+                "Desc": "アクションバー上の@「ギフトボックス」#は行動時、すべての敵の弱点を@撃破#し、味方の@攻撃力#を大幅にアップします（効果終了時まで）。<br>@「ギフトボックス」#の効果中は@全力#で敵を攻撃し、より大きなダメージを与えましょう！"
             },
             {
                 "Image": "TutorialPage_815502.png",
-                "Desc": "Every ally character's action will cause the @Bundle's action to Advance Forward# to receive the Bundle's buff more quickly."
+                "Desc": "味方キャラの行動ごとに@「ギフトボックス」の行動順を早めて#、「ギフトボックス」のバフ獲得を加速しましょう。"
             }
         ],
         "Type": 3,
@@ -316,16 +316,16 @@ var _tut = [
     },
     {
         "_id": 8153,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815301.png",
-                "Desc": "Enemy ATK is greatly increased. Their attacks deal @killing blows# to allies."
+                "Desc": "敵の攻撃力が大幅にアップし、攻撃時には味方に@致命攻撃#を与えます。"
             },
             {
                 "Image": "TutorialPage_815302.png",
-                "Desc": "When ally characters receive killing blows, they @will not# be downed, but regain 100% HP and 50% Energy."
+                "Desc": "味方キャラが致命攻撃を受けても、戦闘不能状態に@ならず#、HP 100% とEP 50% を回復します。"
             }
         ],
         "Type": 3,
@@ -333,16 +333,16 @@ var _tut = [
     },
     {
         "_id": 8154,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815401.png",
-                "Desc": "Initial Toughness of enemies is 50% of their Max Toughness."
+                "Desc": "敵の初期靭性値がその最大靭性の 50% になります。"
             },
             {
                 "Image": "TutorialPage_815402.png",
-                "Desc": "When enemies take @Break DMG#, they are inflicted with 1 stack of @Vulnerability#.<br>Focus attacks on enemies with the most Vulnerability stacks to deal more @Break DMG#."
+                "Desc": "敵は@弱点撃破ダメージ#を受けると、@被ダメージアップ#を1層獲得します。<br>被ダメージアップの層数が最も多い敵を集中攻撃すれば、より大きな@弱点撃破ダメージ#を与えられます。"
             }
         ],
         "Type": 3,
@@ -350,12 +350,12 @@ var _tut = [
     },
     {
         "_id": 8155,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815501.png",
-                "Desc": "After an ally@character# @uses# 3 @Ultimates#, they will @use their Ultimate# once more."
+                "Desc": "味方の@キャラ単体#が@累計#3回@必殺技を発動#すると、ただちに再度@必殺技を発動#できます。"
             }
         ],
         "Type": 3,
@@ -363,16 +363,16 @@ var _tut = [
     },
     {
         "_id": 8156,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815601.png",
-                "Desc": "After an ally character uses an @Ultimate# or @launches a follow-up attack#, corresponding @Starlight# stacks will be gained according to the number of targets hit, increasing @the team's DMG dealt#."
+                "Desc": "味方キャラが@必殺技#または@追加攻撃#を発動すると、命中した敵の数に応じた層数の@「星光」#を獲得するので、それにより@全体のダメージアップ#効果を引き上げられます。"
             },
             {
                 "Image": "TutorialPage_815602.png",
-                "Desc": "For every 10 @Starlight# stacks gained, additionally increasing the @set amount of DMG# dealt to enemies. Damage increases with more @Starlight# stacks."
+                "Desc": "@「星光」#の累積 10 層ごとに、追加で敵に@固定ダメージ#を与えます。ダメージ量は@「星光」#の層数増加に伴いアップします。"
             }
         ],
         "Type": 3,
@@ -380,16 +380,16 @@ var _tut = [
     },
     {
         "_id": 8157,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815701.png",
-                "Desc": "After ally characters attack enemies with their @Ultimates#, enemy @actions will be Advanced Forward# by 100%, and they will deal less DMG and be inflicted with various @DoT# effects."
+                "Desc": "味方キャラが@必殺技#で敵を攻撃すると、敵の@行動順を 100% 早め#、攻撃力をダウンさせて多種類の@持続ダメージ#効果を付与します。"
             },
             {
                 "Image": "TutorialPage_815702.png",
-                "Desc": "After an enemy takes action, ally characters can @instantly use Ultimates# to attack the enemy. The enemy then @takes action again immediately# and receives a @DoT# effect."
+                "Desc": "敵の行動後、味方キャラが@ただちに必殺技を発動#して敵を攻撃すると、敵は@すぐに再行動#して@持続ダメージ#の効果を受けます。"
             }
         ],
         "Type": 3,
@@ -397,20 +397,20 @@ var _tut = [
     },
     {
         "_id": 8158,
-        "Name": "Steadfast Safeguard",
+        "Name": "鉄壁の防御",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_815801.png",
-                "Desc": "When the Boss Mirage's @Weakness is not broken#, @greatly reduces# its DMG taken."
+                "Desc": "ボス幻影は@弱点を撃破されるまで#、被ダメージが@大幅にダウン#します。"
             },
             {
                 "Image": "TutorialPage_815802.png",
-                "Desc": "After its @Weakness is broken#, additionally delays action and @greatly increases# its DMG taken."
+                "Desc": "@弱点を撃破されると#、行動順がさらに遅延され、被ダメージが@大幅にアップ#します。"
             },
             {
                 "Image": "TutorialPage_815803.png",
-                "Desc": "Quickly @break# the Boss Mirage's Weakness to greatly increase the DMG dealt to it. This is the key to @earning higher challenge points#."
+                "Desc": "速やかにボス幻影の弱点を@撃破#して、ボス幻影への与ダメージを大幅にアップさせることが、@より多くの挑戦ポイント#を獲得するカギとなります。"
             }
         ],
         "Type": 1,
@@ -418,41 +418,28 @@ var _tut = [
     },
     {
         "_id": 9306,
-        "Name": "Divergent Universe: Arithmetic Mapping",
+        "Name": "階差宇宙・数値写像",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_930601.png",
-                "Desc": "Only in Divergent Universe: The Human Comedy will @character levels, Light Cone levels, Traces, and Relics# be enhanced when requirements are met."
+                "Desc": "「差分宇宙・人間喜劇」内でのみ、@キャラクターのレベル、光円錐レベル、軌跡、遺物#が条件を満たせば強化を得られます。"
             },
             {
                 "Image": "TutorialPage_930602.png",
-                "Desc": "A character's level will be @raised to the highest level allowed in the player's current Equilibrium Level # if the character level is lower than that level."
+                "Desc": "キャラクターのレベルが現在の均衡レベルのレベル上限未満のとき、@そのレベル上限まで引き上げられます#。"
             },
             {
                 "Image": "TutorialPage_930603.png",
-                "Desc": "A Light Cone's level will be @raised to the highest level allowed in the player's current Equilibrium Level# if the Light Cone's level is lower than that level and is equipped on a character. If a character is not equipped with Light Cones, a @temporary Light Cone adjusted to the current Equilibrium Level# will be automatically equipped."
+                "Desc": "キャラクターの持つ光円錐レベルが現在の均衡レベルの光円錐レベル上限未満のとき、@そのレベル上限まで引き上げられます#。キャラクターが光円錐を持っていない場合は、自動で@現在の均衡レベルに合致する臨時の光円錐#が装備されます。"
             },
             {
                 "Image": "TutorialPage_930604.png",
-                "Desc": "When a character's unlocked Trace has not been activated, or the Trace level is lower than that required in the current Equilibrium Level, it will be @activated or raised to the Trace level adjusted to the current Equilibrium Level#."
+                "Desc": "解放済の軌跡が未解放、または軌跡レベルが現在の均衡レベルの要求未満のとき、@軌跡が解放される、または現在の均衡レベルに合致する軌跡レベルまで引き上げられます#。"
             },
             {
                 "Image": "TutorialPage_930605.png",
-                "Desc": "When a character's equipped Relic level's total enhancement level is lower than that required in the current Equilibrium Level, the Relics will be @replaced with temporary Relics that have been adjusted to the current Equilibrium Level#."
-            }
-        ],
-        "Type": 4,
-        "Order": 0
-    },
-    {
-        "_id": 9307,
-        "Name": "Divergent Universe: Weighted Curio",
-        "Ver": "2.3",
-        "Tuts": [
-            {
-                "Image": "TutorialPage_930701.png",
-                "Desc": "Weighted Curios can @change a character's functional role#. Try reforming your team after getting one."
+                "Desc": "キャラクターが装備している遺物の総強化レベルが現在の均衡レベルの要求未満のとき、遺物は@現在の均衡レベルに合致する臨時の遺物に交換#されます。"
             }
         ],
         "Type": 4,
@@ -460,20 +447,20 @@ var _tut = [
     },
     {
         "_id": 9308,
-        "Name": "Divergent Universe: Workbench of Creation",
+        "Name": "階差宇宙・造物調整テーブル",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_930808.png",
-                "Desc": "Each of Ruan Mei's creations in Workbench of Creation has a corresponding creation function."
+                "Desc": "造物調整テーブルのルアン・メェイの創造物はそれぞれ1つの創造物機能に対応しています。"
             },
             {
                 "Image": "TutorialPage_930801.png",
-                "Desc": "Includes Blessing Enhancement, Blessing Overwrite, Equation Overwrite, Curio Synthesis, Weighted Curio Overwrite and other functions."
+                "Desc": "祝福強化、祝福上書き、方程式上書き、奇物合成、加重奇物上書きなど様々な機能が含まれています。"
             },
             {
                 "Image": "TutorialPage_930809.png",
-                "Desc": "In the same Workbench of Creation, you can use the functions of all of Ruan Mei's creations on the workbench."
+                "Desc": "同一の造物調整テーブルでは、そのテーブルにあるルアン・メェイの創造物の機能をすべて使用できます"
             }
         ],
         "Type": 4,
@@ -481,16 +468,16 @@ var _tut = [
     },
     {
         "_id": 9309,
-        "Name": "Divergent Universe: Periodic Calculus",
+        "Name": "階差宇宙・周期演算",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_930901.png",
-                "Desc": "@Special gameplay content# will be updated weekly in Cyclical Extrapolations. First-time clearances every week will yield bonus rewards."
+                "Desc": "周期演算中は毎週@特別なコンテンツ#が更新され、毎週の初回クリア時には追加報酬を獲得できます。"
             },
             {
                 "Image": "TutorialPage_930902.png",
-                "Desc": "Play Cyclical Extrapolations to earn @bonus Synchronicity Points rewards#. Weekly rewards are capped."
+                "Desc": "周期演算のプレイで@追加の適合値報酬#を獲得できますが、毎週上限があります。"
             }
         ],
         "Type": 4,
@@ -498,49 +485,41 @@ var _tut = [
     },
     {
         "_id": 9310,
-        "Name": "Divergent Universe: Planar Ornament Extraction",
+        "Name": "階差宇宙・次元界オーナメント抽出",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931001.png",
-                "Desc": "You can directly select the boss enemy to challenge and Earn corresponding Planar Ornaments upon victory."
+                "Desc": "ボスを直接選択して挑戦できます。戦闘に勝利すると対応の次元界オーナメントを獲得できます。"
             },
             {
                 "Image": "TutorialPage_931002.png",
-                "Desc": "Structural Content from when you cleared Divergent Universe can be saved for quick challenges using the same Structure Content in the future."
+                "Desc": "差分宇宙クリア時の構築内容は保存でき、同じ構築内容でクイック挑戦できます。"
             }
         ],
         "Type": 4,
         "Order": 0
     },
     {
-        "_id": 9311,
-        "Name": "Divergent Universe: Trait",
-        "Ver": "2.3",
-        "Tuts": [],
-        "Type": 4,
-        "Order": 0
-    },
-    {
         "_id": 9312,
-        "Name": "Divergent Universe: Excessive Conversion",
+        "Name": "差分宇宙・過剰転換",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931201.png",
-                "Desc": "In Divergent Universe, after defeating the Boss Enemy, enter the @Excessive Conversion# challenge."
+                "Desc": "「差分宇宙」で、ボスエネミーを撃破すると@「過剰転換」#挑戦に入れます。"
             },
             {
                 "Image": "TutorialPage_931202.png",
-                "Desc": "During Excessive Conversion, @reduce the enemy's HP# to obtain @Conversion Data#."
+                "Desc": "「過剰転換」挑戦では、@敵のHPを減らす#と@変換データ#を獲得できます。"
             },
             {
                 "Image": "TutorialPage_931203.png",
-                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete,the better the rewards."
+                "Desc": "挑戦目標を達成すると@戦利品宝箱#を獲得できます。達成した目標が多いほど、報酬が豪華になります。"
             },
             {
                 "Image": "TutorialPage_931204.png",
-                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, you will still be considered as winning the battle, but you will not receive any rewards."
+                "Desc": "過剰転換の挑戦で敵に撃破された場合、戦闘勝利と見なされますが、報酬は獲得できません。"
             }
         ],
         "Type": 4,
@@ -548,20 +527,20 @@ var _tut = [
     },
     {
         "_id": 9313,
-        "Name": "Divergent Universe: Collections",
+        "Name": "差分宇宙・コレクション",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and lay out @collections#."
+                "Desc": "暉長石号にはコレクション展示エリアがいくつか存在します。@コレクション#のプレビューや配置で使用できます。"
             },
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "Receive @collections# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#."
+                "Desc": "@「差分宇宙」#、@「模擬宇宙・宇宙の蝗害」#、@「模擬宇宙・黄金と機械」#で特定の挑戦をクリアすると、@コレクション#を獲得できます。"
             },
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "Collections placed in the collection display areas can provide @buffs# for challenges in Divergent Universe."
+                "Desc": "コレクション展示エリアに配置されているコレクションは、「差分宇宙」の挑戦で@バフ#を提供できます。"
             }
         ],
         "Type": 4,
@@ -569,16 +548,16 @@ var _tut = [
     },
     {
         "_id": 9314,
-        "Name": "Divergent Universe: Artworks",
+        "Name": "差分宇宙・絵画",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and lay out @artworks#."
+                "Desc": "暉長石号には絵画展示エリアがいくつか存在します。@絵画#のプレビューや配置で使用できます。"
             },
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "Receive @artworks# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#."
+                "Desc": "@「差分宇宙」#、@「模擬宇宙・宇宙の蝗害」#、@「模擬宇宙・黄金と機械」#で特定の挑戦をクリアすると、@絵画#を獲得できます。"
             }
         ],
         "Type": 4,
@@ -586,20 +565,20 @@ var _tut = [
     },
     {
         "_id": 9315,
-        "Name": "Divergent Universe: Overwriting Equations",
+        "Name": "差分宇宙・方程式上書き",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931501.png",
-                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Equations."
+                "Desc": "造物調整テーブルの機能の一つです。宇宙の欠片を消費して既存の方程式と置き換えられます。"
             },
             {
                 "Image": "TutorialPage_931502.png",
-                "Desc": "Each overwrite will select 1 of 3 random Equations and overwrite the selected Equation."
+                "Desc": "上書きするたびに3つのランダムな方程式から1つを選び、選んだ方程式を上書きします。"
             },
             {
                 "Image": "TutorialPage_931503.png",
-                "Desc": "The number of Cosmic Fragments required to overwrite an Equation increases with the number of overwrites. There is a limit to the number of Equations that can be overwritten for each Workbench of Creation."
+                "Desc": "方程式の上書きに必要な宇宙の欠片の数は、上書きの回数に応じて増えていきます。各造物調整テーブルの方程式上書き回数には上限があります。"
             }
         ],
         "Type": 4,
@@ -607,20 +586,20 @@ var _tut = [
     },
     {
         "_id": 9316,
-        "Name": "Divergent Universe: Overwriting Blessings",
+        "Name": "差分宇宙・祝福上書き",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931601.png",
-                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Blessings."
+                "Desc": "造物調整テーブルの機能の一つです。宇宙の欠片を消費して既存の祝福と置き換えられます。"
             },
             {
                 "Image": "TutorialPage_931602.png",
-                "Desc": "Each overwrite will select 1 of 3 random Blessings and overwrite the selected Blessing."
+                "Desc": "上書きするたびに3つのランダムな祝福から1つを選び、選んだ方程式を上書きします。"
             },
             {
                 "Image": "TutorialPage_931603.png",
-                "Desc": "Cosmic Fragments required to overwrite Blessings increase with overwriting attempts."
+                "Desc": "祝福の上書きに必要な宇宙の欠片の数は、上書きの回数に応じて増えていきます。"
             }
         ],
         "Type": 4,
@@ -628,20 +607,20 @@ var _tut = [
     },
     {
         "_id": 9317,
-        "Name": "Divergent Universe: Enhancing Blessings",
+        "Name": "差分宇宙・祝福強化",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931701.png",
-                "Desc": "One of the functions of the Workbench of Creation. Expend the Workbench of Creation's Energy to enhance Blessings."
+                "Desc": "造物調整テーブルの機能の一つです。造物調整テーブルの熱量を消費して祝福を強化します。"
             },
             {
                 "Image": "TutorialPage_931702.png",
-                "Desc": "Each Workbench of Creation has a certain amount of initial Energy, which can be expended to enhance Blessings."
+                "Desc": "各造物調整テーブルには初期状態で一定の熱量を持っています。この熱量を消費すると祝福を強化できます。"
             },
             {
                 "Image": "TutorialPage_931703.png",
-                "Desc": "The higher the Blessing grade, the more Energy required to enhance it."
+                "Desc": "祝福のレア度が高いほど、強化に必要な熱量は多くなります。"
             }
         ],
         "Type": 4,
@@ -649,20 +628,20 @@ var _tut = [
     },
     {
         "_id": 9318,
-        "Name": "Divergent Universe: Synthesizing Curios",
+        "Name": "差分宇宙・奇物合成",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931801.png",
-                "Desc": "One of the functions of the Workbench of Creation: Synthesizes 2 Curios of the same quality."
+                "Desc": "造物調整テーブルの機能の一つです。2つの同じレア度の奇物を使用して合成します。"
             },
             {
                 "Image": "TutorialPage_931802.png",
-                "Desc": "Every synthesis will randomly select 1 out of 3 random Curios of higher quality. Obtain up to 3-star Curios."
+                "Desc": "合成するたびにより高いレア度の3つのランダムな奇物から1つを選択して獲得できます。最高で★3奇物を獲得できます。"
             },
             {
                 "Image": "TutorialPage_931803.png",
-                "Desc": "Negative Curios cannot be used for Curio synthesis. There is a limit to the number of Curios that can be synthesized on each Workbench of Creation."
+                "Desc": "不利奇物を使用して奇物の合成ができません。各造物調整テーブルの奇物合成回数には上限があります。"
             }
         ],
         "Type": 4,
@@ -670,20 +649,20 @@ var _tut = [
     },
     {
         "_id": 9319,
-        "Name": "Divergent Universe: Overwriting Weighted Curios",
+        "Name": "差分宇宙・加重奇物上書き",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_931901.png",
-                "Desc": "One of the functions of the Workbench of Creation: Replaces existing Weighted Curios."
+                "Desc": "造物調整テーブルの機能の一つです。既存の加重奇物と置き換えられます。"
             },
             {
                 "Image": "TutorialPage_931902.png",
-                "Desc": "Each overwrite will select 1 of 3 random Weighted Curios and overwrite the selected Weighted Curio."
+                "Desc": "上書きするたびに3つのランダムな加重奇物から1つを選び、選んだ加重奇物を上書きします。"
             },
             {
                 "Image": "TutorialPage_931903.png",
-                "Desc": "Overwriting Weighted Curios does not expend Cosmic Fragments. There is a limit to the number of Weighted Curios that can be overwritten for each Workbench of Creation."
+                "Desc": "加重奇物の上書きには宇宙の欠片を消費しません。各造物調整テーブルの加重奇物上書き回数には上限があります。"
             }
         ],
         "Type": 4,
@@ -691,20 +670,20 @@ var _tut = [
     },
     {
         "_id": 9320,
-        "Name": "Divergent Universe: Trait",
+        "Name": "差分宇宙・特性",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_932001.png",
-                "Desc": "In Divergent Universe, activate @Inspiration Circuits# to unlock @Path Traits#."
+                "Desc": "「差分宇宙」では、@着想回路#をオンにすることで@運命特性#を開放できます。"
             },
             {
                 "Image": "TutorialPage_932002.png",
-                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait"
+                "Desc": "@「キーワード」#を含む任意の@祝福#または@方程式#を獲得すると、対応する特性を開放できます。"
             },
             {
                 "Image": "TutorialPage_932003.png",
-                "Desc": "Every @Path# has 1 corresponding @Trait#. Check the Trait effects and activation conditions in the menu."
+                "Desc": "それぞれの@運命#には対応する@特性#が1つあります。特性の效果および開放状況はメニューで確認できます。"
             }
         ],
         "Type": 4,
@@ -712,24 +691,24 @@ var _tut = [
     },
     {
         "_id": 6108,
-        "Name": "Clockie's Extras: <i>Brother Hanu: Way of the Wolf</i>",
+        "Name": "『クロックボーイ』外伝・『ブラザーハヌ：オオカミの道』",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_605401.png",
-                "Desc": "Select the Fire button and Hanu will fire toward the other side of the tracks. If the attack hits an opponent or an obstacle, it will trigger an @Action Scene# and you will enter a short period of invulnerability."
+                "Desc": "攻撃ボタンをクリックすると、ブラザーハヌがレールの向こう側に向けて攻撃します。攻撃が敵やバリケードに命中すると、@「アクションシーン」#を発動し、少しの間、無敵状態になります。"
             },
             {
                 "Image": "TutorialPage_605402.png",
-                "Desc": "Energy can be accumulated by conducting Action Scenes and picking up supplies. When energy is full, you will trigger @Hanu Time# and enter a long period of invulnerability."
+                "Desc": "アクションシーンを発動、または補給アイテムを獲得することで、エネルギーが溜まります。エネルギーが満タンになると、@「ハヌタイム」#を発動し、長時間の無敵状態に入り、自動で攻撃を行うようになります。"
             },
             {
                 "Image": "TutorialPage_610502.png",
-                "Desc": "Boss Stone will toss coins at Brother Hanu. Be sure to dodge his attacks"
+                "Desc": "ボス・ストーンはブラザーハヌに向かってコインを撒き散らしてくるので、この攻撃を回避しましょう。"
             },
             {
                 "Image": "TutorialPage_610503.png",
-                "Desc": "Firing at the Boss Stone's coins can deflect them back, thus giving him a taste of his own medicine"
+                "Desc": "攻撃がボス・ストーンのコインに命中すると、コインを跳ね返すことができます。ボス・ストーンに報いを受けさせましょう。"
             }
         ],
         "Type": 2,
@@ -737,20 +716,20 @@ var _tut = [
     },
     {
         "_id": 8122,
-        "Name": "Film Editing Gameplay Details",
+        "Name": "映画編集プレイガイド",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_812201.png",
-                "Desc": "Every chapter needs to pass Internal Screening before they are released, and different films have different @Emotion Targets#"
+                "Desc": "各章の上映前には内部試写をクリアする必要があります。それぞれの映画には異なる@感情値目標#が存在します。"
             },
             {
                 "Image": "TutorialPage_812202.png",
-                "Desc": "Place @Time Dice# in the Story Snippets to @affect the film's emotion#"
+                "Desc": "@タイムサイコロ#をシーンに入れると、@映画の感情値に影響を与える#ことができます。"
             },
             {
                 "Image": "TutorialPage_812203.png",
-                "Desc": "Different colored Story Snippets will cause different Audience Emotions to change, resulting in varied effects"
+                "Desc": "異なる色のシーンは、異なる観客の感情値を変化させ、異なる効果を生み出します。"
             }
         ],
         "Type": 3,
@@ -758,12 +737,12 @@ var _tut = [
     },
     {
         "_id": 8123,
-        "Name": "Dreamy Slots Gameplay Details",
+        "Name": "「夢の並び替え」プレイガイド",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_210202.png",
-                "Desc": "Lucky Scene allows you to draw different results in Dreamy Slots, potentially granting a large amount of Audience Emotions"
+                "Desc": "ギャンブルシーンは夢の並び替えで異なる結果を引き出せるため、観客の感情値を大量に獲得できるかもしれません"
             }
         ],
         "Type": 3,
@@ -771,20 +750,20 @@ var _tut = [
     },
     {
         "_id": 8124,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i>",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_610601.png",
-                "Desc": "The brand-new gun-blazing action flick <i>Hanu Wars</i> is now available for visitors to experience. You need to play the ultra-cool Brother Hanu and use his invincible Hanu Rocket to blow all the enemies in your way to bits!"
+                "Desc": "大人気ガンアクション作品『ハヌ戦線』の撮影体験ができるようになりました。超クールなブラザーハヌになって、無敵のハヌロケット弾で行く手を阻む敵を一掃しましょう！"
             },
             {
                 "Image": "TutorialPage_610602.png",
-                "Desc": "Control Brother Hanu by moving him left or right, and aim at his foes. Use the @Attack Button# to fire the Hanu Rocket at enemies blocking your path!"
+                "Desc": "ブラザーハヌを操作して敵に照準を定め、@攻撃ボタン#でハヌロケット弾を発射して敵を吹き飛ばしましょう！"
             },
             {
                 "Image": "TutorialPage_610603.png",
-                "Desc": "The explosion caused by a rocket hit will @obliterate all nearby enemies within a certain range# and net you lots of points! If one rocket @hits multiple enemies#, you will receive bonus points that give more rewards. Skillfully control where your rockets land to earn lots of points and shoot a thrilling gunfight film."
+                "Desc": "ロケット弾が命中した後の爆発で@一定範囲内のすべての敵#を倒すと、大量のポイントを獲得できます！1発のロケット弾が@複数の敵#に命中すると、追加ポイントを獲得できます。ロケット弾の着弾点をコントロールして、大量のポイントを獲得してスリル満点のガンアクション映画を作りましょう。"
             }
         ],
         "Type": 2,
@@ -792,24 +771,24 @@ var _tut = [
     },
     {
         "_id": 8140,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814001.png",
-                "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you'll be able to choose one of the randomly drawn weapons or Accessories."
+                "Desc": "限られたラウンド内でなるべく多くの敵を倒して、パーティレベルを上げましょう。<br>パーティレベルが上がると、ランダムで出現する武器やアクセサリーを1つ選択することができます。"
             },
             {
                 "Image": "TutorialPage_814002.png",
-                "Desc": "Remember to prioritize weapon upgrades and find the corresponding resonant accessory.<br>After obtaining a Lv. 8 weapon and its corresponding resonant accessory, you can then select to ascend it to an impressive Legendary Weapon."
+                "Desc": "優先的に武器をレベルアップして、対応する共鳴アクセサリーを探しましょう。<br>レベル8の武器とそれに対応するアクセサリーを獲得すると、後続のレベルアップで武器をレジェンド武器に昇格させることができます。"
             },
             {
                 "Image": "TutorialPage_814003.png",
-                "Desc": "Having accessories with the corresponding stats or trait boosts will enhance a weapon's effectiveness."
+                "Desc": "対応する属性またはバフを持つアクセサリーを獲得すると、武器の効果を強化することができます。"
             },
             {
                 "Image": "TutorialPage_814004.png",
-                "Desc": "Make reasonable Weapon-Accessory combinations to obtain stronger combo effects."
+                "Desc": "武器とアクセサリーを適切に組み合わせることで、より強力な効果を得られます。"
             }
         ],
         "Type": 3,
@@ -817,16 +796,16 @@ var _tut = [
     },
     {
         "_id": 8141,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814101.png",
-                "Desc": "This Stage's Initial Weapon: @Everyone For Me#<br>\"Everyone For Me\" attacks based on a fixed SPD, launching Flame Rounds at random enemies.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!"
+                "Desc": "本ステージの初期武器：@オール・フォー・ワン#<br>「オール・フォー・ワン」は固定速度で攻撃を行い、ランダムな敵に「火炎弾」を発射する。<br>初期@武器のレベル#を優先的にアップして、対応する@共鳴アクセサリー#を獲得し、@レジェンド武器#に昇格させましょう！"
             },
             {
                 "Image": "TutorialPage_814102.png",
-                "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, Scoundrel's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapons) and Icefire Talisman (Increases Fire and Ice DMG)"
+                "Desc": "おすすめ武器<br>召喚特性：オール・フォー・ワン、卑怯者の善意、寒霜消火器、疾風のハンマー<br>関連アクセサリー：ワン・フォー・オール（召喚武器の速度アップ）、氷炎の札（氷、炎属性与ダメージアップ）"
             }
         ],
         "Type": 3,
@@ -834,16 +813,16 @@ var _tut = [
     },
     {
         "_id": 8142,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814201.png",
-                "Desc": "This Stage's Initial Weapon: @Thunderbolt Thorns#<br>Applies Thunderbolt Thorns to an enemy target. When the target's turn starts, unleashes Thundershock that deals @DoT#. When the target gets defeated, transfers it to another enemy target.<br>Prioritize the upgrade of initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!"
+                "Desc": "本ステージの初期武器：@雷電のいばら#<br>敵単体に「雷電のいばら」を付与し、その敵のターンが回ってくるたびに@持続ダメージ#を与える雷撃を発射する。その敵が倒された後、「雷電のいばら」は他の敵に移る。<br>初期@武器のレベル#を優先的にアップして、対応する@共鳴アクセサリー#を獲得し、@レジェンド武器#に昇格させましょう！"
             },
             {
                 "Image": "TutorialPage_814202.png",
-                "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, and Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)"
+                "Desc": "おすすめ武器<br>風、雷属性：雷電のいばら、疾風のハンマー、侠客の長弓<br>敵撃破で触発：疾風のハンマー、甘く深い眠り<br>関連アクセサリー：雷嵐の鎖（風、雷属性与ダメージアップ）"
             }
         ],
         "Type": 3,
@@ -851,16 +830,16 @@ var _tut = [
     },
     {
         "_id": 8143,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814301.png",
-                "Desc": "This Stage's Initial Weapon: @Sweet Slumber#<br>When an ally or weapon defeats an enemy target, Sweet Slumber triggers AoE detonation, dealing Quantum DMG to adjacent enemy targets.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!"
+                "Desc": "本ステージの初期武器：@甘く深い眠り#<br>味方キャラまたは武器が敵を倒した時、「甘く深い眠り」は範囲爆発を起こし、その敵に隣接する敵に量子属性ダメージを与える。<br>初期@武器のレベル#を優先的にアップして、対応する@共鳴アクセサリー#を獲得し、@レジェンド武器#に昇格させましょう！"
             },
             {
                 "Image": "TutorialPage_814302.png",
-                "Desc": "Recommended Weapon Combo:<br>Upon defeating enemy targets with single-target attacks, triggers the following: Sweet Slumber, Storm Gale Hammer, Rainbow Bat<br>Quantum, Imaginary, and Physical-Type: Sweet Slumber, Lucky Roulette"
+                "Desc": "おすすめ武器<br>単体攻撃で敵撃破後に触発：甘く深い眠り、疾風のハンマー、レインボーバット<br>量子属性、虚数属性、物理：甘く深い眠り、ラッキールーレット"
             }
         ],
         "Type": 3,
@@ -868,16 +847,16 @@ var _tut = [
     },
     {
         "_id": 8144,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814501.png",
-                "Desc": "This Stage's Initial Weapon: @Frosty Flying Sword#<br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!"
+                "Desc": "本ステージの初期武器：@氷の飛剣#<br>味方が連続で3回以上行動する時、「氷の飛剣」は敵が行動する前にランダムな敵に複数本の飛剣を発射する。飛剣の数は連続で行動した回数に応じてアップする。<br>初期@武器のレベル#を優先的にアップして、対応する@共鳴アクセサリー#を獲得し、@レジェンド武器#に昇格させましょう！"
             },
             {
                 "Image": "TutorialPage_814502.png",
-                "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, Scoundrel's Kindness, and Icy Fire Extinguisher"
+                "Desc": "おすすめ武器<br>行動時触発：純美の祈り、侠客の長弓、レインボーバット、建創の志<br>氷、炎属性：オール・フォー・ワン、卑怯者の善意、寒霜消火器"
             }
         ],
         "Type": 3,
@@ -885,16 +864,16 @@ var _tut = [
     },
     {
         "_id": 8145,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814501.png",
-                "Desc": "This Stage's Initial Weapon: @Frosty Flying Sword#<br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!"
+                "Desc": "本ステージの初期武器：@氷の飛剣#<br>味方が連続で3回以上行動する時、「氷の飛剣」は敵が行動する前にランダムな敵に複数本の飛剣を発射する。飛剣の数は連続で行動した回数に応じてアップする。<br>初期@武器のレベル#を優先的にアップして、対応する@共鳴アクセサリー#を獲得し、@レジェンド武器#に昇格させましょう！"
             },
             {
                 "Image": "TutorialPage_814502.png",
-                "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, Scoundrel's Kindness, and Icy Fire Extinguisher"
+                "Desc": "おすすめ武器<br>行動時触発：純美の祈り、侠客の長弓、レインボーバット、建創の志<br>氷、炎属性：オール・フォー・ワン、卑怯者の善意、寒霜消火器"
             }
         ],
         "Type": 3,
@@ -902,16 +881,16 @@ var _tut = [
     },
     {
         "_id": 8146,
-        "Name": "Tutorial",
+        "Name": "チュートリアル",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_814601.png",
-                "Desc": "This Stage's Initial Weapon: @Nihility's Warning#<br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemies will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!"
+                "Desc": "本ステージの初期武器：@虚無の警鐘#<br>味方キャラの攻撃が敵に命中する時、確率で敵を「挫折」状態にする。敵が他のデバフを付与された時も「挫折」状態になる。「挫折」状態が一定層数に達した時、「虚無の警鐘」は敵に「量子の飛刃」を放ち、「挫折」状態の層数をリセットする。<br>初期@武器のレベル#を優先的にアップして、対応する@共鳴アクセサリー#を獲得し、@レジェンド武器#に昇格させましょう！"
             },
             {
                 "Image": "TutorialPage_814602.png",
-                "Desc": "Recommended Weapon Combo:<br>Debuff State: Nihility's Warning and Icy Fire Extinguisher<br>Triggered By Ultimate: Prayers of Beauty and Ranger's Longbow"
+                "Desc": "おすすめ武器<br>デバフ：虚無の警鐘、寒霜消火器<br>必殺技発動で触発：純美の祈り、侠客の長弓"
             }
         ],
         "Type": 3,
@@ -924,11 +903,11 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_970101.png",
-                "Desc": "When Weaknesses are Broken by @Physical or Fire# attacks, the @Break DMG# will be higher."
+                "Desc": "@物理、炎#属性で弱点撃破をした時の@弱点撃破ダメージ#は高い"
             },
             {
                 "Image": "TutorialPage_970102.png",
-                "Desc": "When enemies with @high max Toughness# are Weakness Broken, the @Break DMG# they receive will be higher."
+                "Desc": "敵の@最大靭性が高いほど#、弱点撃破された時に受ける@弱点撃破ダメージ#も高くなる"
             }
         ],
         "Type": 1,
@@ -941,7 +920,7 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_221801.png",
-                "Desc": "The higher the character's @Break Effect#, the greater the @Break DMG# dealt becomes."
+                "Desc": "味方の@撃破特効#が高いほど、@弱点撃破ダメージ#がアップする"
             }
         ],
         "Type": 1,
@@ -949,16 +928,16 @@ var _tut = [
     },
     {
         "_id": 2221,
-        "Name": "Break DMG: Types and Toughness",
+        "Name": "弱点撃破ダメージ・属性と靭性",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_970101.png",
-                "Desc": "When Weaknesses are Broken by @Physical or Fire# attacks, the @Break DMG# will be higher."
+                "Desc": "@物理、炎#属性で弱点撃破をした時の@弱点撃破ダメージ#は高い"
             },
             {
                 "Image": "TutorialPage_970102.png",
-                "Desc": "When enemies with @high max Toughness# are Weakness Broken, the @Break DMG# they receive will be higher."
+                "Desc": "敵の@最大靭性が高いほど#、弱点撃破された時に受ける@弱点撃破ダメージ#も高くなる"
             }
         ],
         "Type": 1,
@@ -966,12 +945,12 @@ var _tut = [
     },
     {
         "_id": 6112,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i> (VI)",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』・6",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_611201.png",
-                "Desc": "The Lordly Trashcan will appear in this stage. The Lordly Trashcan needs to be @hit 2 times to be broken#."
+                "Desc": "今回は「王のゴミ箱」が出現します。「王のゴミ箱」は@2回命中して#撃破できます。"
             }
         ],
         "Type": 2,
@@ -979,24 +958,24 @@ var _tut = [
     },
     {
         "_id": 6096,
-        "Name": "Dreamwalker (V)",
+        "Name": "ドリームウォーク・5",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_609601.png",
-                "Desc": "You will occasionally discover some @scattered dream bubbles# in the map. Due to them being @unconnected to passable platforms#, these dream bubbles cannot form Bubble Bridges."
+                "Desc": "たまにマップ内で@散らばった夢の泡#を見かけることがあります。@通行可能な足場と繋がっていない#ため、これらの夢の泡は集約して夢泡の橋になることができません。"
             },
             {
                 "Image": "TutorialPage_609602.png",
-                "Desc": "After interacting with the @Control Panel#, the corresponding @Dream Modules# and @their trajectory# will be highlighted."
+                "Desc": "@制御装置#を操作すると、対応する@ドリームモジュール#とその@軌道#がハイライトされます。"
             },
             {
                 "Image": "TutorialPage_609603.png",
-                "Desc": "By @interacting# with Control Panels, the Dream Module @can be moved along the designated trajectory#. When moving the Dream Module, the scattered dream bubbles on its surface @will also move with it#."
+                "Desc": "制御装置を@操作#することで、ドリームモジュールを@指定した軌道で動かす#ことができます。ドリームモジュールが移動する時、その表面に付着している「散らばった夢の泡」も@一緒に移動#します。"
             },
             {
                 "Image": "TutorialPage_609604.png",
-                "Desc": "When the placement of the scattered dream bubbles @meets the requirements of forming a Bubble Bridge#, these dream bubbles will @congeal#. When this happens, @approach with a Bubble Charge# to manifest a Bubble Bridge."
+                "Desc": "「散らばった夢の泡」の位置が@夢泡の橋を架けられるようになる#と、その夢の泡は@集合#します。@夢泡チャージを所持した状態で近づく#と、夢泡の橋を架けることができます。"
             }
         ],
         "Type": 2,
@@ -1004,12 +983,12 @@ var _tut = [
     },
     {
         "_id": 6097,
-        "Name": "Dreamwalker (VI)",
+        "Name": "ドリームウォーク・6",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_609701.png",
-                "Desc": "When the surface of a Dream Module has @already formed a Bubble Bridge#, moving the said module will @destroy# the formed bridge, and all the Bubble Charges expended on building the bridge will be @returned#."
+                "Desc": "ドリームモジュールの表面に@完成している夢泡の橋がある#場合、このモジュールを移動させると、すでに完成している橋は@壊れ#、橋を架けるために使った夢泡チャージは@回収#されます。"
             }
         ],
         "Type": 2,
@@ -1017,12 +996,12 @@ var _tut = [
     },
     {
         "_id": 6098,
-        "Name": "Select the challenge arena",
+        "Name": "挑戦ステージを選択",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_ReshaGuide01.png",
-                "Desc": "Click the button on the tracks and select the challenge arena to go to."
+                "Desc": "軌道上のボタンを押して、挑戦ステージを選択してください。"
             }
         ],
         "Type": 2,
@@ -1030,16 +1009,16 @@ var _tut = [
     },
     {
         "_id": 6099,
-        "Name": "Select the challenge arena",
+        "Name": "挑戦ステージを選択",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_ReshaGuide01.png",
-                "Desc": "Click the button on the tracks and select the challenge arena to go to."
+                "Desc": "軌道上のボタンを押して、挑戦ステージを選択してください。"
             },
             {
                 "Image": "TutorialPage_ReshaGuide02.png",
-                "Desc": "It is said that the Spheroid map of Scorchsand hides a secret, and that when the mechanisms on the map form a @specific combination of states#, the hidden challenge will commence.<br>The clues regarding the combination for the secret are hidden within a certain @secret book# in the challenge arena. Once you find the clue, it will be recorded in the Festival Wiki on the lower right."
+                "Desc": "熱砂のスフェロイドマップには秘密が隠されており、マップの仕掛けが@特定の状態の組み合わせ#になった時、隠し挑戦が解放されます。<br>組み合わせの順序に関する手掛かりは、挑戦場所にある@とある秘伝の書#の中に隠されています。手掛かりを見つけると、右下の「セレモニー百科」に記録されます。"
             }
         ],
         "Type": 2,
@@ -1047,16 +1026,16 @@ var _tut = [
     },
     {
         "_id": 6100,
-        "Name": "Dreamchaser's Path",
+        "Name": "夢の迷走",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_610001.png",
-                "Desc": "The SoulGlad Floor Tiles that allow you to walk on walls will activate when the adventure starts and vanish after being tread upon. @It cannot be used a second time#."
+                "Desc": "壁を歩ける仕掛けの「スラーダの床」は冒険開始時に起動しますが、踏むと消えて@二度と使えなくなります#。"
             },
             {
                 "Image": "TutorialPage_610002.png",
-                "Desc": "Adeptly use the three-dimensional map and plot a reasonable route toward the treasure chest. If you walk across @all SoulGlad Floor Tiles in the map# before opening the chest at the end, then you'll get a @bonus reward#!"
+                "Desc": "3Dマップを活用して、戦利品までの合理的なルートを考えましょう。最終地点の戦利品を開ける前に@すべての「スラーダの床」を踏む#と、@追加報酬#を獲得できます。"
             }
         ],
         "Type": 2,
@@ -1064,24 +1043,24 @@ var _tut = [
     },
     {
         "_id": 6105,
-        "Name": "Clockie's Extras: <i>Way of the Wolf (End)</i>",
+        "Name": "『クロックボーイ』外伝・『オオカミの道・終』",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_610501.png",
-                "Desc": "The content for the <i>Way of the Wolf</i> film has been fully upgraded. You will directly face Boss Stone in the story"
+                "Desc": "『オオカミの道・終』の撮影内容が全面的にアップグレード！ストーリーで、ボス・ストーンの挑戦に立ち向かうことになります。"
             },
             {
                 "Image": "TutorialPage_610502.png",
-                "Desc": "Boss Stone will toss coins at Brother Hanu. Be sure to dodge his attacks"
+                "Desc": "ボス・ストーンはブラザーハヌに向かってコインを撒き散らしてくるので、この攻撃を回避しましょう。"
             },
             {
                 "Image": "TutorialPage_610503.png",
-                "Desc": "Firing at the Boss Stone's coins can deflect them back, thus giving him a taste of his own medicine"
+                "Desc": "攻撃がボス・ストーンのコインに命中すると、コインを跳ね返すことができます。ボス・ストーンに報いを受けさせましょう。"
             },
             {
                 "Image": "TutorialPage_610504.png",
-                "Desc": "Boss Stone's stamina is displayed in the upper right of the screen. Defeat him by firing at his gold coins to deflect them back!"
+                "Desc": "ボス・ストーンのHPは画面右上に表示されています。攻撃でコインを跳ね返して、憎きボス・ストーンを倒しましょう！"
             }
         ],
         "Type": 2,
@@ -1089,20 +1068,20 @@ var _tut = [
     },
     {
         "_id": 6106,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i> (I)",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』・1",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_610601.png",
-                "Desc": "The brand-new gun-blazing action flick <i>Hanu Wars</i> is now available for visitors to experience. You need to play the ultra-cool Brother Hanu and use his invincible Hanu Rocket to blow all the enemies in your way to bits!"
+                "Desc": "大人気ガンアクション作品『ハヌ戦線』の撮影体験ができるようになりました。超クールなブラザーハヌになって、無敵のハヌロケット弾で行く手を阻む敵を一掃しましょう！"
             },
             {
                 "Image": "TutorialPage_610602.png",
-                "Desc": "Control Brother Hanu by moving him left or right, and aim at his foes. Use the @Attack Button# to fire the Hanu Rocket at enemies blocking your path!"
+                "Desc": "ブラザーハヌを操作して敵に照準を定め、@攻撃ボタン#でハヌロケット弾を発射して敵を吹き飛ばしましょう！"
             },
             {
                 "Image": "TutorialPage_610603.png",
-                "Desc": "The explosion caused by a rocket hit will @obliterate all nearby enemies within a certain range# and net you lots of points! If one rocket @hits multiple enemies#, you will receive bonus points that give more rewards. Skillfully control where your rockets land to earn lots of points and shoot a thrilling gunfight film."
+                "Desc": "ロケット弾が命中した後の爆発で@一定範囲内のすべての敵#を倒すと、大量のポイントを獲得できます！1発のロケット弾が@複数の敵#に命中すると、追加ポイントを獲得できます。ロケット弾の着弾点をコントロールして、大量のポイントを獲得してスリル満点のガンアクション映画を作りましょう。"
             }
         ],
         "Type": 2,
@@ -1110,16 +1089,16 @@ var _tut = [
     },
     {
         "_id": 6107,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i> (II)",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』・2",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_610701.png",
-                "Desc": "Break items with the @SoulGlad insignia# to charge up the @Clock Time ability bar#."
+                "Desc": "@スラーダマーク#がついたアイテムを破壊すると、@「クロックタイム」のスキルゲージ#をチャージできます。"
             },
             {
                 "Image": "TutorialPage_610702.png",
-                "Desc": "If you have SoulGlad Energy in your Clock Time ability bar, you can click the @Clock Time button# to continuously consume Energy and summon Clockie for a guest appearance to help Brother Hanu slow down the enemies' time. While Clock Time is active, @clicking the Clock Time button again# will @end Clock Time# and conserve Energy."
+                "Desc": "「クロックタイム」のスキルゲージにスラーダエネルギーがある場合、@「クロックタイム」ボタン#をクリックして、クロックボーイを召喚して敵の時間を遅延させることができます。クロックボーイを召喚している間は、スラーダエネルギーが継続して消費されます。「クロックタイム」継続中に@再度「クロックタイム」ボタンをクリックする#と、@「クロックタイム」が終了#します。"
             }
         ],
         "Type": 2,
@@ -1127,12 +1106,12 @@ var _tut = [
     },
     {
         "_id": 6109,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i> (III)",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』・3",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_610901.png",
-                "Desc": "Innocent Origami Birds might appear in this episode.@ Hurting the innocent will deduct a large amount of points# from you, and allowing the Origami Birds to @escape will earn you a large amount of points#."
+                "Desc": "今回は無辜の「折り紙の小鳥」が出現することがあります。@間違って小鳥を傷つけてしまうと、大量のポイントを失います#。折り紙の小鳥が@逃げると、大量のポイントを獲得できます#。"
             }
         ],
         "Type": 2,
@@ -1140,16 +1119,16 @@ var _tut = [
     },
     {
         "_id": 6110,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i> (IV)",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』・4",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_611001.png",
-                "Desc": "Mr. Domescreen will appear in this episode. @Pay close attention to his expressions#. @Break him when he's smiling to get more points#."
+                "Desc": "今回は「Mr.円幕」が出現します。@彼の表情を注意深く観察#しましょう。@笑顔の時に攻撃を命中させると、より多くのポイントを獲得できます#。"
             },
             {
                 "Image": "TutorialPage_611002.png",
-                "Desc": "Dreamjolt Fireworks will appear in this episode. Attacking them will trigger explosions that will @attack all enemies on the battlefield#."
+                "Desc": "今回は「ナイトメア花火」が出現します。「ナイトメア花火」を攻撃すると、爆発して@すべての敵#を攻撃します。"
             }
         ],
         "Type": 2,
@@ -1157,12 +1136,12 @@ var _tut = [
     },
     {
         "_id": 6111,
-        "Name": "Clockie's Extras: <i>Hanu Wars</i> (V)",
+        "Name": "『クロックボーイ』外伝・『ハヌ戦線』・5",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_611101.png",
-                "Desc": "Boss Stone will appear in this episode. Boss Stone @won't go down easily# and will cast out coins to attack Brother Hanu. If @you get hit, you'll lose lots of points#. You'll get points @every time the Hanu Rocket hits Boss Stone#."
+                "Desc": "今回は「ボス・ストーン」が出現します。「ボス・ストーン」は@簡単には倒せません#。さらに、彼はコインを撒き散らしてブラザーハヌを攻撃します。ボス・ストーンのコインに@当たると、大量のポイントを失ってしまいます#が、ハヌロケット弾が@ボス・ストーンに命中すると、そのたびにポイントを獲得できます#。"
             }
         ],
         "Type": 2,
@@ -1170,16 +1149,16 @@ var _tut = [
     },
     {
         "_id": 3215,
-        "Name": "Friend's Clearance Lineup",
+        "Name": "フレンドのクリア編成",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_321501.png",
-                "Desc": "You can view your friends' clearance lineups in Treasures Lightward"
+                "Desc": "光を追い、黄金を掴むでフレンドのクリア編成を確認することができます。"
             },
             {
                 "Image": "TutorialPage_321502.png",
-                "Desc": "If you do not wish for your clearance data to be viewed by your friends, you can select not to display your Treasures Lightward lineups in the Settings page"
+                "Desc": "自分のクリア編成をフレンドに見せたくない場合、設定画面で光を追い、黄金を掴むのクリア編成を公開しないを選択してください。"
             }
         ],
         "Type": 3,
@@ -1187,12 +1166,12 @@ var _tut = [
     },
     {
         "_id": 2219,
-        "Name": "Shared HP",
+        "Name": "HP共有",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_221901.png",
-                "Desc": "Enemies tagged with this mark will share HP."
+                "Desc": "このマークがある敵はHPを共有します。"
             }
         ],
         "Type": 1,
@@ -1200,12 +1179,12 @@ var _tut = [
     },
     {
         "_id": 2220,
-        "Name": "Collective Shield",
+        "Name": "全体バリア",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_222001.png",
-                "Desc": "Collective Shield can take DMG on behalf of all allies, and the Shield effect represents the amount of DMG the Shield can currently endure."
+                "Desc": "全体バリアはHPの代わりにダメージを引き受けることができます。バリアの耐久値はバリアが引き受けられるダメージ量を表しています。"
             }
         ],
         "Type": 1,
@@ -1213,12 +1192,12 @@ var _tut = [
     },
     {
         "_id": 2222,
-        "Name": "Multi-Layer Toughness",
+        "Name": "複数層の靭性",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_222002.png",
-                "Desc": "Enemies with multiple layers of Toughness will suffer an instance of Break DMG each time a layer of Toughness is reduced. When the last layer is reduced to 0, the Weakness Break effect will trigger."
+                "Desc": "複数層の靭性を持つ敵は、各層の靭性が0になるたびに弱点撃破ダメージが1回発生します。また、最後の層の靭性が0になると、弱点撃破が発生します。"
             }
         ],
         "Type": 1,
@@ -1226,12 +1205,12 @@ var _tut = [
     },
     {
         "_id": 9304,
-        "Name": "Gold and Gears: Recommended Secrets",
+        "Name": "黄金と機械・おすすめの秘話",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_930401.png",
-                "Desc": "Before the exploration begins, @Bonus Reward Target# for this exploration will be displayed.<br>When you pass each Plane, keep Cognition Value within the Cognition Range required by the Bonus Reward Target and collect Trailblaze Secrets to earn @extra drop rewards#."
+                "Desc": "探索を始める前に、今回の探索における@追加報酬目標#が提示されます。<br>各次元界のクリア時に、「認識値」を追加報酬目標の要求する「認識区間」内に収め、「開拓秘話」を集めると、@追加のドロップ報酬#を獲得できます。"
             }
         ],
         "Type": 4,
@@ -1239,16 +1218,16 @@ var _tut = [
     },
     {
         "_id": 9305,
-        "Name": "Gold and Gears: Cognition Value",
+        "Name": "黄金と機械・認識値",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_930501.png",
-                "Desc": "Current @Cognition Value# and @Cognition Value Target Range# are both displayed in the @Cognition Bar#.<br>Check it at the top of the board.<br>The Cognition Value required to unlock each Secret is displayed above the Secret."
+                "Desc": "現在の@「認識値」#と@「認識値の目標区間」#は@「認識バー」#に表示されます。<br>マップボードの上から確認できます。<br>「秘話」の解放に必要な「認識値」は、「秘話」の上に表示されます。"
             },
             {
                 "Image": "TutorialPage_930502.png",
-                "Desc": "Secrets are divided into @Trailblaze Secrets# and @Aeon Secrets#.<br>Click Trailblaze Secrets to view their trigger criteria.<br>Aeon Secrets can only be unlocked after collecting all Trailblaze Secrets on the same Plane."
+                "Desc": "「秘話」は@「開拓秘話」#と@「星神秘話」#にわけられます。<br>「開拓秘話」の解放条件は、「開拓秘話」を押して確認できます。<br>「星神秘話」は、その属する次元界におけるすべての「開拓秘話」を集めることで解放できます。"
             }
         ],
         "Type": 4,
@@ -1256,16 +1235,16 @@ var _tut = [
     },
     {
         "_id": 9303,
-        "Name": "Gold and Gears: Resonance Extrapolation",
+        "Name": "黄金と機械・反響推演",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_930301.png",
-                "Desc": "During the @boss fight# in the @Third Plane#, @Resonance Extrapolation# will occur.<br>Resonance Extrapolations will simulate different types of @Path Resonance# and have a serious impact on all allies."
+                "Desc": "@次元界III#の@ボスエネミーとの戦闘#では@「反響推演」#が出現します。<br>「反響推演」は様々な@「運命の反響」#をシミュレートし、味方に重大な影響を与えます。"
             },
             {
                 "Image": "TutorialPage_930302.png",
-                "Desc": "During later challenges, you can select Path Resonance effects as simulated by Resonance Extrapolation from the boss domain in the @Second Plane#."
+                "Desc": "挑戦中、@次元界II#の「ボス」エリアで「反響推演」がシミュレートする「運命の反響」効果を選択できます。"
             }
         ],
         "Type": 4,
@@ -1273,12 +1252,12 @@ var _tut = [
     },
     {
         "_id": 9301,
-        "Name": "Gold and Gears: Path Buffs",
+        "Name": "黄金と機械・運命バフ",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_930101.png",
-                "Desc": "In Gold and Gears, Custom Dice have different Passive abilities. Every time you fulfill the die's passive ability requirements, different bonuses will be provided based on the chosen Path."
+                "Desc": "「黄金と機械」にある、異なる「カスタムサイコロ」には異なるパッシブ効果があります。パッシブ効果の要求を満たした時、選んだ運命に応じて効果の異なるバフを得られます。"
             }
         ],
         "Type": 4,
@@ -1286,12 +1265,12 @@ var _tut = [
     },
     {
         "_id": 9119,
-        "Name": "Swarm Disaster: Gameplay Goal",
+        "Name": "宇宙の蝗害・目標",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911901.png",
-                "Desc": "@Carry out# the Trails of Pathstrider, @increase# Communing Trail points, and @collect# all chapters of the Swarm Disaster."
+                "Desc": "「行人の道」を@実践#して「謁見の軌跡」ポイントを@上げ#、「宇宙の蝗害」全章節を@集めましょう#。"
             }
         ],
         "Type": 4,
@@ -1299,12 +1278,12 @@ var _tut = [
     },
     {
         "_id": 9120,
-        "Name": "Swarm Disaster: Resonance Interplay",
+        "Name": "宇宙の蝗害・反響交錯",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_912001.png",
-                "Desc": "When you receive @3# Blessings for your @current Path# and then receive @3# Blessings for another @specific Path#, Resonance Interplay will be triggered. You can find the effect of Resonance Interplay on the @Path Resonance# tab when choosing a Path."
+                "Desc": "@選択した運命#の祝福を@3#個獲得した後、他の@特定の運命#の祝福を@3#個獲得すると、反響交錯が覚醒します。反響交錯の効果は運命を選択する時に@「運命の反響」#画面で確認できます。"
             }
         ],
         "Type": 4,
@@ -1312,20 +1291,20 @@ var _tut = [
     },
     {
         "_id": 9118,
-        "Name": "Swarm Disaster: Beacons",
+        "Name": "宇宙の蝗害・ビーコン",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911801.png",
-                "Desc": "An effect applied to a domain. Domains with beacons will net you great rewards."
+                "Desc": "1種類のバフがこのエリアで有効になります。ビーコンがあるエリアでは豊富な見返りがあります。"
             },
             {
                 "Image": "TutorialPage_911802.png",
-                "Desc": "Enhance Beacon: Enemies in domains with these beacons are enhanced. When selecting Blessings in these domains after victory in combat, all Blessings presented will already be leveled up.<br>Mutation Beacon: Enemies in domains with these beacons will turn into \"Bugs.\" Allies will receive extra Cosmic Fragments after defeating them."
+                "Desc": "強化ビーコン。このビーコンがあるエリアは、敵が強化される。戦闘に勝利して祝福を選択する時、すべての祝福は強化される。<br>異化ビーコン：このビーコンがあるエリアの敵は、「バグ」の敵になる。戦闘に勝利すると追加の宇宙の欠片を獲得できる。"
             },
             {
                 "Image": "TutorialPage_911803.png",
-                "Desc": "Blessing Trotter Beacon: There will be a Trotter in domains with this beacon. Defeat it to obtain additional Blessings.<br>Curio Trotter Beacon: There will be a Trotter in domains with this beacon. Defeat it to obtain additional Curios."
+                "Desc": "祝福プーマンのビーコン：このビーコンがあるエリアにはプーマンが出現します。プーマンを倒すと追加の祝福を獲得できます。<br>奇物プーマンのビーコン：このビーコンがあるエリアにはプーマンが出現します。プーマンを倒すと追加の奇物を獲得できます。"
             }
         ],
         "Type": 4,
@@ -1333,12 +1312,12 @@ var _tut = [
     },
     {
         "_id": 9117,
-        "Name": "Swarm Disaster: Countdown",
+        "Name": "宇宙の蝗害・カウントダウン",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911701.png",
-                "Desc": "The countdown is reduced by 1 with every movement. When the counter becomes negative, all enemy targets will enter @Planar Disarray# mode and receive stat enhancements. While in @Planar Disarray# mode, every movement on the map will increase the Disruption Level. The higher the Disruption Level, the stronger enemy buffs become."
+                "Desc": "移動するごとに、カウントダウンが1減少します。カウントダウンがマイナスになると、すべての敵ターゲットが@「次元界不安定！」#状態に入り、ステータス強化を獲得します。@「次元界不安定！」#状態のとき、移動するごとに干渉レベルが上がります。干渉レベルが高いほど、敵の強化効果も高くなります。"
             }
         ],
         "Type": 4,
@@ -1346,12 +1325,12 @@ var _tut = [
     },
     {
         "_id": 9116,
-        "Name": "Swarm Disaster: Dice Effect Phase",
+        "Name": "宇宙の蝗害・サイコロ効果フェーズ",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911601.png",
-                "Desc": "Some Dice Effects can influence the @content in the domains#. If you select to give up the Dice Effect, you will receive some Cosmic Fragments as compensation."
+                "Desc": "一部のサイコロ効果は@エリアの内容に影響を及ぼせます#。サイコロ効果の選択を中止すると、補償として一定の宇宙の欠片を獲得できます。"
             }
         ],
         "Type": 4,
@@ -1359,12 +1338,12 @@ var _tut = [
     },
     {
         "_id": 9115,
-        "Name": "Swarm Disaster: Movement Phase",
+        "Name": "宇宙の蝗害・移動フェーズ",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911501.png",
-                "Desc": "You can move to a domain @adjacent# to the current domain. At the same time, the domains to the left of the targeted domain will @collapse# and @cannot be entered#."
+                "Desc": "現在いるエリアに@隣接#するエリアを選択して移動でき、同時に目標エリアの左側のエリアが@崩落#し、@入れない#状態になります。"
             }
         ],
         "Type": 4,
@@ -1372,12 +1351,12 @@ var _tut = [
     },
     {
         "_id": 9114,
-        "Name": "Swarm Disaster: Communing Device",
+        "Name": "宇宙の蝗害・謁見装置",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911401.png",
-                "Desc": "Interact with the @Communing Device# in the domain to obtain a random Dice Effect or move to the next domain."
+                "Desc": "エリア内の@「謁見装置」#を調べるとランダムなサイコロ効果を獲得し、次のエリアに移動できます。"
             }
         ],
         "Type": 4,
@@ -1385,16 +1364,16 @@ var _tut = [
     },
     {
         "_id": 9113,
-        "Name": "Swarm Disaster: Domain Types",
+        "Name": "宇宙の蝗害・エリアタイプ",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911301.png",
-                "Desc": "Every plane consists of @different types# of domains. Select the \"?\" button to view all domain types."
+                "Desc": "各次元界は@異なるタイプ#のエリアで構成されており、「？」をタップすることですべてのエリアのタイプを表示できます。"
             },
             {
                 "Image": "TutorialPage_911302.png",
-                "Desc": "Combat Domain: Defeat enemies in this domain to obtain Blessings.<br>Elite Domain: Defeat Elite enemies in this domain for a chance to receive a 1–3 star Blessing.<br>Occurrence Domain: In this domain, choices can lead to different outcomes.<br>Boss Domain: Defeat the boss in this domain to pass this plane and receive Blessings and Curios."
+                "Desc": "戦闘：このエリア内で敵に勝利すると祝福を獲得できます。<br>精鋭：このエリア内で精鋭の敵に勝利すると★1～3の祝福を獲得できるチャンスがあります。<br>イベント：このエリアでは、選択によってさまざまな結果を達成できます。<br>ボス：このエリアでボスに勝利すると、この次元界をクリアし、祝福や奇物を獲得できます。"
             }
         ],
         "Type": 4,
@@ -1402,12 +1381,12 @@ var _tut = [
     },
     {
         "_id": 9112,
-        "Name": "Curio",
+        "Name": "奇物",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911201.png",
-                "Desc": "@Curios# with various effects can be encountered in the Simulated Universe. Collect Curios to @Enhance# your team."
+                "Desc": "模擬宇宙では様々な効果を持つ@奇物#があり、収集するとパーティを@強化#できます。"
             }
         ],
         "Type": 4,
@@ -1415,12 +1394,12 @@ var _tut = [
     },
     {
         "_id": 9111,
-        "Name": "Reset Blessings",
+        "Name": "祝福リセット",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911101.png",
-                "Desc": "After defeating enemies in the Simulated Universe, you can consume Cosmic Fragments to @reset# the Blessing for just @one# time during the Blessing selection process."
+                "Desc": "模擬宇宙で敵を倒して祝福を選択する時、最大で@1#回、宇宙の欠片を消費して、祝福を@リセット#することができます。"
             }
         ],
         "Type": 4,
@@ -1428,12 +1407,12 @@ var _tut = [
     },
     {
         "_id": 9110,
-        "Name": "Reviver",
+        "Name": "復活装置",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_911001.png",
-                "Desc": "After interacting with the @Reviver#, you can use @Cosmic Fragments# to reset RAM, revive downed characters, and restore a certain amount of HP to them."
+                "Desc": "@復活装置#に触れると、宇宙の欠片を消費してメモリーを@リセット#し、戦闘不能状態になったキャラのHPを一定値回復させることができます。"
             }
         ],
         "Type": 4,
@@ -1441,12 +1420,12 @@ var _tut = [
     },
     {
         "_id": 9109,
-        "Name": "Path Resonance",
+        "Name": "運命の反響",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910901.png",
-                "Desc": "During @combat# in the Simulated Universe, actively consuming Energy might lead to @Path Resonance#, which will earn you a buff in combat."
+                "Desc": "模擬宇宙での@戦闘#中、自発的にRPを消費すると、@運命の反響#を発動でき、戦闘バフを得ることができます。"
             }
         ],
         "Type": 4,
@@ -1454,12 +1433,12 @@ var _tut = [
     },
     {
         "_id": 9108,
-        "Name": "Simulated Universe Index",
+        "Name": "模擬宇宙図鑑",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910801.png",
-                "Desc": "Blessings, Curios, and Aeons in the Simulated Universe are collected in the @Index#"
+                "Desc": "@図鑑#には模擬宇宙内の祝福、奇物、星神が記録されています。"
             }
         ],
         "Type": 4,
@@ -1467,12 +1446,12 @@ var _tut = [
     },
     {
         "_id": 9107,
-        "Name": "Immersion Reward",
+        "Name": "没入報酬",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910701.png",
-                "Desc": "After defeating enemies in @Domain - Elite# or @Domain - Boss#, you can consume Trailblaze Power or Immersifiers to obtain Immersion Rewards, including @Planar Ornaments#."
+                "Desc": "@エリア - 精鋭#または@エリア - ボス#の敵を倒した後、開拓力を消費または没入器を使い、@次元界オーナメント#を含む没入報酬を獲得できます。"
             }
         ],
         "Type": 4,
@@ -1480,12 +1459,12 @@ var _tut = [
     },
     {
         "_id": 9105,
-        "Name": "Enhancing Blessings",
+        "Name": "祝福の強化",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910501.png",
-                "Desc": "Consume @Cosmic Fragments# to enhance Blessings that have been obtained. Each Blessing can only be enhanced @1# time."
+                "Desc": "宇宙の欠片を消費すると、既に獲得した祝福を@強化#することができます。各祝福は@1#回だけ強化できます。"
             }
         ],
         "Type": 4,
@@ -1493,12 +1472,12 @@ var _tut = [
     },
     {
         "_id": 9104,
-        "Name": "Destructible Object (Simulated Universe)",
+        "Name": "破壊できるオブジェクト（模擬宇宙）",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910401.png",
-                "Desc": "Break objects in the Simulated Universe to gain a random number of @Cosmic Fragments#, restore @HP#, or recover @Technique Points#."
+                "Desc": "模擬宇宙内のオブジェクトを破壊するとランダムな@宇宙の欠片#の獲得、@HP#の回復、または@秘技PT#の回復ができます。"
             }
         ],
         "Type": 4,
@@ -1506,12 +1485,12 @@ var _tut = [
     },
     {
         "_id": 9103,
-        "Name": "Blessings of Trailblaze",
+        "Name": "開拓の祝福",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910301.png",
-                "Desc": "After completing at least one domain in the Simulated Universe in the last Cycle, you can select one @Blessing of Trailblaze# to enhance your own team upon re-entry into the Simulated Universe."
+                "Desc": "前回の探索で少なくとも1つのエリアをクリアすると、再度模擬宇宙に入る時に@開拓の祝福#を1個選び、自身のパーティを強化することができます。"
             }
         ],
         "Type": 4,
@@ -1519,12 +1498,12 @@ var _tut = [
     },
     {
         "_id": 9102,
-        "Name": "Downloader",
+        "Name": "ダウンロード装置",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910201.png",
-                "Desc": "New characters can be added to the current exploration by using the @Downloader#. One @Downloader# can only add one character, so please make it count."
+                "Desc": "@ダウンロード装置#を使うと、今回の探索に新たなキャラクターを追加することができます。各@ダウンロード装置#は、1名のキャラしか追加できません。慎重に選びましょう。"
             }
         ],
         "Type": 4,
@@ -1532,12 +1511,12 @@ var _tut = [
     },
     {
         "_id": 9101,
-        "Name": "Blessings",
+        "Name": "祝福",
         "Ver": "-",
         "Tuts": [
             {
                 "Image": "TutorialPage_910101.png",
-                "Desc": "In Simulated Universe, @Blessings# can be chosen after defeating enemies, which are effective only in the current exploration."
+                "Desc": "模擬宇宙で、敵を倒した後に@祝福#を選択することができ、祝福は今回の探索で効果を発揮します。"
             }
         ],
         "Type": 4,

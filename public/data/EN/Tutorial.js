@@ -41,7 +41,7 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_813605.png",
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent."
+                "Desc": "Clear @specific fruits# to charge the bird. After @fully charging#, the bird will release a powerful skill to help eliminate the opponent."
             }
         ],
         "Type": 3,
@@ -148,7 +148,7 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_813605.png",
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent."
+                "Desc": "Clear @specific fruits# to charge the bird. After @fully charging#, the bird will release a powerful skill to help eliminate the opponent."
             }
         ],
         "Type": 3,
@@ -156,16 +156,16 @@ var _tut = [
     },
     {
         "_id": 8138,
-        "Name": "Multiplayer Mayhem Mode",
+        "Name": "Multiplayer Bonanza Mode",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_813801.png",
-                "Desc": "In Multiplayer Mayhem mode, every match has @6# players participating. Players will @draw a remaining opponent# from each round to battle."
+                "Desc": "In Multiplayer Bonanza mode, every match will have @6# participating players. Players will @draw a remaining opponent# from each round to battle."
             },
             {
                 "Image": "TutorialPage_813802.png",
-                "Desc": "Please clear within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!"
+                "Desc": "Please make eliminations within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!"
             },
             {
                 "Image": "TutorialPage_813804.png",
@@ -198,7 +198,7 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_813605.png",
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent."
+                "Desc": "Clear @specific fruits# to charge the bird. After @fully charging#, the bird will release a powerful skill to help eliminate the opponent."
             }
         ],
         "Type": 3,
@@ -219,7 +219,7 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_814703.png",
-                "Desc": "The final score will be calculated based on the @total points scored# in the Node 1 and Node 2 battles."
+                "Desc": "The final points will be calculated based on the @total points scored# in the Node 1 and Node 2 battles."
             }
         ],
         "Type": 1,
@@ -446,26 +446,13 @@ var _tut = [
         "Order": 0
     },
     {
-        "_id": 9307,
-        "Name": "Divergent Universe: Weighted Curio",
-        "Ver": "2.3",
-        "Tuts": [
-            {
-                "Image": "TutorialPage_930701.png",
-                "Desc": "Weighted Curios can @change a character's functional role#. Try reforming your team after getting one."
-            }
-        ],
-        "Type": 4,
-        "Order": 0
-    },
-    {
         "_id": 9308,
         "Name": "Divergent Universe: Workbench of Creation",
         "Ver": "2.3",
         "Tuts": [
             {
                 "Image": "TutorialPage_930808.png",
-                "Desc": "Each of Ruan Mei's creations in Workbench of Creation has a corresponding creation function."
+                "Desc": "Each of Ruan Mei's creations in the Workbench of Creation has a corresponding creation function."
             },
             {
                 "Image": "TutorialPage_930801.png",
@@ -514,14 +501,6 @@ var _tut = [
         "Order": 0
     },
     {
-        "_id": 9311,
-        "Name": "Divergent Universe: Trait",
-        "Ver": "2.3",
-        "Tuts": [],
-        "Type": 4,
-        "Order": 0
-    },
-    {
         "_id": 9312,
         "Name": "Divergent Universe: Excessive Conversion",
         "Ver": "2.3",
@@ -536,11 +515,11 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_931203.png",
-                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete,the better the rewards."
+                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete, the better the rewards."
             },
             {
                 "Image": "TutorialPage_931204.png",
-                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, you will still be considered as winning the battle, but you will not receive any rewards."
+                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, it will still count as a victory, but you will not receive any rewards."
             }
         ],
         "Type": 4,
@@ -553,7 +532,7 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and lay out @collections#."
+                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and display arranged @collections#."
             },
             {
                 "Image": "TutorialPage_931101.png",
@@ -574,7 +553,7 @@ var _tut = [
         "Tuts": [
             {
                 "Image": "TutorialPage_931101.png",
-                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and lay out @artworks#."
+                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and display arranged @artworks#."
             },
             {
                 "Image": "TutorialPage_931101.png",
@@ -700,7 +679,7 @@ var _tut = [
             },
             {
                 "Image": "TutorialPage_932002.png",
-                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait"
+                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait."
             },
             {
                 "Image": "TutorialPage_932003.png",
@@ -1170,12 +1149,12 @@ var _tut = [
     },
     {
         "_id": 3215,
-        "Name": "Friend's Clearance Lineup",
+        "Name": "Friend Clearance Lineup",
         "Ver": "2.2",
         "Tuts": [
             {
                 "Image": "TutorialPage_321501.png",
-                "Desc": "You can view your friends' clearance lineups in Treasures Lightward"
+                "Desc": "You can view your Friend Clearance Lineup in Treasures Lightward"
             },
             {
                 "Image": "TutorialPage_321502.png",
