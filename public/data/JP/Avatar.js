@@ -4093,6 +4093,10 @@ var _hidden = [
                 "Desc": "Granddaughter of General Huaiyan of Xianzhou Zhuming. Of similar age as Yanqing, loves collecting all manner of swords, and has studied swordsmanship since her youth."
             },
             {
+                "Title": "Overview",
+                "Desc": "Character ID: 1221 (12xx - Xianzhou character series)"
+            },
+            {
                 "Title": "Technique",
                 "Desc": "Provides protection to the on-field character. When attacked by an enemy, the on-field character will automatically retreat one step, and Yunli's weapon will appear to block the hit."
             },
