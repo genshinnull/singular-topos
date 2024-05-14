@@ -531,9 +531,9 @@ schedule {
     justify-content: space-evenly;
     display: flex;
     flex-wrap: wrap;
-    margin-top: 5px;
-    padding-left: 5px;
-    padding-right: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #aaa;
 }
 
 .changelog select {

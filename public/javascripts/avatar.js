@@ -291,7 +291,7 @@ $(function () {
                         {
                             hr: '',
                             style: {
-                                margin: '20px 0px',
+                                margin: '0 0 20px',
                             }
                         },
                         {

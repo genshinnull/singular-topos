@@ -363,6 +363,9 @@ button {
     display: flex;
     flex-wrap: wrap;
     margin-top: 8px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: #aaa;
 }
 
 .toggle_stat {
