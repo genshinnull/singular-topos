@@ -8603,7 +8603,7 @@ var _voice = {
 var _changelog2 = {
     "1310": [
         "Trace #2's ATK conversion to Break Effect does not include ATK converted by ratio from another source. That is, it will not include ATK boosts from Robin's Ultimate or the Hunt blessing Blessed Bow and Arrow.",
-        "Under Complete Combustion, the 12% increased DMG to Weakness Broken enemies is added to the <b>defender's DMG taken multiplier</b>. The CN description is incorrect; the EN description is correct.",
+        "Under Complete Combustion, the 12% increased DMG to Weakness Broken enemies is added to the <b>defender's DMG taken multiplier</b>. The CN description is incorrect; the EN description is correct. This error has been officially corrected in v2.",
         "The direct DMG that Sam deals do not count as Break DMG. Super Break DMG counts as Break DMG. The relic set Iron Cavalry Against the Scourge will only let Sam's ordinary Break DMG and Super Break DMG ignore DEF."
     ],
     "1314": [
