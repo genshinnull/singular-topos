@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110301": {
         "Pre": {
-            "Name": "Roaring Thunderclap",
+            "Name": "雷鳴音階",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Serval's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110302": {
         "Pre": {
-            "Name": "Lightning Flash",
+            "Name": "スパーク",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Serval's ATK to a single enemy and Lightning DMG equal to @ <b>#2[p]</b> # of Serval's ATK to enemies adjacent to it, with a  <b>#3[p]</b>  <u>base chance</u> for enemies hit to become Shocked for  <b>#4[f]</b>  turn(s).<br>While Shocked, enemies take Lightning DoT equal to @ <b>#5[p]</b> # of Serval's ATK at the beginning of each turn.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵にセーバルの攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。さらに <b>#3[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を感電状態にする、 <b>#4[f]</b> ターン継続。<br>感電状態の敵はターンが回ってくるたびに、セーバルの攻撃力@ <b>#5[p]</b> #分の雷属性持続ダメージを受ける。",
             "Params": [
                 [
                     0.7,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110303": {
         "Pre": {
-            "Name": "Here Comes the Mechanical Fever",
+            "Name": "機械ブーム登場！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Serval's ATK to all enemies. Enemies already Shocked will extend the duration of their Shock state by  <b>#2[f]</b>  turn(s).",
+            "Type": "必殺技",
+            "Tag": "全体攻撃",
+            "Desc": "敵全体にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、敵の感電状態+ <b>#2[f]</b> ターン。",
             "Params": [
                 [
                     1.08,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110304": {
         "Pre": {
-            "Name": "Galvanic Chords",
+            "Name": "情熱コード",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "After Serval attacks, deals <u>Additional</u> Lightning DMG equal to @ <b>#1[p]</b> # of Serval's ATK to all Shocked enemies.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "攻撃を行った後、すべての感電状態の敵にセーバルの攻撃力@ <b>#1[p]</b> #分の雷属性<u>付加ダメージ</u>を与える。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.36
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "110306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "110307": {
         "Pre": {
-            "Name": "Good Night, Belobog",
+            "Name": "おやすみ、ベロブルグ",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to  <b>#4[p]</b>  of Serval's ATK to a random enemy, with a  <b>#1[p]</b>  <u>base chance</u> for all enemies to become Shocked for  <b>#3[f]</b>  turn(s).<br>While Shocked, enemies will take Lightning DoT equal to  <b>#2[p]</b>  of Serval's ATK at the beginning of each turn.",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にセーバルの攻撃力 <b>#4[p]</b> 分の雷属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれに感電状態を付与する、 <b>#3[f]</b> ターン継続。<br>感電状態の敵はターンが回ってくるたびに、セーバルの攻撃力 <b>#2[p]</b> 分の雷属性持続ダメージを受ける。",
             "Params": [
                 [
                     1.0,
@@ -376,18 +376,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Rock 'n' Roll",
-                "Desc": "Skill has a  <b><color style='color:#f29e38'>20.0%</color></b>  increased base chance to Shock enemies.",
+                "Name": "ロック",
+                "Desc": "戦闘スキルを発動した時、攻撃を受けた敵が感電状態になる基礎確率+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1103_SkillTree1"
             },
             "Tree2": {
-                "Name": "String Vibration",
-                "Desc": "At the start of the battle, immediately regenerates  <b><color style='color:#f29e38'>15.0</color></b>  Energy.",
+                "Name": "電子音",
+                "Desc": "戦闘開始時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1103_SkillTree2"
             },
             "Tree3": {
-                "Name": "Mania",
-                "Desc": "Upon defeating an enemy, ATK is increased by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+                "Name": "狂熱",
+                "Desc": "敵を倒した後、攻撃力+ <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1103_SkillTree3"
             }
         }
@@ -398,48 +398,48 @@ var _avatarrank_ = {
     "110301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Echo Chamber",
-            "Desc": "Basic ATK deals Lightning DMG equal to  <b><color style='color:#f29e38'>60.0%</color></b>  of the Basic ATK's DMG to a random enemy adjacent to the target of the Basic ATK.",
+            "Name": "いつまでも鳴り響け",
+            "Desc": "通常攻撃は指定した敵に隣接するランダムな敵に、通常攻撃のダメージ <b><color style='color:#f29e38'>60.0%</color></b> 分の雷属性ダメージを与える。",
             "Icon": "SkillIcon_1103_Rank1"
         }
     },
     "110302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Encore!",
-            "Desc": "Every time Serval's Talent is triggered to deal Additional DMG, she regenerates  <b><color style='color:#f29e38'>4.0</color></b>  Energy.",
+            "Name": "アンコール！",
+            "Desc": "天賦の付加ダメージを1回発動するたびに、セーバルはEPを <b><color style='color:#f29e38'>4.0</color></b> 回復する。",
             "Icon": "SkillIcon_1103_Rank2"
         }
     },
     "110303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Listen, the Heartbeat of the Gears",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "聞け、歯車の鼓動を",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1103_BP"
         }
     },
     "110304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Make Some Noise!",
-            "Desc": "Ultimate has a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to apply Shock to any enemies not currently Shocked. This Shock has the same effects as the one applied by Skill.",
+            "Name": "噪音を鳴らせ！",
+            "Desc": "必殺技を発動した時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で感電状態でない敵を、戦闘スキルが与えるものと同じ感電状態にする。",
             "Icon": "SkillIcon_1103_Rank4"
         }
     },
     "110305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Belobog's Loudest Roar!",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "ベロブルグ最強音！",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1103_Ultra"
         }
     },
     "110306": {
         "Pre": {
             "Rank": 6,
-            "Name": "This Song Rocks to Heaven!",
-            "Desc": "Serval deals  <b><color style='color:#f29e38'>30.0%</color></b>  more DMG to Shocked enemies.",
+            "Name": "この一曲、<br>天穹を貫く！",
+            "Desc": "感電状態の敵に対するセーバルの与ダメージ+ <b><color style='color:#f29e38'>30.0%</color></b> 。",
             "Icon": "SkillIcon_1103_Rank6"
         }
     }

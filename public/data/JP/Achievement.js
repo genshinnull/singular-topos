@@ -6770,16 +6770,16 @@ var _achievement = [
         "_id": 4043301,
         "Ver": 2.3,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "風船、明日へ——",
+        "Desc": "{TEXTJOIN#87}の特殊なボス・ストーン風船を割る",
         "Reward": 5
     },
     {
         "_id": 4043302,
         "Ver": 2.3,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "吹奏楽部じゃなくて残念",
+        "Desc": "{TEXTJOIN#87}の迷い時計の「ボス」を救う",
         "Reward": 5
     },
     {
@@ -6818,48 +6818,48 @@ var _achievement = [
         "_id": 4053304,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "思いもよらぬ集合写真",
+        "Desc": "イベント「折り紙の小鳥マッチ」で集合写真を撮る",
         "Reward": 10
     },
     {
         "_id": 4053305,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "オメガルビー",
+        "Desc": "イベント「折り紙の小鳥マッチ」で、銀狼の小鳥、ホタルの小鳥、開拓の小鳥を同じ側のアーケードゲーム機に置く",
         "Reward": 5
     },
     {
         "_id": 4053306,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "アルファサファイア",
+        "Desc": "イベント「折り紙の小鳥マッチ」で、開拓の小鳥と三月の小鳥を隣のアーケードゲーム機に置く",
         "Reward": 5
     },
     {
         "_id": 4053307,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "かなり余裕",
+        "Desc": "イベント「折り紙の小鳥マッチ」で、1回の対戦で折り紙の小鳥のスキルを30.0回発動する",
         "Reward": 5
     },
     {
         "_id": 4053308,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "アングリー折り紙の小鳥",
+        "Desc": "イベント「折り紙の小鳥マッチ」で、1回の対戦で15.0回爆弾を手動で爆発させる",
         "Reward": 5
     },
     {
         "_id": 4053309,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "鳥！鳥！鳥！",
+        "Desc": "イベント「折り紙の小鳥マッチ」で、1回の対戦内での小鳥の戦闘力が最高300.0まで達する",
         "Reward": 5
     },
     {
@@ -6995,7 +6995,7 @@ var _achievement = [
         "Ver": 2.3,
         "Series": 7,
         "Name": "",
-        "Desc": "",
+        "Desc": "銀狼、刃、カフカ、ホタルが全員入っているパーティを使って戦闘に 1.0 回勝利する",
         "Reward": 5
     },
     {
@@ -7003,7 +7003,7 @@ var _achievement = [
         "Ver": 2.3,
         "Series": 7,
         "Name": "",
-        "Desc": "",
+        "Desc": "1回の戦闘中で、「債権回収者」状態の効果によって味方のHPを1.0まで消費する。",
         "Reward": 5
     },
     {
@@ -7019,7 +7019,7 @@ var _achievement = [
         "Ver": 2.3,
         "Series": 7,
         "Name": "",
-        "Desc": "",
+        "Desc": "1回の戦闘で、装甲「サム」の「完全燃焼」状態が終わる前に4.0回「ホタルⅣ型-死星オーバーロード」を発動する",
         "Reward": 5
     },
     {
@@ -7090,55 +7090,55 @@ var _option = [
 var _achievementseries = [
     {
         "_id": 1,
-        "Name": "I, Trailblazer",
+        "Name": "我、開拓者なり",
         "Icon": "CultivateAchievementIcon.png",
         "Count": 23
     },
     {
         "_id": 2,
-        "Name": "Vestige of Luminflux",
+        "Name": "流星痕",
         "Icon": "CollectAchievementIcon.png",
         "Count": 13
     },
     {
         "_id": 3,
-        "Name": "The Rail Unto the Stars",
+        "Name": "星へ続くレイル",
         "Icon": "MainLineAchievementIcon.png",
         "Count": 41
     },
     {
         "_id": 4,
-        "Name": "Fathom the Unfathomable",
+        "Name": "衆秘探奇",
         "Icon": "ExploreAchievementIcon.png",
         "Count": 106
     },
     {
         "_id": 5,
-        "Name": "The Memories We Share",
+        "Name": "君との思い出",
         "Icon": "ReputationAchievementIcon.png",
         "Count": 305
     },
     {
         "_id": 6,
-        "Name": "Glory of the Unyielding",
+        "Name": "不屈者の栄光",
         "Icon": "ChallengeAchievementIcon.png",
         "Count": 12
     },
     {
         "_id": 7,
-        "Name": "Eager for Battle",
+        "Name": "戦意奔湧",
         "Icon": "BattleAchievementIcon.png",
         "Count": 165
     },
     {
         "_id": 8,
-        "Name": "Moment of Joy",
+        "Name": "瞬く間の喜び",
         "Icon": "TrackAchievementIcon.png",
         "Count": 77
     },
     {
         "_id": 9,
-        "Name": "Universe in a Nutshell",
+        "Name": "殻の中の宇宙",
         "Icon": "RougeAchievementIcon.png",
         "Count": 139
     }

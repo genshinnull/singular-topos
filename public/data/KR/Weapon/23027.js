@@ -1,7 +1,7 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23027": "He felt as if he had fallen into a deep sea. Everything was departing from him, leaving only his hollow thoughts writhing and struggling all alone.<br><br>Terror, anxiety, loneliness, darkness, rage — these feelings didn't dissipate with his physical body, but remained within the mechanical shell in a different manner — and they were even heavier than before.<br><br>He heard the call of the dead, smelled the scent of something being charred, the whirl of machinery buzzed around his ears, and the new blue blood flew towards his thirsty heart... Some cruel memories resurfaced as the unforgettable hatred turned into a weak light in the darkness. He followed the light to walk toward the end of it all, exerting every ounce of his strength to rise once again to the surface.<br><br>He opened his eyes and a flash of fireworks darted past before hearing the doctor's congratulations — <br><i>\"Welcome to this world, once again.\"</i><br>He balled his hands into fists — hands that were now made of cold iron...<br>He would no longer live for himself."
+    "23027": "그는 깊은 바다에 떨어진 것 같았다. 모든 것이 그를 떠났고, 텅 빈 사고만이 날뛰며 몸부림쳤다.<br><br>공포, 불안, 고독, 어둠, 분노… 그 감정들은 육신과 함께 사라지지 않았고, 오히려 또 다른 방식으로 기계의 껍데기에 남아 점점 무거워졌다.<br><br>그는 죽은 자의 부름을 듣고, 타는 냄새를 맡았다. 기계의 윙윙 소리가 그의 귓가에 맴돌았고, 푸른 피가 그의 굶주린 심장으로 흘러들었다…. 몇몇 잔인한 기억들이 다시 떠올랐고, 뼈에 새긴 원한이 어둠 속에서 희미한 빛으로 변했다. 그는 빛을 따라 끝으로 걸어갔고, 온 힘을 다해 수면 위로 떠올랐다.<br><br>그는 눈을 떴다. 불꽃이 번쩍이며 지나갔고, 그는 의사의 축하 인사를 들었다——<br><i>「이 세상에 다시 오신 걸 환영합니다」</i><br>그는 두 손을 꼭 쥐었다. 지금은 강철로 만들어진, 차가운 두 손을…<br>그는 더 이상 자신을 위해 살지 않을 것이다"
 }
 
 var _weaponskill_ = {

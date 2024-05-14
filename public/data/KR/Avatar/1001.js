@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100101": {
         "Pre": {
-            "Name": "Frigid Cold Arrow",
+            "Name": "극저온의 화살",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of March 7th's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Mar. 7th 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100102": {
         "Pre": {
-            "Name": "The Power of Cuteness",
+            "Name": "귀여움이 곧 정의",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Provides a single ally with a Shield that can absorb DMG equal to @<b>#1[p]</b># of March 7th's DEF plus @<b>#4[f]</b># for <b>#2[f]</b> turn(s).<br>If the ally's current HP percentage is <b>#3[p]</b> or higher, greatly increases the chance of enemies attacking that ally.",
+            "Type": "전투 스킬",
+            "Tag": "방어",
+            "Desc": "지정된 단일 아군에게 Mar. 7th 방어력 @<b>#1[p]</b>#+@<b>#4[f]</b>#만큼의 피해를 상쇄할 수 있는 실드를 제공한다. 지속 시간: <b>#2[f]</b>턴.<br>해당 목표의 현재 HP 백분율이 <b>#3[p]</b> 이상이면, 적에게 피격될 확률이 대폭 증가한다",
             "Params": [
                 [
                     0.38,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "100103": {
         "Pre": {
-            "Name": "Glacial Cascade",
+            "Name": "얼음 화살비의 시간",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of March 7th's ATK to all enemies. Hit enemies have a <b>#2[p]</b> <u>base chance</u> to be Frozen for <b>#3[f]</b> turn(s).<br>While Frozen, enemies cannot take action and will receive <u>Additional</u> Ice DMG equal to @<b>#4[p]</b># of March 7th's ATK at the beginning of each turn.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 Mar. 7th 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다. 피격된 적은 <b>#2[p]</b>의 <u>기본 확률</u>로 빙결 상태에 빠진다. 지속 시간: <b>#3[f]</b>턴.<br>빙결 상태의 적은 움직임이 제한될 뿐만 아니라 턴이 시작될 때마다 Mar. 7th 공격력 @<b>#4[p]</b>#만큼의 얼음 속성 <u>추가 피해</u>를 받는다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다",
             "Params": [
                 [
                     0.9,
@@ -286,11 +286,11 @@ var _avatarskill_ = {
     },
     "100104": {
         "Pre": {
-            "Name": "Girl Power",
+            "Name": "소녀의 특권",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "After a Shielded ally is attacked by an enemy, March 7th immediately <u>Counters</u>, dealing Ice DMG equal to @<b>#1[p]</b># of her ATK. This effect can be triggered <b>#2[f]</b> time(s) each turn.<br><br>@<b>Counter</b>#<br>An effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.<br>Counter is also considered a follow-up attack.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "실드를 지닌 아군이 적에게 피격되면 Mar. 7th는 즉시 공격자에게 <u>반격</u>을 발동하여 Mar. 7th 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다. 해당 효과는 턴마다 <b>#2[f]</b>회 발동할 수 있다<br><br>@<b>반격</b>#<br>목표가 공격을 받으면 자동으로 발동되는 효과. 공격자에게 추가로 공격을 1회 발동한다.<br>반격은 추가 공격으로 간주한다",
             "Params": [
                 [
                     0.5,
@@ -365,11 +365,11 @@ var _avatarskill_ = {
     },
     "100106": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -386,11 +386,11 @@ var _avatarskill_ = {
     },
     "100107": {
         "Pre": {
-            "Name": "Freezing Beauty",
+            "Name": "빙결의 순간",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, there is a <b>#1[p]</b> <u>base chance</u> to Freeze a random enemy for <b>#2[f]</b> turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to <b>#3[p]</b> of March 7th's ATK at the beginning of each turn.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 <b>#1[p]</b>의 <u>기본 확률</u>로 임의의 단일 적을 빙결 상태에 빠트린다. 지속 시간: <b>#2[f]</b>턴.<br>빙결 상태의 적은 움직임이 제한될 뿐만 아니라 새로운 턴이 시작될 때마다 Mar. 7th 공격력 <b>#3[p]</b>만큼의 얼음 속성 <u>추가 피해</u>를 받는다",
             "Params": [
                 [
                     1.0,
@@ -420,18 +420,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Purify",
-                "Desc": "Skill removes 1 debuff from an ally.",
+                "Name": "순결",
+                "Desc": "전투 스킬 발동 시 지정된 단일 아군의 디버프 효과를 1개 해제한다",
                 "Icon": "SkillIcon_1001_SkillTree1"
             },
             "Tree2": {
-                "Name": "Reinforce",
-                "Desc": "The duration of the Shield generated from Skill is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "가호",
+                "Desc": "전투 스킬이 제공하는 실드의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
                 "Icon": "SkillIcon_1001_SkillTree2"
             },
             "Tree3": {
-                "Name": "Ice Spell",
-                "Desc": "Increases Ultimate's base chance to Freeze enemies by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "얼음 저주",
+                "Desc": "필살기 발동 시 적을 빙결하는 기본 확률이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1001_SkillTree3"
             }
         }
@@ -442,48 +442,48 @@ var _avatarrank_ = {
     "100101": {
         "Pre": {
             "Rank": 1,
-            "Name": "Memory of You",
-            "Desc": "Every time March 7th's Ultimate Freezes a target, she regenerates <b><color style='color:#f29e38'>6.0</color></b> Energy.",
+            "Name": "기억 속 그대",
+            "Desc": "필살기로 목표를 1기 빙결할 때마다 Mar. 7th가 에너지를 <b><color style='color:#f29e38'>6.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1001_Rank1"
         }
     },
     "100102": {
         "Pre": {
             "Rank": 2,
-            "Name": "Memory of It",
-            "Desc": "Upon entering battle, grants a Shield equal to <b><color style='color:#f29e38'>24.0%</color></b> of March 7th's DEF plus <b><color style='color:#f29e38'>320.0</color></b> to the ally with the lowest HP percentage, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "기억 속 그것",
+            "Desc": "전투 진입 시 현재 HP 백분율이 가장 낮은 아군에게 Mar. 7th 방어력 <b><color style='color:#f29e38'>24.0%</color></b>+<b><color style='color:#f29e38'>320.0</color></b>만큼의 실드를 제공한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1001_Rank2"
         }
     },
     "100103": {
         "Pre": {
             "Rank": 3,
-            "Name": "Memory of Everything",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "기억 속 모든 것",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1001_Ultra"
         }
     },
     "100104": {
         "Pre": {
             "Rank": 4,
-            "Name": "Never Forfeit Again",
-            "Desc": "The Talent's Counter effect can be triggered 1 more time in each turn. The DMG dealt by Counter increases by an amount that is equal to <b><color style='color:#f29e38'>30.0%</color></b> of March 7th's DEF.",
+            "Name": "더 이상 잃기 싫어",
+            "Desc": "턴마다 발동할 수 있는 특성의 반격 효과 횟수가 1회 증가한다. 반격으로 가하는 피해량이 증가하고, 증가 수치는 Mar. 7th 방어력의 <b><color style='color:#f29e38'>30.0%</color></b>이다",
             "Icon": "SkillIcon_1001_Rank4"
         }
     },
     "100105": {
         "Pre": {
             "Rank": 5,
-            "Name": "Never Forget Again",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "더 이상 잊기 싫어",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1001_BP"
         }
     },
     "100106": {
         "Pre": {
             "Rank": 6,
-            "Name": "Just Like This, Always...",
-            "Desc": "Allies under the protection of the Shield granted by the Skill restore HP equal to <b><color style='color:#f29e38'>4.0%</color></b> of their Max HP plus <b><color style='color:#f29e38'>106.0</color></b> at the beginning of each turn.",
+            "Name": "그냥 이대로 계속…",
+            "Desc": "전투 스킬이 제공하는 실드의 가호 아래 아군은 턴이 시작될 때마다 각자의 HP 최대치 <b><color style='color:#f29e38'>4.0%</color></b>+<b><color style='color:#f29e38'>106.0</color></b>만큼의 HP를 회복한다",
             "Icon": "SkillIcon_1001_Rank6"
         }
     }

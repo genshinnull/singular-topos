@@ -88,28 +88,28 @@ var _chaos = [
                     "获得5200分",
                     "获得6400分"
                 ],
-                "HPSingle": 755290,
-                "HPMulti": 675786,
+                "HPSingle": 1258817,
+                "HPMulti": 1126310,
                 "Upper": [
                     {
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 624,
                             "ATK": 0.85,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 100401402,
-                                    "HP": 172259,
+                                    "HP": 287099,
                                     "HPCount": 2,
                                     "SPD": 158,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 100402602,
-                                    "HP": 79504,
+                                    "HP": 132507,
                                     "SPD": 138,
                                     "Stance": 14
                                 }
@@ -122,13 +122,13 @@ var _chaos = [
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 621,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 302401302,
-                                    "HP": 165634,
+                                    "HP": 276056,
                                     "HPCount": 2,
                                     "SPD": 116,
                                     "Stance": 24
@@ -371,10 +371,10 @@ var _chaoshp = {
             "冽风骑士( 2.3 )"
         ],
         "Single": [
-            755290
+            1258817
         ],
         "Multi": [
-            675786
+            1126310
         ],
         "Index": {
             "3001": 0

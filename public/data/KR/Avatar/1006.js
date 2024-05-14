@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100601": {
         "Pre": {
-            "Name": "System Warning",
+            "Name": "|시스템 경고|",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 은랑 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100602": {
         "Pre": {
-            "Name": "Allow Changes?",
+            "Name": "수정하시겠습니까?",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "There is a @<b>#2[p]</b># <u>base chance</u> to add 1 Weakness of an on-field character's Type to the target enemy. This also reduces the enemy's DMG RES to that Weakness Type by <b>#4[p]</b> for <b>#3[f]</b> turn(s). If the enemy already has that Type Weakness, the effect of DMG RES reduction to that Weakness Type will not be triggered.<br>Each enemy can only have 1 Weakness implanted by Silver Wolf. When Silver Wolf implants another Weakness to the target, only the most recent implanted Weakness will be kept.<br>In addition, there is a <b>#5[p]</b> <u>base chance</u> to further reduce the All-Type RES of the enemy by @<b>#6[p]</b># for <b>#7[f]</b> turn(s).<br>Deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to this enemy.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 필드에 있는 아군이 보유한 속성의 약점을 @<b>#2[p]</b>#의 <u>기본 확률</u>로 1개 부여하고, 해당 약점에 대응하는 속성의 저항이 <b>#4[p]</b> 감소한다. 지속 시간: <b>#3[f]</b>턴. 적이 보유한 속성과 동일한 약점이 부여되면 대응하는 속성 저항 감소 효과가 발동되지 않는다.<br>은랑은 단일 적에게 1개의 약점만 부여할 수 있고, 약점 재부여 시 새로 부여된 약점만 존재한다.<br><b>#5[p]</b>의 <u>기본 확률</u>로 해당 목표의 모든 속성 저항이 추가로 @<b>#6[p]</b># 감소한다. 지속 시간: <b>#7[f]</b>턴.<br>해당 목표에게 은랑 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.98,
@@ -205,11 +205,11 @@ var _avatarskill_ = {
     },
     "100603": {
         "Pre": {
-            "Name": "User Banned",
+            "Name": "|계정 정지|",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "There's a @<b>#2[p]</b># <u>base chance</u> to decrease the target enemy's DEF by @<b>#3[p]</b># for <b>#4[f]</b> turn(s). And at the same time, deals Quantum DMG equal to @<b>#1[p]</b># of Silver Wolf's ATK to the target enemy.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적의 방어력이 @<b>#2[p]</b>#의 <u>기본 확률</u>로 @<b>#3[p]</b># 감소한다. 지속 시간: <b>#4[f]</b>턴. 동시에 해당 목표에게 은랑 공격력의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     2.28,
@@ -316,11 +316,11 @@ var _avatarskill_ = {
     },
     "100604": {
         "Pre": {
-            "Name": "Awaiting System Response...",
+            "Name": "프로그램 응답 대기 중…",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Impair",
-            "Desc": "Silver Wolf can create three types of Bugs: reduce ATK by @<b>#1[p]</b>#, reduce DEF by @<b>#2[p]</b>#, and reduce SPD by @<b>#3[p]</b>#.<br>Every time Silver Wolf attacks, she has a @<b>#4[p]</b># <u>base chance</u> to implant a random Bug that lasts for <b>#5[f]</b> turn(s) in an enemy target.",
+            "Type": "특성",
+            "Tag": "방해",
+            "Desc": "은랑은 다음 3가지의 결함을 생성할 수 있다: 공격력 @<b>#1[p]</b># 감소, 방어력 @<b>#2[p]</b># 감소, 속도 @<b>#3[p]</b># 감소.<br>은랑은 매번 공격 발동 후 피격된 적에게 @<b>#4[p]</b>#의 <u>기본 확률</u>로 임의의 [결함]을 1개 이식한다. 지속 시간: <b>#5[f]</b>턴",
             "Params": [
                 [
                     0.05,
@@ -440,11 +440,11 @@ var _avatarskill_ = {
     },
     "100606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -461,11 +461,11 @@ var _avatarskill_ = {
     },
     "100607": {
         "Pre": {
-            "Name": "Force Quit Program",
+            "Name": "|프로세스 강제 종료|",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Quantum DMG equal to <b>#1[p]</b> of Silver Wolf's ATK to all enemies, and ignores Weakness Types and reduces Toughness from all enemies. Enemies with their Weakness Broken in this way will trigger the Quantum Weakness Break effect.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 은랑 공격력의 <b>#1[p]</b>만큼 양자 속성 피해를 주고, 모든 적의 강인성을 소모하는데 이때 약점 속성을 무시한다. 약점 격파 시 발동되는 약점 격파 효과는 양자 속성이다",
             "Params": [
                 [
                     0.8
@@ -493,18 +493,18 @@ var _avatarskilltree_ = {
                 "QuantumAddedRatio": 0.08
             },
             "Tree1": {
-                "Name": "Generate",
-                "Desc": "Bug's duration is extended for <b><color style='color:#f29e38'>1.0</color></b> turn(s). Every time an enemy is inflicted with Weakness Break, Silver Wolf has a <b><color style='color:#f29e38'>65.0%</color></b> base chance of implanting a random Bug in the enemy.",
+                "Name": "생성",
+                "Desc": "[결함]의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가하며 적의 약점이 격파될 때마다 은랑은 <b><color style='color:#f29e38'>65.0%</color></b>의 기본 확률로 임의의 [결함]을 1개 이식한다",
                 "Icon": "SkillIcon_1006_SkillTree1"
             },
             "Tree2": {
-                "Name": "Inject",
-                "Desc": "The duration of the Weakness implanted by Silver Wolf's Skill increases by <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "주입",
+                "Desc": "전투 스킬 발동 시 적에게 부여하는 약점의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 증가한다",
                 "Icon": "SkillIcon_1006_SkillTree2"
             },
             "Tree3": {
-                "Name": "Side Note",
-                "Desc": "If there are <b><color style='color:#f29e38'>3.0</color></b> or more debuff(s) affecting the enemy when the Skill is used, then the Skill decreases the enemy's All-Type RES by an additional <b><color style='color:#f29e38'>3.0%</color></b>.",
+                "Name": "주석",
+                "Desc": "전투 스킬 발동 시 적의 디버프 효과 수량이 <b><color style='color:#f29e38'>3.0</color></b>개 이상일 경우, 전투 스킬로 인한 목표의 모든 속성 저항 감소 효과가 추가로 <b><color style='color:#f29e38'>3.0%</color></b> 감소한다",
                 "Icon": "SkillIcon_1006_SkillTree3"
             }
         }
@@ -515,48 +515,48 @@ var _avatarrank_ = {
     "100601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Social Engineering",
-            "Desc": "After using her Ultimate to attack enemies, Silver Wolf regenerates <b><color style='color:#f29e38'>7.0</color></b> Energy for every debuff that the target enemy currently has. This effect can be triggered up to <b><color style='color:#f29e38'>5.0</color></b> time(s) in each use of her Ultimate.",
+            "Name": "소셜 엔지니어링",
+            "Desc": "필살기를 발동해 적을 공격 시 목표가 보유한 디버프 1개당 은랑 자신의 에너지를 <b><color style='color:#f29e38'>7.0</color></b>pt 회복한다. 해당 효과는 필살기 공격마다 최대 <b><color style='color:#f29e38'>5.0</color></b>회 적용된다",
             "Icon": "SkillIcon_1006_Rank1"
         }
     },
     "100602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Zombie Network",
-            "Desc": "When an enemy enters battle, reduces their Effect RES by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "좀비 네트워크",
+            "Desc": "적이 전투 진입 시 효과 저항이 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다",
             "Icon": "SkillIcon_1006_Rank2"
         }
     },
     "100603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Payload",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "페이로드",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1006_BP"
         }
     },
     "100604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Bounce Attack",
-            "Desc": "After using her Ultimate to attack enemies, deals Additional Quantum DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Silver Wolf's ATK for every debuff currently on the enemy target. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>5.0</color></b> time(s) during each use of her Ultimate.",
+            "Name": "바운스 공격",
+            "Desc": "필살기를 발동해 적을 공격 시 목표가 보유한 디버프 1개당 은랑 공격력의 <b><color style='color:#f29e38'>20.0%</color></b>만큼 양자 속성 추가 피해를 준다. 해당 효과는 필살기 공격마다 최대 <b><color style='color:#f29e38'>5.0</color></b>회 발동된다",
             "Icon": "SkillIcon_1006_Rank4"
         }
     },
     "100605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Brute Force Attack",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "무차별 대입 공격",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1006_Ultra"
         }
     },
     "100606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Overlay Network",
-            "Desc": "For every debuff the target enemy has, the DMG dealt by Silver Wolf increases by <b><color style='color:#f29e38'>20.0%</color></b>, up to a limit of <b><color style='color:#f29e38'>100.0%</color></b>.",
+            "Name": "오버레이 네트워크",
+            "Desc": "적이 보유한 디버프 1개당 은랑이 해당 목표에 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가하며, 최대 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1006_Rank6"
         }
     }

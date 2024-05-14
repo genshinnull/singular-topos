@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130201": {
         "Pre": {
-            "Name": "Fleeting Fragrance",
+            "Name": "덧없는 향기",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130202": {
         "Pre": {
-            "Name": "Justice, Hereby Blooms",
+            "Name": "공정, 이곳에 피어나다",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies.",
+            "Type": "전투 스킬",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.6
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130203": {
         "Pre": {
-            "Name": "For In This Garden, Supreme Beauty Bestows",
+            "Name": "정원에서 선사하는 극한의 미",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Consumes <b>#2[f]</b> Energy and deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "에너지를 <b>#2[f]</b>pt 소모하고, 모든 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.96,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "130204": {
         "Pre": {
-            "Name": "Sublime Object",
+            "Name": "숭고한 객체",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "For every enemy hit when Argenti uses his Basic Attack, Skill, or Ultimate, regenerates Argenti's Energy by <b>#1[f]</b>, and grants him a stack of Apotheosis, increasing his CRIT Rate by @<b>#2[p]</b>#. This effect can stack up to <b>#3[f]</b> time(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "일반 공격, 전투 스킬, 필살기 발동 시 적을 1기 명중할 때마다 아젠티의 에너지가 <b>#1[f]</b>pt 회복되고, [승격]을 1스택 획득하며, 아젠티의 치명타 확률이 @<b>#2[p]</b># 증가한다. 해당 효과 최대 중첩수: <b>#3[f]</b>스택",
             "Params": [
                 [
                     3.0,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "130206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "130207": {
         "Pre": {
-            "Name": "Manifesto of Purest Virtue",
+            "Name": "순수하고 고결한 선언",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using the Technique, enemies in a set area are inflicted with Daze for <b>#1[f]</b> second(s). Dazed enemies will not actively attack the team.<br>When attacking a Dazed enemy to enter combat, deals Physical DMG to all enemies equal to <b>#2[p]</b> of Argenti's ATK and regenerates his Energy by <b>#3[f]</b>.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 일정 구역 내의 적을 <b>#1[f]</b>초 동안 현기증 상태에 빠트린다. 현기증 상태인 적은 아군을 선공할 수 없다.<br>현기증 상태에 빠진 적을 선공해 전투 진입 시, 모든 적에게 아젠티 공격력의 <b>#2[p]</b>만큼 물리 속성 피해를 가하고, 아젠티의 에너지가 <b>#3[f]</b>pt 회복된다",
             "Params": [
                 [
                     10.0,
@@ -336,11 +336,11 @@ var _avatarskill_ = {
     },
     "130214": {
         "Pre": {
-            "Name": "Merit Bestowed in \"My\" Garden",
+            "Name": "정원에서 「내」가 수여한 공훈",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Consumes <b>#4[f]</b> Energy and deals Physical DMG equal to @<b>#1[p]</b># of Argenti's ATK to all enemies. And further deals DMG for <b>#2[f]</b> extra time(s), with each time dealing Physical DMG equal to @<b>#3[p]</b># of Argenti's ATK to a random enemy.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "에너지를 <b>#4[f]</b>pt 소모하고 모든 적에게 아젠티 공격력의 @<b>#1[p]</b>#만큼 물리 속성 피해를 준다. 추가로 피해를 <b>#2[f]</b>회 주며, 피해를 가할 때마다 랜덤 단일 적에게 아젠티 공격력의 @<b>#3[p]</b>#만큼 물리 속성 피해를 준다",
             "Params": [
                 [
                     1.68,
@@ -456,18 +456,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Piety",
-                "Desc": "At the start of a turn, immediately gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Apotheosis.",
+                "Name": "경건",
+                "Desc": "턴 시작 시 즉시 [승격]을 <b><color style='color:#f29e38'>1.0</color></b>스택 획득한다",
                 "Icon": "SkillIcon_1302_SkillTree1"
             },
             "Tree2": {
-                "Name": "Generosity",
-                "Desc": "When enemy targets enter battle, immediately regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy for self.",
+                "Name": "너그러움",
+                "Desc": "적이 전투 진입 시 자신의 에너지를 즉시 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1302_SkillTree2"
             },
             "Tree3": {
-                "Name": "Courage",
-                "Desc": "Deals <b><color style='color:#f29e38'>15.0%</color></b> more DMG to enemies whose HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or less.",
+                "Name": "용기",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 적에게 주는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1302_SkillTree3"
             }
         }
@@ -478,48 +478,48 @@ var _avatarrank_ = {
     "130201": {
         "Pre": {
             "Rank": 1,
-            "Name": "A Lacuna in Kingdom of Aesthetics",
-            "Desc": "Each stack of Apotheosis additionally increases CRIT DMG by <b><color style='color:#f29e38'>4.0%</color></b>.",
+            "Name": "심미왕국의 결함",
+            "Desc": "[승격] 스택마다 추가로 치명타 피해가 <b><color style='color:#f29e38'>4.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1302_Rank1"
         }
     },
     "130202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Agate's Humility",
-            "Desc": "If the number of enemies on the field equals to <b><color style='color:#f29e38'>3.0</color></b> or more when the Ultimate is used, ATK increases by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "아게이트의 겸손",
+            "Desc": "필살기 발동 시 적이 <b><color style='color:#f29e38'>3.0</color></b>기 이상일 경우 공격력이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1302_Rank2"
         }
     },
     "130203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Thorny Road's Glory",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "가시밭길의 영광",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1302_BP"
         }
     },
     "130204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Trumpet's Dedication",
-            "Desc": "At the start of battle, gains <b><color style='color:#f29e38'>2.0</color></b> stack(s) of Apotheosis and increases the maximum stack limit of the Talent's effect by <b><color style='color:#f29e38'>2.0</color></b>.",
+            "Name": "나팔의 헌신",
+            "Desc": "전투 시작 시 [승격]을 <b><color style='color:#f29e38'>2.0</color></b>스택 획득하고, 특성의 효과 최대 중첩수가 <b><color style='color:#f29e38'>2.0</color></b>스택 증가한다",
             "Icon": "SkillIcon_1302_Rank4"
         }
     },
     "130205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Snow, From Somewhere in Cosmos",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "우주 어딘가의 눈",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1302_Ultra"
         }
     },
     "130206": {
         "Pre": {
             "Rank": 6,
-            "Name": "\"Your\" Resplendence",
-            "Desc": "When using Ultimate, ignores <b><color style='color:#f29e38'>30.0%</color></b> of enemy targets' DEF.",
+            "Name": "「그분」의 빛",
+            "Desc": "필살기 발동 시 적의 방어력을 <b><color style='color:#f29e38'>30.0%</color></b> 무시한다",
             "Icon": "SkillIcon_1302_Rank6"
         }
     }

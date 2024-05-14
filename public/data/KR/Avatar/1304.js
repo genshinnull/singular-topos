@@ -183,11 +183,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "Live": {
-            "Name": "Straight Bet",
+            "Name": "직관적 베팅",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Aventurine's DEF to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 어벤츄린 방어력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -692,11 +692,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_BP"
         },
         "Live": {
-            "Name": "Cornerstone Deluxe",
+            "Name": "번영의 초석",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Defense",
-            "Desc": "Provides all allies with a Fortified Wager shield that can block DMG equal to @<b>#1[p]</b># of Aventurine's DEF plus @<b>#2[f]</b>#, lasting for <b>#3[f]</b> turn(s). When Fortified Wager is gained repeatedly, the Shield effect can stack, up to <b>#4[p]</b> of the current Shield effect provided by the Skill.",
+            "Type": "전투 스킬",
+            "Tag": "방어",
+            "Desc": "모든 아군에게 어벤츄린 방어력의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 피해를 상쇄할 수 있는 실드 [견고한 칩]을 제공한다. 지속 시간: <b>#3[f]</b>턴. [견고한 칩]을 중복 획득 시 실드량은 중첩되며, 현재 전투 스킬이 제공하는 실드량의 <b>#4[p]</b>를 초과하지 않는다",
             "Params": [
                 [
                     0.16,
@@ -1238,11 +1238,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Ultra"
         },
         "Live": {
-            "Name": "Roulette Shark",
+            "Name": "룰렛 샤크",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Randomly gains 1 to <b>#1[f]</b> points of Blind Bet. Then, inflicts Unnerved on a single target enemy for <b>#4[f]</b> turn(s) and deals Imaginary DMG equal to @<b>#2[p]</b># of Aventurine's DEF to the single target enemy. When an ally hits an Unnerved enemy target, the CRIT DMG dealt increases by @<b>#3[p]</b>#.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "랜덤으로 [블라인드 베팅] 1~<b>#1[f]</b>pt를 획득하고, 지정된 단일 적을 [당황] 상태에 빠트린다. 지속 시간: <b>#4[f]</b>턴. 또한, 지정된 단일 적에게 어벤츄린 방어력의 @<b>#2[p]</b>#만큼 허수 속성 피해를 가한다. 아군이 [당황] 상태의 적 명중 시 가하는 치명타 피해가 @<b>#3[p]</b># 증가한다",
             "Params": [
                 [
                     7.0,
@@ -1837,11 +1837,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Passive"
         },
         "Live": {
-            "Name": "Shot Loaded Right",
+            "Name": "우측에 장전된 총알",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Bounce",
-            "Desc": "For any single ally with Fortified Wager, their Effect RES increases by @<b>#4[p]</b>#, and when they get attacked, Aventurine gains 1 point of Blind Bet. When Aventurine has Fortified Wager, he can resist <u>Crowd Control debuffs</u>. This effect can trigger again after <b>#5[f]</b> turn(s). Aventurine additionally gains <b>#1[f]</b> point(s) of Blind Bet after getting attacked. Upon reaching 7 points of Blind Bet, Aventurine consumes the 7 points to launch a <b>#2[f]</b>-hit <u>follow-up attack</u>, with each hit dealing Imaginary DMG equal to @<b>#3[p]</b># of Aventurine's DEF to a single random enemy. Blind Bet is capped at <b>10</b> points.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.<br><br>@<b>Crowd Control debuff</b>#<br>Freeze, Entanglement, Imprisonment, Dominated, Outrage, Strong Reverberation, and Alien Dream.",
+            "Type": "특성",
+            "Tag": "바운스",
+            "Desc": "[견고한 칩]을 보유한 단일 아군의 효과 저항이 @<b>#4[p]</b># 증가한다. 해당 아군이 피격되면 어벤츄린은 [블라인드 베팅]을 1pt 획득한다. 어벤츄린은 [견고한 칩] 보유 시 <u>제어류 디버프 상태</u>에 저항할 수 있다. 해당 효과는 <b>#5[f]</b>턴 후 다시 발동할 수 있으며, 피격 후 추가로 [블라인드 베팅]을 <b>#1[f]</b>pt 획득한다. [블라인드 베팅]이 7pt를 도달하면 어벤츄린은 충전 포인트를 7pt 소모하여 <b>#2[f]</b>단 <u>추가 공격</u>을 발동하고, 공격 단수마다 랜덤 단일 적에게 어벤츄린 방어력의 @<b>#3[p]</b>#만큼 허수 속성 피해를 가한다. [블라인드 베팅] 최대치: <b>10</b>pt<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다<br><br>@<b>제어류 디버프 상태</b>#<br>빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽",
             "Params": [
                 [
                     1.0,
@@ -2037,11 +2037,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Normal"
         },
         "Live": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -2154,11 +2154,11 @@ var _avatarskill_ = {
             "Icon": "SkillIcon_1304_Maze"
         },
         "Live": {
-            "Name": "The Red or the Black",
+            "Name": "빨강과 검정 사이",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After using the Technique, 1 of the following effects will be granted:<br>There is a chance for DEF to increase by <b>#1[p]</b>.<br>There is a high chance for DEF to increase by <b>#2[p]</b>.<br>There is a small chance for DEF to increase by <b>#3[p]</b>.<br><br>When this Technique is used repeatedly, the acquired effect with the highest buff value is retained.<br>When the next battle starts, increases all allies' DEF by the corresponding value, lasting for <b>#4[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "방어",
+            "Desc": "비술 발동 후 다음 효과 중 1개를 획득한다. <br>일정 확률로 방어력 <b>#1[p]</b> 증가<br>높은 확률로 방어력 <b>#2[p]</b> 증가<br>낮은 확률로 방어력 <b>#3[p]</b> 증가<br>중복 사용 시 수치가 가장 높은 효과가 유지된다.<br>다음번 전투 시작 시 모든 아군의 방어력이 대응하는 수치만큼 증가한다. 지속 시간: <b>#4[f]</b>턴",
             "Params": [
                 [
                     0.24,
@@ -2277,18 +2277,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Leverage",
-                "Desc": "For every <b><color style='color:#f29e38'>100</color></b> of Aventurine's DEF that exceeds <b><color style='color:#f29e38'>1600.0</color></b>, increases his own CRIT Rate by <b><color style='color:#f29e38'>2.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>48.0%</color></b>.",
+                "Name": "레버리지",
+                "Desc": "어벤츄린의 방어력이 <b><color style='color:#f29e38'>1600.0</color></b>pt보다 높으면 방어력이 <b><color style='color:#f29e38'>100</color></b>pt 초과할 때마다 자신의 치명타 확률이 <b><color style='color:#f29e38'>2.0%</color></b> 증가하며, 최대 <b><color style='color:#f29e38'>48.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1304_SkillTree1"
             },
             "Tree2": {
-                "Name": "Hot Hand",
-                "Desc": "When battle starts, grants all allies a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+                "Name": "핫 핸드",
+                "Desc": "전투 시작 시 모든 아군에게 실드 [견고한 칩]을 제공한다. 실드량은 전투 스킬이 제공하는 실드량의 <b><color style='color:#f29e38'>100.0%</color></b>다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
                 "Icon": "SkillIcon_1304_SkillTree2"
             },
             "Tree3": {
-                "Name": "Bingo!",
-                "Desc": "After an ally with Fortified Wager launches a follow-up attack, Aventurine accumulates 1 Blind Bet point. This effect can trigger up to <b><color style='color:#f29e38'>3.0</color></b> time(s). And its trigger count resets at the start of Aventurine's turn. After Aventurine launches his Talent's follow-up attack, provides all allies with a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b>, and additionally grants a Fortified Wager that can block DMG equal to <b><color style='color:#f29e38'>7.2%</color></b> of Aventurine's DEF plus <b><color style='color:#f29e38'>96.0</color></b> to the ally with the lowest Shield effect, lasting for 3 turns.",
+                "Name": "빙고!",
+                "Desc": "[견고한 칩]을 보유한 동료가 추가 공격을 발동하면 어벤츄린은 [블라인드 베팅]을 1pt 누적한다. 해당 효과 최대 발동수: <b><color style='color:#f29e38'>3.0</color></b>회. 어벤츄린의 턴이 시작될 때, 해당 효과 발동 횟수는 초기화된다. 어벤츄린은 특성의 추가 공격 발동 후, 모든 아군에게 어벤츄린 방어력의 <b><color style='color:#f29e38'>7.2%</color></b>+<b><color style='color:#f29e38'>96.0</color></b>만큼 피해를 상쇄할 수 있는 [견고한 칩]을 제공하고, 실드량이 가장 낮은 아군에게 추가로 어벤츄린 방어력의 <b><color style='color:#f29e38'>7.2%</color></b>+<b><color style='color:#f29e38'>96.0</color></b>만큼 피해를 상쇄할 수 있는 [견고한 칩]을 제공한다. 지속 시간: 3턴",
                 "Icon": "SkillIcon_1304_SkillTree3"
             }
         }
@@ -2323,8 +2323,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 1,
-            "Name": "Prisoner's Dilemma",
-            "Desc": "Increases CRIT DMG by <b><color style='color:#f29e38'>20.0%</color></b> for allies with Fortified Wager. After using the Ultimate, provides all allies with a Fortified Wager shield, whose Shield effect is equal to <b><color style='color:#f29e38'>100.0%</color></b> of the one provided by the Skill, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "죄수의 딜레마",
+            "Desc": "[견고한 칩]을 보유한 아군의 치명타 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 필살기 발동 후 모든 아군에게 실드 [견고한 칩]을 제공한다. 실드량은 전투 스킬이 제공하는 실드량의 <b><color style='color:#f29e38'>100.0%</color></b>다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1304_Rank1"
         }
     },
@@ -2355,8 +2355,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 2,
-            "Name": "Bounded Rationality",
-            "Desc": "When using the Basic ATK, reduces the target's All-Type RES by <b><color style='color:#f29e38'>12.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "제한된 합리성",
+            "Desc": "일반 공격 발동 시 목표의 모든 속성 저항이 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1304_Rank2"
         }
     },
@@ -2387,8 +2387,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 3,
-            "Name": "Droprate Maxing",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "최고 배당",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1304_Ultra"
         }
     },
@@ -2419,8 +2419,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 4,
-            "Name": "Unexpected Hanging Paradox",
-            "Desc": "When triggering his Talent's follow-up attack, first increases Aventurine's DEF by <b><color style='color:#f29e38'>40.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s), and additionally increases the Hits Per Action for his talent's follow-up attack by <b><color style='color:#f29e38'>3.0</color></b>.",
+            "Name": "사형수의 역설",
+            "Desc": "특성의 추가 공격 발동 시, 우선 어벤츄린의 방어력이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다, 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴. 또한, 특성 추가 공격의 공격 단수가 추가로 <b><color style='color:#f29e38'>3.0</color></b>단 증가한다",
             "Icon": "SkillIcon_1304_Rank4"
         }
     },
@@ -2451,8 +2451,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 5,
-            "Name": "Ambiguity Aversion",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "모호성 회피",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1304_BP"
         }
     },
@@ -2483,8 +2483,8 @@ var _avatarrank_ = {
         },
         "Live": {
             "Rank": 6,
-            "Name": "Stag Hunt Game",
-            "Desc": "For every ally that holds a Shield, the DMG dealt by Aventurine increases by <b><color style='color:#f29e38'>50.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>150.0%</color></b>.",
+            "Name": "사슴 사냥 게임",
+            "Desc": "실드를 보유한 동료 1명마다 어벤츄린이 가하는 피해가 <b><color style='color:#f29e38'>50.0%</color></b> 증가하며, 최대 <b><color style='color:#f29e38'>150.0%</color></b>를 초과하지 않는다",
             "Icon": "SkillIcon_1304_Rank6"
         }
     }

@@ -3,10 +3,10 @@
 var _chaos_2 = [
     {
         "_id": 1012,
-        "Name": "Eve of Wanton Feast",
+        "Name": "찰나의 연회",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each wave or each cycle. The Trotter takes <color style='color:#f29e38;'>200.0%</color> increased DMG from Basic ATKs and DoT effects.<br>When the Trotter is defeated, if any enemies are in <color style='color:#f29e38;'>Bleed</color>, <color style='color:#f29e38;'>Shock</color>, <color style='color:#f29e38;'>Burn</color>, or <color style='color:#f29e38;'>Wind Shear</color> state, immediately deals DMG equal to <color style='color:#f29e38;'>50.0%</color> of the original DoT effect to them, with a high chance to inflict Bleed, Shock, Burn, or Wind Shear on all enemies for <color style='color:#f29e38;'>3.0</color> turn(s).",
+            "Name": "기억의 와류",
+            "Desc": "웨이브 또는 라운드가 시작될 때마다 저금통 1마리를 필드 위로 소환하며, 해당 저금통이 받는 일반 공격과 지속 피해가 <color style='color:#f29e38;'>200.0%</color> 증가한다.<br>저금통 처치 후 적이 <color style='color:#f29e38;'>열상</color>, <color style='color:#f29e38;'>감전</color>, <color style='color:#f29e38;'>연소</color>, <color style='color:#f29e38;'>풍화</color> 상태일 경우, 해당 상태가 즉시 기존 피해의 <color style='color:#f29e38;'>50.0%</color>만큼 피해를 가하고 모든 적에게 높은 확률로 열상, 감전, 연소, 풍화 상태를 부여한다. 지속 시간: <color style='color:#f29e38;'>3.0</color>턴",
             "Extra": [
                 {
                     "Name": "Bleed ≤",
@@ -45,9 +45,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74643,
                 "HPMulti": 48286,
@@ -154,9 +154,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 66077,
                 "HPMulti": 46819,
@@ -247,9 +247,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85165,
                 "HPMulti": 52476,
@@ -356,9 +356,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 128559,
                 "HPMulti": 88789,
@@ -464,9 +464,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 133050,
                 "HPMulti": 79368,
@@ -569,9 +569,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 146821,
                 "HPMulti": 94979,
@@ -678,9 +678,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 131970,
                 "HPMulti": 93508,
@@ -771,9 +771,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 161387,
                 "HPMulti": 99442,
@@ -880,9 +880,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 253076,
                 "HPMulti": 174786,
@@ -989,9 +989,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 249871,
                 "HPMulti": 142860,
@@ -1099,9 +1099,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 337534,
                 "HPMulti": 209956,
@@ -1204,9 +1204,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 433842,
                 "HPMulti": 317880,
@@ -1295,10 +1295,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1011,
-        "Name": "Dreamland of Longing",
+        "Name": "애틋한 꿈세계",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "All allies' Basic ATKs and Skills deal <color style='color:#f29e38;'>50.0%</color> increased DMG. Whenever a Skill Point is consumed, Memory Turbulence gains <color style='color:#f29e38;'>1.0</color> hit(s) per action, up to a maximum of <color style='color:#f29e38;'>10.0</color>.<br>At the beginning of each Cycle, for each Hit Per Action, Memory Turbulence deals DMG to a random enemy based on the target's Max HP."
+            "Name": "기억의 와류",
+            "Desc": "모든 아군의 일반 공격과 전투 스킬이 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가하며, 전투 스킬 포인트를 1pt 소모할 때마다 [기억의 와류]의 공격 단수가 <color style='color:#f29e38;'>1.0</color>단 증가한다. (최대 <color style='color:#f29e38;'>10.0</color>단 증가)<br>라운드 시작 시 공격 단수마다 임의의 적에게 목표 HP 최대치에 따른 피해를 1회 가한다"
         },
         "Floors": [
             {
@@ -1314,9 +1314,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 59714,
                 "HPMulti": 36215,
@@ -1419,9 +1419,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 91342,
                 "HPMulti": 73321,
@@ -1517,9 +1517,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 93146,
                 "HPMulti": 61223,
@@ -1620,9 +1620,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 95140,
                 "HPMulti": 57959,
@@ -1730,9 +1730,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 160540,
                 "HPMulti": 106786,
@@ -1840,9 +1840,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 117457,
                 "HPMulti": 71234,
@@ -1945,9 +1945,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 182428,
                 "HPMulti": 146437,
@@ -2043,9 +2043,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 176510,
                 "HPMulti": 116016,
@@ -2146,9 +2146,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 187288,
                 "HPMulti": 114097,
@@ -2256,9 +2256,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 299872,
                 "HPMulti": 199465,
@@ -2366,9 +2366,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 451260,
                 "HPMulti": 297438,
@@ -2471,9 +2471,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 385187,
                 "HPMulti": 272469,
@@ -2563,10 +2563,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1010,
-        "Name": "Light of Reignition",
+        "Name": "다시 빛나는 불꽃",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every wave or Cycle, randomly applies a debuff for <color style='color:#f29e38;'>10.0</color> time(s), selected from the following: reduce ATK by <color style='color:#f29e38;'>8.0%</color>, reduce DEF by <color style='color:#f29e38;'>8.0%</color>, reduce SPD by <color style='color:#f29e38;'>8.0%</color>, reduce Effect RES by <color style='color:#f29e38;'>8.0%</color>, or increase the received follow-up attack DMG by <color style='color:#f29e38;'>20.0%</color>. Each debuff can stack up to <color style='color:#f29e38;'>3.0</color> time(s) and lasts for <color style='color:#f29e38;'>3.0</color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action."
+            "Name": "기억의 와류",
+            "Desc": "웨이브 또는 라운드가 시작될 때마다 랜덤으로 모든 적에게 다음 디버프 효과를 <color style='color:#f29e38;'>10.0</color>회 부여한다: 공격력 <color style='color:#f29e38;'>8.0%</color> 감소, 방어력 <color style='color:#f29e38;'>8.0%</color> 감소, 속도 <color style='color:#f29e38;'>8.0%</color> 감소, 효과 저항 <color style='color:#f29e38;'>8.0%</color> 감소, 받는 추가 공격 피해 <color style='color:#f29e38;'>20.0%</color> 증가. 각 효과의 최대 중첩수: <color style='color:#f29e38;'>3.0</color>스택, 지속 시간: <color style='color:#f29e38;'>3.0</color>턴. 또한, 아군의 「수렵」 혹은 「파멸」 운명의 길 목표 1명을 즉시 행동하게 한다"
         },
         "Floors": [
             {
@@ -2582,9 +2582,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 63496,
                 "HPMulti": 39434,
@@ -2691,9 +2691,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 67049,
                 "HPMulti": 40636,
@@ -2806,9 +2806,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 81448,
                 "HPMulti": 53570,
@@ -2903,9 +2903,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 103094,
                 "HPMulti": 69058,
@@ -3000,9 +3000,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 137956,
                 "HPMulti": 99571,
@@ -3099,9 +3099,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 124897,
                 "HPMulti": 77566,
@@ -3208,9 +3208,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 141312,
                 "HPMulti": 85643,
@@ -3323,9 +3323,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 154343,
                 "HPMulti": 101514,
@@ -3420,9 +3420,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 202946,
                 "HPMulti": 135945,
@@ -3517,9 +3517,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 257688,
                 "HPMulti": 185988,
@@ -3616,9 +3616,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 271194,
                 "HPMulti": 145803,
@@ -3715,9 +3715,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 324368,
                 "HPMulti": 214083,
@@ -3801,10 +3801,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1009,
-        "Name": "Enigma in Deep Space",
+        "Name": "심우주에 숨겨진 비밀",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally Breaks enemies' Weaknesses or attacks Weakness Broken enemies, add <color style='color:#f29e38;'>1.0</color> Hit(s) Per Action to Memory Turbulence, up to <color style='color:#f29e38;'>10.0</color> extra hits.<br>At the start of every Cycle, every hit will deal DMG based on the enemy targets' respective Max HP to random enemy targets 1 time."
+            "Name": "기억의 와류",
+            "Desc": "아군이 적의 약점을 격파하거나 약점 격파 상태의 적 공격 후, [기억의 와류]의 공격 단수가 <color style='color:#f29e38;'>1.0</color>단 추가된다. 최대 중첩수: <color style='color:#f29e38;'>10.0</color>단<br>라운드가 시작될 때마다 임의의 적에게 공격 단수당 목표 HP 최대치에 따른 피해를 1회 가한다"
         },
         "Floors": [
             {
@@ -3820,9 +3820,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 65669,
                 "HPMulti": 37019,
@@ -3942,9 +3942,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 65547,
                 "HPMulti": 38869,
@@ -4057,9 +4057,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 89319,
                 "HPMulti": 55756,
@@ -4167,9 +4167,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 104450,
                 "HPMulti": 64125,
@@ -4283,9 +4283,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 128721,
                 "HPMulti": 89470,
@@ -4388,9 +4388,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 129171,
                 "HPMulti": 72817,
@@ -4510,9 +4510,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 138147,
                 "HPMulti": 81920,
@@ -4625,9 +4625,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 169259,
                 "HPMulti": 105657,
@@ -4735,9 +4735,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 205617,
                 "HPMulti": 126234,
@@ -4851,9 +4851,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 240437,
                 "HPMulti": 167120,
@@ -4956,9 +4956,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 279942,
                 "HPMulti": 180796,
@@ -5050,9 +5050,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 363292,
                 "HPMulti": 256250,
@@ -5136,10 +5136,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1008,
-        "Name": "Sedition of Imbibitor Lunae",
+        "Name": "음월의 난",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "When an ally uses their Ultimate, obtain Memory Imprint. This effect stacks up to <color style='color:#f29e38;'>10.0</color> time(s). At the start of every Cycle, regenerate Energy to all allies based on the number of Memory Imprint stacks (Each stack regenerates <color style='color:#f29e38;'>10.0</color> Energy). Energy obtained in this way can exceed allies' Max Energy."
+            "Name": "기억의 와류",
+            "Desc": "아군이 필살기 발동 시 [기억의 표식]을 획득한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>10.0</color>스택.<br>라운드가 시작될 때마다 [기억의 표식] 스택 수에 따라 모든 아군의 에너지를 회복시킨다(스택마다 에너지 <color style='color:#f29e38;'>10.0</color>pt 회복). 해당 효과로 회복하는 에너지는 목표의 에너지 최대치를 초과할 수 있다"
         },
         "Floors": [
             {
@@ -5155,9 +5155,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 62531,
                 "HPMulti": 37019,
@@ -5271,9 +5271,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 68550,
                 "HPMulti": 42402,
@@ -5376,9 +5376,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 87133,
                 "HPMulti": 54663,
@@ -5486,9 +5486,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 103710,
                 "HPMulti": 69058,
@@ -5591,9 +5591,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 126989,
                 "HPMulti": 88027,
@@ -5696,9 +5696,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 122997,
                 "HPMulti": 72817,
@@ -5812,9 +5812,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 144477,
                 "HPMulti": 89367,
@@ -5917,9 +5917,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 165116,
                 "HPMulti": 103586,
@@ -6027,9 +6027,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 204160,
                 "HPMulti": 135945,
@@ -6131,9 +6131,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 237202,
                 "HPMulti": 164424,
@@ -6227,10 +6227,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1007,
-        "Name": "Oath of Eternal Alliance",
+        "Name": "영원한 맹세",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally uses their Skill or Ultimate to attack, add <color style='color:#f29e38;'>1.0</color> Hit(s) Per Action to Memory Turbulence, up to <color style='color:#f29e38;'>10.0</color> extra hits.<br>At the start of every Cycle, every hit will deal DMG based on the enemy targets' respective Max HP to random enemy targets 1 time."
+            "Name": "기억의 와류",
+            "Desc": "아군이 전투 스킬 또는 필살기를 발동해 공격 후, [기억의 와류]의 공격 단수가 <color style='color:#f29e38;'>1.0</color>단 추가된다. 최대 중첩수: <color style='color:#f29e38;'>10.0</color>단.<br>매 라운드가 시작될 때, 공격 단수마다 임의의 적에게 목표 HP 최대치에 따른 피해를 1회 준다"
         },
         "Floors": [
             {
@@ -6246,9 +6246,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 62531,
                 "HPMulti": 37019,
@@ -6362,9 +6362,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 68550,
                 "HPMulti": 42402,
@@ -6467,9 +6467,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 87133,
                 "HPMulti": 54663,
@@ -6577,9 +6577,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 103710,
                 "HPMulti": 69058,
@@ -6681,9 +6681,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 135647,
                 "HPMulti": 96685,
@@ -6786,9 +6786,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 122997,
                 "HPMulti": 72817,
@@ -6902,9 +6902,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 144477,
                 "HPMulti": 89367,
@@ -7007,9 +7007,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 165116,
                 "HPMulti": 103586,
@@ -7117,9 +7117,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 204160,
                 "HPMulti": 135945,
@@ -7221,9 +7221,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 260922,
                 "HPMulti": 183293,
@@ -7323,10 +7323,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1006,
-        "Name": "Divine Root Subdual",
+        "Name": "현근 제압",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After a character unleashes an Ultimate or a follow-up attack, deals Additional DMG equal to <color style='color:#f29e38;'>60.0%</color> of the attacking character's ATK to the attacked enemy target for <color style='color:#f29e38;'>4.0</color> times."
+            "Name": "기억의 와류",
+            "Desc": "아군이 필살기 또는 추가 공격을 발동하면, 공격을 받은 적에게 캐릭터 공격력의 <color style='color:#f29e38;'>60.0%</color>만큼 추가 피해를 <color style='color:#f29e38;'>4.0</color>회 가한다"
         },
         "Floors": [
             {
@@ -7342,9 +7342,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 41580,
                 "HPMulti": 34203,
@@ -7454,9 +7454,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 41298,
                 "HPMulti": 32391,
@@ -7584,9 +7584,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53628,
                 "HPMulti": 42112,
@@ -7719,9 +7719,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53107,
                 "HPMulti": 39548,
@@ -7855,9 +7855,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 72307,
                 "HPMulti": 58569,
@@ -7979,9 +7979,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 80624,
                 "HPMulti": 51127,
@@ -8081,9 +8081,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 81238,
                 "HPMulti": 48925,
@@ -8190,9 +8190,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 103425,
                 "HPMulti": 71285,
@@ -8286,9 +8286,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 131105,
                 "HPMulti": 91902,
@@ -8383,9 +8383,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 149270,
                 "HPMulti": 111560,
@@ -8471,10 +8471,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1005,
-        "Name": "Ambrosial Arbor's Arrival",
+        "Name": "불멸의 거목 강림",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every Wave or Cycle, apply Memory Imprint to an enemy target of elite level or higher. When targets with Memory Imprint receive DMG, other enemy targets receive DMG equal to <color style='color:#f29e38;'>30.0%</color> of the original DMG. This effect lasts until the start of the next Cycle."
+            "Name": "기억의 와류",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 정예 레벨 이상의 적 1기가 [기억의 표식]을 획득한다. [기억의 표식]을 보유한 목표가 피해를 받을 시, 다른 적이 기존 피해 <color style='color:#f29e38;'>30.0%</color>만큼의 피해를 받는다. 해당 효과는 다음 라운드가 시작될 때까지 지속된다"
         },
         "Floors": [
             {
@@ -8490,9 +8490,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 41580,
                 "HPMulti": 34203,
@@ -8602,9 +8602,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 41298,
                 "HPMulti": 32391,
@@ -8732,9 +8732,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53628,
                 "HPMulti": 42112,
@@ -8867,9 +8867,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53107,
                 "HPMulti": 39548,
@@ -9003,9 +9003,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 72307,
                 "HPMulti": 58569,
@@ -9127,9 +9127,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 80624,
                 "HPMulti": 51127,
@@ -9229,9 +9229,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 81238,
                 "HPMulti": 48925,
@@ -9338,9 +9338,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 103425,
                 "HPMulti": 71285,
@@ -9434,9 +9434,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 131105,
                 "HPMulti": 91902,
@@ -9531,9 +9531,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 149270,
                 "HPMulti": 111560,
@@ -9619,10 +9619,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1004,
-        "Name": "Living and Flaming Catastrophes",
+        "Name": "생겁과 화겁",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "When the same ally acts consecutively, they receive 1 stack of Memory Imprint. When allies with Memory Imprint attack, every Memory Imprint stack has a <color style='color:#f29e38;'>40.0%</color> fixed chance to inflict the target with Dissociation that lasts for 1 turn. Allies with Memory Imprint deal <color style='color:#f29e38;'>40.0%</color> more DMG. This effect cannot be stacked. When a different ally acts, remove all Memory Imprint stacks on the field.<br>Dissociation: This state is considered as the Freeze state. Affected units cannot take action. When this state is removed, the affected target receives Additional Ice DMG equal to <color style='color:#f29e38;'>15.0%</color> of their respective Max HP."
+            "Name": "기억의 와류",
+            "Desc": "동일한 아군이 연속으로 행동 시, [기억의 표식]을 1스택 획득한다. [기억의 표식] 보유자가 공격을 발동하면 [기억의 표식] 스택마다 <color style='color:#f29e38;'>40.0%</color>의 고정 확률로 목표를 [해리] 상태에 빠트린다. 지속 시간: 1턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color style='color:#f29e38;'>40.0%</color> 증가한다. 해당 효과는 중첩할 수 없다. 행동하는 목표가 바뀌면 필드 위의 모든 [기억의 표식]이 해제된다.<br>[해리]는 빙결 상태로 간주되며, 지속되는 동안 행동할 수 없다. 해당 상태 해제 시, 목표가 HP 최대치 <color style='color:#f29e38;'>15.0%</color>만큼의 얼음 속성 추가 피해를 받는다"
         },
         "Floors": [
             {
@@ -9638,9 +9638,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 41580,
                 "HPMulti": 34203,
@@ -9750,9 +9750,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 41298,
                 "HPMulti": 32391,
@@ -9880,9 +9880,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53628,
                 "HPMulti": 42112,
@@ -10015,9 +10015,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53107,
                 "HPMulti": 39548,
@@ -10151,9 +10151,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 72307,
                 "HPMulti": 58569,
@@ -10275,9 +10275,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 80624,
                 "HPMulti": 51127,
@@ -10377,9 +10377,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 81238,
                 "HPMulti": 48925,
@@ -10486,9 +10486,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 103425,
                 "HPMulti": 71285,
@@ -10582,9 +10582,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 131105,
                 "HPMulti": 91902,
@@ -10679,9 +10679,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 149270,
                 "HPMulti": 111560,
@@ -10767,10 +10767,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1003,
-        "Name": "Mara and Null",
+        "Name": "마각의 공겁",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each Wave and each Cycle. The Trotter takes <color style='color:#f29e38;'>200.0%</color> more DMG from Skills and Ultimates. When defeated, it inflicts Vulnerability on all enemies, making them take <color style='color:#f29e38;'>30.0%</color> more DMG for <color style='color:#f29e38;'>2.0</color> turns. This effect stacks up to <color style='color:#f29e38;'>2.0</color> times."
+            "Name": "기억의 와류",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color style='color:#f29e38;'>200.0%</color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 지속 시간: <color style='color:#f29e38;'>2.0</color>턴. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>2.0</color>스택"
         },
         "Floors": [
             {
@@ -10786,9 +10786,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 37824,
                 "HPMulti": 30179,
@@ -10910,9 +10910,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 40488,
                 "HPMulti": 32391,
@@ -11041,9 +11041,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 47097,
                 "HPMulti": 36096,
@@ -11165,9 +11165,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 55838,
                 "HPMulti": 42373,
@@ -11293,9 +11293,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 63148,
                 "HPMulti": 47920,
@@ -11429,9 +11429,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74036,
                 "HPMulti": 42278,
@@ -11549,9 +11549,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 82490,
                 "HPMulti": 50063,
@@ -11657,9 +11657,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88043,
                 "HPMulti": 55027,
@@ -11759,9 +11759,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 96749,
                 "HPMulti": 62824,
@@ -11855,9 +11855,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 113976,
                 "HPMulti": 76305,
@@ -11954,10 +11954,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1002,
-        "Name": "A Shot From the Sky",
+        "Name": "하늘을 가르는 화살",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each Wave or each Cycle. The Trotter takes <color style='color:#f29e38;'>200.0%</color> more DMG from Basic ATKs and Ultimates. When defeated, it deals a set amount of DMG to all enemies."
+            "Name": "기억의 와류",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 일반 공격과 필살기 피해가 <color style='color:#f29e38;'>200.0%</color> 증가하며, 저금통을 처치하면 모든 적에게 고정 수치의 피해를 1회 가한다"
         },
         "Floors": [
             {
@@ -11973,9 +11973,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 37824,
                 "HPMulti": 30179,
@@ -12097,9 +12097,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 40488,
                 "HPMulti": 32391,
@@ -12228,9 +12228,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 47097,
                 "HPMulti": 36096,
@@ -12352,9 +12352,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 55838,
                 "HPMulti": 42373,
@@ -12480,9 +12480,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 63148,
                 "HPMulti": 47920,
@@ -12616,9 +12616,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74036,
                 "HPMulti": 42278,
@@ -12736,9 +12736,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 82490,
                 "HPMulti": 50063,
@@ -12844,9 +12844,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88043,
                 "HPMulti": 55027,
@@ -12946,9 +12946,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 96749,
                 "HPMulti": 62824,
@@ -13042,9 +13042,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 113976,
                 "HPMulti": 76305,
@@ -13141,10 +13141,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1001,
-        "Name": "Ethereal Shipcraft",
+        "Name": "공상으로 만든 배",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each Wave or each Cycle. The Trotter takes <color style='color:#f29e38;'>200.0%</color> more DMG from Basic ATKs and DoT effects. When defeated, recovers <color style='color:#f29e38;'>2.0</color> Skill Points for all allies."
+            "Name": "기억의 와류",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 일반 공격과 지속 피해가 <color style='color:#f29e38;'>200.0%</color> 증가하며, 저금통을 처치하면 아군의 전투 스킬 포인트가 <color style='color:#f29e38;'>2.0pt</color> 회복된다"
         },
         "Floors": [
             {
@@ -13160,9 +13160,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 37824,
                 "HPMulti": 30179,
@@ -13284,9 +13284,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 40488,
                 "HPMulti": 32391,
@@ -13415,9 +13415,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 47097,
                 "HPMulti": 36096,
@@ -13539,9 +13539,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 55838,
                 "HPMulti": 42373,
@@ -13667,9 +13667,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 63148,
                 "HPMulti": 47920,
@@ -13803,9 +13803,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74036,
                 "HPMulti": 42278,
@@ -13923,9 +13923,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 82490,
                 "HPMulti": 50063,
@@ -14031,9 +14031,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 16 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 16 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88043,
                 "HPMulti": 55027,
@@ -14133,9 +14133,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 96749,
                 "HPMulti": 62824,
@@ -14229,9 +14229,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 113976,
                 "HPMulti": 76305,
@@ -14328,10 +14328,10 @@ var _chaos_2 = [
     },
     {
         "_id": 115,
-        "Name": "Traces of Sanctus Medicus",
+        "Name": "약왕의 화신",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of each Cycle, all enemies currently inflicted with DoT are immediately dealt DMG equal to <color style='color:#f29e38;'>200.0%</color> of the original DMG from all their DoT effects."
+            "Name": "기억의 와류",
+            "Desc": "라운드가 시작될 때마다 모든 적이 현재 받는 모든 지속 피해에 원래 피해의 <color style='color:#f29e38;'>200.0%</color>만큼의 피해가 생성된다"
         },
         "Floors": [
             {
@@ -14347,9 +14347,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 39300,
                 "HPMulti": 30179,
@@ -14478,9 +14478,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 43433,
                 "HPMulti": 31654,
@@ -14625,9 +14625,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 47612,
                 "HPMulti": 37815,
@@ -14750,9 +14750,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 51412,
                 "HPMulti": 41431,
@@ -14896,9 +14896,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 59315,
                 "HPMulti": 45791,
@@ -15026,9 +15026,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74847,
                 "HPMulti": 46113,
@@ -15155,9 +15155,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85519,
                 "HPMulti": 51371,
@@ -15303,9 +15303,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88637,
                 "HPMulti": 53073,
@@ -15450,9 +15450,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88758,
                 "HPMulti": 54883,
@@ -15604,9 +15604,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 96240,
                 "HPMulti": 57304,
@@ -15749,10 +15749,10 @@ var _chaos_2 = [
     },
     {
         "_id": 114,
-        "Name": "Raintear Strife",
+        "Name": "눈물의 전쟁",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally uses a follow-up attack, the All-Type RES of the attacked enemy target reduces by <color style='color:#f29e38;'>30.0%</color> for <color style='color:#f29e38;'>2.0</color> turn(s)."
+            "Name": "기억의 와류",
+            "Desc": "아군 캐릭터가 추가 공격 발동 후 피격된 적의 모든 속성 저항이 <color style='color:#f29e38;'>30.0%</color> 감소한다. 지속 시간: <color style='color:#f29e38;'>2.0</color>턴"
         },
         "Floors": [
             {
@@ -15768,9 +15768,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 39300,
                 "HPMulti": 30179,
@@ -15899,9 +15899,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 43433,
                 "HPMulti": 31654,
@@ -16046,9 +16046,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 47612,
                 "HPMulti": 37815,
@@ -16171,9 +16171,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 51412,
                 "HPMulti": 41431,
@@ -16317,9 +16317,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 59315,
                 "HPMulti": 45791,
@@ -16447,9 +16447,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74847,
                 "HPMulti": 46113,
@@ -16576,9 +16576,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85519,
                 "HPMulti": 51371,
@@ -16724,9 +16724,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88637,
                 "HPMulti": 53073,
@@ -16871,9 +16871,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88758,
                 "HPMulti": 54883,
@@ -17025,9 +17025,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 96240,
                 "HPMulti": 57304,
@@ -17170,10 +17170,10 @@ var _chaos_2 = [
     },
     {
         "_id": 113,
-        "Name": "Adrift in Astral Seas",
+        "Name": "고독한 천공 항행",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "When an ally is hit or consumes their own HP, gain 1 stack of Memory Imprint. Each stack of Memory Imprint reduces DMG taken by the target by <color style='color:#f29e38;'>12.0%</color>, up to <color style='color:#f29e38;'>3.0</color> stack(s).<br>At the start of each Cycle, deals a set amount of DMG to all enemies based on the highest Memory Imprint stack count on an ally. Then, remove all Memory Imprint stacks from all allies."
+            "Name": "기억의 와류",
+            "Desc": "아군이 피격되거나 HP가 소모되면 [기억의 표식]을 1스택 획득한다. [기억의 표식] 스택마다 목표가 받는 피해가 <color style='color:#f29e38;'>12.0%</color> 감소한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>3.0</color>스택.<br>라운드가 시작될 때마다 아군의 현재 최고 [기억의 표식] 스택 수에 따라 모든 적에게 고정 수치의 피해를 가하고, 모든 아군의 [기억의 표식]을 전부 해제한다"
         },
         "Floors": [
             {
@@ -17189,9 +17189,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 39300,
                 "HPMulti": 30179,
@@ -17320,9 +17320,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 43433,
                 "HPMulti": 31654,
@@ -17467,9 +17467,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 47612,
                 "HPMulti": 37815,
@@ -17592,9 +17592,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 51412,
                 "HPMulti": 41431,
@@ -17738,9 +17738,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 59315,
                 "HPMulti": 45791,
@@ -17868,9 +17868,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 74847,
                 "HPMulti": 46113,
@@ -17997,9 +17997,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85519,
                 "HPMulti": 51371,
@@ -18145,9 +18145,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88637,
                 "HPMulti": 53073,
@@ -18292,9 +18292,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 88758,
                 "HPMulti": 54883,
@@ -18446,9 +18446,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 96240,
                 "HPMulti": 57304,
@@ -18591,10 +18591,10 @@ var _chaos_2 = [
     },
     {
         "_id": 112,
-        "Name": "Stormquell",
+        "Name": "잦아든 폭풍",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every Cycle, allies whose current HP percentage is greater than <color style='color:#f29e38;'>80.0%</color> increase their ATK by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+            "Name": "기억의 와류",
+            "Desc": "라운드가 시작될 때마다 현재 HP 백분율이 <color style='color:#f29e38;'>80.0%</color>보다 높은 아군의 공격력이 <color style='color:#f29e38;'>50.0%</color> 증가한다. 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
         },
         "Floors": [
             {
@@ -18610,9 +18610,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 38428,
                 "HPMulti": 29508,
@@ -18740,9 +18740,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 44611,
                 "HPMulti": 33127,
@@ -18876,9 +18876,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 46495,
                 "HPMulti": 38674,
@@ -19012,9 +19012,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53296,
                 "HPMulti": 42373,
@@ -19161,9 +19161,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 57930,
                 "HPMulti": 45791,
@@ -19279,9 +19279,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 67879,
                 "HPMulti": 49468,
@@ -19410,9 +19410,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 79496,
                 "HPMulti": 47787,
@@ -19564,9 +19564,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85135,
                 "HPMulti": 50665,
@@ -19724,9 +19724,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 87652,
                 "HPMulti": 54883,
@@ -19878,9 +19878,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 83041,
                 "HPMulti": 55104,
@@ -20041,10 +20041,10 @@ var _chaos_2 = [
     },
     {
         "_id": 111,
-        "Name": "Hyperborean Search for Warmth",
+        "Name": "불을 찾는 얼음",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Apply Memory Imprint to all enemies at the beginning of each Cycle. For each other debuff currently on the enemy, apply 1 extra stack of Memory Imprint to that enemy. Each stack reduces the target's DEF by <color style='color:#f29e38;'>6.0%</color> for a maximum of <color style='color:#f29e38;'>5.0</color> stacks. This effect lasts until the start of the next Cycle."
+            "Name": "기억의 와류",
+            "Desc": "라운드가 시작될 때마다 모든 적에게 [기억 표식]을 발동한다. 적이 보유한 디버프 효과 1개마다 추가로 [기억 표식]을 1스택 중첩한다. 스택마다 목표의 방어력을 <color style='color:#f29e38;'>6.0%</color> 감소시킨다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택. 해당 효과는 다음 라운드 시작까지 지속된다"
         },
         "Floors": [
             {
@@ -20060,9 +20060,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 38428,
                 "HPMulti": 29508,
@@ -20190,9 +20190,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 44611,
                 "HPMulti": 33127,
@@ -20326,9 +20326,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 46495,
                 "HPMulti": 38674,
@@ -20462,9 +20462,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53296,
                 "HPMulti": 42373,
@@ -20611,9 +20611,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 57930,
                 "HPMulti": 45791,
@@ -20729,9 +20729,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 67879,
                 "HPMulti": 49468,
@@ -20860,9 +20860,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 79496,
                 "HPMulti": 47787,
@@ -21014,9 +21014,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85135,
                 "HPMulti": 50665,
@@ -21174,9 +21174,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 87652,
                 "HPMulti": 54883,
@@ -21328,9 +21328,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 83041,
                 "HPMulti": 55104,
@@ -21491,10 +21491,10 @@ var _chaos_2 = [
     },
     {
         "_id": 110,
-        "Name": "Coldiron Tribulation",
+        "Name": "한철 연마",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Apply Memory Imprint to all enemies at the beginning of each Cycle. For each other debuff currently on the enemy, apply 1 extra stack of Memory Imprint to that enemy. Each stack reduces the target's DMG dealt by <color style='color:#f29e38;'>4.0%</color> for a maximum of <color style='color:#f29e38;'>5.0</color> stacks. This effect lasts until the start of the next Cycle."
+            "Name": "기억의 와류",
+            "Desc": "라운드가 시작될 때마다 모든 적에게 [기억 표식]을 발동한다. 적이 보유한 디버프 효과 1개마다 추가로 [기억 표식]을 1스택 중첩한다. 스택마다 목표에게 가하는 피해가 <color style='color:#f29e38;'>4.0%</color> 감소한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택. 해당 효과는 다음 라운드 시작까지 지속된다"
         },
         "Floors": [
             {
@@ -21510,9 +21510,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 38428,
                 "HPMulti": 29508,
@@ -21640,9 +21640,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 44611,
                 "HPMulti": 33127,
@@ -21776,9 +21776,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 46495,
                 "HPMulti": 38674,
@@ -21912,9 +21912,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53296,
                 "HPMulti": 42373,
@@ -22061,9 +22061,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 20 Cycle(s) left",
-                    "Win with at least 28 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 20 이상",
+                    "승리 시 남은 라운드 28 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 57930,
                 "HPMulti": 45791,
@@ -22179,9 +22179,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 67879,
                 "HPMulti": 49468,
@@ -22310,9 +22310,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 79496,
                 "HPMulti": 47787,
@@ -22464,9 +22464,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least 16 Cycle(s) left",
-                    "Win with at least 24 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 16 이상",
+                    "승리 시 남은 라운드 24 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 85135,
                 "HPMulti": 50665,
@@ -22624,9 +22624,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 87652,
                 "HPMulti": 54883,
@@ -22778,9 +22778,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 83041,
                 "HPMulti": 55104,
@@ -22941,7 +22941,7 @@ var _chaos_2 = [
     },
     {
         "_id": 100,
-        "Name": "The Last Vestiges of Towering Citadel",
+        "Name": "영원의 도시에 남겨진 비밀",
         "Floors": [
             {
                 "Floor": 1,
@@ -22954,9 +22954,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 1947,
                 "HPMulti": 1210,
@@ -23027,8 +23027,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Wind DMG of all allies by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 바람 속성이 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -23042,9 +23042,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 2367,
                 "HPMulti": 1501,
@@ -23109,8 +23109,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Ice DMG of all allies by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 얼음 속성 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -23124,9 +23124,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 2171,
                 "HPMulti": 1621,
@@ -23185,8 +23185,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Fire DMG of all allies by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 화염 속성이 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -23200,9 +23200,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 3399,
                 "HPMulti": 2502,
@@ -23255,8 +23255,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Physical DMG of all allies by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 물리 속성이 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -23270,9 +23270,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 14 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 14 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 4223,
                 "HPMulti": 3252,
@@ -23325,8 +23325,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Lightning DMG of all allies by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 번개 속성 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -23338,9 +23338,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 4638,
                 "HPMulti": 3865,
@@ -23398,8 +23398,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases DMG dealt by all allies' Skill by <color style='color:#f29e38;'>25.0%</color>. At the beginning of each Cycle, regenerates <color style='color:#f29e38;'>2.0</color> Skill Point(s)."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 전투 스킬로 가하는 피해가 <color style='color:#f29e38;'>25.0%</color> 증가한다. 라운드가 시작될 때마다 모든 아군은 전투 스킬 포인트를 <color style='color:#f29e38;'>2.0</color>pt 회복한다"
                 }
             },
             {
@@ -23412,9 +23412,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 5804,
                 "HPMulti": 4481,
@@ -23472,8 +23472,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases DMG dealt by all allies' Ultimate by <color style='color:#f29e38;'>25.0%</color>. At the beginning of each Cycle, all allies regenerate <color style='color:#f29e38;'>20.0</color> Energy."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 아군의 필살기로 가하는 피해가 <color style='color:#f29e38;'>25.0%</color> 증가한다. 라운드가 시작될 때마다 모든 아군은 에너지를 <color style='color:#f29e38;'>20.0</color>pt 회복한다"
                 }
             },
             {
@@ -23486,9 +23486,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 7618,
                 "HPMulti": 6177,
@@ -23546,8 +23546,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the DMG dealt by the ally with the highest ATK by <color style='color:#f29e38;'>60.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 현재 공격력이 가장 높은 아군이 가하는 피해가 <color style='color:#f29e38;'>60.0%</color> 증가한다. 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
                 }
             },
             {
@@ -23559,9 +23559,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 9690,
                 "HPMulti": 6898,
@@ -23625,8 +23625,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the Weakness Break efficiency of each ally's next attack by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 모든 아군이 가하는 다음번 공격의 약점 격파 효율이 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -23639,9 +23639,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 8 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 8 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 12507,
                 "HPMulti": 8791,
@@ -23711,8 +23711,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases all allies' CRIT Rate by <color style='color:#f29e38;'>8.0%</color>. This effect can stack up to <color style='color:#f29e38;'>5.0</color> time(s)."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 모든 아군의 치명타 확률이 <color style='color:#f29e38;'>8.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택"
                 }
             },
             {
@@ -23730,9 +23730,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 12 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 12 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 9515,
                 "HPMulti": 6991,
@@ -23849,8 +23849,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, restores HP for the ally with the lowest HP by <color style='color:#f29e38;'>60.0%</color> of their Max HP."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 현재 HP가 가장 낮은 아군이 해당 목표의 HP 최대치 <color style='color:#f29e38;'>60.0%</color>만큼의 HP를 회복한다"
                 }
             },
             {
@@ -23868,9 +23868,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 12 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 12 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 12420,
                 "HPMulti": 8303,
@@ -23981,8 +23981,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the DMG of every ally's next attack by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 모든 아군이 다음 공격으로 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -24000,9 +24000,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 12 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 12 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 15670,
                 "HPMulti": 10787,
@@ -24113,8 +24113,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, provide a Shield to all allies that can absorb DMG equal to <color style='color:#f29e38;'>25.0%</color> of their respective Max HP."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 모든 아군에게 실드량이 각자 HP 최대치 <color style='color:#f29e38;'>25.0%</color>만큼인 실드를 제공한다"
                 }
             },
             {
@@ -24132,9 +24132,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 12 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 12 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 20528,
                 "HPMulti": 15967,
@@ -24227,8 +24227,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases CRIT Rate by <color style='color:#f29e38;'>20.0%</color> and CRIT DMG by <color style='color:#f29e38;'>40.0%</color> for allies with current HP higher than <color style='color:#f29e38;'>80.0%</color> of their Max HP for <color style='color:#f29e38;'>2.0</color> turn(s)."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 현재 HP 백분율이 <color style='color:#f29e38;'>80.0%</color>보다 높은 아군의 치명타 확률이 <color style='color:#f29e38;'>20.0%</color>, 치명타 피해가 <color style='color:#f29e38;'>40.0%</color> 증가한다. 지속 시간: <color style='color:#f29e38;'>2.0</color>턴"
                 }
             },
             {
@@ -24246,9 +24246,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least 12 Cycle(s) left",
-                    "Win with at least 18 Cycle(s) left",
-                    "No more than 1 downed character(s)"
+                    "승리 시 남은 라운드 12 이상",
+                    "승리 시 남은 라운드 18 이상",
+                    "전투 불능 캐릭터 1명 이하"
                 ],
                 "HPSingle": 24498,
                 "HPMulti": 18373,
@@ -24341,15 +24341,15 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the DMG taken by all enemies by <color style='color:#f29e38;'>35.0%</color>, lasting until the enemies' next action begins."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 모든 적이 받는 피해가 <color style='color:#f29e38;'>35.0%</color> 증가한다. 해당 효과는 적이 다음 행동을 할 때까지 지속된다"
                 }
             }
         ]
     },
     {
         "_id": 900,
-        "Name": "The Voyage of Navis Astriger",
+        "Name": "불사의 약 원정기",
         "Floors": [
             {
                 "Floor": 21,
@@ -24365,9 +24365,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 16634,
                 "HPMulti": 4854,
@@ -24544,8 +24544,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "DMG dealt to enemy targets are <color style='color:#f29e38;'>shared between all enemies</color>. When allies use <color style='color:#f29e38;'>AoE or Blast ATK abilities</color>, increases DMG dealt by <color style='color:#f29e38;'>50.0%</color>."
+                    "Name": "기억의 와류",
+                    "Desc": "적이 받는 피해를 <color style='color:#f29e38;'>모든 적이 분담</color>한다. 아군이 <color style='color:#f29e38;'>범위 공격 혹은 확산 스킬</color> 발동 시 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다"
                 }
             },
             {
@@ -24563,9 +24563,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 43395,
                 "HPMulti": 26478,
@@ -24660,8 +24660,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "All enemies receive increased <color style='color:#f29e38;'>DoT</color> by <color style='color:#f29e38;'>50.0%</color>.<br>At the start of every Cycle, there is a high chance of inflicting <color style='color:#f29e38;'>Bleed</color>, <color style='color:#f29e38;'>Shock</color>, <color style='color:#f29e38;'>Burn</color>, and <color style='color:#f29e38;'>Wind Shear</color> on all enemies. Status inflicted in this way will last for <color style='color:#f29e38;'>2.0</color> turn(s)."
+                    "Name": "기억의 와류",
+                    "Desc": "모든 적이 받는 <color style='color:#f29e38;'>지속 피해</color>가 <color style='color:#f29e38;'>50.0%</color> 증가한다.<br>라운드가 시작될 때마다 높은 확률로 적에게 <color style='color:#f29e38;'>열상</color>, <color style='color:#f29e38;'>감전</color>, <color style='color:#f29e38;'>연소</color>, <color style='color:#f29e38;'>풍화</color> 상태를 부여한다. 지속 시간: <color style='color:#f29e38;'>2.0</color>턴"
                 }
             },
             {
@@ -24677,9 +24677,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 53776,
                 "HPMulti": 34783,
@@ -24766,8 +24766,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally uses <color style='color:#f29e38;'>Basic ATK</color>, increases DMG dealt by them and adjacent allies by <color style='color:#f29e38;'>50.0%</color> and reduces their DMG received by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+                    "Name": "기억의 와류",
+                    "Desc": "아군이 <color style='color:#f29e38;'>일반 공격</color> 발동 후 자신 및 인접한 아군이 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가하고, 받는 피해가 <color style='color:#f29e38;'>50.0%</color> 감소한다. 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
                 }
             },
             {
@@ -24783,9 +24783,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 136910,
                 "HPMulti": 75174,
@@ -24925,8 +24925,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally uses their <color style='color:#f29e38;'>Ultimate</color> or launches a <color style='color:#f29e38;'>follow-up attack</color>, additionally deals a <color style='color:#f29e38;'>set amount of DMG</color> to the attacked enemy target."
+                    "Name": "기억의 와류",
+                    "Desc": "아군이 <color style='color:#f29e38;'>필살기</color>나 <color style='color:#f29e38;'>추가 공격</color> 발동 후, 피격된 적에게 <color style='color:#f29e38;'>고정 수치의 피해</color>를 추가로 가한다"
                 }
             },
             {
@@ -24944,9 +24944,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 79664,
                 "HPMulti": 59529,
@@ -25033,8 +25033,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the start of every Cycle, summon 2 <color style='color:#f29e38;'>Mara-Struck Soldiers</color> or <color style='color:#f29e38;'>Abundance Sprite: Golden Hounds</color>.<br>After an enemy target is defeated, deals a <color style='color:#f29e38;'>set amount of DMG</color> to all enemies."
+                    "Name": "기억의 와류",
+                    "Desc": "라운드가 시작될 때마다 <color style='color:#f29e38;'>마각의 몸 병사</color> 또는 <color style='color:#f29e38;'>풍요의 요수•누금</color> 2명을 소환한다.<br>적이 처치된 후 모든 적에게 <color style='color:#f29e38;'>고정 수치의 피해</color>를 가한다"
                 }
             },
             {
@@ -25052,9 +25052,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least 6 Cycle(s) left",
-                    "Win with at least 12 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 6 이상",
+                    "승리 시 남은 라운드 12 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 388370,
                 "HPMulti": 191710,
@@ -25173,8 +25173,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally <color style='color:#f29e38;'>uses their Skill</color> on any ally (including on themselves), dispels 1 <color style='color:#f29e38;'>debuff</color> on the ally which the Skill was used on. For each <color style='color:#f29e38;'>debuff</color> dispelled, increases the DMG dealt by all allies by <color style='color:#f29e38;'>20.0%</color>. This effect can stack up to <color style='color:#f29e38;'>10.0</color> stacks.<br>Defeating the <color style='color:#f29e38;'>Elite or stronger enemy</color> in the final wave will immediately result in victory."
+                    "Name": "기억의 와류",
+                    "Desc": "아군이 아군 임의의 목표에게 <color style='color:#f29e38;'>전투 스킬 발동</color> 후 해당 목표의 <color style='color:#f29e38;'>디버프 효과</color> 1개가 해제된다. 아군의 <color style='color:#f29e38;'>디버프 효과</color>가 1개 해제될 때마다 모든 아군이 가하는 피해가 <color style='color:#f29e38;'>20.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>10.0</color>스택<br>최종 웨이브에서 <color style='color:#f29e38;'>정예 수준 이상의 적</color>을 처치하면 바로 승리한다"
                 }
             }
         ]

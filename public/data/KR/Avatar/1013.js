@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "101301": {
         "Pre": {
-            "Name": "What Are You Looking At?",
+            "Name": "보긴 뭘 봐",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 헤르타 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "101302": {
         "Pre": {
-            "Name": "One-Time Offer",
+            "Name": "일회성 거래",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to all enemies. If the enemy's HP percentage is <b>#2[p]</b> or higher, DMG dealt to this target increases by <b>#3[p]</b>.",
+            "Type": "전투 스킬",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 헤르타 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 준다. 해당 적의 현재 HP 백분율이 <b>#2[p]</b> 이상이면 해당 적에게 가하는 피해가 <b>#3[p]</b> 증가한다",
             "Params": [
                 [
                     0.5,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "101303": {
         "Pre": {
-            "Name": "It's Magic, I Added Some Magic",
+            "Name": "마법이야, 내가 마법을 추가했어",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Herta's ATK to all enemies.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적에게 헤르타 공격력 @<b>#1[p]</b>#만큼의 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     1.2
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "101304": {
         "Pre": {
-            "Name": "Fine, I'll Do It Myself",
+            "Name": "그냥 내가 할게",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "AoE",
-            "Desc": "When an ally's attack causes an enemy's HP percentage to fall to <b>#1[p]</b> or lower, Herta will launch a <u>follow-up attack</u>, dealing Ice DMG equal to @<b>#2[p]</b># of Herta's ATK to all enemies.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "특성",
+            "Tag": "범위 공격",
+            "Desc": "임의의 아군 공격으로 적의 현재 HP 백분율이 <b>#1[p]</b> 이하일 시, 헤르타는 <u>추가 공격</u>을 발동하여 모든 적에게 헤르타 공격력 @<b>#2[p]</b>#만큼의 얼음 속성 피해를 준다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     0.5,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "101306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "101307": {
         "Pre": {
-            "Name": "It Can Still Be Optimized",
+            "Name": "최적화가 필요해",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using her Technique, Herta's ATK increases by <b>#1[p]</b> for <b>#2[f]</b> turn(s) at the beginning of the next battle.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 발동 후 다음 전투 시작 시 헤르타의 공격력이 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.4,
@@ -344,18 +344,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Efficiency",
-                "Desc": "When Skill is used, the DMG Boost effect on target enemies increases by an extra <b><color style='color:#f29e38'>25.0%</color></b>.",
+                "Name": "효율",
+                "Desc": "전투 스킬 발동 시 적에게 가하는 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1013_SkillTree1"
             },
             "Tree2": {
-                "Name": "Puppet",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "인형",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1013_SkillTree2"
             },
             "Tree3": {
-                "Name": "Icing",
-                "Desc": "When Ultimate is used, deals <b><color style='color:#f29e38'>20.0%</color></b> more DMG to Frozen enemies.",
+                "Name": "빙결",
+                "Desc": "필살기 발동 시 빙결 상태의 적에게 가하는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1013_SkillTree3"
             }
         }
@@ -366,48 +366,48 @@ var _avatarrank_ = {
     "101301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Kick You When You're Down",
-            "Desc": "If the enemy's HP percentage is at <b><color style='color:#f29e38'>50.0%</color></b> or less, Herta's Basic ATK deals Additional Ice DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of Herta's ATK.",
+            "Name": "엎친 데 덮친 격",
+            "Desc": "일반 공격 발동 시 지정된 단일 적의 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하일 경우 추가로 헤르타 공격력 <b><color style='color:#f29e38'>40.0%</color></b>만큼의 얼음 속성 추가 피해를 가한다",
             "Icon": "SkillIcon_1013_Rank1"
         }
     },
     "101302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Keep the Ball Rolling",
-            "Desc": "Every time Talent is triggered, this character's CRIT Rate increases by <b><color style='color:#f29e38'>3.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>5.0</color></b> time(s).",
+            "Name": "승리를 위한 추격",
+            "Desc": "특성을 1회 발동할 때마다 자신의 치명타 확률이 <b><color style='color:#f29e38'>3.0%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>5.0</color></b>스택",
             "Icon": "SkillIcon_1013_Rank2"
         }
     },
     "101303": {
         "Pre": {
             "Rank": 3,
-            "Name": "That's the Kind of Girl I Am",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "나 이런 여자야",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1013_BP"
         }
     },
     "101304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Hit Where It Hurts",
-            "Desc": "When Talent is triggered, DMG increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+            "Name": "때리려면 뺨을",
+            "Desc": "특성이 발동될 시 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1013_Rank4"
         }
     },
     "101305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cuss Big or Cuss Nothing",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "폭언멸구",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1013_Ultra"
         }
     },
     "101306": {
         "Pre": {
             "Rank": 6,
-            "Name": "No One Can Betray Me",
-            "Desc": "After using Ultimate, this character's ATK increases by <b><color style='color:#f29e38'>25.0%</color></b> for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "누구도 날 저버리지 못해",
+            "Desc": "필살기 발동 후 공격력이 <b><color style='color:#f29e38'>25.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1013_Rank6"
         }
     }

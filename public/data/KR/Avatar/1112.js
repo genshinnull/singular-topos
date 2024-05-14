@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111201": {
         "Pre": {
-            "Name": "Deficit...",
+            "Name": "적자…",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Topaz's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 토파즈 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111202": {
         "Pre": {
-            "Name": "Difficulty Paying?",
+            "Name": "결제 불가?",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Inflicts a single target enemy with a Proof of Debt status, increasing the DMG it takes from <u>follow-up attacks</u> by @<b>#2[p]</b>#. Proof of Debt only takes effect on the most recent target it is applied to. If there are no enemies inflicted with Proof of Debt on the field when an ally's turn starts or when an ally takes action, Topaz will inflict a random enemy with Proof of Debt.<br>Numby deals Fire DMG equal to @<b>#1[p]</b># of Topaz's ATK to this target. Using this Skill to deal DMG is considered as launching a <u>follow-up attack</u>.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적을 [부채 증명] 상태에 빠트려 적이 받는 <u>추가 공격</u> 피해를 @<b>#2[p]</b># 증가시킨다. [부채 증명]은 가장 최근에 부여한 목표에게만 적용된다. 아군 턴 시작 또는 행동 시 필드 위에 [부채 증명] 상태에 빠진 적이 없으면 토파즈가 임의의 적을 [부채 증명] 상태에 빠트린다.<br>복순이는 해당 목표에게 토파즈 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다. 해당 전투 스킬 발동으로 피해를 가할 시 <u>추가 공격</u>을 발동한 것으로 간주한다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     0.75,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "111203": {
         "Pre": {
-            "Name": "Turn a Profit!",
+            "Name": "흑자 전환!",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Enhance",
-            "Desc": "Numby enters the Windfall Bonanza! state and its DMG multiplier increases by @<b>#1[p]</b># and CRIT DMG increases by @<b>#2[p]</b>#. Also, when enemies with Proof of Debt are hit by an ally's Basic ATK, Skill, or Ultimate, Numby's action is Advanced Forward by <b>#3[p]</b>. Numby exits the Windfall Bonanza! state after using <b>#4[f]</b> attacks.",
+            "Type": "필살기",
+            "Tag": "강화",
+            "Desc": "복순이가 [폭증!] 상태에 진입하고 복순이의 피해 배율이 @<b>#1[p]</b>#, 치명타 피해가 @<b>#2[p]</b># 증가한다. [부채 증명] 상태에 빠진 적이 아군의 일반 공격, 전투 스킬 혹은 필살기로 공격을 받을 시 복순이의 행동 게이지가 <b>#3[p]</b> 증가한다. 복순이가 <b>#4[f]</b>회 공격 후 [폭증!] 상태가 해제된다",
             "Params": [
                 [
                     0.75,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "111204": {
         "Pre": {
-            "Name": "Trotter Market!?",
+            "Name": "피그 마켓?!",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "Summons Numby at the start of battle. Numby has <b>#1[f]</b> SPD by default. When taking action, Numby launches <u>follow-up attacks</u> on a single enemy target afflicted with Proof of Debt, dealing Fire DMG equal to @<b>#2[p]</b># of Topaz's ATK.<br>When enemies afflicted with Proof of Debt receive an ally's follow-up attacks, Numby's action is Advanced Forward by <b>#3[p]</b>. The action Advance Forward effect cannot be triggered during Numby's own turn.<br>When Topaz is <u>downed</u>, Numby disappears.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "전투 시작 시 복순이를 소환한다. 복순이의 기본 속도는 <b>#1[f]</b>pt이며, 행동 시 <u>추가 공격</u>을 발동한다. [부채 증명] 상태에 빠진 단일 적에게 토파즈 공격력 @<b>#2[p]</b>#만큼의 화염 속성 피해를 준다.<br>[부채 증명] 상태에 빠진 적이 아군의 추가 공격을 받으면 복순이의 행동 게이지가 <b>#3[p]</b> 증가한다. 복순이 자신의 턴에는 행동 게이지 증가 효과가 발동하지 않는다.<br>토파즈가 <u>전투 불능 상태</u>에 빠지면 복순이도 사라진다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     80.0,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "111206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "111207": {
         "Pre": {
-            "Name": "Explicit Subsidy",
+            "Name": "공적 지원금",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "Summons Numby when Topaz enters the overworld. Numby will automatically search for Basic Treasures and Trotters within a set radius.<br>Using her Technique will regenerate <b>#1[f]</b> Energy for Topaz after Numby's first attack in the next battle.<br>If Topaz is still in the team after using her Technique and defeating overworld enemies, a small bonus amount of credits will be added to the earned credits. A maximum of <b>#2[f]</b> bonus credits can be received per calendar day.<br>After using her Technique and defeating enemies in Simulated Universe or Divergent Universe, additionally receive a small amount of Cosmic Fragments with a small chance to obtain 1 random Curio.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "토파즈는 필드 입장 시 복순이를 소환하고, 복순이는 일정 범위 내의 일반 전리품과 저금통을 자동으로 탐색한다.<br>비술을 직접 발동하면 다음 전투에서 복순이가 첫 공격 발동 후 토파즈가 에너지를 <b>#1[f]</b>pt 회복한다.<br>비술을 발동하고 일반 맵에서 적과 전투하여 승리한 후, 토파즈가 여전히 파티에 있으면 신용 포인트 획득 단계에서 추가로 소량의 신용 포인트를 획득한다. 신용 포인트는 하루에 최대 추가로 <b>#2[f]</b>포인트 획득할 수 있다.<br>비술을 발동하고 시뮬레이션 우주, 차분화 우주에서 적과 전투하여 승리하면 추가로 소량의 우주 조각을 획득하고 낮은 확률로 랜덤 기물을 1개 획득한다KR0W",
             "Params": [
                 [
                     60.0,
@@ -389,18 +389,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Overdraft",
-                "Desc": "When Topaz uses Basic ATK to deal DMG, it will be considered as a follow-up attack.",
+                "Name": "당좌 대월",
+                "Desc": "토파즈가 일반 공격으로 피해를 가할 시 추가 공격을 발동한 것으로 간주한다",
                 "Icon": "SkillIcon_1112_SkillTree1"
             },
             "Tree2": {
-                "Name": "Financial Turmoil",
-                "Desc": "Increases Topaz & Numby's DMG dealt to enemy targets with Fire Weakness by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "금융 불안",
+                "Desc": "토파즈와 복순이가 화염 속성 약점을 보유한 적에게 가하는 피해가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1112_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stonks Market",
-                "Desc": "After Numby uses an attack while in the Windfall Bonanza! state, Topaz additionally regenerates <b><color style='color:#f29e38'>10.0</color></b> Energy.",
+                "Name": "기술적 조정",
+                "Desc": "복순이가 [폭증!] 상태일 때 적에게 공격을 발동하면 토파즈는 에너지를 추가로 <b><color style='color:#f29e38'>10.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1112_SkillTree3"
             }
         }
@@ -411,48 +411,48 @@ var _avatarrank_ = {
     "111201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Future Market",
-            "Desc": "When enemies afflicted with Proof of Debt receive follow-up attacks, they will enter the Debtor state. This can take effect only once within a single attack.<br>The Debtor state increases the CRIT DMG of follow-up attacks inflicted on the target enemies by <b><color style='color:#f29e38'>25.0%</color></b>, stacking up to <b><color style='color:#f29e38'>2.0</color></b> time(s). When Proof of Debt is removed, the Debtor state is also removed.",
+            "Name": "미래 시장",
+            "Desc": "[부채 증명] 상태에 빠진 적이 추가 공격을 받을 시 [강제 집행] 상태에 빠진다. 해당 상태는 단일 공격 내에 최대 1회 적용된다.<br>[강제 집행]은 적이 받는 추가 공격의 치명타 피해를 <b><color style='color:#f29e38'>25.0%</color></b> 증가시킨다. 최대 중첩수: <b><color style='color:#f29e38'>2.0</color></b>스택. [부채 증명]이 해제되면 [강제 집행]도 해제된다",
             "Icon": "SkillIcon_1112_Rank1"
         }
     },
     "111202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bona Fide Acquisition",
-            "Desc": "After Numby takes action and launches an attack, Topaz regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy.",
+            "Name": "우호적 인수",
+            "Desc": "복순이 자신이 행동하고 공격 발동 후 토파즈는 <b><color style='color:#f29e38'>5.0</color></b>pt의 에너지를 회복한다",
             "Icon": "SkillIcon_1112_Rank2"
         }
     },
     "111203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seize the Big and Free the Small",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "큰 것 잡고 작은 것 놓기",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1112_BP"
         }
     },
     "111204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Agile Operation",
-            "Desc": "After Numby's turn begins, Topaz's action is Advanced Forward by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "신속 처리",
+            "Desc": "복순이 자신의 턴이 시작될 때마다 토파즈의 행동 게이지가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1112_Rank4"
         }
     },
     "111205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Inflationary Demand",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "수요 인플레이션",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1112_Ultra"
         }
     },
     "111206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Incentive Mechanism",
-            "Desc": "Numby's attack count during the Windfall Bonanza! state increases by <b><color style='color:#f29e38'>1.0</color></b>, and its Fire RES PEN increases by <b><color style='color:#f29e38'>10.0%</color></b> when it attacks.",
+            "Name": "인센티브 제도",
+            "Desc": "복순이가 [폭증!] 상태일 때의 공격 횟수가 <b><color style='color:#f29e38'>1.0</color></b>회 증가한다. 공격 시 화염 속성 저항 관통이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1112_Rank6"
         }
     }

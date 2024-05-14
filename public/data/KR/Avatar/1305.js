@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130501": {
         "Pre": {
-            "Name": "Mind is Might",
+            "Name": "아는 것이 힘",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130502": {
         "Pre": {
-            "Name": "Intellectual Midwifery",
+            "Name": "지적 산파술",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다",
             "Params": [
                 [
                     0.75
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130503": {
         "Pre": {
-            "Name": "Syllogistic Paradox",
+            "Name": "삼단논법의 역설",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK to a single target enemy and applies Wiseman's Folly. When Dr. Ratio's allies attack a target afflicted with Wiseman's Folly, Dr. Ratio launches his Talent's <u>follow-up attack</u> for 1 time against this target.<br>Wiseman's Folly can be triggered for up to <b>#2[f]</b> times and only affects the most recent target of Dr. Ratio's Ultimate. This trigger count resets after Dr. Ratio's Ultimate is used.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가하고 [현자의 짧은 생각]을 부여한다. Dr. 레이시오의 동료가 [현자의 짧은 생각]을 보유한 목표를 공격하면 Dr. 레이시오는 해당 목표에게 특성 <u>추가 공격</u>을 1회 발동한다.<br>[현자의 짧은 생각] 효과는 최대 <b>#2[f]</b>회 발동되며, 가장 최근 Dr. 레이시오가 필살기를 발동한 목표에게만 적용된다. 필살기 발동 후 해당 효과 발동 횟수는 초기화된다<br><br>@<b>추가 공격</b>#<br>조건을 만족하면 자동으로 발동되는 효과. 목표에게 추가로 공격을 1회 발동한다",
             "Params": [
                 [
                     1.44,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "130504": {
         "Pre": {
-            "Name": "Cogito, Ergo Sum",
+            "Name": "나는 생각한다, 고로 존재한다",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "When using his Skill, Dr. Ratio has a <b>#2[p]</b> <u>fixed chance</u> of launching a <u>follow-up attack</u> against his target for 1 time, dealing Imaginary DMG equal to @<b>#1[p]</b># of Dr. Ratio's ATK. For each debuff the target enemy has, the <u>fixed chance</u> of launching <u>follow-up attack</u> increases by <b>#3[p]</b>. If the target enemy is defeated before the <u>follow-up attack</u> triggers, the <u>follow-up attack</u> will be directed at a single random enemy instead.",
+            "Type": "특성",
+            "Tag": "단일 공격",
+            "Desc": "전투 스킬 발동 시 <b>#2[p]</b>의 <u>고정 확률</u>로 해당 목표에게 <u>추가 공격</u>을 1회 발동하며, Dr. 레이시오 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 가한다. 목표가 디버프 효과를 1개 보유할 때마다 <u>추가 공격</u>을 발동할 <u>고정 확률</u>이 <b>#3[p]</b> 증가한다. 만약 <u>추가 공격</u> 발동 전에 목표가 처치되면 랜덤의 단일 적에게 <u>추가 공격</u>을 발동한다",
             "Params": [
                 [
                     1.35,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "130506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "130507": {
         "Pre": {
-            "Name": "Mold of Idolatry",
+            "Name": "우상 형상화",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a special dimension that Taunts nearby enemies, lasting for <b>#1[f]</b> second(s). After entering battle with enemies in this special dimension, there is a <b>#2[p]</b> <u>base chance</u> to reduce each single enemy target's SPD by <b>#3[p]</b> for <b>#4[f]</b> turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "비술",
+            "Tag": "방해",
+            "Desc": "비술 사용 후 특수 영역을 만들어 주변의 적을 도발한다. 지속 시간: <b>#1[f]</b>초. 특수 영역 내의 적은 전투 진입 후 <b>#2[p]</b>의 <u>기본 확률</u>로 각 단일 적의 속도가 <b>#3[p]</b> 감소한다. 지속 시간: <b>#4[f]</b>턴. 아군이 생성한 영역 효과는 최대 1개만 존재할 수 있다",
             "Params": [
                 [
                     10.0,
@@ -346,18 +346,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Summation",
-                "Desc": "When Dr. Ratio uses his Skill, for every debuff on the target, his CRIT Rate increases by <b><color style='color:#f29e38'>2.5%</color></b> and CRIT DMG by <b><color style='color:#f29e38'>5.0%</color></b>. This effect can stack up to <b><color style='color:#f29e38'>6.0</color></b> time(s).",
+                "Name": "귀납",
+                "Desc": "전투 스킬 발동 시 목표가 보유한 디버프 효과 1개마다 Dr. 레이시오의 치명타 확률이 <b><color style='color:#f29e38'>2.5%</color></b> 증가하고, 치명타 피해가 <b><color style='color:#f29e38'>5.0%</color></b> 증가한다. 최대 중첩수: <b><color style='color:#f29e38'>6.0</color></b>스택",
                 "Icon": "SkillIcon_1305_SkillTree1"
             },
             "Tree2": {
-                "Name": "Inference",
-                "Desc": "When Skill is used to attack an enemy target, there is a <b><color style='color:#f29e38'>100.0%</color></b> base chance to reduce the attacked target's Effect RES by <b><color style='color:#f29e38'>10.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "연역",
+                "Desc": "전투 스킬을 발동하여 적을 공격하면 <b><color style='color:#f29e38'>100.0%</color></b>의 기본 확률로 공격을 받은 적의 효과 저항이 <b><color style='color:#f29e38'>10.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1305_SkillTree2"
             },
             "Tree3": {
-                "Name": "Deduction",
-                "Desc": "When dealing DMG to a target that has <b><color style='color:#f29e38'>3.0</color></b> or more debuff(s), for each debuff the target has, the DMG dealt by Dr. Ratio to this target increases by <b><color style='color:#f29e38'>10.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>50.0%</color></b>.",
+                "Name": "추리",
+                "Desc": "피해를 가할 시 목표의 디버프 상태가 <b><color style='color:#f29e38'>3.0</color></b>개 이상일 경우, 목표가 디버프 효과 1개를 보유할 때마다 Dr. 레이시오가 해당 목표에게 가하는 피해가 <b><color style='color:#f29e38'>10.0%</color></b> 증가하며, 최대 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1305_SkillTree3"
             }
         }
@@ -368,48 +368,48 @@ var _avatarrank_ = {
     "130501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Pride Comes Before a Fall",
-            "Desc": "The maximum stackable count for the Trace \"Summation\" increases by <b><color style='color:#f29e38'>4.0</color></b>. When a battle begins, immediately obtains <b><color style='color:#f29e38'>4.0</color></b> stacks of Summation. Needs to unlock Summation first.",
+            "Name": "교만은 재앙을 낳는다",
+            "Desc": "행적 [귀납]의 중첩 스택 수 상한이 <b><color style='color:#f29e38'>4.0</color></b>스택 증가한다. 전투 시작 시 [귀납] <b><color style='color:#f29e38'>4.0</color></b>스택을 즉시 획득한다. 먼저 행적 [귀납]을 개방해야 한다",
             "Icon": "SkillIcon_1305_Rank1"
         }
     },
     "130502": {
         "Pre": {
             "Rank": 2,
-            "Name": "The Divine Is in the Details",
-            "Desc": "When his Talent's follow-up attack hits a target, for every debuff the target has, deals Imaginary Additional DMG equal to <b><color style='color:#f29e38'>20.0%</color></b> of Dr. Ratio's ATK. This effect can be triggered for a maximum of <b><color style='color:#f29e38'>4.0</color></b> time(s) during each follow-up attack.",
+            "Name": "작은 것에 숨겨진 진리",
+            "Desc": "특성의 추가 공격이 목표를 명중할 시, 목표가 디버프 효과를 1개 보유할 때마다 추가로 Dr. 레이시오 공격력의 <b><color style='color:#f29e38'>20.0%</color></b>만큼 허수 속성 추가 피해를 가한다. 해당 효과는 추가 공격을 할 때마다 최대 <b><color style='color:#f29e38'>4.0</color></b>회 발동된다",
             "Icon": "SkillIcon_1305_Rank2"
         }
     },
     "130503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Know Thyself",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "너 자신을 알라",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1305_Ultra"
         }
     },
     "130504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Ignorance Is Blight",
-            "Desc": "When triggering the Talent, additionally regenerates <b><color style='color:#f29e38'>15.0</color></b> Energy for Dr. Ratio.",
+            "Name": "맹목은 미련을 낳는다",
+            "Desc": "특성 발동 시 Dr. 레이시오가 추가로 에너지를 <b><color style='color:#f29e38'>15.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1305_Rank4"
         }
     },
     "130505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Sic Itur Ad Astra",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "노 없는 배는 바다를 건널 수 없다",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1305_BP"
         }
     },
     "130506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Vincit Omnia Veritas",
-            "Desc": "Additionally increases the triggerable count for Wiseman's Folly by <b><color style='color:#f29e38'>1.0</color></b>. The DMG dealt by the Talent's follow-up attack increases by <b><color style='color:#f29e38'>50.0%</color></b>.",
+            "Name": "영원한 것은 진리뿐",
+            "Desc": "[현자의 짧은 생각]의 발동 효과가 추가로 <b><color style='color:#f29e38'>1.0</color></b>회 증가하고, 특성의 추가 공격으로 가하는 피해가 <b><color style='color:#f29e38'>50.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1305_Rank6"
         }
     }

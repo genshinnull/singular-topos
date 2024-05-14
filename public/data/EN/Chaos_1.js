@@ -5,8 +5,8 @@ var _chaos = [
         "_id": 1016,
         "Name": "Dissipation of Dreams (2.3)",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally uses their follow-up attack or Ultimate to attack, add <color style='color:#f29e38;'>1.0</color> Hit(s) Per Action to Memory Turbulence, up to <color style='color:#f29e38;'>10.0</color> extra hits.<br>At the start of every Cycle, every hit will deal DMG based on the enemy targets' respective Max HP to random enemy targets 1 time."
+            "Name": "",
+            "Desc": ""
         },
         "Floors": [
             {

@@ -3,10 +3,10 @@
 var _chaos = [
     {
         "_id": 1016,
-        "Name": "Dissipation of Dreams (2.3)",
+        "Name": "끝난 곡조와 흩어진 꿈(2.3)",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally uses their follow-up attack or Ultimate to attack, add <color style='color:#f29e38;'>1.0</color> Hit(s) Per Action to Memory Turbulence, up to <color style='color:#f29e38;'>10.0</color> extra hits.<br>At the start of every Cycle, every hit will deal DMG based on the enemy targets' respective Max HP to random enemy targets 1 time."
+            "Name": "",
+            "Desc": ""
         },
         "Floors": [
             {
@@ -22,9 +22,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 64945,
                 "HPMulti": 37019,
@@ -143,9 +143,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 68020,
                 "HPMulti": 40636,
@@ -259,9 +259,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 121898,
                 "HPMulti": 96207,
@@ -381,9 +381,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 102354,
                 "HPMulti": 69058,
@@ -479,9 +479,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 140337,
                 "HPMulti": 98128,
@@ -578,9 +578,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 127746,
                 "HPMulti": 72817,
@@ -699,9 +699,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 135851,
                 "HPMulti": 81158,
@@ -815,9 +815,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 230996,
                 "HPMulti": 182311,
@@ -937,9 +937,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 201490,
                 "HPMulti": 135945,
@@ -1035,9 +1035,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 262135,
                 "HPMulti": 183293,
@@ -1134,9 +1134,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 481314,
                 "HPMulti": 207265,
@@ -1264,9 +1264,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 456698,
                 "HPMulti": 305862,
@@ -1362,10 +1362,10 @@ var _chaos = [
     },
     {
         "_id": 1015,
-        "Name": "A Song's True Theme (2.2)",
+        "Name": "현 외의 소리(2.2)",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every wave of Cycle, summon 1 Trotter onto the field. The Trotter will be immediately defeated when it is Weakness Broken.<br>After the Trotter is defeated, Advance the attacker's Action Forward by <color style='color:#f29e38;'>100.0%</color>, then apply Memory Imprint to all allies. Every stack of Memory Imprint increases the target's ATK by <color style='color:#f29e38;'>15.0%</color> and Break Effect by <color style='color:#f29e38;'>30.0%</color>, up to a max of <color style='color:#f29e38;'>5.0</color> stack(s).",
+            "Name": "기억의 와류",
+            "Desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 저금통은 약점이 격파되면 즉시 처치된다.<br>저금통 처치 후, 공격자의 행동 게이지가 <color style='color:#f29e38;'>100.0%</color> 증가하며, 그 후 모든 아군에게 [기억의 표식]을 부여한다. [기억의 표식] 스택마다 목표의 공격력이 <color style='color:#f29e38;'>15.0%</color> 증가하고, 격파 특수효과가 <color style='color:#f29e38;'>30.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>5.0</color>스택",
             "Extra": [
                 {
                     "Name": "This Trotter only has 2 weakness elements: the <b>recommended elements</b> of each chamber."
@@ -1386,9 +1386,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 61002,
                 "HPMulti": 37824,
@@ -1484,9 +1484,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 68904,
                 "HPMulti": 44169,
@@ -1588,9 +1588,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 104680,
                 "HPMulti": 77621,
@@ -1674,9 +1674,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 101861,
                 "HPMulti": 59193,
@@ -1790,9 +1790,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 187237,
                 "HPMulti": 134204,
@@ -1882,9 +1882,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 119990,
                 "HPMulti": 74400,
@@ -1980,9 +1980,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 137615,
                 "HPMulti": 88215,
@@ -2084,9 +2084,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 198367,
                 "HPMulti": 147092,
@@ -2170,9 +2170,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 200519,
                 "HPMulti": 116524,
@@ -2286,9 +2286,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 349738,
                 "HPMulti": 250680,
@@ -2378,9 +2378,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 442493,
                 "HPMulti": 263193,
@@ -2490,9 +2490,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 611305,
                 "HPMulti": 318432,
@@ -2601,10 +2601,10 @@ var _chaos = [
     },
     {
         "_id": 1014,
-        "Name": "Dream Within Dream",
+        "Name": "꿈속의 꿈",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After every attack launched by an ally, applies 1 stack of Memory Imprint to all allies. Allies in the Memory Imprint state deal <color style='color:#f29e38;'>5.0%</color> more DMG. This effect stacks up to <color style='color:#f29e38;'>6.0</color> time(s). When Memory Imprint reaches max stacks, immediately regenerate <color style='color:#f29e38;'>25.0%</color> Energy for all allies. The Energy regenerated by this effect can exceed the target's Max Energy.<br>Remove all Memory Imprints from all allies at the start of every wave or Cycle."
+            "Name": "기억의 와류",
+            "Desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color style='color:#f29e38;'>5.0%</color> 증가한다. 해당 효과 최대 중첩수: <color style='color:#f29e38;'>6.0</color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 아군의 에너지를 <color style='color:#f29e38;'>25.0%</color> 회복한다. 해당 효과로 회복하는 에너지는 목표의 에너지 최대치를 초과할 수 있다.<br>웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다"
         },
         "Floors": [
             {
@@ -2619,9 +2619,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 63899,
                 "HPMulti": 38629,
@@ -2723,9 +2723,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 81757,
                 "HPMulti": 53886,
@@ -2827,9 +2827,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 108670,
                 "HPMulti": 89647,
@@ -2925,9 +2925,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 120543,
                 "HPMulti": 78923,
@@ -3041,9 +3041,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 160179,
                 "HPMulti": 119774,
@@ -3133,9 +3133,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 125688,
                 "HPMulti": 75983,
@@ -3237,9 +3237,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 163286,
                 "HPMulti": 107622,
@@ -3341,9 +3341,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 205928,
                 "HPMulti": 169881,
@@ -3439,9 +3439,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 237297,
                 "HPMulti": 155366,
@@ -3555,9 +3555,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 312676,
                 "HPMulti": 237202,
@@ -3648,9 +3648,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 355311,
                 "HPMulti": 256613,
@@ -3742,9 +3742,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 540496,
                 "HPMulti": 318432,
@@ -3851,10 +3851,10 @@ var _chaos = [
     },
     {
         "_id": 1013,
-        "Name": "White Night Chronicles",
+        "Name": "백야몽국 연대기",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After every attack launched by an ally, apply 1 stack of Memory Imprint to all enemies. Enemies with Memory Imprint receive <color style='color:#f29e38;'>5.0%</color> more DMG. This effect stacks up to <color style='color:#f29e38;'>6.0</color> stack(s). When Memory Imprint stacks to maximum stacks, immediately deal DMG based on a certain percentage of each enemy's respective Max HP 1 time to all enemies.<br>When enemy targets enter battle and other units in the field currently have Memory Imprints, the new enemies will receive the same number of Memory Imprint stacks as those on the field.<br>At the start of every wave or Cycle, remove Memory Imprint from all enemies.",
+            "Name": "기억의 와류",
+            "Desc": "아군이 공격할 때마다 모든 적이<br> [기억의 표식] 1스택에 빠지고, [기억의 표식] 상태의 적이 받는 피해가 <color style='color:#f29e38;'>5.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>6.0</color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율의 피해를 1회 가한다.<br>적이 전투 진입 시 필드 위 다른 목표가 [기억의 표식] 상태일 경우, 같은 스택 수의 [기억의 표식]을 획득한다.<br>웨이브 혹은 라운드가 시작될 때마다 모든 적의 [기억의 표식]이 제거된다",
             "Extra": [
                 {
                     "Name": "Minions <b>60%</b>"
@@ -3878,9 +3878,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 60841,
                 "HPMulti": 35410,
@@ -3993,9 +3993,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 87101,
                 "HPMulti": 60070,
@@ -4091,9 +4091,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 105773,
                 "HPMulti": 76528,
@@ -4189,9 +4189,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 112898,
                 "HPMulti": 69058,
@@ -4300,9 +4300,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 169199,
                 "HPMulti": 128432,
@@ -4404,9 +4404,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 119673,
                 "HPMulti": 69651,
@@ -4519,9 +4519,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 173960,
                 "HPMulti": 119972,
@@ -4617,9 +4617,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 200438,
                 "HPMulti": 145020,
@@ -4716,9 +4716,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 203068,
                 "HPMulti": 126234,
@@ -4826,9 +4826,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 378041,
                 "HPMulti": 261461,
@@ -4942,9 +4942,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 367648,
                 "HPMulti": 233584,
@@ -5041,9 +5041,9 @@ var _chaos = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least 10 Cycle(s) left",
-                    "Win with at least 20 Cycle(s) left",
-                    "No more than 0 downed character(s)"
+                    "승리 시 남은 라운드 10 이상",
+                    "승리 시 남은 라운드 20 이상",
+                    "전투 불능 캐릭터 0명 이하"
                 ],
                 "HPSingle": 565636,
                 "HPMulti": 410610,
@@ -5130,122 +5130,122 @@ var _chaos = [
 var _chaosschedule = [
     {
         "_id": 1016,
-        "Name": "Dissipation of Dreams (2.3)",
+        "Name": "끝난 곡조와 흩어진 꿈(2.3)",
         "Time": "2024/07/22 - 2024/09/02"
     },
     {
         "_id": 1015,
-        "Name": "A Song's True Theme (2.2)",
+        "Name": "현 외의 소리(2.2)",
         "Time": "2024/06/10 - 2024/07/22"
     },
     {
         "_id": 1014,
-        "Name": "Dream Within Dream",
+        "Name": "꿈속의 꿈",
         "Time": "2024/05/13 - 2024/06/19"
     },
     {
         "_id": 1013,
-        "Name": "White Night Chronicles",
+        "Name": "백야몽국 연대기",
         "Time": "2024/04/15 - 2024/05/27"
     },
     {
         "_id": 1012,
-        "Name": "Eve of Wanton Feast",
+        "Name": "찰나의 연회",
         "Time": "2024/03/18 - 2024/04/29"
     },
     {
         "_id": 1011,
-        "Name": "Dreamland of Longing",
+        "Name": "애틋한 꿈세계",
         "Time": "2024/02/19 - 2024/04/01"
     },
     {
         "_id": 1010,
-        "Name": "Light of Reignition",
+        "Name": "다시 빛나는 불꽃",
         "Time": "2024/01/22 - 2024/03/04"
     },
     {
         "_id": 1009,
-        "Name": "Enigma in Deep Space",
+        "Name": "심우주에 숨겨진 비밀",
         "Time": "2023/12/25 - 2024/02/05"
     },
     {
         "_id": 1008,
-        "Name": "Sedition of Imbibitor Lunae",
+        "Name": "음월의 난",
         "Time": "2023/12/11 - 2023/12/25"
     },
     {
         "_id": 1007,
-        "Name": "Oath of Eternal Alliance",
+        "Name": "영원한 맹세",
         "Time": "2023/11/27 - 2023/12/11"
     },
     {
         "_id": 1006,
-        "Name": "Divine Root Subdual",
+        "Name": "현근 제압",
         "Time": "2023/11/13 - 2023/11/27"
     },
     {
         "_id": 1005,
-        "Name": "Ambrosial Arbor's Arrival",
+        "Name": "불멸의 거목 강림",
         "Time": "2023/10/30 - 2023/11/13"
     },
     {
         "_id": 1004,
-        "Name": "Living and Flaming Catastrophes",
+        "Name": "생겁과 화겁",
         "Time": "2023/10/16 - 2023/10/30"
     },
     {
         "_id": 1003,
-        "Name": "Mara and Null",
+        "Name": "마각의 공겁",
         "Time": "2023/10/02 - 2023/10/16"
     },
     {
         "_id": 1002,
-        "Name": "A Shot From the Sky",
+        "Name": "하늘을 가르는 화살",
         "Time": "2023/09/18 - 2023/10/02"
     },
     {
         "_id": 1001,
-        "Name": "Ethereal Shipcraft",
+        "Name": "공상으로 만든 배",
         "Time": "2023/09/04 - 2023/09/18"
     },
     {
         "_id": 115,
-        "Name": "Traces of Sanctus Medicus",
+        "Name": "약왕의 화신",
         "Time": "2023/08/21 - 2023/09/04"
     },
     {
         "_id": 114,
-        "Name": "Raintear Strife",
+        "Name": "눈물의 전쟁",
         "Time": "2023/08/07 - 2023/08/21"
     },
     {
         "_id": 113,
-        "Name": "Adrift in Astral Seas",
+        "Name": "고독한 천공 항행",
         "Time": "2023/07/24 - 2023/08/07"
     },
     {
         "_id": 112,
-        "Name": "Stormquell",
+        "Name": "잦아든 폭풍",
         "Time": "2023/07/10 - 2023/07/24"
     },
     {
         "_id": 111,
-        "Name": "Hyperborean Search for Warmth",
+        "Name": "불을 찾는 얼음",
         "Time": "2023/06/26 - 2023/07/10"
     },
     {
         "_id": 110,
-        "Name": "Coldiron Tribulation",
+        "Name": "한철 연마",
         "Time": "2023/06/12 - 2023/06/26"
     },
     {
         "_id": 100,
-        "Name": "The Last Vestiges of Towering Citadel",
+        "Name": "영원의 도시에 남겨진 비밀",
         "Time": " - "
     },
     {
         "_id": 900,
-        "Name": "The Voyage of Navis Astriger",
+        "Name": "불사의 약 원정기",
         "Time": " - "
     }
 ]
@@ -5253,28 +5253,28 @@ var _chaosschedule = [
 var _chaoshp = {
     "1": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             38428,
@@ -5351,28 +5351,28 @@ var _chaoshp = {
     },
     "2": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             44611,
@@ -5449,28 +5449,28 @@ var _chaoshp = {
     },
     "3": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             46495,
@@ -5547,28 +5547,28 @@ var _chaoshp = {
     },
     "4": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             53296,
@@ -5645,28 +5645,28 @@ var _chaoshp = {
     },
     "5": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             57930,
@@ -5743,28 +5743,28 @@ var _chaoshp = {
     },
     "6": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             67879,
@@ -5841,28 +5841,28 @@ var _chaoshp = {
     },
     "7": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             79496,
@@ -5939,28 +5939,28 @@ var _chaoshp = {
     },
     "8": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             85135,
@@ -6037,28 +6037,28 @@ var _chaoshp = {
     },
     "9": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             87652,
@@ -6135,28 +6135,28 @@ var _chaoshp = {
     },
     "10": {
         "Name": [
-            "Coldiron Tribulation",
-            "Hyperborean Search for Warmth",
-            "Stormquell",
-            "Adrift in Astral Seas",
-            "Raintear Strife",
-            "Traces of Sanctus Medicus",
-            "Ethereal Shipcraft",
-            "A Shot From the Sky",
-            "Mara and Null",
-            "Living and Flaming Catastrophes",
-            "Ambrosial Arbor's Arrival",
-            "Divine Root Subdual",
-            "Oath of Eternal Alliance",
-            "Sedition of Imbibitor Lunae",
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "한철 연마",
+            "불을 찾는 얼음",
+            "잦아든 폭풍",
+            "고독한 천공 항행",
+            "눈물의 전쟁",
+            "약왕의 화신",
+            "공상으로 만든 배",
+            "하늘을 가르는 화살",
+            "마각의 공겁",
+            "생겁과 화겁",
+            "불멸의 거목 강림",
+            "현근 제압",
+            "영원한 맹세",
+            "음월의 난",
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             83041,
@@ -6233,14 +6233,14 @@ var _chaoshp = {
     },
     "11": {
         "Name": [
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             279942,
@@ -6275,14 +6275,14 @@ var _chaoshp = {
     },
     "12": {
         "Name": [
-            "Enigma in Deep Space",
-            "Light of Reignition",
-            "Dreamland of Longing",
-            "Eve of Wanton Feast",
-            "White Night Chronicles",
-            "Dream Within Dream",
-            "A Song's True Theme (2.2)",
-            "Dissipation of Dreams (2.3)"
+            "심우주에 숨겨진 비밀",
+            "다시 빛나는 불꽃",
+            "애틋한 꿈세계",
+            "찰나의 연회",
+            "백야몽국 연대기",
+            "꿈속의 꿈",
+            "현 외의 소리(2.2)",
+            "끝난 곡조와 흩어진 꿈(2.3)"
         ],
         "Single": [
             363292,
@@ -6352,7 +6352,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Voidranger: Reaver"
+        "4": "허졸•약탈자"
     },
     "8012020": {
         "1": "monsterfigure/Monster_8012020.png",
@@ -6361,7 +6361,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Voidranger: Distorter"
+        "4": "허졸•변조자"
     },
     "8011020": {
         "1": "monsterfigure/Monster_8011020.png",
@@ -6370,7 +6370,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Antibaryon"
+        "4": "반중입자"
     },
     "8013010": {
         "1": "monsterfigure/Monster_8013010.png",
@@ -6380,7 +6380,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Voidranger: Trampler"
+        "4": "허졸•유린자"
     },
     "8011010": {
         "1": "monsterfigure/Monster_8011010.png",
@@ -6389,7 +6389,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Baryon"
+        "4": "중입자"
     },
     "1012020": {
         "1": "monsterfigure/Monster_1012020.png",
@@ -6398,7 +6398,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Automaton Spider"
+        "4": "자동 기갑병•스파이더"
     },
     "1012010": {
         "1": "monsterfigure/Monster_1012010.png",
@@ -6407,7 +6407,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Hound"
+        "4": "자동 기갑병•워하운드"
     },
     "1002050": {
         "1": "monsterfigure/Monster_1002050.png",
@@ -6416,7 +6416,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Silvermane Gunner"
+        "4": "실버메인 사격병"
     },
     "1013020": {
         "1": "monsterfigure/Monster_1013020.png",
@@ -6426,7 +6426,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Automaton Direwolf"
+        "4": "자동 기갑병•다이어울프"
     },
     "8001010": {
         "1": "monsterfigure/Monster_8001010.png",
@@ -6435,7 +6435,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn"
+        "4": "염화 조물"
     },
     "1022010": {
         "1": "monsterfigure/Monster_1022010.png",
@@ -6445,7 +6445,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Everwinter Shadewalker"
+        "4": "영원한 겨울의 재난"
     },
     "8001020": {
         "1": "monsterfigure/Monster_8001020.png",
@@ -6454,7 +6454,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn"
+        "4": "서리 조물"
     },
     "8003010": {
         "1": "monsterfigure/Monster_8003010.png",
@@ -6464,7 +6464,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Ice Out of Space"
+        "4": "외우주의 얼음"
     },
     "1002040": {
         "1": "monsterfigure/Monster_1002040.png",
@@ -6473,7 +6473,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Soldier"
+        "4": "실버메인 근위병"
     },
     "1004030": {
         "1": "monsterfigure/Monster_1004030.png",
@@ -6483,7 +6483,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Bronya"
+        "4": "브로냐"
     },
     "1012030": {
         "1": "monsterfigure/Monster_1012030.png",
@@ -6493,7 +6493,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Automaton Beetle"
+        "4": "자동 기갑병•비틀"
     },
     "1013010": {
         "1": "monsterfigure/Monster_1013010.png",
@@ -6503,7 +6503,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Automaton Grizzly"
+        "4": "자동 기갑병•그리즐리"
     },
     "1022020": {
         "1": "monsterfigure/Monster_1022020.png",
@@ -6513,7 +6513,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Incineration Shadewalker"
+        "4": "불의 재난"
     },
     "1023010": {
         "1": "monsterfigure/Monster_1023010.png",
@@ -6523,7 +6523,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Searing Prowler"
+        "4": "화염의 부랑자"
     },
     "8003020": {
         "1": "monsterfigure/Monster_8003020.png",
@@ -6533,7 +6533,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Blaze Out of Space"
+        "4": "외우주의 화염"
     },
     "1003010": {
         "1": "monsterfigure/Monster_1003010.png",
@@ -6543,7 +6543,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Silvermane Lieutenant"
+        "4": "실버메인 사관"
     },
     "8002010": {
         "1": "monsterfigure/Monster_8002010.png",
@@ -6553,7 +6553,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Imaginary Weaver"
+        "4": "허수 방직꾼"
     },
     "8003030": {
         "1": "monsterfigure/Monster_8003030.png",
@@ -6563,7 +6563,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Guardian Shadow"
+        "4": "수호자의 그림자"
     },
     "1002030": {
         "1": "monsterfigure/Monster_1002030.png",
@@ -6573,7 +6573,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Silvermane Cannoneer"
+        "4": "실버메인 포격병"
     },
     "8012030": {
         "1": "monsterfigure/Monster_8012030.png",
@@ -6583,7 +6583,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Voidranger: Eliminator"
+        "4": "허졸•말살자"
     },
     "1023020": {
         "1": "monsterfigure/Monster_1023020.png",
@@ -6593,7 +6593,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Frigid Prowler"
+        "4": "혹한의 부랑자"
     },
     "1002020": {
         "1": "monsterfigure/Monster_1002020.png",
@@ -6603,7 +6603,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Vagrant"
+        "4": "방랑자"
     },
     "1014010": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -6613,7 +6613,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog"
+        "4": "스바로그"
     },
     "1004020": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -6623,7 +6623,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "게파드"
     },
     "1004010": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -6633,7 +6633,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Cocolia"
+        "4": "쿠쿠리아"
     },
     "8001050": {
         "1": "monsterfigure/Monster_8001050.png",
@@ -6642,7 +6642,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Windspawn"
+        "4": "바람 조물"
     },
     "2012010": {
         "1": "monsterfigure/Monster_2012010.png",
@@ -6652,7 +6652,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Illumination Dragonfish"
+        "4": "신들린 기교 • 불빛 용물고기"
     },
     "8001040": {
         "1": "monsterfigure/Monster_8001040.png",
@@ -6661,7 +6661,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Thunderspawn"
+        "4": "우레 조물"
     },
     "2022050": {
         "1": "monsterfigure/Monster_2022050.png",
@@ -6671,7 +6671,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Wooden Lupus"
+        "4": "풍요의 요수•규목"
     },
     "2002010": {
         "1": "monsterfigure/Monster_2002010.png",
@@ -6681,7 +6681,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knights Patroller"
+        "4": "운기군 순찰병"
     },
     "2022060": {
         "1": "monsterfigure/Monster_2022060.png",
@@ -6691,7 +6691,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Ballistarius"
+        "4": "「약왕의 비전」 기원사"
     },
     "2013010": {
         "1": "monsterfigure/Monster_2013010.png",
@@ -6701,7 +6701,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Aurumaton Gatekeeper"
+        "4": "문지기 금 조각상"
     },
     "2004020": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -6711,7 +6711,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing"
+        "4": "운기 효위(驍衛)•연경"
     },
     "202202003": {
         "1": "monsterfigure/Monster_2022020.png",
@@ -6720,7 +6720,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Internal Alchemist",
+        "4": "「약왕의 비전」 내단사",
         "5": 1.16667
     },
     "201301002": {
@@ -6731,7 +6731,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Aurumaton Gatekeeper",
+        "4": "문지기 금 조각상",
         "5": 1.7
     },
     "202302001": {
@@ -6742,7 +6742,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape",
+        "4": "풍요의 요수•장우",
         "5": 0.75
     },
     "800101006": {
@@ -6752,7 +6752,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Flamespawn",
+        "4": "염화 조물",
         "5": 2.75
     },
     "800105001": {
@@ -6762,7 +6762,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Windspawn",
+        "4": "바람 조물",
         "5": 2.75
     },
     "800104001": {
@@ -6772,7 +6772,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Thunderspawn",
+        "4": "우레 조물",
         "5": 2.75
     },
     "800102008": {
@@ -6782,7 +6782,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Frostspawn",
+        "4": "서리 조물",
         "5": 2.75
     },
     "2022070": {
@@ -6793,7 +6793,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Twig of Wintry Wind"
+        "4": "소슬바람의 가지"
     },
     "2022090": {
         "1": "monsterfigure/Monster_2022090.png",
@@ -6802,7 +6802,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Twig of Glorious Blooms"
+        "4": "무성한 꽃의 가지"
     },
     "2024010": {
         "1": "monsterfigure/Monster_2024010.png",
@@ -6812,7 +6812,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Abundant Ebon Deer"
+        "4": "풍요 현록"
     },
     "2022010": {
         "1": "monsterfigure/Monster_2022010.png",
@@ -6822,7 +6822,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mara-Struck Soldier"
+        "4": "마각의 몸 병사"
     },
     "202301008": {
         "1": "monsterfigure/Monster_2023010.png",
@@ -6832,7 +6832,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Shape Shifter"
+        "4": "「약왕의 비전」 조형자"
     },
     "2022040": {
         "1": "monsterfigure/Monster_2022040.png",
@@ -6842,7 +6842,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Golden Hound"
+        "4": "풍요의 요수•누금"
     },
     "2023020": {
         "1": "monsterfigure/Monster_2023020.png",
@@ -6852,7 +6852,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Abundance Sprite: Malefic Ape"
+        "4": "풍요의 요수•장우"
     },
     "201201003": {
         "1": "monsterfigure/Monster_2012010.png",
@@ -6862,7 +6862,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Illumination Dragonfish",
+        "4": "신들린 기교 • 불빛 용물고기",
         "5": 1.2
     },
     "202303001": {
@@ -6873,7 +6873,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended",
+        "4": "승로천인",
         "5": 2.72727
     },
     "201102001": {
@@ -6883,7 +6883,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Golden Cloud Toad",
+        "4": "신들린 기교 • 구름 금두꺼비",
         "5": 27.77778
     },
     "200401003": {
@@ -6894,7 +6894,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「스텔라론 헌터」 카프카",
         "5": 1.60714
     },
     "201101001": {
@@ -6904,7 +6904,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Obedient Dracolion",
+        "4": "신들린 기교 • 온순한 산예",
         "5": 27.77778
     },
     "8003040": {
@@ -6915,7 +6915,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Decaying Shadow"
+        "4": "잠식자의 그림자"
     },
     "8003050": {
         "1": "monsterfigure/Monster_8003050.png",
@@ -6925,7 +6925,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stormbringer"
+        "4": "바람 소환사"
     },
     "8001030": {
         "1": "monsterfigure/Monster_8001030.png",
@@ -6934,7 +6934,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mask of No Thought"
+        "4": "무상의 가면"
     },
     "2023010": {
         "1": "monsterfigure/Monster_2023010.png",
@@ -6944,7 +6944,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Shape Shifter"
+        "4": "「약왕의 비전」 조형자"
     },
     "2011010": {
         "1": "monsterfigure/Monster_2011010.png",
@@ -6953,7 +6953,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Obedient Dracolion"
+        "4": "신들린 기교 • 온순한 산예"
     },
     "2011020": {
         "1": "monsterfigure/Monster_2011020.png",
@@ -6962,7 +6962,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Entranced Ingenium: Golden Cloud Toad"
+        "4": "신들린 기교 • 구름 금두꺼비"
     },
     "2004010": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -6972,7 +6972,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka"
+        "4": "「스텔라론 헌터」 카프카"
     },
     "1012021": {
         "1": "monsterfigure/Monster_1012020.png",
@@ -6981,7 +6981,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Automaton Spider"
+        "4": "자동 기갑병•스파이더"
     },
     "2022020": {
         "1": "monsterfigure/Monster_2022020.png",
@@ -6990,7 +6990,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Disciples of Sanctus Medicus: Internal Alchemist"
+        "4": "「약왕의 비전」 내단사"
     },
     "2023030": {
         "1": "monsterfigure/Monster_2023030.png",
@@ -7000,7 +7000,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "The Ascended"
+        "4": "승로천인"
     },
     "200402002": {
         "1": "monsterfigure/Monster_2004020.png",
@@ -7010,7 +7010,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing",
+        "4": "운기 효위(驍衛)•연경",
         "5": 1.5
     },
     "8032020": {
@@ -7021,7 +7021,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Grunt: Security Personnel"
+        "4": "일반 직원•보안 요원"
     },
     "8033010": {
         "1": "monsterfigure/Monster_8033010.png",
@@ -7031,7 +7031,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Senior Staff: Team Leader"
+        "4": "베테랑 직원•팀장"
     },
     "8032010": {
         "1": "monsterfigure/Monster_8032010.png",
@@ -7040,7 +7040,7 @@ var _monster = {
             "Ice"
         ],
         "3": 1,
-        "4": "Grunt: Field Personnel"
+        "4": "일반 직원•현장 요원"
     },
     "8024011": {
         "1": "monsterfigure/Monster_8024010.png",
@@ -7050,7 +7050,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Swarm: True Sting"
+        "4": "곤충 떼•완전체 칩충"
     },
     "2022110": {
         "1": "monsterfigure/Monster_2022110.png",
@@ -7060,7 +7060,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Mara-Struck Warden"
+        "4": "마각 무관"
     },
     "2002030": {
         "1": "monsterfigure/Monster_2002030.png",
@@ -7070,7 +7070,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Wraith Warden"
+        "4": "명부 무관"
     },
     "2013020": {
         "1": "monsterfigure/Monster_2013020.png",
@@ -7080,7 +7080,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Aurumaton Spectral Envoy"
+        "4": "금 조각상•저승사자"
     },
     "3024010": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -7090,7 +7090,7 @@ var _monster = {
             "Ice"
         ],
         "3": 2,
-        "4": "Argenti"
+        "4": "아젠티"
     },
     "200401004": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -7100,7 +7100,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「스텔라론 헌터」 카프카",
         "5": 1.42857
     },
     "3002010": {
@@ -7111,7 +7111,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Mr. Domescreen"
+        "4": "나쁜꿈 극단의 Mr. 라운드 스크린"
     },
     "3003010": {
         "1": "monsterfigure/Monster_3003010.png",
@@ -7121,7 +7121,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Beyond Overcooked"
+        "4": "나쁜꿈 극단의 오버쿡"
     },
     "3002030": {
         "1": "monsterfigure/Monster_3002030.png",
@@ -7131,7 +7131,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Bubble Hound"
+        "4": "나쁜꿈 극단의 버블 도그"
     },
     "8022010": {
         "1": "monsterfigure/Monster_8022010.png",
@@ -7140,7 +7140,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Juvenile Sting"
+        "4": "미성숙 칩충"
     },
     "8022020": {
         "1": "monsterfigure/Monster_8022020.png",
@@ -7150,7 +7150,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Lesser Sting"
+        "4": "불완전 칩충"
     },
     "3001010": {
         "1": "monsterfigure/Monster_3001010.png",
@@ -7159,7 +7159,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Spring Loader"
+        "4": "나쁜꿈 극단의 스프링 딜러"
     },
     "3003020": {
         "1": "monsterfigure/Monster_3003020.png",
@@ -7169,7 +7169,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Sweet Gorilla"
+        "4": "나쁜꿈 극단의 스위트 고릴라"
     },
     "101401009": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -7179,7 +7179,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog",
+        "4": "스바로그",
         "5": 1.4375
     },
     "3024020": {
@@ -7190,7 +7190,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Sam"
+        "4": "「스텔라론 헌터」 샘"
     },
     "100402005": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -7200,7 +7200,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard",
+        "4": "게파드",
         "5": 1.54546
     },
     "3014020": {
@@ -7211,7 +7211,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Memory Zone Meme \"Something Unto Death\""
+        "4": "기억의 영역 밈 「무엇이 죽음으로 향하는가」"
     },
     "100401004": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -7221,7 +7221,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Cocolia",
+        "4": "쿠쿠리아",
         "5": 1.14286
     },
     "200402006": {
@@ -7232,7 +7232,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Cloud Knight Lieutenant: Yanqing",
+        "4": "운기 효위(驍衛)•연경",
         "5": 1.66667
     },
     "3013010": {
@@ -7243,7 +7243,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Shell of Faded Rage\""
+        "4": "기억의 영역 밈 「사그라진 분노의 껍데기」"
     },
     "3002040": {
         "1": "monsterfigure/Monster_3002040.png",
@@ -7252,7 +7252,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 1,
-        "4": "Dreamjolt Troupe's Winder Goon"
+        "4": "나쁜꿈 극단의 태엽 폭도"
     },
     "100403002": {
         "1": "monsterfigure/Monster_1004030.png",
@@ -7262,7 +7262,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Bronya",
+        "4": "브로냐",
         "5": 1.41667
     },
     "8034010": {
@@ -7273,7 +7273,7 @@ var _monster = {
             "Elec"
         ],
         "3": 2,
-        "4": "Ten Stonehearts: Aventurine of Stratagems"
+        "4": "「10인의 스톤하트」 모략의 사금"
     },
     "3003050": {
         "1": "monsterfigure/Monster_3003050.png",
@@ -7283,7 +7283,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Present Inebriated in Revelry\""
+        "4": "「축제에 취한 현재」"
     },
     "3012010": {
         "1": "monsterfigure/Monster_3012010.png",
@@ -7293,7 +7293,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Something In The Mirror\""
+        "4": "기억의 영역 밈 「무엇이 거울 속에 숨어 있는가」"
     },
     "3003030": {
         "1": "monsterfigure/Monster_3003030.png",
@@ -7303,7 +7303,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Past Confined and Caged\""
+        "4": "「새장에 갇힌 과거」"
     },
     "3003040": {
         "1": "monsterfigure/Monster_3003040.png",
@@ -7313,7 +7313,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "\"Tomorrow in Harmonious Chords\""
+        "4": "「같은 음률의 미래」"
     },
     "101401012": {
         "1": "monsterfigure/Monster_1014010.png",
@@ -7323,7 +7323,7 @@ var _monster = {
             "Wind"
         ],
         "3": 1,
-        "4": "Svarog",
+        "4": "스바로그",
         "5": 1.625
     },
     "100402010": {
@@ -7334,7 +7334,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard",
+        "4": "게파드",
         "5": 2.18182
     },
     "200401007": {
@@ -7345,7 +7345,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「스텔라론 헌터」 카프카",
         "5": 2.0
     },
     "3011010": {
@@ -7355,7 +7355,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Allseer\""
+        "4": "기억의 영역 밈 「어디에나 존재하는 시선」"
     },
     "3012040": {
         "1": "monsterfigure/Monster_3012040.png",
@@ -7364,7 +7364,7 @@ var _monster = {
             "Fire"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Insatiable Vanity\""
+        "4": "기억의 영역 밈 「영원히 채워지지 않는 허영」"
     },
     "3012020": {
         "1": "monsterfigure/Monster_3012020.png",
@@ -7374,13 +7374,13 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "Memory Zone Meme \"Heartbreaker\""
+        "4": "기억의 영역 밈 「산산조각난 내 마음」"
     },
     "3004010": {
         "1": "monsterfigure/Monster_Marionette.png",
         "2": [],
         "3": 2,
-        "4": "The Past, Present, and Eternal Show"
+        "4": "과거, 현재, 영원히 존재하는 연극"
     },
     "3003051": {
         "1": "monsterfigure/Monster_3003050.png",
@@ -7390,7 +7390,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Present Inebriated in Revelry\""
+        "4": "「축제에 취한 현재」"
     },
     "3003041": {
         "1": "monsterfigure/Monster_3003040.png",
@@ -7400,7 +7400,7 @@ var _monster = {
             "Elec"
         ],
         "3": 1,
-        "4": "\"Tomorrow in Harmonious Chords\""
+        "4": "「같은 음률의 미래」"
     },
     "3003031": {
         "1": "monsterfigure/Monster_3003030.png",
@@ -7410,7 +7410,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "\"Past Confined and Caged\""
+        "4": "「새장에 갇힌 과거」"
     },
     "200401006": {
         "1": "monsterfigure/Monster_2004010.png",
@@ -7420,7 +7420,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Stellaron Hunter: Kafka",
+        "4": "「스텔라론 헌터」 카프카",
         "5": 1.21429
     }
 }

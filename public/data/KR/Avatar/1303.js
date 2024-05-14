@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130301": {
         "Pre": {
-            "Name": "Threading Fragrance",
+            "Name": "그윽한 일침",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @<b>#1[p]</b># of Ruan Mei's ATK to a single target enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 완•매 공격력의 @<b>#1[p]</b>#만큼 얼음 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130302": {
         "Pre": {
-            "Name": "String Sings Slow Swirls",
+            "Name": "우아한 연주",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Support",
-            "Desc": "After using her Skill, Ruan Mei gains Overtone, lasting for <b>#3[f]</b> turn(s). This duration reduces by 1 at the start of Ruan Mei's every turn. When Ruan Mei has Overtone, all allies' DMG increases by @<b>#1[p]</b># and Weakness Break Efficiency increases by <b>#2[p]</b>.",
+            "Type": "전투 스킬",
+            "Tag": "서포트",
+            "Desc": "전투 스킬 발동 후 완•매는 [현의 여음]을 획득한다. 지속 시간: <b>#3[f]</b>턴. 완•매의 턴이 시작될 때마다 지속 턴 수가 1 감소한다. 완•매가 [현의 여음]을 보유하면 모든 아군의 피해가 @<b>#1[p]</b># 증가하며 약점 격파 효율이 <b>#2[p]</b> 증가한다",
             "Params": [
                 [
                     0.16,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "130303": {
         "Pre": {
-            "Name": "Petals to Stream, Repose in Dream",
+            "Name": "꽃잎에 인 물결, 옷을 물들인 꽃",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Ruan Mei deploys a field that lasts for <b>#2[f]</b> turns. The field's duration decreases by 1 at the start of her turn.<br>While inside the field, all allies' All-Type RES PEN increases by @<b>#1[p]</b># and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from <u>Weakness Break</u>, Thanatoplum Rebloom is triggered, extending the duration of their <u>Weakness Break</u>, <u>delaying their action</u> by an amount equal to <b>#3[p]</b> of Ruan Mei's Break Effect plus <b>#4[p]</b>, and dealing Break DMG equal to @<b>#5[p]</b># of Ruan Mei's Ice <u>Break DMG</u>.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from <u>Weakness Break</u>.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.<br><br>@<b>Action delayed</b>#<br>Increases the target's waiting interval before the next action.<br><br>@<b>Break DMG</b>#<br>Break DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.<br>Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "완•매가 <b>#2[f]</b>턴간 결계를 펼치고, 자신의 턴이 시작될 때마다 지속 턴 수가 1 감소한다.<br>결계 안에 있는 모든 아군의 모든 속성 저항 관통이 @<b>#1[p]</b># 증가하고, 공격 시 적에게 [다시 핀 매화]를 부여한다.<br>[다시 핀 매화]는 적이 <u>약점 격파 상태</u>에서 회복하려고 할 때 발동하며, 목표의 <u>약점 격파 상태</u>를 연장하고 <u>행동 게이지를 감소</u>시킨다. 감소 수치는 완매 격파 특수효과의 <b>#3[p]</b>에 <b>#4[p]</b>를 더한 값이며, 해당 목표에게 격파 피해를 완•매의 얼음 속성 <u>격파 피해</u>의 @<b>#5[p]</b>#만큼 가한다.<br>적이 <u>약점 격파 상태</u>에서 회복하기 전까지는 [다시 핀 매화]를 추가로 부여할 수 없다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다<br><br>@<b>행동 게이지 감소</b>#<br>목표의 다음 행동 전 대기 간격을 연장한다<br><br>@<b>격파 피해</b>#<br>격파 특수효과, 목표의 강인성 최대치, 캐릭터 레벨이 높을수록 가하는 격파 피해가 증가한다.<br>격파 피해는 치명타가 발동하지 않으며, 피해 증가류 효과의 영향을 받지 않는다",
             "Params": [
                 [
                     0.15,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "130304": {
         "Pre": {
-            "Name": "Somatotypical Helix",
+            "Name": "프랙탈 나선",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Increases SPD by @<b>#1[p]</b># for the team (excluding this character). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to @<b>#2[p]</b># of her Ice <u>Break DMG</u>.",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "자신을 제외한 동료의 속도가 @<b>#1[p]</b># 증가한다. 모든 아군이 적의 약점을 격파하면 완•매는 해당 목표에게 자신의 얼음 속성 격파 피해의 @<b>#2[p]</b>#만큼 <u>격파 피해</u>를 가한다",
             "Params": [
                 [
                     0.08,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "130306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "130307": {
         "Pre": {
-            "Name": "Silken Serenade",
+            "Name": "매무새를 가다듬으며",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using the Technique, gains Silken Serenade. At the start of the next battle, automatically triggers the Skill for <b>#1[f]</b> time(s) without consuming Skill Points.<br>In Simulated Universe or Divergent Universe, when Ruan Mei has Silken Serenade, the team actively attacking enemies will always be regarded as attacking their Weakness to enter battle, and this attack can reduce all enemies' Toughness regardless of Weakness types. When breaking Weakness, triggers Weakness Break Effect corresponding to the attacker's Type. For every Blessing in possession (up to a maximum of <b>#4[f]</b> Blessings), additionally increases the Toughness Reduction of this attack by <b>#2[p]</b>. After breaking an enemy target's Weakness, additionally deals to the enemy target Break DMG equal to <b>#3[p]</b> of Ruan Mei's Ice Break DMG.",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술을 사용하면 [매무새를 가다듬으며]를 획득하고 다음 전투가 시작될 때 자동으로 전투 스킬을 <b>#1[f]</b>회 발동하며, 이번 발동은 전투 스킬 포인트를 소모하지 않는다.<br>시뮬레이션 우주 및 차분화 우주에서 완•매가 [매무새를 가다듬으며]를 보유했을 때 아군이 적을 선공하면 약점을 이용해 전투에 진입한 것으로 간주되며, 이번 공격은 약점 속성을 무시하고 모든 적의 강인성을 감소시킨다. 약점을 격파하면 공격자 속성의 약점 격파 효과를 발동한다. 축복을 1개 보유할 때마다 이번 공격의 강인성 감소 수치가 추가로 <b>#2[p]</b> 증가하고, 적의 약점을 격파한 후 해당 적에게 격파 피해를 완•매의 얼음 속성 격파 피해의 <b>#3[p]</b>만큼 가한다. (최대 <b>#4[f]</b>개의 축복까지 계산)",
             "Params": [
                 [
                     1.0,
@@ -406,18 +406,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Inert Respiration",
-                "Desc": "Increases Break Effect by <b><color style='color:#f29e38'>20.0%</color></b> for all allies.",
+                "Name": "물체 호흡 중",
+                "Desc": "모든 아군의 격파 특수효과가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1303_SkillTree1"
             },
             "Tree2": {
-                "Name": "Days Wane, Thoughts Wax",
-                "Desc": "Ruan Mei regenerates <b><color style='color:#f29e38'>5.0</color></b> Energy at the start of her turn.",
+                "Name": "해가 질수록 늘어나는 생각",
+                "Desc": "완•매의 턴 시작 시 자신의 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1303_SkillTree2"
             },
             "Tree3": {
-                "Name": "Candle Lights on Still Waters",
-                "Desc": "In battle, for every <b><color style='color:#f29e38'>10.0%</color></b> of Ruan Mei's Break Effect that exceeds <b><color style='color:#f29e38'>120.0%</color></b>, her Skill additionally increases allies' DMG by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum of <b><color style='color:#f29e38'>36.0%</color></b>.",
+                "Name": "수면에 일렁이는 촛불",
+                "Desc": "전투 중 완•매의 격파 특수효과가 <b><color style='color:#f29e38'>120.0%</color></b>를 초과할 시 <b><color style='color:#f29e38'>10.0%</color></b> 초과할 때마다 전투 스킬로 인한 모든 아군의 피해 증가 효과가 추가로 <b><color style='color:#f29e38'>6.0%</color></b> 증가한다. (최대 <b><color style='color:#f29e38'>36.0%</color></b>까지 증가)",
                 "Icon": "SkillIcon_1303_SkillTree3"
             }
         }
@@ -428,48 +428,48 @@ var _avatarrank_ = {
     "130301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Neuronic Embroidery",
-            "Desc": "While the Ultimate's field is deployed, the DMG dealt by all allies ignores <b><color style='color:#f29e38'>20.0%</color></b> of the target's DEF.",
+            "Name": "신경망 자수",
+            "Desc": "필살기로 펼친 결계가 활성화되는 동안 모든 아군이 가하는 피해는 목표의 방어력을 <b><color style='color:#f29e38'>20.0%</color></b> 무시한다",
             "Icon": "SkillIcon_1303_Rank1"
         }
     },
     "130302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Reedside Promenade",
-            "Desc": "With Ruan Mei on the field, all allies increase their ATK by <b><color style='color:#f29e38'>40.0%</color></b> when dealing DMG to enemies with Weakness Break.",
+            "Name": "갈대밭을 거닐며",
+            "Desc": "완•매가 필드에 있으면 모든 아군이 약점 격파 상태의 적에게 피해를 가할 때 공격력이 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1303_Rank2"
         }
     },
     "130303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Viridescent Pirouette",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "아른대는 담록빛",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1303_Ultra"
         }
     },
     "130304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Chatoyant Éclat",
-            "Desc": "When an enemy target's Weakness is Broken, Ruan Mei's Break Effect increases by <b><color style='color:#f29e38'>100.0%</color></b> for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Name": "청동거울 앞에서 신을 찾네",
+            "Desc": "적의 약점이 격파될 시 완•매의 격파 특수효과가 <b><color style='color:#f29e38'>100.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴",
             "Icon": "SkillIcon_1303_Rank4"
         }
     },
     "130305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Languid Barrette",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "비녀로 단정히 다듬은 머리",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1303_BP"
         }
     },
     "130306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Sash Cascade",
-            "Desc": "Extends the duration of the Ultimate's field by <b><color style='color:#f29e38'>1.0</color></b> turn(s). The Talent's Break DMG multiplier additionally increases by <b><color style='color:#f29e38'>200.0%</color></b>.",
+            "Name": "반쯤 내린 면사, 땅에 떨군 부채",
+            "Desc": "필살기로 펼친 결계의 지속 시간이 <b><color style='color:#f29e38'>1.0</color></b>턴 연장된다. 특성이 가하는 격파 피해 배율이 추가로 <b><color style='color:#f29e38'>200.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1303_Rank6"
         }
     }

@@ -6770,16 +6770,16 @@ var _achievement = [
         "_id": 4043301,
         "Ver": 2.3,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "풍선, 내일을 향해——",
+        "Desc": "{TEXTJOIN#87}에 있는 특수한 스톤 보스 풍선 터뜨리기",
         "Reward": 5
     },
     {
         "_id": 4043302,
         "Ver": 2.3,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "연주부가 아니라 아쉽네",
+        "Desc": "{TEXTJOIN#87}에 있는 시계 「보스」 구하기",
         "Reward": 5
     },
     {
@@ -6818,48 +6818,48 @@ var _achievement = [
         "_id": 4053304,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "예상치 못한 사진",
+        "Desc": "「종이새 팡팡」 이벤트에서 단체 사진 찍기",
         "Reward": 10
     },
     {
         "_id": 4053305,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "오메가루비",
+        "Desc": "「종이새 팡팡」 이벤트에서 은랑 새, 반디 새, 개척자 새를 같은 오락기에 두기",
         "Reward": 5
     },
     {
         "_id": 4053306,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "알파사파이어",
+        "Desc": "「종이새 팡팡」 이벤트에서 개척자 새, Mar. 7th 새를 인접한 오락기에 두기",
         "Reward": 5
     },
     {
         "_id": 4053307,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "이 정도론 끄떡없지",
+        "Desc": "「종이새 팡팡」 이벤트의 단일 대전에서 종이새 스킬 30.0회 발동하기",
         "Reward": 5
     },
     {
         "_id": 4053308,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "앵그리 종이새",
+        "Desc": "「종이새 팡팡」 이벤트의 단일 대전에서 수동으로 폭탄 조합 15.0회 발동하기",
         "Reward": 5
     },
     {
         "_id": 4053309,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "새! 새! 새!",
+        "Desc": "「종이새 팡팡」 이벤트의 단일 대전에서 새의 전투력 300.0 달성하기",
         "Reward": 5
     },
     {
@@ -6986,24 +6986,24 @@ var _achievement = [
         "_id": 4073301,
         "Ver": 2.3,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "축제의 별 특별 프로젝트",
+        "Desc": "토파즈&복순이, Dr. 레이시오, 어벤츄린, 제이드가 동시에 포함된 파티 조합으로 전투에서 1.0회 승리하기",
         "Reward": 5
     },
     {
         "_id": 4073302,
         "Ver": 2.3,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "≪Save the Cat!≫",
+        "Desc": "은랑, 블레이드, 카프카, 반디가 동시에 포함된 파티 조합으로 전투에서 1.0회 승리하기",
         "Reward": 5
     },
     {
         "_id": 4073303,
         "Ver": 2.3,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "더 컨트랙터",
+        "Desc": "단일 전투에서 아군이 제이드의 전투 스킬 [빚 수금업자] 효과 보유 시 현재 HP를 1.0까지 소모하기",
         "Reward": 5
     },
     {
@@ -7018,8 +7018,8 @@ var _achievement = [
         "_id": 4073305,
         "Ver": 2.3,
         "Series": 7,
-        "Name": "",
-        "Desc": "",
+        "Name": "바다를 불태우리!",
+        "Desc": "단일 전투에서 기갑 「샘」이 「완전 연소」 상태 종료 전에 [반딧불이 타입 Ⅳ-데스 스타 과부하] 4.0회 발동하기",
         "Reward": 5
     },
     {
@@ -7090,55 +7090,55 @@ var _option = [
 var _achievementseries = [
     {
         "_id": 1,
-        "Name": "I, Trailblazer",
+        "Name": "나, 개척자",
         "Icon": "CultivateAchievementIcon.png",
         "Count": 23
     },
     {
         "_id": 2,
-        "Name": "Vestige of Luminflux",
+        "Name": "유성의 흔적",
         "Icon": "CollectAchievementIcon.png",
         "Count": 13
     },
     {
         "_id": 3,
-        "Name": "The Rail Unto the Stars",
+        "Name": "뭇별로 향하는 궤도",
         "Icon": "MainLineAchievementIcon.png",
         "Count": 41
     },
     {
         "_id": 4,
-        "Name": "Fathom the Unfathomable",
+        "Name": "신비에 대한 탐구",
         "Icon": "ExploreAchievementIcon.png",
         "Count": 106
     },
     {
         "_id": 5,
-        "Name": "The Memories We Share",
+        "Name": "너와 동행한 추억",
         "Icon": "ReputationAchievementIcon.png",
         "Count": 305
     },
     {
         "_id": 6,
-        "Name": "Glory of the Unyielding",
+        "Name": "굴복하지 않는 자의 영광",
         "Icon": "ChallengeAchievementIcon.png",
         "Count": 12
     },
     {
         "_id": 7,
-        "Name": "Eager for Battle",
+        "Name": "솟구치는 전의",
         "Icon": "BattleAchievementIcon.png",
         "Count": 165
     },
     {
         "_id": 8,
-        "Name": "Moment of Joy",
+        "Name": "순간의 환락",
         "Icon": "TrackAchievementIcon.png",
         "Count": 77
     },
     {
         "_id": 9,
-        "Name": "Universe in a Nutshell",
+        "Name": "껍질 속 우주",
         "Icon": "RougeAchievementIcon.png",
         "Count": 139
     }

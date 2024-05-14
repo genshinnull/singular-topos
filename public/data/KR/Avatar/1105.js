@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110501": {
         "Pre": {
-            "Name": "Behind the Kindness",
+            "Name": "인자함의 이면",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Natasha's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 나타샤 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110502": {
         "Pre": {
-            "Name": "Love, Heal, and Choose",
+            "Name": "사랑, 구조와 선택",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Restores a single ally for @<b>#1[p]</b># of Natasha's Max HP plus @<b>#4[f]</b>#. Restores the ally for another @<b>#2[p]</b># of Natasha's Max HP plus @<b>#5[f]</b># at the beginning of each turn for <b>#3[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "지정된 단일 아군의 HP를 즉시 나타샤 HP 최대치의 @<b>#1[p]</b>#+@<b>#4[f]</b>#만큼 회복하고, 턴이 시작될 때마다 대상의 HP를 나타샤 HP 최대치의 @<b>#2[p]</b>#+@<b>#5[f]</b>#만큼 회복한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     0.07,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "110503": {
         "Pre": {
-            "Name": "Gift of Rebirth",
+            "Name": "신생의 의례",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Heals all allies for @<b>#1[p]</b># of Natasha's Max HP plus @<b>#2[f]</b>#.",
+            "Type": "필살기",
+            "Tag": "회복",
+            "Desc": "모든 아군이 즉시 나타샤 HP 최대치 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼의 HP를 회복한다",
             "Params": [
                 [
                     0.092,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110504": {
         "Pre": {
-            "Name": "Innervation",
+            "Name": "생기발랄",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When healing allies with HP percentage at <b>#1[p]</b> or lower, increases Natasha's Outgoing Healing by @<b>#2[p]</b>#. This effect also works on continuous healing.",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "현재 HP 백분율이 <b>#1[p]</b> 이하인 아군에게 치유 제공 시 나타샤의 치유량이 @<b>#2[p]</b># 증가한다. 해당 효과는 지속 치유 효과에도 적용된다",
             "Params": [
                 [
                     0.3,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "110506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "110507": {
         "Pre": {
-            "Name": "Hypnosis Research",
+            "Name": "최면 연구",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Physical DMG equal to <b>#4[p]</b> of Natasha's ATK to a random enemy, with a <b>#1[p]</b> <u>base chance</u> to Weaken all enemies.<br>While Weakened, enemies deal <b>#2[p]</b> less DMG to allies for <b>#3[f]</b> turn(s).",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 임의의 단일 적에게 나타샤 공격력 <b>#4[p]</b>만큼의 물리 속성 피해를 준다. 동시에 <b>#1[p]</b>의 <u>기본 확률</u>로 각 단일 적을 허약 상태에 빠트린다.<br>허약 상태의 적은 아군에게 가하는 피해가 <b>#2[p]</b> 감소한다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.0,
@@ -391,18 +391,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Soothe",
-                "Desc": "The Skill removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally.",
+                "Name": "완화",
+                "Desc": "전투 스킬 발동 시 지정된 단일 아군의 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>개 해제한다",
                 "Icon": "SkillIcon_1105_SkillTree1"
             },
             "Tree2": {
-                "Name": "Healer",
-                "Desc": "Natasha's Outgoing Healing increases by <b><color style='color:#f29e38'>10.0%</color></b>.",
+                "Name": "의사",
+                "Desc": "나타샤가 제공하는 치유량이 <b><color style='color:#f29e38'>10.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1105_SkillTree2"
             },
             "Tree3": {
-                "Name": "Recuperation",
-                "Desc": "Increases the duration of Skill's continuous healing effect for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "회복",
+                "Desc": "전투 스킬 발동으로 생긴 지속 회복 효과를 <b><color style='color:#f29e38'>1.0</color></b>턴 연장한다",
                 "Icon": "SkillIcon_1105_SkillTree3"
             }
         }
@@ -413,48 +413,48 @@ var _avatarrank_ = {
     "110501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Pharmacology Expertise",
-            "Desc": "After being attacked, if the current HP percentage is <b><color style='color:#f29e38'>30.0%</color></b> or lower, heals self for 1 time to restore HP by an amount equal to <b><color style='color:#f29e38'>15.0%</color></b> of Max HP plus <b><color style='color:#f29e38'>400.0</color></b>. This effect can only be triggered 1 time per battle.",
+            "Name": "약리학적 식견",
+            "Desc": "피격 후 현재 HP 백분율이 <b><color style='color:#f29e38'>30.0%</color></b> 이하일 경우 자신에게 치유를 1회 발동하며 자신 HP 최대치 <b><color style='color:#f29e38'>15.0%</color></b>+<b><color style='color:#f29e38'>400.0</color></b>만큼의 HP를 회복한다. 해당 효과는 단일 전투마다 1회만 발동한다",
             "Icon": "SkillIcon_1105_Rank1"
         }
     },
     "110502": {
         "Pre": {
             "Rank": 2,
-            "Name": "Clinical Research",
-            "Desc": "When Natasha uses her Ultimate, grant continuous healing for <b><color style='color:#f29e38'>1.0</color></b> turn(s) to allies whose HP is at <b><color style='color:#f29e38'>30.0%</color></b> or lower. And at the beginning of their turn, their HP is restored by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Natasha's Max HP plus <b><color style='color:#f29e38'>160.0</color></b>.",
+            "Name": "임상시험",
+            "Desc": "필살기 발동 시 현재 HP 백분율이 <b><color style='color:#f29e38'>30.0%</color></b> 이하인 아군에게 <b><color style='color:#f29e38'>1.0</color></b>턴의 지속 치유 효과를 부여하며 목표의 턴이 시작될 때 대상에게 나타샤 HP 최대치 <b><color style='color:#f29e38'>6.0%</color></b>+<b><color style='color:#f29e38'>160.0</color></b>만큼의 HP를 회복한다",
             "Icon": "SkillIcon_1105_Rank2"
         }
     },
     "110503": {
         "Pre": {
             "Rank": 3,
-            "Name": "The Right Cure",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "올바른 처방",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1105_BP"
         }
     },
     "110504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Miracle Cure",
-            "Desc": "After being attacked, regenerates <b><color style='color:#f29e38'>5.0</color></b> extra Energy.",
+            "Name": "뛰어난 의술",
+            "Desc": "피격 후 추가로 에너지를 <b><color style='color:#f29e38'>5.0</color></b>pt 회복한다",
             "Icon": "SkillIcon_1105_Rank4"
         }
     },
     "110505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Preventive Treatment",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "예방 치료",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1105_Ultra"
         }
     },
     "110506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Doctor's Grace",
-            "Desc": "Natasha's Basic ATK additionally deals Physical DMG equal to <b><color style='color:#f29e38'>40.0%</color></b> of her Max HP.",
+            "Name": "의사의 인자함",
+            "Desc": "일반 공격 발동 시 추가로 나타샤 HP 최대치 <b><color style='color:#f29e38'>40.0%</color></b>만큼의 물리 속성 피해를 준다",
             "Icon": "SkillIcon_1105_Rank6"
         }
     }

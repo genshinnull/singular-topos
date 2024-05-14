@@ -6770,16 +6770,16 @@ var _achievement = [
         "_id": 4043301,
         "Ver": 2.3,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Balloons, Towards Tomorrow~",
+        "Desc": "Break the special Boss Stone balloon at {TEXTJOIN#87}",
         "Reward": 5
     },
     {
         "_id": 4043302,
         "Ver": 2.3,
         "Series": 4,
-        "Name": "",
-        "Desc": "",
+        "Name": "Alas, Not a Concert Band",
+        "Desc": "Rescue the Boss Ticker on {TEXTJOIN#87}",
         "Reward": 5
     },
     {
@@ -6818,48 +6818,48 @@ var _achievement = [
         "_id": 4053304,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "Unplanned Group Photo",
+        "Desc": "Take a group photo during the Origami Bird Clash event",
         "Reward": 10
     },
     {
         "_id": 4053305,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "Omega Ruby",
+        "Desc": "During the Origami Bird Clash event, place Silbird Wolf, Birefly, and Trailbirder on arcade machines of the same side",
         "Reward": 5
     },
     {
         "_id": 4053306,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "Alpha Sapphire",
+        "Desc": "During the Origami Bird Clash event, place Trailbirder and March Bird on arcade machines adjacent to each other",
         "Reward": 5
     },
     {
         "_id": 4053307,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "Easy As Pie",
+        "Desc": "During the Origami Bird Clash event, trigger Origami Bird abilities 30.0 time(s) in a single match",
         "Reward": 5
     },
     {
         "_id": 4053308,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "Angry Origami Birds",
+        "Desc": "During the Origami Bird Clash event, manually trigger bomb combos 15.0 time(s) in a single match",
         "Reward": 5
     },
     {
         "_id": 4053309,
         "Ver": 2.3,
         "Series": 5,
-        "Name": "",
-        "Desc": "",
+        "Name": "Bird! Bird! Bird!",
+        "Desc": "During the Origami Bird Clash event, achieve a Combat Power value of 300.0 in a single match",
         "Reward": 5
     },
     {
@@ -6995,7 +6995,7 @@ var _achievement = [
         "Ver": 2.3,
         "Series": 7,
         "Name": "",
-        "Desc": "",
+        "Desc": "Win 1.0 battle with a team comprising Silver Wolf, Blade, Kafka, and Firefly",
         "Reward": 5
     },
     {
@@ -7003,7 +7003,7 @@ var _achievement = [
         "Ver": 2.3,
         "Series": 7,
         "Name": "",
-        "Desc": "",
+        "Desc": "Reduce an ally's HP to 1.0 when they are under the Debt Collector effect from Jade's Skill in a single battle",
         "Reward": 5
     },
     {
@@ -7019,7 +7019,7 @@ var _achievement = [
         "Ver": 2.3,
         "Series": 7,
         "Name": "",
-        "Desc": "",
+        "Desc": "In a single battle, use Firefly Type-IV: Deathstar Overload 4.0 time(s) before the Complete Combustion state ends while using SAM",
         "Reward": 5
     },
     {

@@ -3,7 +3,7 @@
 var _chaos = [
     {
         "_id": 3001,
-        "Name": "Stormwind Knight (2.3)",
+        "Name": "한풍의 기사(2.3)",
         "Floors": [
             {
                 "Floor": 1,
@@ -17,9 +17,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000점 획득",
+                    "5200점 획득",
+                    "6400점 획득"
                 ],
                 "HPSingle": 349363,
                 "HPMulti": 312588,
@@ -84,32 +84,32 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000점 획득",
+                    "5200점 획득",
+                    "6400점 획득"
                 ],
-                "HPSingle": 755290,
-                "HPMulti": 675786,
+                "HPSingle": 1258817,
+                "HPMulti": 1126310,
                 "Upper": [
                     {
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 624,
                             "ATK": 0.85,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 100401402,
-                                    "HP": 172259,
+                                    "HP": 287099,
                                     "HPCount": 2,
                                     "SPD": 158,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 100402602,
-                                    "HP": 79504,
+                                    "HP": 132507,
                                     "SPD": 138,
                                     "Stance": 14
                                 }
@@ -122,13 +122,13 @@ var _chaos = [
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 621,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 302401302,
-                                    "HP": 165634,
+                                    "HP": 276056,
                                     "HPCount": 2,
                                     "SPD": 116,
                                     "Stance": 24
@@ -150,9 +150,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000점 획득",
+                    "5200점 획득",
+                    "6400점 획득"
                 ],
                 "HPSingle": 4511487,
                 "HPMulti": 4036594,
@@ -219,9 +219,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000점 획득",
+                    "5200점 획득",
+                    "6400점 획득"
                 ],
                 "HPSingle": 6269353,
                 "HPMulti": 5609421,
@@ -273,71 +273,71 @@ var _chaos = [
             }
         ],
         "Buff": {
-            "Name": "Ruinous Embers",
-            "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'>25.0%</color> extra Weakness Break DMG and <color style='color:#f29e38;'>25.0%</color> extra Super Break DMG."
+            "Name": "종말 무법자의 잔화KR0W",
+            "Desc": "<color style='color:#f29e38;'>[견고한 수비]</color>를 보유한 적이 <color style='color:#f29e38;'>약점 격파</color>될 시 모든 아군이 전투 스킬 포인트를 회복하고 필살기를 활성화한다.<br>모든 적이 받는 약점 격파 피해가 <color style='color:#f29e38;'>25.0%</color> 증가하고, 슈퍼 격파 피해가 추가로 <color style='color:#f29e38;'>25.0%</color> 증가한다"
         },
         "UB": [
             {
-                "Name": "Sundered Paradise",
-                "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+                "Name": "부서진 낙원KR0W",
+                "Desc": "모든 아군의 격파 특수효과가 <color style='color:#f29e38;'>50.0%</color> 증가한다. 적에게 격파 피해 또는 슈퍼 격파 피해를 가하면 속도가 <color style='color:#f29e38;'>50.0%</color> 증가한다, 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
             },
             {
-                "Name": "Moment of Termination",
-                "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
+                "Name": "종결의 순간KR0W",
+                "Desc": "모든 아군의 필살기가 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다. 적을 제거하면 공격자의 행동 게이지가 <color style='color:#f29e38;'>25.0%</color> 증가한다KR0W"
             },
             {
-                "Name": "Persistence of Decay",
-                "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
+                "Name": "부식 지속KR0W",
+                "Desc": "적 보스의 약점이 격파되면 격파 전 받은 지속 피해의 총합에 기반하여 <color style='color:#f29e38;'>170.0%</color>의 추가 피해를 받는다KR0W"
             }
         ],
         "LB": [
             {
-                "Name": "Sundered Paradise",
-                "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'>50.0%</color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'>50.0%</color> for <color style='color:#f29e38;'>1.0</color> turn(s)."
+                "Name": "부서진 낙원KR0W",
+                "Desc": "모든 아군의 격파 특수효과가 <color style='color:#f29e38;'>50.0%</color> 증가한다. 적에게 격파 피해 또는 슈퍼 격파 피해를 가하면 속도가 <color style='color:#f29e38;'>50.0%</color> 증가한다, 지속 시간: <color style='color:#f29e38;'>1.0</color>턴"
             },
             {
-                "Name": "Ashen Battleground",
-                "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
+                "Name": "회색 전장KR0W",
+                "Desc": "모든 아군의 일반 공격, 전투 스킬이 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다. 적을 제거하면 공격자의 행동 게이지가 <color style='color:#f29e38;'>25.0%</color> 증가한다KR0W"
             },
             {
-                "Name": "Pursuing Apocalypse",
-                "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
+                "Name": "종말의 추격KR0W",
+                "Desc": "적 보스의 약점이 격파되면 격파 전에 받은 추가 공격 피해 총량에 따라 <color style='color:#f29e38;'>170.0%</color>의 추가 피해를 받는다"
             }
         ],
         "UC": [
             {
-                "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>50.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>100.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>150.0%</color>."
+                "Name": "강력한 수비KR0W",
+                "Desc": "보스 환영이 받는 피해가 <color style='color:#f29e38;'>50.0%</color> 감소한다. <color style='color:#f29e38;'>약점 격파</color> 후, 행동이 추가로 <color style='color:#f29e38;'>100.0%</color> 지연되며, 받는 피해가 추가로 <color style='color:#f29e38;'>150.0%</color> 증가한다"
             },
             {
-                "Name": "Battlefield Transition",
-                "Desc": "Gepard will join the battle and provide protection for the Boss Mirage. The Boss Mirage will <color style='color:#f29e38;'><u>transfer</u></color> its own Weakness Type to summons, but when those summons are defeated, the Boss Mirage's Toughness will be additionally reduced.<br><b>Transfer</b><br>Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+                "Name": "진영 이전KR0W",
+                "Desc": "게파드가 전투에 투입되고 보스 환영에게 실드를 제공한다. 보스 환영은 자신의 약점 속성을 소환물에게 <color style='color:#f29e38;'><u>전이</u></color>한다. 그러나 소환물이 처치되면 자신의 강인성 수치가 추가로 감소한다KR0W<br><b>전이KR0W</b><br>약점 속성을 목표에게 이전한다. 약점 속성은 목표가 처치되면 돌아오고 강인성을 추가로 감소시킨다"
             },
             {
-                "Name": "With Nowhere To Run",
-                "Desc": "The Boss Mirage's summons will mark 1 ally unit. After the Boss Mirage uses a single target ability, it will <color style='color:#f29e38;'><u>follow up with an ability attack</u></color> on the marked ally unit.<br><b>Follow-Up Usage</b><br>After using a single-target ability, the unit will re-select the target and use the ability again."
+                "Name": "피할 수 없어KR0W",
+                "Desc": "보스 환영의 소환물이 아군 유닛 1명에게 표식을 남기고 보스 환영이 단일 스킬을 발동한 후 표식된 아군 유닛에게 스킬을 <color style='color:#f29e38;'><u>추가 발동</u></color>한다KR0W<br><b>추가 발동KR0W</b><br>단일 스킬 발동 후 목표를 다시 선택해서 해당 스킬을 다시 사용한다KR0W"
             },
             {
-                "Name": "Tenacious Resolve",
-                "Desc": "All enemies take less DMG, but for every <color style='color:#f29e38;'>Weakness Type</color>, DMG taken is increased."
+                "Name": "강인한 의지KR0W",
+                "Desc": "모든 적이 받는 피해가 감소한다. 그러나 1개의 <color style='color:#f29e38;'>약점 속성</color>을 보유할 때마다 그에 따라 받는 피해가 증가한다KR0W"
             }
         ],
         "LC": [
             {
-                "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'>50.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>100.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>150.0%</color>."
+                "Name": "강력한 수비KR0W",
+                "Desc": "보스 환영이 받는 피해가 <color style='color:#f29e38;'>50.0%</color> 감소한다. <color style='color:#f29e38;'>약점 격파</color> 후, 행동이 추가로 <color style='color:#f29e38;'>100.0%</color> 지연되며, 받는 피해가 추가로 <color style='color:#f29e38;'>150.0%</color> 증가한다KR0W"
             },
             {
-                "Name": "Reversal of Fortune",
-                "Desc": "The Boss Mirage will change its <color style='color:#f29e38;'><u>battle stance</u></color> during battle, summoning different statues into combat. When allies defeat Soulfreed statues, DMG dealt by all allies for this battle is increased.<br><b>Combat Demeanor</b><br>The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+                "Name": "공수 교체KR0W",
+                "Desc": "보스 환영이 전투 중 자신의 <color style='color:#f29e38;'><u>전투 태세</u>를 전환하여</color> 다양한 조각상을 소환한 후 전투를 진행한다. 아군이 [영혼 해방] 상태인 조각상을 처치하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다KR0W<br><b>전투 상태KR0W</b><br>고결한 실버 기사는 전투에 따라 자신의 상태를 변화시킨다: <br>[기사의 분노]: [창끝]의 조각을 소환하여 받는 모든 피해가 감소하고 4개 조각이 필드에 있으면 강인성 보호 상태에 진입한다.<br>[황금 봉환]: [방패]의 조각을 소환하여 자신이 가하는 모든 피해가 증가한다.<br>[장미의 공훈]: [수훈]의 조각을 소환하여 조각이 존재할 때는 자신은 선택되지 않는다KR0W"
             },
             {
-                "Name": "Turn Back the Tide",
-                "Desc": "When the Boss Mirage uses Soulfreed in Phase II, it will target <color style='color:#f29e38;'>all</color> statues."
+                "Name": "곤경의 역전KR0W",
+                "Desc": "보스 환영이 2단계에서 [영혼 해방]을 발동하면 <color style='color:#f29e38;'>모든</color> 조각상이 목표로 지정된다KR0W"
             },
             {
-                "Name": "Stellar Protector",
-                "Desc": "Apart from the Boss Mirage, for every additional <color style='color:#f29e38;'>enemy unit</color>, all enemies take less DMG and deal more DMG."
+                "Name": "별들의 호위KR0W",
+                "Desc": "보스 환영을 제외한 <color style='color:#f29e38;'>적 유닛</color> 1명이 더 존재할 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다KR0W"
             }
         ]
     }
@@ -346,7 +346,7 @@ var _chaos = [
 var _chaosschedule = [
     {
         "_id": 3001,
-        "Name": "Stormwind Knight (2.3)",
+        "Name": "한풍의 기사(2.3)",
         "Time": "2024/06/24 - 2024/08/05"
     }
 ]
@@ -354,7 +354,7 @@ var _chaosschedule = [
 var _chaoshp = {
     "1": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "한풍의 기사(2.3)"
         ],
         "Single": [
             349363
@@ -368,13 +368,13 @@ var _chaoshp = {
     },
     "2": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "한풍의 기사(2.3)"
         ],
         "Single": [
-            755290
+            1258817
         ],
         "Multi": [
-            675786
+            1126310
         ],
         "Index": {
             "3001": 0
@@ -382,7 +382,7 @@ var _chaoshp = {
     },
     "3": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "한풍의 기사(2.3)"
         ],
         "Single": [
             4511487
@@ -396,7 +396,7 @@ var _chaoshp = {
     },
     "4": {
         "Name": [
-            "Stormwind Knight (2.3)"
+            "한풍의 기사(2.3)"
         ],
         "Single": [
             6269353
@@ -424,7 +424,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "매서운 바람의 환멸자KR0W"
     },
     "100402601": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -434,7 +434,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "게파드KR0W"
     },
     "302401301": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -445,7 +445,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "고결한 실버 기사KR0W"
     },
     "100401402": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -456,7 +456,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "매서운 바람의 환멸자KR0W"
     },
     "100402602": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -466,7 +466,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "게파드KR0W"
     },
     "302401302": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -477,7 +477,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "고결한 실버 기사KR0W"
     },
     "100401403": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -488,7 +488,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "매서운 바람의 환멸자KR0W"
     },
     "100402603": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -498,7 +498,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "게파드KR0W"
     },
     "302401303": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -509,7 +509,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "고결한 실버 기사KR0W"
     },
     "100401404": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -520,7 +520,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "매서운 바람의 환멸자KR0W"
     },
     "100402604": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -530,7 +530,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "게파드KR0W"
     },
     "302401304": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -541,6 +541,6 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "고결한 실버 기사KR0W"
     }
 }

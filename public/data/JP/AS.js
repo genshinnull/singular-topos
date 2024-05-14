@@ -3,7 +3,7 @@
 var _chaos = [
     {
         "_id": 3001,
-        "Name": "Stormwind Knight ( 2.3 )",
+        "Name": "凛冽たる風の騎士( 2.3 )",
         "Floors": [
             {
                 "Floor": 1,
@@ -17,9 +17,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000ポイント獲得",
+                    "5200ポイント獲得",
+                    "6400ポイント獲得"
                 ],
                 "HPSingle": 349363,
                 "HPMulti": 312588,
@@ -84,32 +84,32 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000ポイント獲得",
+                    "5200ポイント獲得",
+                    "6400ポイント獲得"
                 ],
-                "HPSingle": 755290,
-                "HPMulti": 675786,
+                "HPSingle": 1258817,
+                "HPMulti": 1126310,
                 "Upper": [
                     {
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 624,
                             "ATK": 0.85,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 100401402,
-                                    "HP": 172259,
+                                    "HP": 287099,
                                     "HPCount": 2,
                                     "SPD": 158,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 100402602,
-                                    "HP": 79504,
+                                    "HP": 132507,
                                     "SPD": 138,
                                     "Stance": 14
                                 }
@@ -122,13 +122,13 @@ var _chaos = [
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 621,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 302401302,
-                                    "HP": 165634,
+                                    "HP": 276056,
                                     "HPCount": 2,
                                     "SPD": 116,
                                     "Stance": 24
@@ -150,9 +150,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000ポイント獲得",
+                    "5200ポイント獲得",
+                    "6400ポイント獲得"
                 ],
                 "HPSingle": 4511487,
                 "HPMulti": 4036594,
@@ -219,9 +219,9 @@ var _chaos = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 4000 points",
-                    "Gain 5200 points",
-                    "Gain 6400 points"
+                    "4000ポイント獲得",
+                    "5200ポイント獲得",
+                    "6400ポイント獲得"
                 ],
                 "HPSingle": 6269353,
                 "HPMulti": 5609421,
@@ -273,71 +273,71 @@ var _chaos = [
             }
         ],
         "Buff": {
-            "Name": "Ruinous Embers",
-            "Desc": "When an enemy with <color style='color:#f29e38;'>Fortification</color> is <color style='color:#f29e38;'>Weakness Broken</color>, recovers Skill Points for all allies and activates their Ultimates.<br>All enemies receive <color style='color:#f29e38;'> 25.0% </color> extra Weakness Break DMG and <color style='color:#f29e38;'> 25.0% </color> extra Super Break DMG."
+            "Name": "末法余燼",
+            "Desc": "<color style='color:#f29e38;'>「鉄壁の防御」</color>を持つ敵は<color style='color:#f29e38;'>弱点撃破</color>されると、味方全体のSPを回復して必殺技を発動できるようになる。<br>敵全体の弱点撃破被ダメージ+<color style='color:#f29e38;'> 25.0% </color>、追加で超撃破ダメージ+<color style='color:#f29e38;'> 25.0% </color>。"
         },
         "UB": [
             {
-                "Name": "Sundered Paradise",
-                "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'> 50.0% </color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'> 50.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
+                "Name": "ボロボロの楽園",
+                "Desc": "味方全体の撃破特効+<color style='color:#f29e38;'> 50.0% </color>。敵に弱点撃破ダメージまたは超撃破ダメージを与えると、速度+<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'> 1.0 </color>ターン持続。"
             },
             {
-                "Name": "Moment of Termination",
-                "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'> 50.0% </color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'> 25.0% </color>."
+                "Name": "終結の時",
+                "Desc": "味方全体の必殺技による与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。敵を消滅させた後、ただちに攻撃者の行動順が<color style='color:#f29e38;'> 25.0% </color>早まる。"
             },
             {
-                "Name": "Persistence of Decay",
-                "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'> 170.0% </color> Additional DMG based on the total amount of DoT they received before they were Broken."
+                "Name": "腐敗持続",
+                "Desc": "敵のボスが弱点撃破されると、撃破前に受けた持続ダメージの合計にもとづき、<color style='color:#f29e38;'> 170.0% </color>の付加ダメージを受ける。"
             }
         ],
         "LB": [
             {
-                "Name": "Sundered Paradise",
-                "Desc": "Increases all allies' Break Effect by <color style='color:#f29e38;'> 50.0% </color>. After dealing Break DMG or Super Break DMG to enemies, increases SPD by <color style='color:#f29e38;'> 50.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
+                "Name": "ボロボロの楽園",
+                "Desc": "味方全体の撃破特効+<color style='color:#f29e38;'> 50.0% </color>。敵に弱点撃破ダメージまたは超撃破ダメージを与えると、速度+<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'> 1.0 </color>ターン持続。"
             },
             {
-                "Name": "Ashen Battleground",
-                "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'> 50.0% </color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'> 25.0% </color>."
+                "Name": "灰色の戦場",
+                "Desc": "味方全体の通常攻撃、戦闘スキルの与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。敵を消滅させた後、ただちに攻撃者の行動順が<color style='color:#f29e38;'> 25.0% </color>早まる。"
             },
             {
-                "Name": "Pursuing Apocalypse",
-                "Desc": "When Boss enemies are Weakness Broken, they receive <color style='color:#f29e38;'> 170.0% </color> Additional DMG based on the total follow-up attack DMG taken before they were Weakness Broken."
+                "Name": "終末の追撃",
+                "Desc": "敵のボスが弱点撃破されると、撃破前に受けた追加ダメージの合計にもとづき、<color style='color:#f29e38;'> 170.0% </color>の付加ダメージを受ける。"
             }
         ],
         "UC": [
             {
-                "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'> 50.0% </color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'> 100.0% </color> and additionally increases DMG taken by <color style='color:#f29e38;'> 150.0% </color>."
+                "Name": "鉄壁の防御",
+                "Desc": "ボス幻影の被ダメージ-<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'>弱点撃破</color>された後、追加で行動順が<color style='color:#f29e38;'> 100.0% </color>遅延され、被ダメージ+<color style='color:#f29e38;'> 150.0% </color>。"
             },
             {
-                "Name": "Battlefield Transition",
-                "Desc": "Gepard will join the battle and provide protection for the Boss Mirage. The Boss Mirage will <color style='color:#f29e38;'><u>transfer</u></color> its own Weakness Type to summons, but when those summons are defeated, the Boss Mirage's Toughness will be additionally reduced.<br><b>Transfer</b><br>Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+                "Name": "陣地移転",
+                "Desc": "ジェパードが戦闘に加わりボス幻影を守る。ボス幻影は自身の弱点属性を召喚物に<color style='color:#f29e38;'><u>転移</u></color>する。ただし召喚物が消滅させられると、ボス自身の靭性値が追加で削られる。<br><b>転移</b><br>弱点属性をターゲットに転移する。弱点属性はターゲット消滅後に戻り、追加の靭性値削減を与える。"
             },
             {
-                "Name": "With Nowhere To Run",
-                "Desc": "The Boss Mirage's summons will mark 1 ally unit. After the Boss Mirage uses a single target ability, it will <color style='color:#f29e38;'><u>follow up with an ability attack</u></color> on the marked ally unit.<br><b>Follow-Up Usage</b><br>After using a single-target ability, the unit will re-select the target and use the ability again."
+                "Name": "逃げ場なし",
+                "Desc": "ボス幻影の召喚物が味方1人をマークし、ボス幻影が単体スキルを発動した後にマークされた味方に<color style='color:#f29e38;'><u>追加発動</u></color>する。<br><b>追加発動</b><br>単体スキルを発動した後、ターゲットを選択し直して再びこのスキルを使用できる。"
             },
             {
-                "Name": "Tenacious Resolve",
-                "Desc": "All enemies take less DMG, but for every <color style='color:#f29e38;'>Weakness Type</color>, DMG taken is increased."
+                "Name": "強靭な志",
+                "Desc": "敵全体の被ダメージがダウンする。ただし保有する<color style='color:#f29e38;'>弱点属性</color>1つにつき被ダメージがアップする。"
             }
         ],
         "LC": [
             {
-                "Name": "Steadfast Defense",
-                "Desc": "Boss Mirage takes <color style='color:#f29e38;'> 50.0% </color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'> 100.0% </color> and additionally increases DMG taken by <color style='color:#f29e38;'> 150.0% </color>."
+                "Name": "鉄壁の防御",
+                "Desc": "ボス幻影の被ダメージ-<color style='color:#f29e38;'> 50.0% </color>。<color style='color:#f29e38;'>弱点撃破</color>された後、追加で行動順が<color style='color:#f29e38;'> 100.0% </color>遅延され、被ダメージ+<color style='color:#f29e38;'> 150.0% </color>。"
             },
             {
-                "Name": "Reversal of Fortune",
-                "Desc": "The Boss Mirage will change its <color style='color:#f29e38;'><u>battle stance</u></color> during battle, summoning different statues into combat. When allies defeat Soulfreed statues, DMG dealt by all allies for this battle is increased.<br><b>Combat Demeanor</b><br>The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+                "Name": "攻守の変化",
+                "Desc": "ボス幻影が戦闘中に自身の<color style='color:#f29e38;'><u>戦闘姿勢</u></color>を切り替え、さまざまな彫像を召喚して戦う。味方が「魂の解放」状態の彫像を消滅させたとき、今回の戦闘における味方全体の与ダメージがアップする。<br><b>戦闘姿勢</b><br>高潔で公正な銀騎士は戦闘に応じて自身の状態を変える。<br>「騎士の怒り」：「槍先」の彫像を召喚し、自身のすべての被ダメージがダウンする。フィールド上に彫像が4体いるとき、自身が靭性保護状態になる。<br>「黄金返還」：「盾」の彫像を召喚し、自身のすべての与ダメージがアップする。<br>「華麗なる勲章」：「叙勲」の彫像を召喚する。彫像が存在するとき、自身が選択されない。"
             },
             {
-                "Name": "Turn Back the Tide",
-                "Desc": "When the Boss Mirage uses Soulfreed in Phase II, it will target <color style='color:#f29e38;'>all</color> statues."
+                "Name": "土壇場の逆転",
+                "Desc": "ボス幻影第二段階が「魂の解放」を発動するとき、<color style='color:#f29e38;'>すべて</color>の彫像をターゲットとして選択する。"
             },
             {
-                "Name": "Stellar Protector",
-                "Desc": "Apart from the Boss Mirage, for every additional <color style='color:#f29e38;'>enemy unit</color>, all enemies take less DMG and deal more DMG."
+                "Name": "星々の守り",
+                "Desc": "ボス幻影以外の<color style='color:#f29e38;'>敵</color>1体につき、敵全体の被ダメージがダウンし、与ダメージがアップする。"
             }
         ]
     }
@@ -346,7 +346,7 @@ var _chaos = [
 var _chaosschedule = [
     {
         "_id": 3001,
-        "Name": "Stormwind Knight ( 2.3 )",
+        "Name": "凛冽たる風の騎士( 2.3 )",
         "Time": "2024/06/24 - 2024/08/05"
     }
 ]
@@ -354,7 +354,7 @@ var _chaosschedule = [
 var _chaoshp = {
     "1": {
         "Name": [
-            "Stormwind Knight ( 2.3 )"
+            "凛冽たる風の騎士( 2.3 )"
         ],
         "Single": [
             349363
@@ -368,13 +368,13 @@ var _chaoshp = {
     },
     "2": {
         "Name": [
-            "Stormwind Knight ( 2.3 )"
+            "凛冽たる風の騎士( 2.3 )"
         ],
         "Single": [
-            755290
+            1258817
         ],
         "Multi": [
-            675786
+            1126310
         ],
         "Index": {
             "3001": 0
@@ -382,7 +382,7 @@ var _chaoshp = {
     },
     "3": {
         "Name": [
-            "Stormwind Knight ( 2.3 )"
+            "凛冽たる風の騎士( 2.3 )"
         ],
         "Single": [
             4511487
@@ -396,7 +396,7 @@ var _chaoshp = {
     },
     "4": {
         "Name": [
-            "Stormwind Knight ( 2.3 )"
+            "凛冽たる風の騎士( 2.3 )"
         ],
         "Single": [
             6269353
@@ -424,7 +424,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402601": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -434,7 +434,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401301": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -445,7 +445,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     },
     "100401402": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -456,7 +456,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402602": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -466,7 +466,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401302": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -477,7 +477,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     },
     "100401403": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -488,7 +488,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402603": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -498,7 +498,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401303": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -509,7 +509,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     },
     "100401404": {
         "1": "monsterfigure/Monster_1004010.png",
@@ -520,7 +520,7 @@ var _monster = {
             "Quantum"
         ],
         "3": 2,
-        "4": "Annihilator of Desolation Mistral"
+        "4": "望みなき凛冽たる風の幻滅者"
     },
     "100402604": {
         "1": "monsterfigure/Monster_1004020.png",
@@ -530,7 +530,7 @@ var _monster = {
             "Imaginary"
         ],
         "3": 1,
-        "4": "Gepard"
+        "4": "ジェパード"
     },
     "302401304": {
         "1": "monsterfigure/Monster_3024010.png",
@@ -541,6 +541,6 @@ var _monster = {
             "Imaginary"
         ],
         "3": 2,
-        "4": "Silver Knight of Virtuous Gallantry"
+        "4": "高潔で公正な銀騎士"
     }
 }

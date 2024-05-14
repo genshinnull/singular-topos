@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110901": {
         "Pre": {
-            "Name": "Hehe! Don't Get Burned!",
+            "Name": "おい！火の元に気をつけな",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Hook's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にフックの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110902": {
         "Pre": {
-            "Name": "Hey! Remember Hook?",
+            "Name": "おい！フックを覚えてるか？",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Hook's ATK to a single enemy. In addition, there is a  <b>#2[p]</b>  <u>base chance</u> to inflict Burn for  <b>#3[f]</b>  turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to @ <b>#4[p]</b> # of Hook's ATK at the beginning of each turn.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にフックの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で敵を燃焼状態にする、 <b>#3[f]</b> ターン継続。<br>燃焼状態の敵はターンが回ってくるたびに、フックの攻撃力@ <b>#4[p]</b> #分の炎属性持続ダメージを受ける。",
             "Params": [
                 [
                     1.2,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110903": {
         "Pre": {
-            "Name": "Boom! Here Comes the Fire!",
+            "Name": "ドカン！飛んでけ花火！",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Hook's ATK to a single enemy.<br>After using Ultimate, the next Skill to be used is Enhanced, which deals DMG to a single enemy and enemies adjacent to it.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にフックの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与える。<br>必殺技を発動した後、次に発動する戦闘スキルを強化、強化後の戦闘スキルは指定した敵単体および隣接する敵にダメージを与える。",
             "Params": [
                 [
                     2.4
@@ -226,11 +226,11 @@ var _avatarskill_ = {
     },
     "110904": {
         "Pre": {
-            "Name": "Ha! Oil to the Flames!",
+            "Name": "はっ！火に油を注ぐ",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When attacking a target afflicted with Burn, deals <u>Additional</u> Fire DMG equal to @ <b>#1[p]</b> # of Hook's ATK and regenerates  <b>#2[f]</b>  extra Energy.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "燃焼状態の敵を攻撃する時、さらにフックの攻撃力@ <b>#1[p]</b> #分の炎属性<u>付加ダメージ</u>を1回与え、さらにEPを <b>#2[f]</b> 回復する。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     0.5,
@@ -305,11 +305,11 @@ var _avatarskill_ = {
     },
     "110906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -326,11 +326,11 @@ var _avatarskill_ = {
     },
     "110907": {
         "Pre": {
-            "Name": "Ack! Look at This Mess!",
+            "Name": "ほら！滅茶苦茶になってる",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Hook deals Fire DMG equal to  <b>#4[p]</b>  of her ATK to a random enemy. In addition, there is a  <b>#1[p]</b>  <u>base chance</u> to inflict Burn on every enemy for  <b>#3[f]</b>  turn(s).<br>When afflicted with Burn, enemies will take Fire DoT equal to  <b>#2[p]</b>  of Hook's ATK at the beginning of each turn.",
+            "Desc": "敵を攻撃。戦闘に入った後、ランダムな敵単体にフックの攻撃力 <b>#4[p]</b> 分の炎属性ダメージを与え、 <b>#1[p]</b> の<u>基礎確率</u>で敵単体それぞれに燃焼状態を付与する、 <b>#3[f]</b> ターン継続。<br>燃焼状態の敵はターンが回ってくるたびに、フックの攻撃力 <b>#2[p]</b> 分の炎属性持続ダメージを受ける。",
             "Params": [
                 [
                     1.0,
@@ -352,11 +352,11 @@ var _avatarskill_ = {
     },
     "110909": {
         "Pre": {
-            "Name": "Hey! Remember Hook?",
+            "Name": "おい！フックを覚えてるか？",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Blast",
-            "Desc": "Deals Fire DMG equal to @ <b>#1[p]</b> # of Hook's ATK to a single enemy, with a  <b>#2[p]</b>  <u>base chance</u> to Burn them for  <b>#3[f]</b>  turn(s). Additionally, deals Fire DMG equal to @ <b>#5[p]</b> # of Hook's ATK to enemies adjacent to it.<br>When afflicted with Burn, enemies will take Fire DoT equal to @ <b>#4[p]</b> # of Hook's ATK at the beginning of each turn.",
+            "Type": "戦闘スキル",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体にフックの攻撃力@ <b>#1[p]</b> #分の炎属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で敵を燃焼状態にする、 <b>#3[f]</b> ターン継続。さらに、その敵に隣接する敵にフックの攻撃力@ <b>#5[p]</b> #分の炎属性ダメージを与える。<br>燃焼状態の敵はターンが回ってくるたびに、フックの攻撃力@ <b>#4[p]</b> #分の炎属性持続ダメージを受ける。",
             "Params": [
                 [
                     1.4,
@@ -486,18 +486,18 @@ var _avatarskilltree_ = {
                 "CriticalDamageBase": 0.133
             },
             "Tree1": {
-                "Name": "Innocence",
-                "Desc": "Hook restores HP equal to  <b><color style='color:#f29e38'>5.0%</color></b>  of her Max HP whenever her Talent is triggered.",
+                "Name": "子供心",
+                "Desc": "天賦発動時、フックの最大HP <b><color style='color:#f29e38'>5.0%</color></b> 分のHPを回復する。",
                 "Icon": "SkillIcon_1109_SkillTree1"
             },
             "Tree2": {
-                "Name": "Naivete",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by  <b><color style='color:#f29e38'>35.0%</color></b> .",
+                "Name": "無邪気",
+                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1109_SkillTree2"
             },
             "Tree3": {
-                "Name": "Playing With Fire",
-                "Desc": "When using her Ultimate, Hook has her action Advanced Forward by  <b><color style='color:#f29e38'>20.0%</color></b>  and Hook additionally regenerates  <b><color style='color:#f29e38'>5.0</color></b>  Energy.",
+                "Name": "火遊び",
+                "Desc": "必殺技を発動した後、フックの行動順が <b><color style='color:#f29e38'>20.0%</color></b> 早まり、さらにEPを <b><color style='color:#f29e38'>5.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1109_SkillTree3"
             }
         }
@@ -508,48 +508,48 @@ var _avatarrank_ = {
     "110901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Early to Bed, Early to Rise",
-            "Desc": "Enhanced Skill deals  <b><color style='color:#f29e38'>20.0%</color></b>  increased DMG.",
+            "Name": "早寝早起きは健康的",
+            "Desc": "強化後の戦闘スキルの与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1109_Rank1"
         }
     },
     "110902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Happy Tummy, Happy Body",
-            "Desc": "Extends the duration of Burn caused by Skill by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
+            "Name": "よく食べて成長する",
+            "Desc": "戦闘スキルが付与する燃焼状態の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。",
             "Icon": "SkillIcon_1109_Rank2"
         }
     },
     "110903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Don't Be Picky, Nothing's Icky",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "好き嫌いはしない",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1109_BP"
         }
     },
     "110904": {
         "Pre": {
             "Rank": 4,
-            "Name": "It's Okay to Not Know",
-            "Desc": "When Talent is triggered, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to Burn enemies adjacent to the target enemy, equivalent to that of Skill.",
+            "Name": "うっかりしても大丈夫",
+            "Desc": "天賦発動時、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で指定した敵に隣接する敵を、戦闘スキルが与えるものと同じ燃焼状態にする。",
             "Icon": "SkillIcon_1109_Rank4"
         }
     },
     "110905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Let the Moles' Deeds Be Known",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "モグラ党は名を遺す",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1109_Ultra"
         }
     },
     "110906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Always Ready to Punch and Kick",
-            "Desc": "Hook deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG to enemies afflicted with Burn.",
+            "Name": "悪い奴らはお仕置きだ",
+            "Desc": "燃焼状態の敵に対するフックの与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1109_Rank6"
         }
     }

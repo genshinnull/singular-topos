@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23004": "<i>\"Welt...?\"<br>\"It's a... great name, right?\"<br>\"Then...\"<br>\"From now on, you are Welt.\"<br>\"This Herrscher core... and the mission to protect the world...\"<br>\"I'll leave them to you, Welt.\"</i>"
+    "23004": "<i>「웰트…」<br>「좋은… 이름이지?」<br>「그럼…」<br>「이제부터 너는 웰트야」<br>「율자 코어… 그리고 세계를 수호하는 사명도…」<br>「다 너에게 맡길게, 웰트」</i>"
 }
 
 var _weaponskill_ = {
     "23004": {
         "Live": {
-            "Name": "Inheritor",
+            "Name": "전승자",
             "Desc": [
-                "Increases the wearer's DMG to debuffed enemies by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> . When the wearer uses their Skill, the Effect Hit Rate for this attack increases by <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color> , and ATK increases by <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color> ."
+                "장착한 캐릭터가 디버프 효과에 빠진 적에게 가하는 피해가  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다. 장착한 캐릭터가 전투 스킬 발동 시 장착한 캐릭터의 이번 공격은 효과 명중이  <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>27.0%</color> / <color style='color:#f29e38;'>30.0%</color>  증가하고, 공격력이  <color style='color:#f29e38;'>24.0%</color> / <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>32.0%</color> / <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>40.0%</color>  증가한다"
             ]
         }
     }

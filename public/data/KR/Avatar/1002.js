@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100201": {
         "Pre": {
-            "Name": "Cloudlancer Art: North Wind",
+            "Name": "운기 창술•삭풍",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 단항 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100202": {
         "Pre": {
-            "Name": "Cloudlancer Art: Torrent",
+            "Name": "운기 창술•질우",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy.<br>On a CRIT Hit, there is a <b>#4[p]</b> <u>base chance</u> to reduce the target's SPD by <b>#2[p]</b> for <b>#3[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 단항 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다.<br>전투 스킬 피해로 치명타 발동 시 <b>#4[p]</b>의 <u>기본 확률</u>로 피격된 적의 속도를 <b>#2[p]</b> 감소시킨다. 지속 시간: <b>#3[f]</b>턴",
             "Params": [
                 [
                     1.3,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "100203": {
         "Pre": {
-            "Name": "Ethereal Dream",
+            "Name": "동천환화, 기나긴 꿈",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to @<b>#1[p]</b># of Dan Heng's ATK to a single enemy. If the enemy is Slowed, the Ultimate's DMG multiplier increases by @<b>#2[p]</b>#.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 단항 공격력 @<b>#1[p]</b>#만큼의 바람 속성 피해를 가한다. 피격된 적이 감속 상태인 경우 필살기로 가하는 피해 배율이 @<b>#2[p]</b># 증가한다",
             "Params": [
                 [
                     2.4,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "100204": {
         "Pre": {
-            "Name": "Superiority of Reach",
+            "Name": "각자의 장점",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When Dan Heng is the target of an ally's ability, his next attack's Wind <u>RES PEN</u> increases by @<b>#1[p]</b>#. This effect can be triggered again after <b>#2[f]</b> turn(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "단항이 아군 스킬의 발동 목표가 되면, 다음 공격의 바람 속성 <u>저항 관통</u>이 @<b>#1[p]</b># 증가한다. 해당 효과는 <b>#2[f]</b>턴 후 다시 발동할 수 있다",
             "Params": [
                 [
                     0.18,
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "100206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "100207": {
         "Pre": {
-            "Name": "Splitting Spearhead",
+            "Name": "섬멸의 칼날",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After Dan Heng uses his Technique, his ATK increases by <b>#1[p]</b> at the start of the next battle for <b>#2[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "강화",
+            "Desc": "비술 발동 후 다음 전투 시작 시 단항의 공격력이 <b>#1[p]</b> 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.4,
@@ -374,18 +374,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Hidden Dragon",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.",
+                "Name": "잠룡",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 경우, 적에게 피격될 확률이 감소한다",
                 "Icon": "SkillIcon_1002_SkillTree1"
             },
             "Tree2": {
-                "Name": "Faster Than Light",
-                "Desc": "After launching an attack, there is a <b><color style='color:#f29e38'>50.0%</color></b> fixed chance to increase own SPD by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+                "Name": "절영",
+                "Desc": "공격 발동 후 <b><color style='color:#f29e38'>50.0%</color></b>의 고정 확률로 자신의 속도가 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
                 "Icon": "SkillIcon_1002_SkillTree2"
             },
             "Tree3": {
-                "Name": "High Gale",
-                "Desc": "Basic ATK deals <b><color style='color:#f29e38'>40.0%</color></b> more DMG to Slowed enemies.",
+                "Name": "세찬 바람",
+                "Desc": "일반 공격이 감속 상태의 적에게 가하는 피해가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1002_SkillTree3"
             }
         }
@@ -396,48 +396,48 @@ var _avatarrank_ = {
     "100201": {
         "Pre": {
             "Rank": 1,
-            "Name": "The Higher You Fly, the Harder You Fall",
-            "Desc": "When the target enemy's current HP percentage is greater than or equal to <b><color style='color:#f29e38'>50.0%</color></b>, CRIT Rate increases by <b><color style='color:#f29e38'>12.0%</color></b>.",
+            "Name": "높이 오르면 추락하기 마련",
+            "Desc": "피격된 적의 현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이상이면, 치명타 확률이 <b><color style='color:#f29e38'>12.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1002_Rank1"
         }
     },
     "100202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Quell the Venom Octet, Quench the Vice O'Flame",
-            "Desc": "Reduces Talent cooldown by 1 turn.",
+            "Name": "악을 제압하고 화염을 멸하라",
+            "Desc": "특성의 재사용 대기시간이 1턴 감소한다",
             "Icon": "SkillIcon_1002_Rank2"
         }
     },
     "100203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Seen and Unseen",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "자유자재로 변하는 낮과 밤",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1002_BP"
         }
     },
     "100204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Roaring Dragon and Soaring Sun",
-            "Desc": "When Dan Heng uses his Ultimate to defeat an enemy, he will immediately take action again.",
+            "Name": "공거천 같이 분주한 오의",
+            "Desc": "필살기를 발동하여 적을 처치할 시 단항은 즉시 행동한다",
             "Icon": "SkillIcon_1002_Rank4"
         }
     },
     "100205": {
         "Pre": {
             "Rank": 5,
-            "Name": "A Drop of Rain Feeds a Torrent",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "사방으로 흐르는 한 방울의 빗물",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1002_Ultra"
         }
     },
     "100206": {
         "Pre": {
             "Rank": 6,
-            "Name": "The Troubled Soul Lies in Wait",
-            "Desc": "The Slow state triggered by Skill reduces the enemy's SPD by an extra <b><color style='color:#f29e38'>8.0%</color></b>.",
+            "Name": "때를 기다리는 준비된 자",
+            "Desc": "전투 스킬로 발동한 감속 상태는 목표의 속도를 추가로 <b><color style='color:#f29e38'>8.0%</color></b> 감소시킨다",
             "Icon": "SkillIcon_1002_Rank6"
         }
     }

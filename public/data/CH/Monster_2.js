@@ -324,9 +324,9 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -363,9 +363,9 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -402,9 +402,9 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4177,9 +4177,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
+            "Elec": 0.2,
             "Wind": 0.2,
-            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4211,9 +4212,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
+            "Elec": 0.2,
             "Wind": 0.2,
-            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4245,9 +4247,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
+            "Elec": 0.2,
             "Wind": 0.2,
-            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4279,9 +4282,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
+            "Elec": 0.2,
             "Wind": 0.2,
-            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4313,6 +4317,7 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4347,6 +4352,7 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4381,6 +4387,7 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4415,6 +4422,7 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Wind": 0.2,
             "Quantum": 0.2,
@@ -4449,9 +4457,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4483,9 +4492,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4517,9 +4527,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4551,9 +4562,10 @@ var _monster_2 = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4588,6 +4600,7 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4622,6 +4635,7 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4656,6 +4670,7 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -4690,6 +4705,7 @@ var _monster_2 = {
             "Ice": 0.2,
             "Elec": 0.2,
             "Wind": 0.2,
+            "Quantum": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -23594,7 +23610,8 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003030.png",
-        "Figure": "monsterfigure/Monster_3003030.png"
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "Csxylic": "SCDreamjoltTroupe/3003030"
     },
     "300303101": {
         "_id": 300303101,
@@ -23632,7 +23649,8 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 0,
         "Icon": "mostericon/Monster_3003030.png",
-        "Figure": "monsterfigure/Monster_3003030.png"
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "Csxylic": "SCDreamjoltTroupe/3003031"
     },
     "300304101": {
         "_id": 300304101,
@@ -23670,7 +23688,8 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 0,
         "Icon": "mostericon/Monster_3003040.png",
-        "Figure": "monsterfigure/Monster_3003040.png"
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "Csxylic": "SCDreamjoltTroupe/3003041"
     },
     "300305001": {
         "_id": 300305001,
@@ -23711,7 +23730,8 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png"
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "Csxylic": "SCDreamjoltTroupe/3003050"
     },
     "300305002": {
         "_id": 300305002,
@@ -23749,7 +23769,8 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png"
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "Csxylic": "SCDreamjoltTroupe/3003050"
     },
     "300305101": {
         "_id": 300305101,
@@ -23787,7 +23808,8 @@ var _monster_2 = {
         "Rank": "Elite",
         "Camp": 0,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png"
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "Csxylic": "SCDreamjoltTroupe/3003051"
     },
     "300401001": {
         "_id": 300401001,
@@ -23815,7 +23837,8 @@ var _monster_2 = {
         "Rank": "LittleBoss",
         "Camp": 10,
         "Icon": "mostericon/BattleEvent_Marionette.png",
-        "Figure": "monsterfigure/Monster_Marionette.png"
+        "Figure": "monsterfigure/Monster_Marionette.png",
+        "Csxylic": "SCDreamjoltTroupe/3004010"
     },
     "301201001": {
         "_id": 301201001,

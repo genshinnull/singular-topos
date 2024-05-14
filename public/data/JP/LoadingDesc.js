@@ -246,8 +246,8 @@ var _loadingdesc = [
     {
         "_id": 10186,
         "Ver": 2.3,
-        "Name": "Radiant Feldspar",
-        "Desc": "A luxury airship crafted by The Family, touring the ocean of memoria, once temporarily halted for some reason."
+        "Name": "暉長石号",
+        "Desc": "ファミリーが製造した豪華な飛空艇。憶質の海を旅するが、ある理由で一時停泊している。"
     },
     {
         "_id": 10151,

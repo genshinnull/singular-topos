@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "121701": {
         "Pre": {
-            "Name": "Banner: Stormcaller",
+            "Name": "令旗・風雨招来",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Wind DMG equal to @ <b>#1[p]</b> # of Huohuo's Max HP to a target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にフォフォの最大HP@ <b>#1[p]</b> #分の風属性ダメージを与える。",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "121702": {
         "Pre": {
-            "Name": "Talisman: Protection",
+            "Name": "霊符・護身",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Dispels  <b>#5[f]</b>  <u>debuff(s)</u> from a single target ally and immediately restores this ally's HP by an amount equal to @ <b>#1[p]</b> # of Huohuo's Max HP plus @ <b>#2[f]</b> #. At the same time, restores HP for allies that are adjacent to this target ally by an amount equal to @ <b>#3[p]</b> # of Huohuo's Max HP plus @ <b>#4[f]</b> #.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
+            "Type": "戦闘スキル",
+            "Tag": "回復",
+            "Desc": "指定した味方単体の<u>デバフ</u>を <b>#5[f]</b> つ解除し、フォフォの最大HP@ <b>#1[p]</b> #+@ <b>#2[f]</b> #のHPを回復する。同時にターゲットに隣接する味方のHPをフォフォの最大HP@ <b>#3[p]</b> #+@ <b>#4[f]</b> #回復する。<br><br>@<b>デバフ</b>#<br>戦闘に不利な効果をもたらす持続状態。特殊な説明がない限り解除可能。",
             "Params": [
                 [
                     0.14,
@@ -175,11 +175,11 @@ var _avatarskill_ = {
     },
     "121703": {
         "Pre": {
-            "Name": "Tail: Spiritual Domination",
+            "Name": "シッポ・神鬼使役",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Regenerates Energy for all allies (excluding this character) by an amount equal to @ <b>#1[p]</b> # of their respective Max Energy. At the same time, increases their ATK by @ <b>#2[p]</b> # for  <b>#3[f]</b>  turn(s).",
+            "Type": "必殺技",
+            "Tag": "サポート",
+            "Desc": "自身以外の味方のEPをそれぞれの最大EP@ <b>#1[p]</b> #分回復し、それら味方の攻撃力+@ <b>#2[p]</b> #、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     0.15,
@@ -271,11 +271,11 @@ var _avatarskill_ = {
     },
     "121704": {
         "Pre": {
-            "Name": "Possession: Ethereal Metaflow",
+            "Name": "憑依・真気通天",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "After using her Skill, Huohuo gains Divine Provision, lasting for  <b>#1[f]</b>  turn(s). This duration reduces by 1 turn at the start of Huohuo's every turn. If Huohuo has Divine Provision when an ally's turn starts or when an ally uses their Ultimate, restores HP for that ally by an amount equal to @ <b>#3[p]</b> # of Huohuo's Max HP plus @ <b>#5[f]</b> #. At the same time, every ally with  <b>#6[p]</b>  HP or lower receives healing once.<br>When Divine Provision is triggered to heal an ally, dispel  <b>#2[f]</b>  <u>debuff(s)</u> from that ally. This effect can be triggered up to  <b>#7[f]</b>  time(s). Using the skill again resets the effect's trigger count.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "戦闘スキルを発動した後、フォフォは <b>#1[f]</b> ターン継続する「厄払い」を獲得する。フォフォのターンが回ってくるたびに「厄払い」の継続時間-1ターン。フォフォに「厄払い」がある場合、味方のターンが回ってきた時、または味方が必殺技を発動した時に、その味方のHPをフォフォの最大HP@ <b>#3[p]</b> #+@ <b>#5[f]</b> #回復する。同時に、残りHPが <b>#6[p]</b> 以下の味方それぞれに回復効果を1回発動する。<br>「厄払い」が発動され、味方が治癒された時、その味方に付与された<u>デバフ</u>を <b>#2[f]</b> つ解除する。この効果は <b>#7[f]</b> 回発動できる。再度戦闘スキルを発動すると、発動可能回数がリセットされる。",
             "Params": [
                 [
                     2.0,
@@ -425,11 +425,11 @@ var _avatarskill_ = {
     },
     "121706": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -446,11 +446,11 @@ var _avatarskill_ = {
     },
     "121707": {
         "Pre": {
-            "Name": "Fiend: Impeachment of Evil",
+            "Name": "凶相・鬼物圧伏",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "Huohuo terrorizes surrounding enemies, afflicting Horror-Struck on them. Enemies in Horror-Struck will flee away from Huohuo for  <b>#4[f]</b>  second(s). When entering battle with enemies in Horror-Struck, there is a  <b>#1[p]</b>  <u>base chance</u> of reducing every single enemy's ATK by  <b>#2[p]</b>  for  <b>#3[f]</b>  turn(s).",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "フォフォが周囲の敵を威嚇し、敵を「魂魄飛散」状態にする。「魂魄飛散」状態の敵はフォフォの反対方向に向けて逃げる、 <b>#4[f]</b> 秒継続。「魂魄飛散」状態の敵と戦闘に入った後、 <b>#1[p]</b> の<u>基礎確率</u>で敵それぞれの攻撃力- <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。",
             "Params": [
                 [
                     1.0,
@@ -481,18 +481,18 @@ var _avatarskilltree_ = {
                 "SpeedDelta": 5.0
             },
             "Tree1": {
-                "Name": "Fearful to Act",
-                "Desc": "When battle starts, Huohuo gains Divine Provision, lasting for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
+                "Name": "一存では動けない",
+                "Desc": "戦闘開始時、フォフォは「厄払い」を獲得する、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1217_SkillTree1"
             },
             "Tree2": {
-                "Name": "The Cursed One",
-                "Desc": "The chance to resist Crowd Control Debuffs increases by  <b><color style='color:#f29e38'>35.0%</color></b> .",
+                "Name": "貞凶の命",
+                "Desc": "行動制限系デバフに抵抗する確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
                 "Icon": "SkillIcon_1217_SkillTree2"
             },
             "Tree3": {
-                "Name": "Stress Reaction to Horror",
-                "Desc": "When her Talent is triggered to heal allies, Huohuo regenerates  <b><color style='color:#f29e38'>1.0</color></b>  Energy.",
+                "Name": "臆病者のストレス反応",
+                "Desc": "天賦を発動して味方に治癒を行った時、フォフォのEPを <b><color style='color:#f29e38'>1.0</color></b> 回復する。",
                 "Icon": "SkillIcon_1217_SkillTree3"
             }
         }
@@ -503,48 +503,48 @@ var _avatarrank_ = {
     "121701": {
         "Pre": {
             "Rank": 1,
-            "Name": "Anchored to Vessel, Specters Nestled",
-            "Desc": "The duration of Divine Provision produced by the Talent is extended by  <b><color style='color:#f29e38'>1.0</color></b>  turn(s). When Huohuo possesses Divine Provision, all allies' SPD increases by  <b><color style='color:#f29e38'>12.0%</color></b> .",
+            "Name": "歳陽の拠り所",
+            "Desc": "天賦による「厄払い」の継続時間+ <b><color style='color:#f29e38'>1.0</color></b> ターン。フォフォに「厄払い」がある時、味方全体の速度+ <b><color style='color:#f29e38'>12.0%</color></b> 。",
             "Icon": "SkillIcon_1217_Rank1"
         }
     },
     "121702": {
         "Pre": {
             "Rank": 2,
-            "Name": "Sealed in Tail, Wraith Subdued",
-            "Desc": "If Huohuo possesses Divine Provision when an ally is struck by a killing blow, the ally will not be knocked down, and their HP will immediately be restored by an amount equal to  <b><color style='color:#f29e38'>50.0%</color></b>  of their Max HP. This reduces the duration of Divine Provision by 1 turn. This effect can only be triggered  <b><color style='color:#f29e38'>2.0</color></b>  time(s) per battle.",
+            "Name": "邪霊を宿した尻尾",
+            "Desc": "フォフォに「厄払い」がある時、味方はHPが0になるダメージを受けても戦闘不能状態にならず、自身の最大HP <b><color style='color:#f29e38'>50.0%</color></b> 分のHPを回復する。この効果を発動した後、「厄払い」の継続時間-1ターン。この効果は一度の戦闘で <b><color style='color:#f29e38'>2.0</color></b> 回まで発動できる。",
             "Icon": "SkillIcon_1217_Rank2"
         }
     },
     "121703": {
         "Pre": {
             "Rank": 3,
-            "Name": "Cursed by Fate, Moths to Flame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "貞凶の燭火",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1217_Ultra"
         }
     },
     "121704": {
         "Pre": {
             "Rank": 4,
-            "Name": "Tied in Life, Bound to Strife",
-            "Desc": "When healing a target ally via Skill or Talent, the less HP the target ally currently has, the higher the amount of healing they will receive. The maximum increase in healing provided by Huohuo is  <b><color style='color:#f29e38'>80.0%</color></b> .",
+            "Name": "離れぬ悪鬼<br>絶えぬ揉め事",
+            "Desc": "戦闘スキルまたは天賦を発動し、味方に治癒を行った時、その味方の残りHPが少ないほど治癒量がアップする、最大でフォフォの治癒量+ <b><color style='color:#f29e38'>80.0%</color></b> 。",
             "Icon": "SkillIcon_1217_Rank4"
         }
     },
     "121705": {
         "Pre": {
             "Rank": 5,
-            "Name": "Mandated by Edict, Evils Evicted",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "勅令のままに妖魔退治",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1217_BP"
         }
     },
     "121706": {
         "Pre": {
             "Rank": 6,
-            "Name": "Woven Together, Cohere Forever",
-            "Desc": "When healing a target ally, increases the target ally's DMG dealt by  <b><color style='color:#f29e38'>50.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+            "Name": "苦楽を共にする仲間",
+            "Desc": "味方に治癒を行った時、その味方の与ダメージ+ <b><color style='color:#f29e38'>50.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1217_Rank6"
         }
     }

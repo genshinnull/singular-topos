@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "111001": {
         "Pre": {
-            "Name": "Ice Crampon Technique",
+            "Name": "얼음 등반 갈고리 기술",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of this character's Max HP to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 자신의 HP 최대치의 @<b>#1[p]</b>#만큼 양자 속성 피해를 준다",
             "Params": [
                 [
                     0.25
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "111002": {
         "Pre": {
-            "Name": "Salted Camping Cans",
+            "Name": "캠핑용 절임 통조림",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "Applies \"Survival Response\" to a single target ally and increases their Max HP by @<b>#1[p]</b># of Lynx's Max HP plus @<b>#2[f]</b>#. If the target ally is a character on the Path of Destruction or Preservation, the chance of them being attacked by enemies will greatly increase. \"Survival Response\" lasts for <b>#3[f]</b> turn(s).<br>Restores the target's HP by @<b>#4[p]</b># of Lynx's Max HP plus @<b>#5[f]</b>#.",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "지정된 단일 아군에게 [생존 반응]을 부여하며, HP 최대치가 링스 HP 최대치의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 증가하고, 해당 목표가 「파멸」 혹은 「보존」 운명의 길이면 적에게 피격될 확률이 대폭 증가한다. [생존 반응]은 <b>#3[f]</b>턴간 지속된다.<br>해당 목표의 HP를 링스 HP 최대치의 @<b>#4[p]</b>#+@<b>#5[f]</b>#만큼 회복시킨다",
             "Params": [
                 [
                     0.05,
@@ -190,11 +190,11 @@ var _avatarskill_ = {
     },
     "111003": {
         "Pre": {
-            "Name": "Snowfield First Aid",
+            "Name": "설원 구급 방침",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Restore",
-            "Desc": "Dispels <b>#1[f]</b> <u>debuff(s)</u> from all allies and immediately restores their respective HP by an amount equal to @<b>#2[p]</b># of Lynx's Max HP plus @<b>#3[f]</b>#.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
+            "Type": "필살기",
+            "Tag": "회복",
+            "Desc": "모든 아군의 <u>디버프 효과</u>를 <b>#1[f]</b>개 해제하고, 모든 아군의 HP를 즉시 링스 HP 최대치의 @<b>#2[p]</b>#+@<b>#3[f]</b>#만큼 회복시킨다<br><br>@<b>디버프 효과</b>#<br>전투 중 디버프 효과가 있는 모든 지속 상태는 특별 설명이 없다면 해제할 수 있다",
             "Params": [
                 [
                     1.0,
@@ -286,11 +286,11 @@ var _avatarskill_ = {
     },
     "111004": {
         "Pre": {
-            "Name": "Outdoor Survival Experience",
+            "Name": "야외 생존 경험",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When using Lynx's Skill or Ultimate, applies continuous healing to the target ally for <b>#1[f]</b> turn(s), restoring the target ally's HP by an amount equal to @<b>#2[p]</b># of Lynx's Max HP plus @<b>#3[f]</b># at the start of each turn. If the target has \"Survival Response,\" the continuous healing effect additionally restores HP by an amount equal to @<b>#4[p]</b># of Lynx's Max HP plus @<b>#5[f]</b>#.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "전투 스킬 혹은 필살기 발동 시 아군은 <b>#1[f]</b>턴의 지속 치유 효과를 획득하고, 해당 목표는 턴이 시작될 때마다 HP를 링스 HP 최대치의 @<b>#2[p]</b>#+@<b>#3[f]</b>#만큼 회복한다. 해당 목표가 [생존 반응]을 보유하고 있으면 지속 치유되는 HP가 추가로 링스 HP 최대치의 @<b>#4[p]</b>#+@<b>#5[f]</b>#만큼 증가한다",
             "Params": [
                 [
                     2.0,
@@ -410,11 +410,11 @@ var _avatarskill_ = {
     },
     "111006": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
-            "Tag": "Single Target",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Tag": "단일 공격",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -431,11 +431,11 @@ var _avatarskill_ = {
     },
     "111007": {
         "Pre": {
-            "Name": "Chocolate Energy Bar",
+            "Name": "초콜릿 에너지바",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After Lynx uses her Technique, at the start of the next battle, all allies are granted her Talent's continuous healing effect, lasting for <b>#1[f]</b> turn(s).",
+            "Type": "비술",
+            "Tag": "회복",
+            "Desc": "비술 발동 후 다음 전투 시작 시 모든 아군에게 링스 특성과 동일한 지속 치유 효과를 부여한다. 지속 시간: <b>#1[f]</b>턴",
             "Params": [
                 [
                     2.0
@@ -463,18 +463,18 @@ var _avatarskilltree_ = {
                 "StatusResistanceBase": 0.1
             },
             "Tree1": {
-                "Name": "Advance Surveying",
-                "Desc": "After a target with \"Survival Response\" is hit, Lynx regenerates <b><color style='color:#f29e38'>2.0</color></b> Energy immediately.",
+                "Name": "사전 탐측",
+                "Desc": "[생존 반응]을 보유한 목표가 피격되면 링스는 즉시 에너지를 <b><color style='color:#f29e38'>2.0</color></b>pt 회복한다",
                 "Icon": "SkillIcon_1110_SkillTree1"
             },
             "Tree2": {
-                "Name": "Exploration Techniques",
-                "Desc": "Increases the chance to resist Crowd Control debuffs by <b><color style='color:#f29e38'>35.0%</color></b>.",
+                "Name": "탐험 스킬",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>35.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1110_SkillTree2"
             },
             "Tree3": {
-                "Name": "Survival in the Extreme",
-                "Desc": "Extends the duration of the continuous healing effect granted by Talent for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+                "Name": "극지 생존",
+                "Desc": "특성으로 발동한 지속 회복 효과를 <b><color style='color:#f29e38'>1.0</color></b>턴 연장한다",
                 "Icon": "SkillIcon_1110_SkillTree3"
             }
         }
@@ -485,48 +485,48 @@ var _avatarrank_ = {
     "111001": {
         "Pre": {
             "Rank": 1,
-            "Name": "Morning of Snow Hike",
-            "Desc": "When healing allies with HP equal to or lower than <b><color style='color:#f29e38'>50.0%</color></b>, Lynx's Outgoing Healing increases by <b><color style='color:#f29e38'>20.0%</color></b>. This effect also works on continuous healing.",
+            "Name": "스키 스틱의 아침",
+            "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 아군에게 치유 제공 시 링스의 치유량이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다. 해당 효과는 지속 치유 효과에도 적용된다",
             "Icon": "SkillIcon_1110_Rank1"
         }
     },
     "111002": {
         "Pre": {
             "Rank": 2,
-            "Name": "Noon of Portable Furnace",
-            "Desc": "A target with \"Survival Response\" can resist debuff application for <b><color style='color:#f29e38'>1.0</color></b> time(s).",
+            "Name": "휴대용 버너의 정오",
+            "Desc": "[생존 반응]을 보유한 목표에게 디버프 효과가 부여될 때 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>회 저항할 수 있다",
             "Icon": "SkillIcon_1110_Rank2"
         }
     },
     "111003": {
         "Pre": {
             "Rank": 3,
-            "Name": "Afternoon of Avalanche Beacon",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "눈사태 비콘의 오후",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1110_BP"
         }
     },
     "111004": {
         "Pre": {
             "Rank": 4,
-            "Name": "Dusk of Warm Campfire",
-            "Desc": "When \"Survival Response\" is gained, increases the target's ATK by an amount equal to <b><color style='color:#f29e38'>3.0%</color></b> of Lynx's Max HP for <b><color style='color:#f29e38'>1.0</color></b> turn(s).",
+            "Name": "캠핑 모닥불의 저녁",
+            "Desc": "[생존 반응] 획득 시 해당 목표의 공격력이 링스 HP 최대치의 <b><color style='color:#f29e38'>3.0%</color></b>만큼 증가한다. 지속 시간: <b><color style='color:#f29e38'>1.0</color></b>턴",
             "Icon": "SkillIcon_1110_Rank4"
         }
     },
     "111005": {
         "Pre": {
             "Rank": 5,
-            "Name": "Night of Aurora Tea",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "오로라 홍차의 밤",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1110_Ultra"
         }
     },
     "111006": {
         "Pre": {
             "Rank": 6,
-            "Name": "Dawn of Explorers' Chart",
-            "Desc": "Additionally boosts the Max HP increasing effect of \"Survival Response\" by an amount equal to <b><color style='color:#f29e38'>6.0%</color></b> of Lynx's Max HP and increases Effect RES by <b><color style='color:#f29e38'>30.0%</color></b>.",
+            "Name": "설계도의 새벽",
+            "Desc": "[생존 반응]의 HP 최대치 증가 효과가 링스 HP 최대치의 <b><color style='color:#f29e38'>6.0%</color></b>만큼 증가하고, 효과 저항이 <b><color style='color:#f29e38'>30.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1110_Rank6"
         }
     }

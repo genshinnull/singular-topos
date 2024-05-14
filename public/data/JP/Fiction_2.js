@@ -3,23 +3,23 @@
 var _fiction_2 = [
     {
         "_id": 2003,
-        "Name": "An Expression of Eloquence",
+        "Name": "優れた弁舌",
         "Blessing": {
-            "Name": "Devious Flattery",
-            "Desc": "Accumulate the amount of DMG dealt by allies' follow-up attacks. When this DMG amount reaches  100% , deal a set amount of DMG to all enemies."
+            "Name": "巧言令色",
+            "Desc": "味方が追加攻撃を行ってダメージを与えた後、与えたダメージ量をカウントする。ダメージ量のカウントが 100% になった時、敵全体に固定ダメージを与える。"
         },
         "Buffs": [
             {
-                "Name": "Blarney",
-                "Desc": "Characters' follow-up attacks deal <color style='color:#f29e38;'> 50.0% </color> increased DMG, and this effect will be triggered 1 additional time after triggering Whimsicality's effect."
+                "Name": "おべっか",
+                "Desc": "キャラの追加攻撃の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。「怪談逸聞」の効果を発動した後、さらに効果を1回発動する。"
             },
             {
-                "Name": "Flattery",
-                "Desc": "When Ultimate deals DMG to the enemy target, it will be considered as a follow-up attack."
+                "Name": "へつらい",
+                "Desc": "必殺技を発動して敵にダメージを与えた時、追加攻撃を行ったと見なされる。"
             },
             {
-                "Name": "Spiel",
-                "Desc": "Whenever a character hits an enemy with a follow-up attack, all allies' actions are Advanced Forward by <color style='color:#f29e38;'> 14.0% </color>. This effect can only be triggered once for each attack."
+                "Name": "悪友",
+                "Desc": "キャラの追加攻撃が敵に命中した時、味方全体の行動順が<color style='color:#f29e38;'> 14.0% </color>早まる。この効果は1回の攻撃で1回まで発動できる。"
             }
         ],
         "Floors": [
@@ -34,9 +34,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 5,
                 "Upper": [
@@ -295,9 +295,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 5,
                 "Upper": [
@@ -556,9 +556,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 4,
                 "Upper": [
@@ -817,9 +817,9 @@ var _fiction_2 = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1063,23 +1063,23 @@ var _fiction_2 = [
     },
     {
         "_id": 2002,
-        "Name": "Tales of a Tethered Bird",
+        "Name": "籠鳥奇譚",
         "Blessing": {
-            "Name": "Sharp Words, Blunt Knife",
-            "Desc": "Increases DoT taken by enemy targets by <color style='color:#f29e38;'> 50.0% </color>. Enemy targets that receive DoT have their DMG dealt reduced by <color style='color:#f29e38;'> 35.0% </color>. After they are attacked, their action is Advanced Forward by <color style='color:#f29e38;'> 35.0% </color>."
+            "Name": "言葉の暴力",
+            "Desc": "敵が受ける持続ダメージ+<color style='color:#f29e38;'> 50.0% </color>。持続ダメージを受けた敵の与ダメージ-<color style='color:#f29e38;'> 35.0% </color>、攻撃を受けた後に行動順が<color style='color:#f29e38;'> 35.0% </color>早まる。"
         },
         "Buffs": [
             {
-                "Name": "Libel",
-                "Desc": "When an enemy takes DoT, adjacent targets also take DoT of the same type by an amount equal to <color style='color:#f29e38;'> 60.0% </color> of the original DMG dealt."
+                "Name": "名誉毀損",
+                "Desc": "敵が持続ダメージを受けた時、隣接する敵に本来のダメージ<color style='color:#f29e38;'> 60.0% </color>分の同属性持続ダメージを与える。"
             },
             {
-                "Name": "Rumor",
-                "Desc": "After allies attack enemies, inflicts Wind Shear on the target, causing the target to take a set amount of Wind DoT at the start of every turn."
+                "Name": "誹謗",
+                "Desc": "味方が敵に攻撃を行った後、敵を風化状態にする。風化状態の敵はターンが回ってくるたびに、固定の風属性持続ダメージを受ける。"
             },
             {
-                "Name": "Defamation",
-                "Desc": "When an enemy takes DoT, the ally with the lowest HP percentage will heal for <color style='color:#f29e38;'> 10.0% </color> of their Max HP, and their action will be Advanced Forward by <color style='color:#f29e38;'> 8.0% </color>."
+                "Name": "非難",
+                "Desc": "敵が持続ダメージを受けた時、残りHP割合が最も低い味方のHPを、その味方の最大HP<color style='color:#f29e38;'> 10.0% </color>分回復し、行動順を<color style='color:#f29e38;'> 8.0% </color>早める。"
             }
         ],
         "Floors": [
@@ -1094,9 +1094,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1363,9 +1363,9 @@ var _fiction_2 = [
                     "Quantum"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1632,9 +1632,9 @@ var _fiction_2 = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1893,9 +1893,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2140,23 +2140,23 @@ var _fiction_2 = [
     },
     {
         "_id": 2001,
-        "Name": "Youci's Wandering Words",
+        "Name": "遊辞漫談",
         "Blessing": {
-            "Name": "Word Shatter",
-            "Desc": "When allies use their Ultimate to attack an enemy target, inflicts the target with Shatter, stacking up to <color style='color:#f29e38;'> 6.0 </color> time(s). At the start of the target's turn or when the target is defeated, deals a set amount of DMG to the target and adjacent targets based on the number of Shatter stacks."
+            "Name": "単語爆裂",
+            "Desc": "味方が必殺技で敵を攻撃する時、ターゲットに「爆裂」を付与する、最大で<color style='color:#f29e38;'> 6.0 </color>層累積できる。ターゲットのターンが回ってきた時、またはターゲットが倒された時、「爆裂」の層数に応じてターゲット、およびターゲットに隣接する敵に固定ダメージを与える。"
         },
         "Buffs": [
             {
-                "Name": "Erupt",
-                "Desc": "When allies use an Ultimate to attack targets, inflicts 2 stacks of Shatter to the target."
+                "Name": "勃発",
+                "Desc": "味方が必殺技で敵に攻撃を行った後、その敵に「爆裂」を2層付与する。"
             },
             {
-                "Name": "Excitation",
-                "Desc": "When enemies enter battle, there is a <color style='color:#f29e38;'> 80.0% </color> chance to instantly receive 1 stack of Shatter."
+                "Name": "奮起",
+                "Desc": "敵が戦闘に入る時、<color style='color:#f29e38;'> 80.0% </color>の確率で「爆裂」を1層付与される。"
             },
             {
-                "Name": "Rupture",
-                "Desc": "When enemy targets with Shatter are defeated, increases Ultimate DMG for all allies in this battle by <color style='color:#f29e38;'> 15.0% </color>, stacking up to <color style='color:#f29e38;'> 20.0 </color> times."
+                "Name": "崩裂",
+                "Desc": "「爆裂」がある敵が倒された時、今回の戦闘で味方全体の必殺技の与ダメージ+<color style='color:#f29e38;'> 15.0% </color>、最大で<color style='color:#f29e38;'> 20.0 </color>回累積できる。"
             }
         ],
         "Floors": [
@@ -2171,9 +2171,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2440,9 +2440,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2709,9 +2709,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2970,9 +2970,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000ポイント獲得",
+                    "50000ポイント獲得",
+                    "60000ポイント獲得"
                 ],
                 "T": 4,
                 "Upper": [

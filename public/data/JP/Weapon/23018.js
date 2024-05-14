@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "23018": "He once heard a ballad, singing in praise of that sliver of light:<br>Rose blooms, to answer THEIR smile.<br>Dawn shines, to illuminate THEIR visage.<br>Melody plays, to banish THEIR fatigue.<br><br>But, light, once gone, never returns. Yet, he still gallops to the far beyond.<br>All that is needed is to wait for, to believe in, and to preach about everything that is of the Beauty in this cosmos.<br>Even if everything is but a fleeting instant before a gaze, he has already found the answer he sought."
+    "23018": "かつて彼は歌を聴き、その光を歌い広めた。<br>バラが咲き誇るのは、其の笑顔に応えるため。<br>朝日が輝くのは、其の尊顔を照らすため。<br>音楽が奏でられるのは、其の眠気を覚ますため。<br><br>しかし、その光が帰ってくることはなかった。それでも、彼は彼方を求めて走る。<br>——ただ待つのみ、ただ信じるのみ、ただ純美のすべてを宇宙に広めるのみ。<br>たとえすべてが一瞬の出来事であろうとも、彼は己が求める答えをそこから得たのである。"
 }
 
 var _weaponskill_ = {
     "23018": {
         "Live": {
-            "Name": "A Knight's Pilgrimage",
+            "Name": "騎士の巡礼",
             "Desc": [
-                "Increases the wearer's CRIT DMG by <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color> . When the wearer uses Ultimate, increases the wearer's Ultimate DMG based on their Max Energy. Each point of Energy increases the Ultimate DMG by <color style='color:#f29e38;'>0.36%</color> / <color style='color:#f29e38;'>0.42%</color> / <color style='color:#f29e38;'>0.48%</color> / <color style='color:#f29e38;'>0.54%</color> / <color style='color:#f29e38;'>0.6%</color> , up to  <b>180.0</b>  points of Energy."
+                "装備キャラの会心ダメージ+ <color style='color:#f29e38;'>36.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>48.0%</color> / <color style='color:#f29e38;'>54.0%</color> / <color style='color:#f29e38;'>60.0%</color> 。装備キャラが必殺技を発動した時、装備キャラの最大EPに応じて装備キャラの必殺技の与ダメージをアップする、1EPにつき+ <color style='color:#f29e38;'>0.36%</color> / <color style='color:#f29e38;'>0.42%</color> / <color style='color:#f29e38;'>0.48%</color> / <color style='color:#f29e38;'>0.54%</color> / <color style='color:#f29e38;'>0.6%</color> 、最大で <b>180.0</b> までカウントされる。"
             ]
         }
     }

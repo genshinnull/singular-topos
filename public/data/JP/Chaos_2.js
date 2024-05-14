@@ -3,10 +3,10 @@
 var _chaos_2 = [
     {
         "_id": 1012,
-        "Name": "Eve of Wanton Feast",
+        "Name": "荒唐な宴",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each wave or each cycle. The Trotter takes <color style='color:#f29e38;'> 200.0% </color> increased DMG from Basic ATKs and DoT effects.<br>When the Trotter is defeated, if any enemies are in <color style='color:#f29e38;'>Bleed</color>, <color style='color:#f29e38;'>Shock</color>, <color style='color:#f29e38;'>Burn</color>, or <color style='color:#f29e38;'>Wind Shear</color> state, immediately deals DMG equal to <color style='color:#f29e38;'> 50.0% </color> of the original DoT effect to them, with a high chance to inflict Bleed, Shock, Burn, or Wind Shear on all enemies for <color style='color:#f29e38;'> 3.0 </color> turn(s).",
+            "Name": "記憶の乱流",
+            "Desc": "各ウェーブまたはラウンド開始時、プーマンを1体フィールドに召喚する。このプーマンの受ける通常攻撃のダメージと持続ダメージ+<color style='color:#f29e38;'> 200.0% </color>。<br>プーマンを倒した後、敵が<color style='color:#f29e38;'>裂創</color>、<color style='color:#f29e38;'>感電</color>、<color style='color:#f29e38;'>燃焼</color>、または<color style='color:#f29e38;'>風化</color>状態にある場合、その状態が、本来のダメージ<color style='color:#f29e38;'> 50.0% </color>分のダメージを発生し、高確率で敵全体に裂創、感電、燃焼、風化状態を付与する、<color style='color:#f29e38;'> 3.0 </color>ターン継続。",
             "Extra": [
                 {
                     "Name": "Bleed ≤",
@@ -45,9 +45,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74643,
                 "HPMulti": 48286,
@@ -154,9 +154,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 66077,
                 "HPMulti": 46819,
@@ -247,9 +247,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85165,
                 "HPMulti": 52476,
@@ -356,9 +356,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 128559,
                 "HPMulti": 88789,
@@ -464,9 +464,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 133050,
                 "HPMulti": 79368,
@@ -569,9 +569,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 146821,
                 "HPMulti": 94979,
@@ -678,9 +678,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 131970,
                 "HPMulti": 93508,
@@ -771,9 +771,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 161387,
                 "HPMulti": 99442,
@@ -880,9 +880,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 253076,
                 "HPMulti": 174786,
@@ -989,9 +989,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 249871,
                 "HPMulti": 142860,
@@ -1099,9 +1099,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 337534,
                 "HPMulti": 209956,
@@ -1204,9 +1204,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 433842,
                 "HPMulti": 317880,
@@ -1295,10 +1295,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1011,
-        "Name": "Dreamland of Longing",
+        "Name": "醒めたくない夢",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "All allies' Basic ATKs and Skills deal <color style='color:#f29e38;'> 50.0% </color> increased DMG. Whenever a Skill Point is consumed, Memory Turbulence gains <color style='color:#f29e38;'> 1.0 </color> hit(s) per action, up to a maximum of <color style='color:#f29e38;'> 10.0 </color>.<br>At the beginning of each Cycle, for each Hit Per Action, Memory Turbulence deals DMG to a random enemy based on the target's Max HP."
+            "Name": "記憶の乱流",
+            "Desc": "味方全体の通常攻撃と戦闘スキルの与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。SPを1消費するたびに、「記憶の乱流」の攻撃段数+<color style='color:#f29e38;'> 1.0 </color>、最大で攻撃段数+<color style='color:#f29e38;'> 10.0 </color>。<br>各ラウンド開始時、攻撃段数が1につきランダムな敵に、その敵の最大HPに応じたダメージを1回与える。"
         },
         "Floors": [
             {
@@ -1314,9 +1314,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 59714,
                 "HPMulti": 36215,
@@ -1419,9 +1419,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 91342,
                 "HPMulti": 73321,
@@ -1517,9 +1517,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 93146,
                 "HPMulti": 61223,
@@ -1620,9 +1620,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 95140,
                 "HPMulti": 57959,
@@ -1730,9 +1730,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 160540,
                 "HPMulti": 106786,
@@ -1840,9 +1840,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 117457,
                 "HPMulti": 71234,
@@ -1945,9 +1945,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 182428,
                 "HPMulti": 146437,
@@ -2043,9 +2043,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 176510,
                 "HPMulti": 116016,
@@ -2146,9 +2146,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 187288,
                 "HPMulti": 114097,
@@ -2256,9 +2256,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 299872,
                 "HPMulti": 199465,
@@ -2366,9 +2366,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 451260,
                 "HPMulti": 297438,
@@ -2471,9 +2471,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 385187,
                 "HPMulti": 272469,
@@ -2563,10 +2563,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1010,
-        "Name": "Light of Reignition",
+        "Name": "再燃の光",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every wave or Cycle, randomly applies a debuff for <color style='color:#f29e38;'> 10.0 </color> time(s), selected from the following: reduce ATK by <color style='color:#f29e38;'> 8.0% </color>, reduce DEF by <color style='color:#f29e38;'> 8.0% </color>, reduce SPD by <color style='color:#f29e38;'> 8.0% </color>, reduce Effect RES by <color style='color:#f29e38;'> 8.0% </color>, or increase the received follow-up attack DMG by <color style='color:#f29e38;'> 20.0% </color>. Each debuff can stack up to <color style='color:#f29e38;'> 3.0 </color> time(s) and lasts for <color style='color:#f29e38;'> 3.0 </color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action."
+            "Name": "記憶の乱流",
+            "Desc": "各ウェーブまたは各ラウンド開始時、敵にランダムのデバフを合計<color style='color:#f29e38;'> 10.0 </color>回付与する。付与可能なデバフは以下を含む：<br>攻撃力-<color style='color:#f29e38;'> 8.0% </color>、防御力-<color style='color:#f29e38;'> 8.0% </color>、速度-<color style='color:#f29e38;'> 8.0% </color>、効果抵抗-<color style='color:#f29e38;'> 8.0% </color>、受ける追加攻撃のダメージ+<color style='color:#f29e38;'> 20.0% </color>。各デバフは最大で<color style='color:#f29e38;'> 3.0 </color>層累積できる、<color style='color:#f29e38;'> 3.0 </color>ターン継続。各ウェーブまたは各ラウンド開始時、ランダムな「巡狩」キャラ、または「壊滅」キャラを1名選択し、即座に行動させる。"
         },
         "Floors": [
             {
@@ -2582,9 +2582,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 63496,
                 "HPMulti": 39434,
@@ -2691,9 +2691,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 67049,
                 "HPMulti": 40636,
@@ -2806,9 +2806,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 81448,
                 "HPMulti": 53570,
@@ -2903,9 +2903,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 103094,
                 "HPMulti": 69058,
@@ -3000,9 +3000,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 137956,
                 "HPMulti": 99571,
@@ -3099,9 +3099,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 124897,
                 "HPMulti": 77566,
@@ -3208,9 +3208,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 141312,
                 "HPMulti": 85643,
@@ -3323,9 +3323,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 154343,
                 "HPMulti": 101514,
@@ -3420,9 +3420,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 202946,
                 "HPMulti": 135945,
@@ -3517,9 +3517,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 257688,
                 "HPMulti": 185988,
@@ -3616,9 +3616,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 271194,
                 "HPMulti": 145803,
@@ -3715,9 +3715,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 324368,
                 "HPMulti": 214083,
@@ -3801,10 +3801,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1009,
-        "Name": "Enigma in Deep Space",
+        "Name": "深空に隠された秘密",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally Breaks enemies' Weaknesses or attacks Weakness Broken enemies, add <color style='color:#f29e38;'> 1.0 </color> Hit(s) Per Action to Memory Turbulence, up to <color style='color:#f29e38;'> 10.0 </color> extra hits.<br>At the start of every Cycle, every hit will deal DMG based on the enemy targets' respective Max HP to random enemy targets 1 time."
+            "Name": "記憶の乱流",
+            "Desc": "味方が敵を弱点撃破、または弱点撃破状態の敵を攻撃した後、「記憶の乱流」の攻撃段数が<color style='color:#f29e38;'> 1.0 </color>段アップする、最大で<color style='color:#f29e38;'> 10.0 </color>段累積できる。<br>各ラウンド開始時、1段の攻撃につきランダムな敵に、その敵の最大HPに応じたダメージを1回与える。"
         },
         "Floors": [
             {
@@ -3820,9 +3820,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 65669,
                 "HPMulti": 37019,
@@ -3942,9 +3942,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 65547,
                 "HPMulti": 38869,
@@ -4057,9 +4057,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 89319,
                 "HPMulti": 55756,
@@ -4167,9 +4167,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 104450,
                 "HPMulti": 64125,
@@ -4283,9 +4283,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 128721,
                 "HPMulti": 89470,
@@ -4388,9 +4388,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 129171,
                 "HPMulti": 72817,
@@ -4510,9 +4510,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 138147,
                 "HPMulti": 81920,
@@ -4625,9 +4625,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 169259,
                 "HPMulti": 105657,
@@ -4735,9 +4735,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 205617,
                 "HPMulti": 126234,
@@ -4851,9 +4851,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 240437,
                 "HPMulti": 167120,
@@ -4956,9 +4956,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 279942,
                 "HPMulti": 180796,
@@ -5050,9 +5050,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 363292,
                 "HPMulti": 256250,
@@ -5136,10 +5136,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1008,
-        "Name": "Sedition of Imbibitor Lunae",
+        "Name": "飲月の乱",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "When an ally uses their Ultimate, obtain Memory Imprint. This effect stacks up to <color style='color:#f29e38;'> 10.0 </color> time(s). At the start of every Cycle, regenerate Energy to all allies based on the number of Memory Imprint stacks (Each stack regenerates <color style='color:#f29e38;'> 10.0 </color> Energy). Energy obtained in this way can exceed allies' Max Energy."
+            "Name": "記憶の乱流",
+            "Desc": "味方が必殺技を発動した時、「記憶の印」を獲得する。この効果は最大で<color style='color:#f29e38;'> 10.0 </color>層累積できる。<br>各ラウンド開始時、「記憶の印」の層数に応じて味方全体のEPを回復する（1層につきEPを<color style='color:#f29e38;'> 10.0 </color>回復）。この回復効果は最大EPを超えられる。"
         },
         "Floors": [
             {
@@ -5155,9 +5155,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 62531,
                 "HPMulti": 37019,
@@ -5271,9 +5271,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 68550,
                 "HPMulti": 42402,
@@ -5376,9 +5376,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 87133,
                 "HPMulti": 54663,
@@ -5486,9 +5486,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 103710,
                 "HPMulti": 69058,
@@ -5591,9 +5591,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 126989,
                 "HPMulti": 88027,
@@ -5696,9 +5696,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 122997,
                 "HPMulti": 72817,
@@ -5812,9 +5812,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 144477,
                 "HPMulti": 89367,
@@ -5917,9 +5917,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 165116,
                 "HPMulti": 103586,
@@ -6027,9 +6027,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 204160,
                 "HPMulti": 135945,
@@ -6131,9 +6131,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 237202,
                 "HPMulti": 164424,
@@ -6227,10 +6227,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1007,
-        "Name": "Oath of Eternal Alliance",
+        "Name": "万年移ろわぬ盟約の誓い",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally uses their Skill or Ultimate to attack, add <color style='color:#f29e38;'> 1.0 </color> Hit(s) Per Action to Memory Turbulence, up to <color style='color:#f29e38;'> 10.0 </color> extra hits.<br>At the start of every Cycle, every hit will deal DMG based on the enemy targets' respective Max HP to random enemy targets 1 time."
+            "Name": "記憶の乱流",
+            "Desc": "味方が戦闘スキルまたは必殺技を発動して攻撃した後、「記憶の乱流」の攻撃段数が<color style='color:#f29e38;'> 1.0 </color>段アップする、最大で<color style='color:#f29e38;'> 10.0 </color>段累積できる。<br>各ラウンド開始時、1段の攻撃につきランダムな敵に、その敵の最大HPに応じたダメージを1回与える。"
         },
         "Floors": [
             {
@@ -6246,9 +6246,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 62531,
                 "HPMulti": 37019,
@@ -6362,9 +6362,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 68550,
                 "HPMulti": 42402,
@@ -6467,9 +6467,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 87133,
                 "HPMulti": 54663,
@@ -6577,9 +6577,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 103710,
                 "HPMulti": 69058,
@@ -6681,9 +6681,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 135647,
                 "HPMulti": 96685,
@@ -6786,9 +6786,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 122997,
                 "HPMulti": 72817,
@@ -6902,9 +6902,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 144477,
                 "HPMulti": 89367,
@@ -7007,9 +7007,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 165116,
                 "HPMulti": 103586,
@@ -7117,9 +7117,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 204160,
                 "HPMulti": 135945,
@@ -7221,9 +7221,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 10,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 260922,
                 "HPMulti": 183293,
@@ -7323,10 +7323,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1006,
-        "Name": "Divine Root Subdual",
+        "Name": "玄根鎮伏",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After a character unleashes an Ultimate or a follow-up attack, deals Additional DMG equal to <color style='color:#f29e38;'> 60.0% </color> of the attacking character's ATK to the attacked enemy target for <color style='color:#f29e38;'> 4.0 </color> times."
+            "Name": "記憶の乱流",
+            "Desc": "味方が必殺技または追加攻撃を行った後、攻撃を受けた敵にキャラの攻撃力<color style='color:#f29e38;'> 60.0% </color>分の付加ダメージを<color style='color:#f29e38;'> 4.0 </color>回与える。"
         },
         "Floors": [
             {
@@ -7342,9 +7342,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 41580,
                 "HPMulti": 34203,
@@ -7454,9 +7454,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 41298,
                 "HPMulti": 32391,
@@ -7584,9 +7584,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53628,
                 "HPMulti": 42112,
@@ -7719,9 +7719,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53107,
                 "HPMulti": 39548,
@@ -7855,9 +7855,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 72307,
                 "HPMulti": 58569,
@@ -7979,9 +7979,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 80624,
                 "HPMulti": 51127,
@@ -8081,9 +8081,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 81238,
                 "HPMulti": 48925,
@@ -8190,9 +8190,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 103425,
                 "HPMulti": 71285,
@@ -8286,9 +8286,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 131105,
                 "HPMulti": 91902,
@@ -8383,9 +8383,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 149270,
                 "HPMulti": 111560,
@@ -8471,10 +8471,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1005,
-        "Name": "Ambrosial Arbor's Arrival",
+        "Name": "建木降臨",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every Wave or Cycle, apply Memory Imprint to an enemy target of elite level or higher. When targets with Memory Imprint receive DMG, other enemy targets receive DMG equal to <color style='color:#f29e38;'> 30.0% </color> of the original DMG. This effect lasts until the start of the next Cycle."
+            "Name": "記憶の乱流",
+            "Desc": "各ウェーブまたはラウンド開始時、精鋭クラス以上の敵1体に「記憶の印」を付与する。「記憶の印」を持つ敵がダメージを受けた時、他の敵もそのダメージ<color style='color:#f29e38;'> 30.0% </color>分のダメージを受ける。この効果は次のラウンド開始まで継続。"
         },
         "Floors": [
             {
@@ -8490,9 +8490,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 41580,
                 "HPMulti": 34203,
@@ -8602,9 +8602,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 41298,
                 "HPMulti": 32391,
@@ -8732,9 +8732,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53628,
                 "HPMulti": 42112,
@@ -8867,9 +8867,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53107,
                 "HPMulti": 39548,
@@ -9003,9 +9003,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 72307,
                 "HPMulti": 58569,
@@ -9127,9 +9127,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 80624,
                 "HPMulti": 51127,
@@ -9229,9 +9229,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 81238,
                 "HPMulti": 48925,
@@ -9338,9 +9338,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 103425,
                 "HPMulti": 71285,
@@ -9434,9 +9434,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 131105,
                 "HPMulti": 91902,
@@ -9531,9 +9531,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 149270,
                 "HPMulti": 111560,
@@ -9619,10 +9619,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1004,
-        "Name": "Living and Flaming Catastrophes",
+        "Name": "生劫火劫",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "When the same ally acts consecutively, they receive 1 stack of Memory Imprint. When allies with Memory Imprint attack, every Memory Imprint stack has a <color style='color:#f29e38;'> 40.0% </color> fixed chance to inflict the target with Dissociation that lasts for 1 turn. Allies with Memory Imprint deal <color style='color:#f29e38;'> 40.0% </color> more DMG. This effect cannot be stacked. When a different ally acts, remove all Memory Imprint stacks on the field.<br>Dissociation: This state is considered as the Freeze state. Affected units cannot take action. When this state is removed, the affected target receives Additional Ice DMG equal to <color style='color:#f29e38;'> 15.0% </color> of their respective Max HP."
+            "Name": "記憶の乱流",
+            "Desc": "同じ味方が連続行動した時、その味方は「記憶の印」を1層獲得する。「記憶の印」を持つキャラクターが攻撃を行った後、「記憶の印」1層ごとに<color style='color:#f29e38;'> 40.0% </color>の固定確率で敵を「離神」状態にする、1ターン継続。「記憶の印」を持つ味方の与ダメージ+<color style='color:#f29e38;'> 40.0% </color>、この効果は累積できない。他の対象が行動を行った後、フィールド上のすべての「記憶の印」が削除される。<br>「離神」：凍結状態と見なされ、効果継続中は行動できない。この状態が解除された時、敵は最大HP<color style='color:#f29e38;'> 15.0% </color>分の氷属性付加ダメージを受ける。"
         },
         "Floors": [
             {
@@ -9638,9 +9638,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 41580,
                 "HPMulti": 34203,
@@ -9750,9 +9750,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 41298,
                 "HPMulti": 32391,
@@ -9880,9 +9880,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53628,
                 "HPMulti": 42112,
@@ -10015,9 +10015,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53107,
                 "HPMulti": 39548,
@@ -10151,9 +10151,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 72307,
                 "HPMulti": 58569,
@@ -10275,9 +10275,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 80624,
                 "HPMulti": 51127,
@@ -10377,9 +10377,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 81238,
                 "HPMulti": 48925,
@@ -10486,9 +10486,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 103425,
                 "HPMulti": 71285,
@@ -10582,9 +10582,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 131105,
                 "HPMulti": 91902,
@@ -10679,9 +10679,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 149270,
                 "HPMulti": 111560,
@@ -10767,10 +10767,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1003,
-        "Name": "Mara and Null",
+        "Name": "魔陰空劫",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each Wave and each Cycle. The Trotter takes <color style='color:#f29e38;'> 200.0% </color> more DMG from Skills and Ultimates. When defeated, it inflicts Vulnerability on all enemies, making them take <color style='color:#f29e38;'> 30.0% </color> more DMG for <color style='color:#f29e38;'> 2.0 </color> turns. This effect stacks up to <color style='color:#f29e38;'> 2.0 </color> times."
+            "Name": "記憶の乱流",
+            "Desc": "各ウェーブまたは各ラウンド開始時、プーマンを1体フィールドに召喚する。このプーマンが受ける通常攻撃と必殺技のダメージ+<color style='color:#f29e38;'> 200.0% </color>。プーマンを倒した後、敵全体が被ダメージアップ状態になり、被ダメージ+<color style='color:#f29e38;'> 30.0% </color>。<color style='color:#f29e38;'> 2.0 </color>ターン継続する。この効果は最大で<color style='color:#f29e38;'> 2.0 </color>層累積できる。"
         },
         "Floors": [
             {
@@ -10786,9 +10786,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 37824,
                 "HPMulti": 30179,
@@ -10910,9 +10910,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 40488,
                 "HPMulti": 32391,
@@ -11041,9 +11041,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 47097,
                 "HPMulti": 36096,
@@ -11165,9 +11165,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 55838,
                 "HPMulti": 42373,
@@ -11293,9 +11293,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 63148,
                 "HPMulti": 47920,
@@ -11429,9 +11429,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74036,
                 "HPMulti": 42278,
@@ -11549,9 +11549,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 82490,
                 "HPMulti": 50063,
@@ -11657,9 +11657,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88043,
                 "HPMulti": 55027,
@@ -11759,9 +11759,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 96749,
                 "HPMulti": 62824,
@@ -11855,9 +11855,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 113976,
                 "HPMulti": 76305,
@@ -11954,10 +11954,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1002,
-        "Name": "A Shot From the Sky",
+        "Name": "天裂の一射",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each Wave or each Cycle. The Trotter takes <color style='color:#f29e38;'> 200.0% </color> more DMG from Basic ATKs and Ultimates. When defeated, it deals a set amount of DMG to all enemies."
+            "Name": "記憶の乱流",
+            "Desc": "各ウェーブまたは各ラウンド開始時、プーマンを1体フィールドに召喚する。このプーマンが受ける通常攻撃と必殺技のダメージ+<color style='color:#f29e38;'> 200.0% </color>。プーマンを倒した後、敵全体に固定ダメージを1回与える。"
         },
         "Floors": [
             {
@@ -11973,9 +11973,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 37824,
                 "HPMulti": 30179,
@@ -12097,9 +12097,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 40488,
                 "HPMulti": 32391,
@@ -12228,9 +12228,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 47097,
                 "HPMulti": 36096,
@@ -12352,9 +12352,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 55838,
                 "HPMulti": 42373,
@@ -12480,9 +12480,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 63148,
                 "HPMulti": 47920,
@@ -12616,9 +12616,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74036,
                 "HPMulti": 42278,
@@ -12736,9 +12736,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 82490,
                 "HPMulti": 50063,
@@ -12844,9 +12844,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88043,
                 "HPMulti": 55027,
@@ -12946,9 +12946,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 96749,
                 "HPMulti": 62824,
@@ -13042,9 +13042,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 113976,
                 "HPMulti": 76305,
@@ -13141,10 +13141,10 @@ var _chaos_2 = [
     },
     {
         "_id": 1001,
-        "Name": "Ethereal Shipcraft",
+        "Name": "迷夢造舟",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Summons a Trotter at the beginning of each Wave or each Cycle. The Trotter takes <color style='color:#f29e38;'> 200.0% </color> more DMG from Basic ATKs and DoT effects. When defeated, recovers <color style='color:#f29e38;'> 2.0 </color> Skill Points for all allies."
+            "Name": "記憶の乱流",
+            "Desc": "各ウェーブまたはラウンド開始時、プーマンを1体フィールドに召喚する。このプーマンが受ける通常攻撃と必殺技のダメージ+<color style='color:#f29e38;'> 200.0% </color>。プーマンを倒した後、味方のSPを<color style='color:#f29e38;'> 2.0 </color>回復する。"
         },
         "Floors": [
             {
@@ -13160,9 +13160,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 37824,
                 "HPMulti": 30179,
@@ -13284,9 +13284,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 40488,
                 "HPMulti": 32391,
@@ -13415,9 +13415,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 47097,
                 "HPMulti": 36096,
@@ -13539,9 +13539,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 55838,
                 "HPMulti": 42373,
@@ -13667,9 +13667,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 63148,
                 "HPMulti": 47920,
@@ -13803,9 +13803,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74036,
                 "HPMulti": 42278,
@@ -13923,9 +13923,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 82490,
                 "HPMulti": 50063,
@@ -14031,9 +14031,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 14,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  16  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 16 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88043,
                 "HPMulti": 55027,
@@ -14133,9 +14133,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 96749,
                 "HPMulti": 62824,
@@ -14229,9 +14229,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 113976,
                 "HPMulti": 76305,
@@ -14328,10 +14328,10 @@ var _chaos_2 = [
     },
     {
         "_id": 115,
-        "Name": "Traces of Sanctus Medicus",
+        "Name": "薬王の垂迹",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of each Cycle, all enemies currently inflicted with DoT are immediately dealt DMG equal to <color style='color:#f29e38;'> 200.0% </color> of the original DMG from all their DoT effects."
+            "Name": "記憶の乱流",
+            "Desc": "各ラウンド開始時、すべての敵が受けているすべての持続ダメージが、本来のダメージ<color style='color:#f29e38;'> 200.0% </color>分のダメージを発生する。"
         },
         "Floors": [
             {
@@ -14347,9 +14347,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 39300,
                 "HPMulti": 30179,
@@ -14478,9 +14478,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 43433,
                 "HPMulti": 31654,
@@ -14625,9 +14625,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 47612,
                 "HPMulti": 37815,
@@ -14750,9 +14750,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 51412,
                 "HPMulti": 41431,
@@ -14896,9 +14896,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 59315,
                 "HPMulti": 45791,
@@ -15026,9 +15026,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74847,
                 "HPMulti": 46113,
@@ -15155,9 +15155,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85519,
                 "HPMulti": 51371,
@@ -15303,9 +15303,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88637,
                 "HPMulti": 53073,
@@ -15450,9 +15450,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88758,
                 "HPMulti": 54883,
@@ -15604,9 +15604,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 96240,
                 "HPMulti": 57304,
@@ -15749,10 +15749,10 @@ var _chaos_2 = [
     },
     {
         "_id": 114,
-        "Name": "Raintear Strife",
+        "Name": "涙雨戦争",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "After an ally uses a follow-up attack, the All-Type RES of the attacked enemy target reduces by <color style='color:#f29e38;'> 30.0% </color> for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
+            "Name": "記憶の乱流",
+            "Desc": "味方が追加攻撃を行った後、攻撃を受けた敵の全耐性-<color style='color:#f29e38;'> 30.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
         },
         "Floors": [
             {
@@ -15768,9 +15768,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 39300,
                 "HPMulti": 30179,
@@ -15899,9 +15899,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 43433,
                 "HPMulti": 31654,
@@ -16046,9 +16046,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 47612,
                 "HPMulti": 37815,
@@ -16171,9 +16171,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 51412,
                 "HPMulti": 41431,
@@ -16317,9 +16317,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 59315,
                 "HPMulti": 45791,
@@ -16447,9 +16447,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74847,
                 "HPMulti": 46113,
@@ -16576,9 +16576,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85519,
                 "HPMulti": 51371,
@@ -16724,9 +16724,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88637,
                 "HPMulti": 53073,
@@ -16871,9 +16871,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88758,
                 "HPMulti": 54883,
@@ -17025,9 +17025,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 96240,
                 "HPMulti": 57304,
@@ -17170,10 +17170,10 @@ var _chaos_2 = [
     },
     {
         "_id": 113,
-        "Name": "Adrift in Astral Seas",
+        "Name": "天海の孤航",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "When an ally is hit or consumes their own HP, gain 1 stack of Memory Imprint. Each stack of Memory Imprint reduces DMG taken by the target by <color style='color:#f29e38;'> 12.0% </color>, up to <color style='color:#f29e38;'> 3.0 </color> stack(s).<br>At the start of each Cycle, deals a set amount of DMG to all enemies based on the highest Memory Imprint stack count on an ally. Then, remove all Memory Imprint stacks from all allies."
+            "Name": "記憶の乱流",
+            "Desc": "味方が攻撃を受ける、またはHPを消費した時、「記憶の印」を1層獲得する。「記憶の印」1層につき、その味方の被ダメージ-<color style='color:#f29e38;'> 12.0% </color>、この効果は最大で<color style='color:#f29e38;'> 3.0 </color>層累積できる。<br>各ラウンド開始時、最大の「記憶の印」層数を有する味方キャラの「記憶の印」層数に応じて、敵全体に固定ダメージを与え、味方全体の「記憶の印」を解除する。"
         },
         "Floors": [
             {
@@ -17189,9 +17189,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 39300,
                 "HPMulti": 30179,
@@ -17320,9 +17320,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 43433,
                 "HPMulti": 31654,
@@ -17467,9 +17467,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 47612,
                 "HPMulti": 37815,
@@ -17592,9 +17592,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 51412,
                 "HPMulti": 41431,
@@ -17738,9 +17738,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 59315,
                 "HPMulti": 45791,
@@ -17868,9 +17868,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 74847,
                 "HPMulti": 46113,
@@ -17997,9 +17997,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85519,
                 "HPMulti": 51371,
@@ -18145,9 +18145,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88637,
                 "HPMulti": 53073,
@@ -18292,9 +18292,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 88758,
                 "HPMulti": 54883,
@@ -18446,9 +18446,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 96240,
                 "HPMulti": 57304,
@@ -18591,10 +18591,10 @@ var _chaos_2 = [
     },
     {
         "_id": 112,
-        "Name": "Stormquell",
+        "Name": "止息せし嵐",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "At the start of every Cycle, allies whose current HP percentage is greater than <color style='color:#f29e38;'> 80.0% </color> increase their ATK by <color style='color:#f29e38;'> 50.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
+            "Name": "記憶の乱流",
+            "Desc": "各ラウンド開始時、残りHPの割合が<color style='color:#f29e38;'> 80.0% </color>を超える味方の攻撃力+<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
         },
         "Floors": [
             {
@@ -18610,9 +18610,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 38428,
                 "HPMulti": 29508,
@@ -18740,9 +18740,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 44611,
                 "HPMulti": 33127,
@@ -18876,9 +18876,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 46495,
                 "HPMulti": 38674,
@@ -19012,9 +19012,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53296,
                 "HPMulti": 42373,
@@ -19161,9 +19161,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 57930,
                 "HPMulti": 45791,
@@ -19279,9 +19279,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 67879,
                 "HPMulti": 49468,
@@ -19410,9 +19410,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 79496,
                 "HPMulti": 47787,
@@ -19564,9 +19564,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85135,
                 "HPMulti": 50665,
@@ -19724,9 +19724,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 87652,
                 "HPMulti": 54883,
@@ -19878,9 +19878,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 83041,
                 "HPMulti": 55104,
@@ -20041,10 +20041,10 @@ var _chaos_2 = [
     },
     {
         "_id": 111,
-        "Name": "Hyperborean Search for Warmth",
+        "Name": "氷踏みて炎求む",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Apply Memory Imprint to all enemies at the beginning of each Cycle. For each other debuff currently on the enemy, apply 1 extra stack of Memory Imprint to that enemy. Each stack reduces the target's DEF by <color style='color:#f29e38;'> 6.0% </color> for a maximum of <color style='color:#f29e38;'> 5.0 </color> stacks. This effect lasts until the start of the next Cycle."
+            "Name": "記憶の乱流",
+            "Desc": "各ラウンド開始時、敵全体に「記憶の印」を付与する。敵に他のデバフが1つあるごとに、さらに「記憶の印」を1層付与する。「記憶の印」が1層あるごとに、敵の防御力-<color style='color:#f29e38;'> 6.0% </color>、最大で<color style='color:#f29e38;'> 5.0 </color>層累積可能、この効果は次のラウンドが始まるまで継続。"
         },
         "Floors": [
             {
@@ -20060,9 +20060,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 38428,
                 "HPMulti": 29508,
@@ -20190,9 +20190,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 44611,
                 "HPMulti": 33127,
@@ -20326,9 +20326,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 46495,
                 "HPMulti": 38674,
@@ -20462,9 +20462,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53296,
                 "HPMulti": 42373,
@@ -20611,9 +20611,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 57930,
                 "HPMulti": 45791,
@@ -20729,9 +20729,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 67879,
                 "HPMulti": 49468,
@@ -20860,9 +20860,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 79496,
                 "HPMulti": 47787,
@@ -21014,9 +21014,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85135,
                 "HPMulti": 50665,
@@ -21174,9 +21174,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 87652,
                 "HPMulti": 54883,
@@ -21328,9 +21328,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 83041,
                 "HPMulti": 55104,
@@ -21491,10 +21491,10 @@ var _chaos_2 = [
     },
     {
         "_id": 110,
-        "Name": "Coldiron Tribulation",
+        "Name": "寒鉄練磨",
         "Buff": {
-            "Name": "Memory Turbulence",
-            "Desc": "Apply Memory Imprint to all enemies at the beginning of each Cycle. For each other debuff currently on the enemy, apply 1 extra stack of Memory Imprint to that enemy. Each stack reduces the target's DMG dealt by <color style='color:#f29e38;'> 4.0% </color> for a maximum of <color style='color:#f29e38;'> 5.0 </color> stacks. This effect lasts until the start of the next Cycle."
+            "Name": "記憶の乱流",
+            "Desc": "各ラウンド開始時、敵全体に「記憶の印」を付与する。敵に他のデバフが1つあるごとに、さらに「記憶の印」を1層付与する。「記憶の印」が1層あるごとに、敵の与ダメージ-<color style='color:#f29e38;'> 4.0% </color>、最大で<color style='color:#f29e38;'> 5.0 </color>層累積可能、この効果は次のラウンドが始まるまで継続。"
         },
         "Floors": [
             {
@@ -21510,9 +21510,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 38428,
                 "HPMulti": 29508,
@@ -21640,9 +21640,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 44611,
                 "HPMulti": 33127,
@@ -21776,9 +21776,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 46495,
                 "HPMulti": 38674,
@@ -21912,9 +21912,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53296,
                 "HPMulti": 42373,
@@ -22061,9 +22061,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  20  Cycle(s) left",
-                    "Win with at least  28  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 20 以上",
+                    "勝利時、残りラウンドが 28 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 57930,
                 "HPMulti": 45791,
@@ -22179,9 +22179,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 67879,
                 "HPMulti": 49468,
@@ -22310,9 +22310,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 79496,
                 "HPMulti": 47787,
@@ -22464,9 +22464,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 16,
                 "Targets": [
-                    "Win with at least  16  Cycle(s) left",
-                    "Win with at least  24  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 16 以上",
+                    "勝利時、残りラウンドが 24 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 85135,
                 "HPMulti": 50665,
@@ -22624,9 +22624,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 87652,
                 "HPMulti": 54883,
@@ -22778,9 +22778,9 @@ var _chaos_2 = [
                 "TurnNum": 40,
                 "PerfectTurnNum": 20,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  20  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 20 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 83041,
                 "HPMulti": 55104,
@@ -22941,7 +22941,7 @@ var _chaos_2 = [
     },
     {
         "_id": 100,
-        "Name": "The Last Vestiges of Towering Citadel",
+        "Name": "永屹の城の秘密",
         "Floors": [
             {
                 "Floor": 1,
@@ -22954,9 +22954,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 1947,
                 "HPMulti": 1210,
@@ -23027,8 +23027,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Wind DMG of all allies by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の風属性ダメージ+<color style='color:#f29e38;'> 50.0% </color>"
                 }
             },
             {
@@ -23042,9 +23042,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 2367,
                 "HPMulti": 1501,
@@ -23109,8 +23109,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Ice DMG of all allies by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の氷属性ダメージ+<color style='color:#f29e38;'> 50.0% </color>"
                 }
             },
             {
@@ -23124,9 +23124,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 2171,
                 "HPMulti": 1621,
@@ -23185,8 +23185,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Fire DMG of all allies by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の炎属性ダメージ+<color style='color:#f29e38;'> 50.0% </color>"
                 }
             },
             {
@@ -23200,9 +23200,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 3399,
                 "HPMulti": 2502,
@@ -23255,8 +23255,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Physical DMG of all allies by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の物理ダメージ+<color style='color:#f29e38;'> 50.0% </color>。"
                 }
             },
             {
@@ -23270,9 +23270,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 6,
                 "Targets": [
-                    "Win with at least  10  Cycle(s) left",
-                    "Win with at least  14  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 10 以上",
+                    "勝利時、残りラウンドが 14 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 4223,
                 "HPMulti": 3252,
@@ -23325,8 +23325,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases the Lightning DMG of all allies by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の雷属性ダメージ+<color style='color:#f29e38;'> 50.0% </color>"
                 }
             },
             {
@@ -23338,9 +23338,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 4638,
                 "HPMulti": 3865,
@@ -23398,8 +23398,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases DMG dealt by all allies' Skill by <color style='color:#f29e38;'> 25.0% </color>. At the beginning of each Cycle, regenerates <color style='color:#f29e38;'> 2.0 </color> Skill Point(s)."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の戦闘スキルの与ダメージ+<color style='color:#f29e38;'> 25.0% </color>。各ラウンド開始時、SPを<color style='color:#f29e38;'> 2.0 </color>回復する。"
                 }
             },
             {
@@ -23412,9 +23412,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 5804,
                 "HPMulti": 4481,
@@ -23472,8 +23472,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "Increases DMG dealt by all allies' Ultimate by <color style='color:#f29e38;'> 25.0% </color>. At the beginning of each Cycle, all allies regenerate <color style='color:#f29e38;'> 20.0 </color> Energy."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方全体の必殺技の与ダメージ+<color style='color:#f29e38;'> 25.0% </color>。各ラウンド開始時、味方全体のEPを<color style='color:#f29e38;'> 20.0 </color>回復する。"
                 }
             },
             {
@@ -23486,9 +23486,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 7618,
                 "HPMulti": 6177,
@@ -23546,8 +23546,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the DMG dealt by the ally with the highest ATK by <color style='color:#f29e38;'> 60.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、攻撃力が最も高い味方の与ダメージ+<color style='color:#f29e38;'> 60.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
                 }
             },
             {
@@ -23559,9 +23559,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 9690,
                 "HPMulti": 6898,
@@ -23625,8 +23625,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the Weakness Break efficiency of each ally's next attack by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、味方それぞれの次の攻撃の弱点撃破効率+<color style='color:#f29e38;'> 50.0% </color>。"
                 }
             },
             {
@@ -23639,9 +23639,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  8  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 8 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 12507,
                 "HPMulti": 8791,
@@ -23711,8 +23711,8 @@ var _chaos_2 = [
                 ],
                 "Lower": [],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases all allies' CRIT Rate by <color style='color:#f29e38;'> 8.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 5.0 </color> time(s)."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、味方全体の会心率+<color style='color:#f29e38;'> 8.0% </color>、この効果は最大で<color style='color:#f29e38;'> 5.0 </color>層累積できる。"
                 }
             },
             {
@@ -23730,9 +23730,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  12  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 12 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 9515,
                 "HPMulti": 6991,
@@ -23849,8 +23849,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, restores HP for the ally with the lowest HP by <color style='color:#f29e38;'> 60.0% </color> of their Max HP."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、残りHPが最も少ない味方のHPを最大HP<color style='color:#f29e38;'> 60.0% </color>分回復する。"
                 }
             },
             {
@@ -23868,9 +23868,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  12  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 12 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 12420,
                 "HPMulti": 8303,
@@ -23981,8 +23981,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the DMG of every ally's next attack by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、味方それぞれの次の攻撃の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。"
                 }
             },
             {
@@ -24000,9 +24000,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  12  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 12 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 15670,
                 "HPMulti": 10787,
@@ -24113,8 +24113,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, provide a Shield to all allies that can absorb DMG equal to <color style='color:#f29e38;'> 25.0% </color> of their respective Max HP."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、味方全体にそれぞれの最大HP<color style='color:#f29e38;'> 25.0% </color>分の耐久値を持つバリアを付与する。"
                 }
             },
             {
@@ -24132,9 +24132,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  12  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 12 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 20528,
                 "HPMulti": 15967,
@@ -24227,8 +24227,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases CRIT Rate by <color style='color:#f29e38;'> 20.0% </color> and CRIT DMG by <color style='color:#f29e38;'> 40.0% </color> for allies with current HP higher than <color style='color:#f29e38;'> 80.0% </color> of their Max HP for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、残りHPが<color style='color:#f29e38;'> 80.0% </color>を超える味方の会心率+<color style='color:#f29e38;'> 20.0% </color>、会心ダメージ+<color style='color:#f29e38;'> 40.0% </color>、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
                 }
             },
             {
@@ -24246,9 +24246,9 @@ var _chaos_2 = [
                 "TurnNum": 30,
                 "PerfectTurnNum": 12,
                 "Targets": [
-                    "Win with at least  12  Cycle(s) left",
-                    "Win with at least  18  Cycle(s) left",
-                    "No more than  1  downed character(s)"
+                    "勝利時、残りラウンドが 12 以上",
+                    "勝利時、残りラウンドが 18 以上",
+                    "戦闘不能になったキャラが 1 人を超えない"
                 ],
                 "HPSingle": 24498,
                 "HPMulti": 18373,
@@ -24341,15 +24341,15 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the beginning of each Cycle, increases the DMG taken by all enemies by <color style='color:#f29e38;'> 35.0% </color>, lasting until the enemies' next action begins."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、敵全体の被ダメージ+<color style='color:#f29e38;'> 35.0% </color>、各敵の次の行動開始まで継続。"
                 }
             }
         ]
     },
     {
         "_id": 900,
-        "Name": "The Voyage of Navis Astriger",
+        "Name": "天艟求仙放浪記",
         "Floors": [
             {
                 "Floor": 21,
@@ -24365,9 +24365,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 16634,
                 "HPMulti": 4854,
@@ -24544,8 +24544,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "DMG dealt to enemy targets are <color style='color:#f29e38;'>shared between all enemies</color>. When allies use <color style='color:#f29e38;'>AoE or Blast ATK abilities</color>, increases DMG dealt by <color style='color:#f29e38;'> 50.0% </color>."
+                    "Name": "記憶の乱流",
+                    "Desc": "敵が受けるダメージは、<color style='color:#f29e38;'>敵全体で分担する</color>。味方が<color style='color:#f29e38;'>全体攻撃または拡散攻撃</color>を行った時、与ダメージ+<color style='color:#f29e38;'> 50.0% </color>。"
                 }
             },
             {
@@ -24563,9 +24563,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 43395,
                 "HPMulti": 26478,
@@ -24660,8 +24660,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "All enemies receive increased <color style='color:#f29e38;'>DoT</color> by <color style='color:#f29e38;'> 50.0% </color>.<br>At the start of every Cycle, there is a high chance of inflicting <color style='color:#f29e38;'>Bleed</color>, <color style='color:#f29e38;'>Shock</color>, <color style='color:#f29e38;'>Burn</color>, and <color style='color:#f29e38;'>Wind Shear</color> on all enemies. Status inflicted in this way will last for <color style='color:#f29e38;'> 2.0 </color> turn(s)."
+                    "Name": "記憶の乱流",
+                    "Desc": "敵全体の<color style='color:#f29e38;'>持続被ダメージ</color>+<color style='color:#f29e38;'> 50.0% </color>。<br>各ラウンド開始時、高確率で敵全体に<color style='color:#f29e38;'>裂創</color>、<color style='color:#f29e38;'>感電</color>、<color style='color:#f29e38;'>燃焼</color>、<color style='color:#f29e38;'>風化</color>状態を付与する、<color style='color:#f29e38;'> 2.0 </color>ターン継続。"
                 }
             },
             {
@@ -24677,9 +24677,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 53776,
                 "HPMulti": 34783,
@@ -24766,8 +24766,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally uses <color style='color:#f29e38;'>Basic ATK</color>, increases DMG dealt by them and adjacent allies by <color style='color:#f29e38;'> 50.0% </color> and reduces their DMG received by <color style='color:#f29e38;'> 50.0% </color> for <color style='color:#f29e38;'> 1.0 </color> turn(s)."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方が<color style='color:#f29e38;'>通常攻撃</color>を行った後、自身及び隣接する味方の与ダメージ+<color style='color:#f29e38;'> 50.0% </color>、被ダメージ-<color style='color:#f29e38;'> 50.0% </color>、<color style='color:#f29e38;'> 1.0 </color>ターン継続。"
                 }
             },
             {
@@ -24783,9 +24783,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 136910,
                 "HPMulti": 75174,
@@ -24925,8 +24925,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally uses their <color style='color:#f29e38;'>Ultimate</color> or launches a <color style='color:#f29e38;'>follow-up attack</color>, additionally deals a <color style='color:#f29e38;'>set amount of DMG</color> to the attacked enemy target."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方が<color style='color:#f29e38;'>必殺技</color>または<color style='color:#f29e38;'>追加攻撃</color>を行った後、攻撃を受けた敵に<color style='color:#f29e38;'>固定ダメージ</color>を与える。"
                 }
             },
             {
@@ -24944,9 +24944,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 79664,
                 "HPMulti": 59529,
@@ -25033,8 +25033,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "At the start of every Cycle, summon 2 <color style='color:#f29e38;'>Mara-Struck Soldiers</color> or <color style='color:#f29e38;'>Abundance Sprite: Golden Hounds</color>.<br>After an enemy target is defeated, deals a <color style='color:#f29e38;'>set amount of DMG</color> to all enemies."
+                    "Name": "記憶の乱流",
+                    "Desc": "各ラウンド開始時、<color style='color:#f29e38;'>魔陰の身・兵卒</color>または<color style='color:#f29e38;'>豊穣の霊獣・婁金</color>を2体召喚する。<br>敵が倒された後、敵全体に<color style='color:#f29e38;'>固定ダメージ</color>を与える。"
                 }
             },
             {
@@ -25052,9 +25052,9 @@ var _chaos_2 = [
                 "TurnNum": 20,
                 "PerfectTurnNum": 8,
                 "Targets": [
-                    "Win with at least  6  Cycle(s) left",
-                    "Win with at least  12  Cycle(s) left",
-                    "No more than  0  downed character(s)"
+                    "勝利時、残りラウンドが 6 以上",
+                    "勝利時、残りラウンドが 12 以上",
+                    "戦闘不能になったキャラが 0 人を超えない"
                 ],
                 "HPSingle": 388370,
                 "HPMulti": 191710,
@@ -25173,8 +25173,8 @@ var _chaos_2 = [
                     }
                 ],
                 "Buff": {
-                    "Name": "Memory Turbulence",
-                    "Desc": "After an ally <color style='color:#f29e38;'>uses their Skill</color> on any ally (including on themselves), dispels 1 <color style='color:#f29e38;'>debuff</color> on the ally which the Skill was used on. For each <color style='color:#f29e38;'>debuff</color> dispelled, increases the DMG dealt by all allies by <color style='color:#f29e38;'> 20.0% </color>. This effect can stack up to <color style='color:#f29e38;'> 10.0 </color> stacks.<br>Defeating the <color style='color:#f29e38;'>Elite or stronger enemy</color> in the final wave will immediately result in victory."
+                    "Name": "記憶の乱流",
+                    "Desc": "味方が、任意の味方に対して<color style='color:#f29e38;'>戦闘スキル</color>を発動した後、戦闘スキルのターゲットとなった味方の<color style='color:#f29e38;'>デバフ</color>を1つ解除する。味方の<color style='color:#f29e38;'>デバフ</color>を1つ解除するたびに、味方全体の与ダメージ+<color style='color:#f29e38;'> 20.0% </color>、この効果は最大で<color style='color:#f29e38;'> 10.0 </color>層累積できる。<br>最終ウエーブで<color style='color:#f29e38;'>精鋭およびそれ以上の敵</color>を倒すことで直接勝利できる。"
                 }
             }
         ]

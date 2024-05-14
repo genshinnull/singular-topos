@@ -3,8 +3,8 @@
 var _monsterskill = {
     "100204001": {
         "Key": "Skill01",
-        "Name": "Tireless Charge",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to reduce the target's DEF.",
+        "Name": "급습",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -22,8 +22,8 @@ var _monsterskill = {
     },
     "100204101": {
         "Key": "Skill01",
-        "Name": "Tireless Charge",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to reduce the target's DEF.",
+        "Name": "급습",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -41,8 +41,8 @@ var _monsterskill = {
     },
     "100205001": {
         "Key": "Skill02",
-        "Name": "Piercing Grenade",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to cause Bleed.",
+        "Name": "파갑 수류탄",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 피격된 아군은 높은 확률로 열상 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -61,8 +61,8 @@ var _monsterskill = {
     },
     "100201101": {
         "Key": "Skill04",
-        "Name": "Icy Wind",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "얼음 바람",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -75,8 +75,8 @@ var _monsterskill = {
     },
     "100201201": {
         "Key": "Skill04",
-        "Name": "Icy Wind",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "얼음 바람",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -89,8 +89,8 @@ var _monsterskill = {
     },
     "100201301": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -103,8 +103,8 @@ var _monsterskill = {
     },
     "100201401": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -117,8 +117,8 @@ var _monsterskill = {
     },
     "100201501": {
         "Key": "Skill04",
-        "Name": "Icy Wind",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "얼음 바람",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -132,8 +132,8 @@ var _monsterskill = {
     },
     "100201601": {
         "Key": "Skill04",
-        "Name": "Icy Wind",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "얼음 바람",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -147,8 +147,8 @@ var _monsterskill = {
     },
     "100201701": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -161,8 +161,8 @@ var _monsterskill = {
     },
     "100201801": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -175,8 +175,8 @@ var _monsterskill = {
     },
     "100202001": {
         "Key": "Skill01",
-        "Name": "Shovel Attack",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "삽 공격",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -189,8 +189,8 @@ var _monsterskill = {
     },
     "100202002": {
         "Key": "Skill02",
-        "Name": "Inspire",
-        "Desc": "Increases a friendly unit's ATK and causes them to act immediately.",
+        "Name": "격려",
+        "Desc": "지정된 단일 적의 공격력이 증가하고 즉시 행동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -204,8 +204,8 @@ var _monsterskill = {
     },
     "100203001": {
         "Key": "Skill01",
-        "Name": "Barrage",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Name": "포격",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -220,8 +220,8 @@ var _monsterskill = {
     },
     "100203002": {
         "Key": "Skill02",
-        "Name": "Covering Support",
-        "Desc": "Provides support to a friendly unit. When this unit attacks, it performs a follow-up attack that deals minor Physical DMG to the attacked target and units adjacent to the target.",
+        "Name": "엄호 지원",
+        "Desc": "지정된 단일 적을 지원한다. 지원 받은 적은 아군을 공격 후 추가 공격을 1회 발동하며 피격된 아군 및 인접한 목표에게 소량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -235,8 +235,8 @@ var _monsterskill = {
     },
     "100203003": {
         "Key": "SkillP01",
-        "Name": "Covering Support",
-        "Desc": "Provides support to a friendly unit. When this unit attacks, it performs a follow-up attack that deals minor Physical DMG to the attacked target and units adjacent to the target.",
+        "Name": "엄호 지원",
+        "Desc": "지정된 단일 적을 지원한다. 지원 받은 적은 아군을 공격 후 추가 공격을 1회 발동하며 피격된 아군 및 인접한 목표에게 소량의 물리 속성 피해를 준다",
         "P": "",
         "SP": 12.0,
         "S": [
@@ -246,8 +246,8 @@ var _monsterskill = {
     },
     "100301001": {
         "Key": "Skill01",
-        "Name": "Assault",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "돌격",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -260,8 +260,8 @@ var _monsterskill = {
     },
     "100301002": {
         "Key": "Skill06",
-        "Name": "Pierce",
-        "Desc": "Deals massive Physical DMG to a single target.",
+        "Name": "꿰뚫기",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -275,8 +275,8 @@ var _monsterskill = {
     },
     "100301003": {
         "Key": "Skill07",
-        "Name": "Shield Reflect",
-        "Desc": "Enters the Counter state. When attacked by a single character, acts immediately and casts \"Pierce\" on the attacker.",
+        "Name": "실드 반사",
+        "Desc": "반격 상태에 진입하며 아군에게 단일 공격을 받은 후 자신의 행동 게이지가 증가하며 즉시 해당 목표에게 [꿰뚫기] 스킬을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -285,15 +285,15 @@ var _monsterskill = {
     },
     "100301004": {
         "Key": "Skill08",
-        "Name": "Reinforcement",
-        "Desc": "Summons Silvermane Soldiers or Silvermane Gunners",
+        "Name": "증원",
+        "Desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100301101": {
         "Key": "Skill01",
-        "Name": "Assault",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "돌격",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -306,8 +306,8 @@ var _monsterskill = {
     },
     "100301102": {
         "Key": "Skill06",
-        "Name": "Pierce",
-        "Desc": "Deals massive Physical DMG to a single target.",
+        "Name": "꿰뚫기",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -320,8 +320,8 @@ var _monsterskill = {
     },
     "100301103": {
         "Key": "Skill07",
-        "Name": "Shield Reflect",
-        "Desc": "Goes into the Counter state. When attacked by a single character, gains 1 extra turn and deals Physical DMG to the target.",
+        "Name": "실드 반사",
+        "Desc": "반격 상태에 진입한다. 단일 아군의 공격을 받은 후 1개의 보너스 턴을 획득하고, 해당 목표에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -333,15 +333,15 @@ var _monsterskill = {
     },
     "100301104": {
         "Key": "Skill08",
-        "Name": "Reinforcement",
-        "Desc": "Summons Silvermane Soldiers or Silvermane Gunners",
+        "Name": "증원",
+        "Desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100301105": {
         "Key": "Skill09",
-        "Name": "Rallying",
-        "Desc": "Increases ATK for all friendly units except Silvermane Lieutenant (Error) and causes them to act immediately.",
+        "Name": "선동",
+        "Desc": "[실버메인 사관(오류)] 이외의 적의 공격력을 증가시키고 즉시 행동하게 한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -355,8 +355,8 @@ var _monsterskill = {
     },
     "100301201": {
         "Key": "Skill01",
-        "Name": "Assault",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "돌격",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -369,8 +369,8 @@ var _monsterskill = {
     },
     "100301202": {
         "Key": "Skill06",
-        "Name": "Pierce",
-        "Desc": "Deals massive Physical DMG to a single target.",
+        "Name": "꿰뚫기",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -384,22 +384,22 @@ var _monsterskill = {
     },
     "100301203": {
         "Key": "Skill07",
-        "Name": "Shield Reflect",
-        "Desc": "Enters the Counter state: When attacked, acts immediately and uses Pierce on the attacker.",
+        "Name": "실드 반사",
+        "Desc": "반격 상태에 진입한다. 단일 아군에게 명중된 후 자신의 행동 게이지가 증가하며 즉시 해당 목표에게 [꿰뚫기] 스킬을 발동한다",
         "P": "",
         "SP": 0
     },
     "100301204": {
         "Key": "Skill08",
-        "Name": "Reinforcement",
-        "Desc": "Summons Silvermane Soldiers or Silvermane Gunners",
+        "Name": "증원",
+        "Desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
         "P": "",
         "SP": 0
     },
     "100301301": {
         "Key": "Skill01",
-        "Name": "Assault",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "돌격",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -412,8 +412,8 @@ var _monsterskill = {
     },
     "100301302": {
         "Key": "Skill06",
-        "Name": "Pierce",
-        "Desc": "Deals massive Physical DMG to a single target.",
+        "Name": "꿰뚫기",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -427,8 +427,8 @@ var _monsterskill = {
     },
     "100301303": {
         "Key": "Skill07",
-        "Name": "Shield Reflect",
-        "Desc": "Enters the Counter state: When attacked, acts immediately and uses Pierce on the attacker.",
+        "Name": "실드 반사",
+        "Desc": "반격 상태에 진입한다. 단일 아군에게 명중된 후 자신의 행동 게이지가 증가하며 즉시 해당 목표에게 [꿰뚫기] 스킬을 발동한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -437,15 +437,15 @@ var _monsterskill = {
     },
     "100301304": {
         "Key": "Skill08",
-        "Name": "Reinforcement",
-        "Desc": "Summons Silvermane Soldiers or Silvermane Gunners",
+        "Name": "증원",
+        "Desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
         "P": "",
         "SP": 0
     },
     "100402001": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -458,8 +458,8 @@ var _monsterskill = {
     },
     "100402002": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -472,8 +472,8 @@ var _monsterskill = {
     },
     "100402003": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "Name": "방위 기세",
+        "Desc": "자신 외의 적에게 배리어를 제공한다. 배리어 상태의 목표는 지속 피해를 제외한 모든 피해에 저항하며, 피격 후 해제된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -482,8 +482,8 @@ var _monsterskill = {
     },
     "100402004": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -497,8 +497,8 @@ var _monsterskill = {
     },
     "100402005": {
         "Key": "Skill12",
-        "Name": "Siege Support",
-        "Desc": "Summons Silvermane Gunners or Silvermane Cannoneers and Locks Onto a single target for all attacks.",
+        "Name": "포위 지원",
+        "Desc": "[실버메인 사격병] 혹은 [실버메인 포격병]을 소환하고 단일 아군을 고정하며 모든 적은 해당 목표를 집중 공격한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -510,8 +510,8 @@ var _monsterskill = {
     },
     "100402101": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -524,8 +524,8 @@ var _monsterskill = {
     },
     "100402102": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -538,8 +538,8 @@ var _monsterskill = {
     },
     "100402103": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "Name": "방위 기세",
+        "Desc": "자신 외의 적에게 배리어를 제공한다. 배리어 상태의 목표는 지속 피해를 제외한 모든 피해에 저항하며, 피격 후 해제된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -548,8 +548,8 @@ var _monsterskill = {
     },
     "100402104": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -563,8 +563,8 @@ var _monsterskill = {
     },
     "100402105": {
         "Key": "Skill12",
-        "Name": "Siege Support",
-        "Desc": "Summons Silvermane Gunners and Locks Onto a single target for all attacks.",
+        "Name": "포위 지원",
+        "Desc": "[실버메인 사격병]을 소환하고 단일 아군을 고정하며 모든 적은 해당 목표를 집중 공격한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -576,8 +576,8 @@ var _monsterskill = {
     },
     "100402201": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -590,8 +590,8 @@ var _monsterskill = {
     },
     "100402202": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -604,8 +604,8 @@ var _monsterskill = {
     },
     "100402203": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Name": "방위 기세",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성이 감소되지 않는다",
         "P": "2 3",
         "SP": 0,
         "Status": [
@@ -621,8 +621,8 @@ var _monsterskill = {
     },
     "100402204": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets and slightly increases the DMG dealt. This DMG boosting effect is stackable.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 주고 자신이 가하는 피해가 소폭 증가하며, 피해 증가 효과는 중첩 가능하다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -641,8 +641,8 @@ var _monsterskill = {
     },
     "100402205": {
         "Key": "Skill05",
-        "Name": "Besiege",
-        "Desc": "Gepard Locks On a single target, causing all friendly units to immediately launch coordinated attacks on the target.",
+        "Name": "포위",
+        "Desc": "게파드는 지정된 단일 아군을 고정해 모든 적이 해당 목표를 집중 공격하게 한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -666,8 +666,8 @@ var _monsterskill = {
     },
     "100402208": {
         "Key": "Skill08",
-        "Name": "Tit for Tat",
-        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker. This effect can only be triggered 1 time.",
+        "Name": "이에는 이",
+        "Desc": "반격 상태에 진입한다. 지속 시간: 1턴. 해당 상태에서는 아군에게 공격을 받은 후, 즉시 해당 목표에게 [서리 징벌]을 발동한다. 해당 효과는 최대 1회 발동한다",
         "P": "1 2 3",
         "SP": 0,
         "Elem": "Ice",
@@ -680,29 +680,29 @@ var _monsterskill = {
     },
     "100402209": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Soldiers or Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 근위병]과 [실버메인 포격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100402210": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 포격병]을 소환한다",
         "P": "2",
         "SP": 0
     },
     "100402211": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Lieutenant (Complete).",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 사관(완벽)]을 소환한다",
         "P": "3",
         "SP": 0
     },
     "100402301": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -715,8 +715,8 @@ var _monsterskill = {
     },
     "100402302": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -729,8 +729,8 @@ var _monsterskill = {
     },
     "100402303": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Name": "방위 기세",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성이 감소되지 않는다",
         "P": "2 3",
         "SP": 0,
         "Status": [
@@ -747,8 +747,8 @@ var _monsterskill = {
     },
     "100402304": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets and slightly increases own DMG. This DMG boosting effect is stackable.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 주고 자신이 가하는 피해가 소폭 증가한다. 피해 증가 효과는 중첩이 가능하다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -767,8 +767,8 @@ var _monsterskill = {
     },
     "100402305": {
         "Key": "Skill05",
-        "Name": "Besiege",
-        "Desc": "Gepard locks on to a single target, causing all friendly units to immediately attack the target.",
+        "Name": "포위",
+        "Desc": "게파드는 지정된 단일 아군을 고정해 모든 적이 해당 목표를 집중 공격하게 한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -792,8 +792,8 @@ var _monsterskill = {
     },
     "100402308": {
         "Key": "Skill08",
-        "Name": "Tit for Tat",
-        "Desc": "Enters the Counter state for 1 turn. If attacked while in this state, immediately use Smite of Frost on the attacker. This effect can only be triggered 1 time.",
+        "Name": "이에는 이",
+        "Desc": "반격 상태에 진입한다. 지속 시간: 1턴. 해당 상태에서는 아군에게 공격을 받은 후, 즉시 해당 목표에게 [서리 징벌]을 발동한다. 해당 효과는 최대 1회 발동한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -805,22 +805,22 @@ var _monsterskill = {
     },
     "100402309": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Soldiers or Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 근위병]과 [실버메인 포격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100402310": {
         "Key": "SkillP02",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 포격병]을 소환한다",
         "P": "2",
         "SP": 0
     },
     "100402311": {
         "Key": "SkillP03",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Lieutenant (Complete).",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 사관(완벽)]을 소환한다",
         "P": "3",
         "SP": 0
     },
@@ -840,8 +840,8 @@ var _monsterskill = {
     },
     "100401001": {
         "Key": "Skill06",
-        "Name": "Chill of Bone-Piercing Coagulation",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈에 사무치는 추위",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -854,15 +854,15 @@ var _monsterskill = {
     },
     "100401002": {
         "Key": "Skill02",
-        "Name": "Omen of Everlasting Freeze",
-        "Desc": "Summons Ice Edges.",
+        "Name": "기나긴 빙하기의 전조",
+        "Desc": "[얼음 서슬]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100401003": {
         "Key": "Skill03",
-        "Name": "Punishment of Endless Winter",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "끝없는 겨울의 징벌",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Ice",
@@ -877,8 +877,8 @@ var _monsterskill = {
     },
     "100401004": {
         "Key": "Skill04",
-        "Name": "Hoarfrost of Eternal Isolation",
-        "Desc": "Deals minor Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "영원히 고립된 서리",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -897,8 +897,8 @@ var _monsterskill = {
     },
     "100401005": {
         "Key": "Skill05",
-        "Name": "Wrath of Winterland Saints",
-        "Desc": "Enters the Charge state. The next action casts \"Punishment of Endless Winter\" on all targets.",
+        "Name": "설국 성도의 격노",
+        "Desc": "차지 상태에 진입한다. 다음번 행동 시 모든 아군에게 [끝없는 겨울의 징벌]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -917,8 +917,8 @@ var _monsterskill = {
     },
     "100401101": {
         "Key": "Skill01",
-        "Name": "Chill of Bone-Piercing Coagulation",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈에 사무치는 추위",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -931,15 +931,15 @@ var _monsterskill = {
     },
     "100401102": {
         "Key": "Skill02",
-        "Name": "Omen of Everlasting Freeze",
-        "Desc": "Summons Ice Edges.",
+        "Name": "기나긴 빙하기의 전조",
+        "Desc": "[얼음 서슬]을 소환한다",
         "P": "1 2 3",
         "SP": 0
     },
     "100401103": {
         "Key": "Skill03",
-        "Name": "Punishment of Endless Winter",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "끝없는 겨울의 징벌",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 준다",
         "P": "2 3",
         "SP": 20.0,
         "Elem": "Ice",
@@ -953,8 +953,8 @@ var _monsterskill = {
     },
     "100401104": {
         "Key": "Skill04",
-        "Name": "Hoarfrost of Eternal Isolation",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "영원히 고립된 서리",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -974,8 +974,8 @@ var _monsterskill = {
     },
     "100401105": {
         "Key": "Skill05",
-        "Name": "Wrath of Winterland Saints",
-        "Desc": "Enters the Charge state. The next action casts \"Punishment of Endless Winter\" on all targets.",
+        "Name": "설국 성도의 격노",
+        "Desc": "차지 상태에 진입한다. 다음번 행동 시 모든 아군에게 [끝없는 겨울의 징벌]을 발동한다",
         "P": "2 3",
         "SP": 0,
         "Status": [
@@ -987,8 +987,8 @@ var _monsterskill = {
     },
     "100401106": {
         "Key": "Skill07",
-        "Name": "Reverberating Ice",
-        "Desc": "Deals Ice DMG to Frozen targets and units adjacent to the target. This also removes the target's Frozen state. If the adjacent units are frozen, then this ability is used again on the target.",
+        "Name": "진동하는 쇄빙",
+        "Desc": "빙결 상태의 아군 및 인접한 목표에게 얼음 속성 피해를 가하고 주목표의 빙결 상태를 해제한다. 인접한 목표가 빙결 상태인 경우 주목표에게 해당 스킬을 다시 발동한다",
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1003,8 +1003,8 @@ var _monsterskill = {
     },
     "100401107": {
         "Key": "PassiveSkill01",
-        "Name": "Intensifying Cold",
-        "Desc": "The unit and all summoned objects gain slightly increased DMG for each Frozen target on the enemy team. This DMG boosting effect is stackable.",
+        "Name": "더욱 차갑게 더욱 격렬하게",
+        "Desc": "단일 아군이 빙결 상태에 빠질 때마다 자신 및 소환물이 가하는 피해가 소폭 증가하며, 피해 증가 효과는 중첩 가능하다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -1021,8 +1021,8 @@ var _monsterskill = {
     },
     "100401201": {
         "Key": "Skill01",
-        "Name": "Chill of Bone-Piercing Coagulation",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈에 사무치는 추위",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1035,15 +1035,15 @@ var _monsterskill = {
     },
     "100401202": {
         "Key": "Skill02",
-        "Name": "Omen of Everlasting Freeze",
-        "Desc": "Summons Ice Edges.",
+        "Name": "기나긴 빙하기의 전조",
+        "Desc": "[얼음 사슬]을 소환한다",
         "P": "1 2 3",
         "SP": 0
     },
     "100401203": {
         "Key": "Skill03",
-        "Name": "Punishment of Endless Winter",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "끝없는 겨울의 징벌",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 준다",
         "P": "2 3",
         "SP": 20.0,
         "Elem": "Ice",
@@ -1057,8 +1057,8 @@ var _monsterskill = {
     },
     "100401204": {
         "Key": "Skill04",
-        "Name": "Hoarfrost of Eternal Isolation",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "영원히 고립된 서리",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1078,8 +1078,8 @@ var _monsterskill = {
     },
     "100401205": {
         "Key": "Skill05",
-        "Name": "Wrath of Winterland Saints",
-        "Desc": "Enters the Charge state. The next action uses \"Punishment of Endless Winter\" on all targets.",
+        "Name": "설국 성도의 격노",
+        "Desc": "차지 상태에 진입한다. 다음번 행동 시 모든 아군에게 [끝없는 겨울의 징벌]을 발동한다",
         "P": "2 3",
         "SP": 0,
         "Status": [
@@ -1091,8 +1091,8 @@ var _monsterskill = {
     },
     "100401206": {
         "Key": "Skill07",
-        "Name": "Reverberating Ice",
-        "Desc": "Deals Ice DMG to Frozen targets and their adjacent units. This also removes the main target's Frozen state. If the adjacent units are frozen, then this ability is used again on the main target.",
+        "Name": "진동하는 쇄빙",
+        "Desc": "빙결 상태의 아군 및 인접한 목표에게 얼음 속성 피해를 가하고 주목표의 빙결 상태를 해제한다. 인접한 목표가 빙결 상태인 경우 주목표에게 해당 스킬을 다시 발동한다",
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1107,8 +1107,8 @@ var _monsterskill = {
     },
     "100401207": {
         "Key": "PassiveSkill01",
-        "Name": "Intensifying Cold",
-        "Desc": "The caster and all summoned objects gain increased DMG for each Frozen unit on their enemies' team.",
+        "Name": "더욱 차갑게 더욱 격렬하게",
+        "Desc": "단일 아군이 빙결 상태에 빠질 때마다 자신 및 소환물이 가하는 피해가 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -1125,8 +1125,8 @@ var _monsterskill = {
     },
     "100403001": {
         "Key": "Skill01",
-        "Name": "Windrider Bullet",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "바람의 탄환",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -1139,22 +1139,22 @@ var _monsterskill = {
     },
     "100403002": {
         "Key": "Skill02",
-        "Name": "Combat Redeployment",
-        "Desc": "Dispels all debuffs on a friendly unit except Bronya, and causes them to take action immediately.",
+        "Name": "작전 재배치",
+        "Desc": "브로냐를 제외한 지정 적 1기의 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
         "P": "1",
         "SP": 0
     },
     "100403003": {
         "Key": "Skill03",
-        "Name": "Coordinated Reinforcement",
-        "Desc": "Summons Silvermane Soldiers or Silvermane Gunners",
+        "Name": "증원 협력",
+        "Desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100403004": {
         "Key": "Skill04",
-        "Name": "Suppressive Fire",
-        "Desc": "Deals Wind DMG to a single target and delays their action.",
+        "Name": "억제 사격",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -1169,8 +1169,8 @@ var _monsterskill = {
     },
     "100403101": {
         "Key": "Skill01",
-        "Name": "Windrider Bullet",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "바람의 탄환",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -1183,8 +1183,8 @@ var _monsterskill = {
     },
     "100403102": {
         "Key": "Skill02",
-        "Name": "Combat Redeployment",
-        "Desc": "Dispels all debuffs on a friendly unit except Bronya, causes them to take action immediately, and slightly increases their DMG dealt.",
+        "Name": "작전 재배치",
+        "Desc": "브로냐를 제외한 지정된 단일 적의 디버프 효과를 해제하고 해당 목표는 즉시 행동하고 가하는 피해가 소폭 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1194,15 +1194,15 @@ var _monsterskill = {
     },
     "100403103": {
         "Key": "Skill03",
-        "Name": "Coordinated Reinforcement",
-        "Desc": "Summons Silvermane Soldiers or Silvermane Gunners",
+        "Name": "증원 협력",
+        "Desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
         "P": "",
         "SP": 0
     },
     "100403104": {
         "Key": "Skill04",
-        "Name": "Suppressive Fire",
-        "Desc": "Deals Wind DMG to a single target and delays their action.",
+        "Name": "억제 사격",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -1217,8 +1217,8 @@ var _monsterskill = {
     },
     "100501001": {
         "Key": "Skill01",
-        "Name": "Bone-Shattering Cold",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈를 부수는 한파",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1231,8 +1231,8 @@ var _monsterskill = {
     },
     "100501002": {
         "Key": "Skill06",
-        "Name": "Soulrend Coldstream",
-        "Desc": "Deals massive Ice DMG to a single target.",
+        "Name": "혼을 찢는 한파",
+        "Desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Ice",
@@ -1246,8 +1246,8 @@ var _monsterskill = {
     },
     "100501003": {
         "Key": "Skill04",
-        "Name": "Icy Rain of Annihilation",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "멸세의 얼음 폭우",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1260,8 +1260,8 @@ var _monsterskill = {
     },
     "100501004": {
         "Key": "Skill02",
-        "Name": "Heartless Annihilator Call",
-        "Desc": "Summons Lances of the Eternal Freeze.",
+        "Name": "냉혹한 절멸자의 부름",
+        "Desc": "[끝없는 혹한의 창]을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1271,8 +1271,8 @@ var _monsterskill = {
     },
     "100501005": {
         "Key": "Skill07",
-        "Name": "Genesis Chord",
-        "Desc": "Deals Imaginary DMG to a single target, with a high chance of causing Imprisonment.",
+        "Name": "창세의 화음",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 주며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
         "P": "2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -1290,8 +1290,8 @@ var _monsterskill = {
     },
     "100501006": {
         "Key": "Skill08",
-        "Name": "The Creation's Prelude",
-        "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "Name": "창세기의 서막",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -1300,8 +1300,8 @@ var _monsterskill = {
     },
     "100501007": {
         "Key": "Skill09",
-        "Name": "Last Choir of Genesis",
-        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "Name": "창세의 마지막 노래",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 준다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -1315,8 +1315,8 @@ var _monsterskill = {
     },
     "100501008": {
         "Key": "Skill10",
-        "Name": "Harbinger of Annihilation",
-        "Desc": "Locks Onto a single target. The next action uses \"Soulrend Coldstream.\"",
+        "Name": "절멸기의 전조",
+        "Desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -1325,8 +1325,8 @@ var _monsterskill = {
     },
     "100501009": {
         "Key": "SkillP01",
-        "Name": "Creator's Resolve",
-        "Desc": "After changing phases, slightly increases SPD and deals Imaginary DMG when attacking.",
+        "Name": "창조주의 결의",
+        "Desc": "단계 전환 후 속도가 소폭 증가하고 공격으로 가하는 피해가 허수 속성으로 변한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1337,8 +1337,8 @@ var _monsterskill = {
     },
     "100501101": {
         "Key": "Skill01",
-        "Name": "Bone-Shattering Cold",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈를 부수는 한파",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1351,8 +1351,8 @@ var _monsterskill = {
     },
     "100501102": {
         "Key": "Skill06",
-        "Name": "Soulrend Coldstream",
-        "Desc": "Deals massive Ice DMG to a single target.",
+        "Name": "혼을 찢는 한파",
+        "Desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -1366,8 +1366,8 @@ var _monsterskill = {
     },
     "100501103": {
         "Key": "Skill04",
-        "Name": "Icy Rain of Annihilation",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "멸세의 얼음 폭우",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1380,8 +1380,8 @@ var _monsterskill = {
     },
     "100501104": {
         "Key": "Skill02",
-        "Name": "Heartless Annihilator Call",
-        "Desc": "Summons Lances of the Eternal Freeze.",
+        "Name": "냉혹한 절멸자의 부름",
+        "Desc": "[끝없는 혹한의 창]을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1391,8 +1391,8 @@ var _monsterskill = {
     },
     "100501105": {
         "Key": "Skill07",
-        "Name": "Genesis Chord",
-        "Desc": "Deals Imaginary DMG to a single target, with a high chance of causing Imprisonment.",
+        "Name": "창세의 화음",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 주며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
         "P": "",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -1410,8 +1410,8 @@ var _monsterskill = {
     },
     "100501106": {
         "Key": "Skill08",
-        "Name": "The Creation's Prelude",
-        "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "Name": "창세기의 서막",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -1420,8 +1420,8 @@ var _monsterskill = {
     },
     "100501107": {
         "Key": "Skill09",
-        "Name": "Last Choir of Genesis",
-        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "Name": "창세의 마지막 노래",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 준다",
         "P": "",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -1435,8 +1435,8 @@ var _monsterskill = {
     },
     "100501108": {
         "Key": "Skill10",
-        "Name": "Harbinger of Annihilation",
-        "Desc": "Locks Onto a single target. The next action uses \"Soulrend Coldstream.\"",
+        "Name": "절멸기의 전조",
+        "Desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -1445,8 +1445,8 @@ var _monsterskill = {
     },
     "100501109": {
         "Key": "SkillP01",
-        "Name": "Creator's Resolve",
-        "Desc": "After changing phases, slightly increases SPD and deals Imaginary DMG when attacking.",
+        "Name": "창조주의 결의",
+        "Desc": "단계 전환 후 속도가 소폭 증가하고 공격으로 가하는 피해가 허수 속성으로 변한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -1464,8 +1464,8 @@ var _monsterskill = {
     },
     "100501201": {
         "Key": "Skill01",
-        "Name": "Bone-Shattering Cold",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈를 부수는 한파",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1478,8 +1478,8 @@ var _monsterskill = {
     },
     "100501202": {
         "Key": "Skill06",
-        "Name": "Soulrend Coldstream",
-        "Desc": "Deals massive Ice DMG to a single target, with a high chance to Freeze the attacked target.",
+        "Name": "혼을 찢는 한파",
+        "Desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -1494,8 +1494,8 @@ var _monsterskill = {
     },
     "100501203": {
         "Key": "Skill04",
-        "Name": "Icy Rain of Annihilation",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "멸세의 얼음 폭우",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -1508,8 +1508,8 @@ var _monsterskill = {
     },
     "100501204": {
         "Key": "Skill02",
-        "Name": "Heartless Annihilator Call",
-        "Desc": "Summons Lances of the Eternal Freeze.",
+        "Name": "냉혹한 절멸자의 부름",
+        "Desc": "[끝없는 혹한의 창]을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1519,8 +1519,8 @@ var _monsterskill = {
     },
     "100501205": {
         "Key": "Skill07",
-        "Name": "Genesis Chord",
-        "Desc": "Deals Imaginary DMG to a single target, with a high chance of causing Imprisonment.",
+        "Name": "창세의 화음",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 주며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
         "P": "2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -1538,8 +1538,8 @@ var _monsterskill = {
     },
     "100501206": {
         "Key": "Skill08",
-        "Name": "The Creation's Prelude",
-        "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "Name": "창세기의 서막",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -1548,8 +1548,8 @@ var _monsterskill = {
     },
     "100501207": {
         "Key": "Skill09",
-        "Name": "Last Choir of Genesis",
-        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "Name": "창세의 마지막 노래",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 준다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -1563,8 +1563,8 @@ var _monsterskill = {
     },
     "100501208": {
         "Key": "Skill10",
-        "Name": "Harbinger of Annihilation",
-        "Desc": "Locks Onto a single target. The next action uses \"Soulrend Coldstream.\"",
+        "Name": "절멸기의 전조",
+        "Desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -1573,8 +1573,8 @@ var _monsterskill = {
     },
     "100501209": {
         "Key": "SkillP02",
-        "Name": "Harbinger's Resolve",
-        "Desc": "Uses Soulrend Coldstream on a single target, with a high chance to Freeze the target.",
+        "Name": "멸세자의 결의",
+        "Desc": "지정된 단일 아군에게 [혼을 찢는 한파]를 발동하면 높은 확률로 빙결 상태에 빠진다",
         "P": "",
         "SP": 0,
         "Elem": "Ice",
@@ -1586,8 +1586,8 @@ var _monsterskill = {
     },
     "100501210": {
         "Key": "SkillP01",
-        "Name": "Creator's Resolve",
-        "Desc": "After changing phases, increases SPD and deals Imaginary DMG when attacking.",
+        "Name": "창조주의 결의",
+        "Desc": "단계 전환 후 속도가 증가하고 공격으로 가하는 피해가 허수 속성으로 변한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1598,8 +1598,8 @@ var _monsterskill = {
     },
     "101201001": {
         "Key": "Skill01",
-        "Name": "Vertical Strike",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "수직 타격",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -1612,8 +1612,8 @@ var _monsterskill = {
     },
     "101201002": {
         "Key": "Skill05",
-        "Name": "Self-Healing Module",
-        "Desc": "Immediately recovers all friendly units' HP.",
+        "Name": "자가 치유 모듈",
+        "Desc": "즉시 모든 적의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1622,8 +1622,8 @@ var _monsterskill = {
     },
     "101201101": {
         "Key": "Skill01",
-        "Name": "Vertical Strike",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "수직 타격",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "",
         "SP": 15.0,
         "Elem": "Phys",
@@ -1636,8 +1636,8 @@ var _monsterskill = {
     },
     "101201102": {
         "Key": "Skill05",
-        "Name": "Self-Healing Module",
-        "Desc": "Immediately recovers all friendly units' HP.",
+        "Name": "자가 치유 모듈",
+        "Desc": "즉시 모든 적의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -1646,8 +1646,8 @@ var _monsterskill = {
     },
     "101202001": {
         "Key": "Skill01",
-        "Name": "Ram",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "대시",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -1660,15 +1660,15 @@ var _monsterskill = {
     },
     "101202002": {
         "Key": "Skill02",
-        "Name": "Timed Module",
-        "Desc": "The next action uses Self-Exploding Module.",
+        "Name": "시간 제한 모듈",
+        "Desc": "다음 행동에 [자폭 모듈]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "101202003": {
         "Key": "Skill03",
-        "Name": "Self-Exploding Module",
-        "Desc": "Self-destructs, dealing Fire DMG to a single target and units adjacent to the target.",
+        "Name": "자폭 모듈",
+        "Desc": "자신을 폭발시키고 지정된 단일 아군 및 인접한 목표에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -1682,8 +1682,8 @@ var _monsterskill = {
     },
     "101202004": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Chains of Destruction",
-        "Desc": "Deals Fire DMG to adjacent units when suffering a killing blow.",
+        "Name": "연쇄 파멸",
+        "Desc": "치명적인 공격을 받은 후 인접한 적에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -1694,15 +1694,15 @@ var _monsterskill = {
     },
     "101202005": {
         "Key": "Skill04",
-        "Name": "So█rry█ █",
+        "Name": "미█안해█ █",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "101202101": {
         "Key": "Skill01",
-        "Name": "Ram",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "대시",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 준다",
         "P": "",
         "SP": 15.0,
         "Elem": "Phys",
@@ -1715,15 +1715,15 @@ var _monsterskill = {
     },
     "101202102": {
         "Key": "Skill02",
-        "Name": "Timed Module",
-        "Desc": "The next action uses Self-Exploding Module.",
+        "Name": "시간 제한 모듈",
+        "Desc": "다음 행동에 [자폭 모듈]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "101202103": {
         "Key": "Skill03",
-        "Name": "Self-Exploding Module",
-        "Desc": "Self-destructs, dealing Fire DMG to a single target and units adjacent to the target.",
+        "Name": "자폭 모듈",
+        "Desc": "자신을 폭발시키고 지정된 단일 아군 및 인접한 목표에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -1737,8 +1737,8 @@ var _monsterskill = {
     },
     "101202104": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Chains of Destruction",
-        "Desc": "Deals Fire DMG to adjacent units when suffering a killing blow.",
+        "Name": "연쇄 파멸",
+        "Desc": "치명적인 공격을 받은 후 인접한 적에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -1749,8 +1749,8 @@ var _monsterskill = {
     },
     "101203001": {
         "Key": "Skill01",
-        "Name": "Unstable Forcefield",
-        "Desc": "Deals Physical DMG to a single target, and grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "Name": "불안정한 역장",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주고 자신에게 배리어를 제공한다. 배리어는 지속 피해를 제외한 모든 피해에 저항하며, 피격 후 해제된다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -1770,8 +1770,8 @@ var _monsterskill = {
     },
     "101204002": {
         "Key": "PassiveSkill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Deals Restrained targets Physical DMG equal to a percentage of their Max HP.",
+        "Name": "거대한 손 틈",
+        "Desc": "[구속] 상태에 빠진 아군에게 해당 아군 HP 최대치 백분율에 따라 물리 속성 피해를 가한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -1781,15 +1781,15 @@ var _monsterskill = {
     },
     "101204003": {
         "Key": "Skill02",
-        "Name": "Awaiting Orders",
+        "Name": "지령 대기",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "101204004": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, and deals Physical DMG 1 time. When this unit has their Weakness Broken, dispels the Restrain status from the target.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [구속] 상태에 빠지며 물리 속성 피해 1회를 가한다. 자신이 약점 격파될 시, 아군의 [구속] 상태는 즉시 해제된다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -1802,8 +1802,8 @@ var _monsterskill = {
     },
     "101204005": {
         "Key": "Skill04",
-        "Name": "Disabling Field",
-        "Desc": "Deals Restrained targets Physical DMG equal to a percentage of their Max HP.",
+        "Name": "전기장 불능",
+        "Desc": "[구속] 상태에 빠진 아군에게 해당 아군 HP 최대치 백분율에 따라 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Status": [
@@ -1812,8 +1812,8 @@ var _monsterskill = {
     },
     "101204006": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Phys",
@@ -1827,8 +1827,8 @@ var _monsterskill = {
     },
     "101204007": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload mode and immediately removes Restrain status from friendly units. When entering this mode, Auxiliary Robot Arm Unit will cast Controlled Blasting in its next action.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하] 상태에 진입하며 아군의 [구속] 상태를 즉시 해제한다. 해당 상태 진입 후 보조 기계팔 유닛은 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -1851,8 +1851,8 @@ var _monsterskill = {
     },
     "101204102": {
         "Key": "PassiveSkill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Deals Restrained targets Physical DMG equal to a percentage of their Max HP.",
+        "Name": "거대한 손 틈",
+        "Desc": "[구속] 상태에 빠진 아군에게 해당 아군 HP 최대치 백분율에 따라 물리 속성 피해를 가한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -1865,15 +1865,15 @@ var _monsterskill = {
     },
     "101204103": {
         "Key": "Skill02",
-        "Name": "Awaiting Orders",
+        "Name": "지령 대기",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "101204104": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, and deals Physical DMG 1 time. When this unit has their Weakness Broken or drops below a certain amount of HP, dispels the Restrain status from the target.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [구속] 상태에 빠지며 물리 속성 피해 1회를 가한다. 자신의 약점이 격파 혹은 HP가 일정한 백분율보다 낮을 경우 아군의 [구속] 상태는 즉시 해제된다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -1887,8 +1887,8 @@ var _monsterskill = {
     },
     "101204105": {
         "Key": "Skill04",
-        "Name": "Disabling Field",
-        "Desc": "Deals Physical DMG equal to a percentage of their Max HP to Restrained targets.",
+        "Name": "전기장 불능",
+        "Desc": "[구속] 상태에 빠진 아군에게 해당 아군 HP 최대치 백분율에 따라 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Status": [
@@ -1900,8 +1900,8 @@ var _monsterskill = {
     },
     "101204106": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Phys",
@@ -1915,8 +1915,8 @@ var _monsterskill = {
     },
     "101204107": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload mode and immediately removes Restrain status from friendly units. When entering this mode, Auxiliary Robot Arm Unit will cast Controlled Blasting in its next action.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하] 상태에 진입하며 아군의 [구속] 상태를 즉시 해제한다. 해당 상태 진입 후 보조 기계팔 유닛은 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -1940,8 +1940,8 @@ var _monsterskill = {
     },
     "101204202": {
         "Key": "PassiveSkill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Deals Restrained targets Physical DMG equal to a percentage of their Max HP.",
+        "Name": "거대한 손 틈",
+        "Desc": "[속박] 상태에 빠진 아군에게 해당 아군 HP 최대치 백분율에 따라 물리 속성 피해를 가한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -1954,15 +1954,15 @@ var _monsterskill = {
     },
     "101204203": {
         "Key": "Skill02",
-        "Name": "Awaiting Orders",
+        "Name": "지령 대기",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "101204204": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, and deals Physical DMG 1 time. When this unit has their Weakness Broken or drops below a certain amount of HP, dispels the Restrain status from the target.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [속박] 상태에 빠지며 물리 속성 피해 1회를 가한다. 자신의 약점이 격파 혹은 HP가 일정한 백분율보다 낮을 경우 아군의 [속박] 상태는 즉시 해제된다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -1976,8 +1976,8 @@ var _monsterskill = {
     },
     "101204205": {
         "Key": "Skill04",
-        "Name": "Disabling Field",
-        "Desc": "Deals Physical DMG equal to a percentage of their Max HP to Restrained targets.",
+        "Name": "전기장 불능",
+        "Desc": "[속박] 상태에 빠진 아군에게 해당 아군 HP 최대치 백분율에 따라 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Status": [
@@ -1989,8 +1989,8 @@ var _monsterskill = {
     },
     "101204206": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Phys",
@@ -2004,8 +2004,8 @@ var _monsterskill = {
     },
     "101204207": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload mode and immediately removes Restrain status from friendly units. When entering this mode, Auxiliary Robot Arm Unit will cast Controlled Blasting in its next action.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하] 상태에 진입하며 아군의 [속박] 상태를 즉시 해제한다. 해당 상태 진입 후 보조 기계팔 유닛은 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2019,15 +2019,15 @@ var _monsterskill = {
     },
     "101301001": {
         "Key": "Skill05",
-        "Name": "Detonation Order",
-        "Desc": "Summons Automaton Spider.",
+        "Name": "폭파 지령",
+        "Desc": "[자동 기갑병•스파이더]를 소환한다",
         "P": "1",
         "SP": 0
     },
     "101301002": {
         "Key": "Skill04",
-        "Name": "Enrage Order",
-        "Desc": "Has a chance to Taunt all targets.",
+        "Name": "분노 지령",
+        "Desc": "일정 확률로 모든 아군이 도발 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2041,8 +2041,8 @@ var _monsterskill = {
     },
     "101301003": {
         "Key": "Skill02",
-        "Name": "Overcombust Order",
-        "Desc": "Enters the Charge state. The next action uses \"Purge Order\" on all targets.",
+        "Name": "과부하 지령",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -2051,8 +2051,8 @@ var _monsterskill = {
     },
     "101301004": {
         "Key": "Skill03",
-        "Name": "Purge Order",
-        "Desc": "Deals Massive Physical DMG to all targets.",
+        "Name": "섬멸 지령",
+        "Desc": "모든 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2073,8 +2073,8 @@ var _monsterskill = {
     },
     "101301009": {
         "Key": "Skill01",
-        "Name": "Destruction Order",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "파괴 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2087,15 +2087,15 @@ var _monsterskill = {
     },
     "101301101": {
         "Key": "Skill05",
-        "Name": "Detonation Order",
-        "Desc": "Summons Automaton Spider and Automaton Beetle.",
+        "Name": "폭파 지령",
+        "Desc": "[자동 기갑병•스파이더]와 [자동 기갑병•비틀]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "101301102": {
         "Key": "Skill04",
-        "Name": "Enrage Order",
-        "Desc": "Has a high chance to Taunt all targets.",
+        "Name": "분노 지령",
+        "Desc": "높은 확률로 모든 아군이 도발 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2109,8 +2109,8 @@ var _monsterskill = {
     },
     "101301103": {
         "Key": "Skill02",
-        "Name": "Overcombust Order",
-        "Desc": "Enters the Charge state. The next action uses \"Purge Order\" on all targets.",
+        "Name": "과부하 지령",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2122,8 +2122,8 @@ var _monsterskill = {
     },
     "101301104": {
         "Key": "Skill03",
-        "Name": "Purge Order",
-        "Desc": "Deals Massive Physical DMG to all targets.",
+        "Name": "섬멸 지령",
+        "Desc": "모든 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2144,8 +2144,8 @@ var _monsterskill = {
     },
     "101301109": {
         "Key": "Skill01",
-        "Name": "Destruction Order",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "파괴 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2158,15 +2158,15 @@ var _monsterskill = {
     },
     "101301203": {
         "Key": "Skill05",
-        "Name": "Detonation Order",
-        "Desc": "Summons Automaton Spider.",
+        "Name": "폭파 지령",
+        "Desc": "[자동 기갑병•스파이더]를 소환한다",
         "P": "1 2 3",
         "SP": 0
     },
     "101301204": {
         "Key": "Skill04",
-        "Name": "Enrage Order",
-        "Desc": "Has a chance to Taunt every single target.",
+        "Name": "분노 지령",
+        "Desc": "일정 확률로 각 단일 아군을 도발 상태에 빠트린다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -2180,8 +2180,8 @@ var _monsterskill = {
     },
     "101301205": {
         "Key": "Skill02",
-        "Name": "Overcombust Order",
-        "Desc": "Enters the Charge state. The next action uses \"Purge Order\" on all targets.",
+        "Name": "과부하 지령",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -2193,8 +2193,8 @@ var _monsterskill = {
     },
     "101301206": {
         "Key": "Skill03",
-        "Name": "Purge Order",
-        "Desc": "Deals Massive Physical DMG to all targets.",
+        "Name": "섬멸 지령",
+        "Desc": "모든 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2215,8 +2215,8 @@ var _monsterskill = {
     },
     "101301201": {
         "Key": "Skill01",
-        "Name": "Destruction Order",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "파괴 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2240,8 +2240,8 @@ var _monsterskill = {
     },
     "101301208": {
         "Key": "PassiveSkill01",
-        "Name": "Obliteration Order",
-        "Desc": "Increases DMG dealt for every Overcombust Order unleashed. This DMG boosting effect is stackable.",
+        "Name": "파멸 지령",
+        "Desc": "[과부하 지령]을 발동할 때마다 자신이 가하는 피해가 한 단계 증가하며, 피해 증가 효과는 중첩 가능하다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -2254,15 +2254,15 @@ var _monsterskill = {
     },
     "101301303": {
         "Key": "Skill05",
-        "Name": "Detonation Order",
-        "Desc": "Summons Automaton Spider.",
+        "Name": "폭파 지령",
+        "Desc": "[자동 기갑병•스파이더]를 소환한다",
         "P": "1 2",
         "SP": 0
     },
     "101301304": {
         "Key": "Skill04",
-        "Name": "Enrage Order",
-        "Desc": "Has a high chance to Taunt all targets.",
+        "Name": "분노 지령",
+        "Desc": "높은 확률로 모든 아군이 도발 상태에 빠진다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -2276,8 +2276,8 @@ var _monsterskill = {
     },
     "101301305": {
         "Key": "Skill02",
-        "Name": "Overcombust Order",
-        "Desc": "Enters the Charge state. The next action uses \"Purge Order\" on all targets.",
+        "Name": "과부하 지령",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -2289,8 +2289,8 @@ var _monsterskill = {
     },
     "101301306": {
         "Key": "Skill03",
-        "Name": "Purge Order",
-        "Desc": "Deals Massive Physical DMG to all targets.",
+        "Name": "섬멸 지령",
+        "Desc": "모든 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2311,8 +2311,8 @@ var _monsterskill = {
     },
     "101301301": {
         "Key": "Skill01",
-        "Name": "Destruction Order",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "파괴 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2336,8 +2336,8 @@ var _monsterskill = {
     },
     "101301308": {
         "Key": "PassiveSkill01",
-        "Name": "Obliteration Order",
-        "Desc": "Increases DMG dealt for every Overcombust Order unleashed. This DMG boosting effect is stackable.",
+        "Name": "파멸 지령",
+        "Desc": "[과부하 지령]을 발동할 때마다 자신이 가하는 피해가 한 단계 증가하며, 피해 증가 효과는 중첩 가능하다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -2350,8 +2350,8 @@ var _monsterskill = {
     },
     "101302001": {
         "Key": "Skill06",
-        "Name": "Felling Order",
-        "Desc": "Deals massive Physical DMG to a single target, with a chance to Bleed the hit target. If the hit target is not Shielded, then a random ally of theirs suffers \"Dismantle\" for 1 time.",
+        "Name": "벌채 지령",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 주며 해당 목표를 공격할 때마다 일정한 확률로 열상 상태에 빠진다. 해당 스킬 발동 시 목표가 실드를 보유하고 있지 않을 경우, 임의의 단일 아군에게 [해체 제거]를 1회 발동한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2372,8 +2372,8 @@ var _monsterskill = {
     },
     "101302002": {
         "Key": "Skill07",
-        "Name": "Lock On Target",
-        "Desc": "Locks Onto a single target. The next action on the target will cast \"Felling Order.\"",
+        "Name": "목표 고정",
+        "Desc": "지정된 단일 아군을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2382,8 +2382,8 @@ var _monsterskill = {
     },
     "101302003": {
         "Key": "Skill09",
-        "Name": "Disintegration Order",
-        "Desc": "Deals minor Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 지령",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2400,8 +2400,8 @@ var _monsterskill = {
     },
     "101302004": {
         "Key": "Skill11",
-        "Name": "Dismantle",
-        "Desc": "Deals minor Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 제거",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2418,8 +2418,8 @@ var _monsterskill = {
     },
     "101302101": {
         "Key": "Skill06",
-        "Name": "Felling Order",
-        "Desc": "Deals massive Physical DMG to a single target, with a high chance to inflict Bleed with every hit to this target.",
+        "Name": "벌채 지령",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가하며, 해당 목표를 명중할 때마다 높은 확률로 열상 상태에 빠지게 한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2440,8 +2440,8 @@ var _monsterskill = {
     },
     "101302102": {
         "Key": "Skill07",
-        "Name": "Lock On Target",
-        "Desc": "Locks Onto a single target. The next action on the target will cast \"Felling Order.\"",
+        "Name": "목표 고정",
+        "Desc": "지정된 단일 아군을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -2450,8 +2450,8 @@ var _monsterskill = {
     },
     "101302103": {
         "Key": "Skill09",
-        "Name": "Disintegration Order",
-        "Desc": "Deals minor Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 지령",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2468,8 +2468,8 @@ var _monsterskill = {
     },
     "101302104": {
         "Key": "Skill11",
-        "Name": "Dismantle",
-        "Desc": "Deals minor Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 제거",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2486,8 +2486,8 @@ var _monsterskill = {
     },
     "101302105": {
         "Key": "Skill12",
-        "Name": "Targeting Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action.",
+        "Name": "조준 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2496,8 +2496,8 @@ var _monsterskill = {
     },
     "101302201": {
         "Key": "Skill06",
-        "Name": "Felling Order",
-        "Desc": "Deals massive Physical DMG to a single target, with a chance to afflict Bleed.",
+        "Name": "벌채 지령",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 주며 해당 목표를 명중할 때마다 일정 확률로 열상 상태에 빠지게 한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2518,8 +2518,8 @@ var _monsterskill = {
     },
     "101302202": {
         "Key": "Skill07",
-        "Name": "Lock On Target",
-        "Desc": "Locks Onto a single target. The next action on the target will cast \"Felling Order.\"",
+        "Name": "목표 고정",
+        "Desc": "지정된 단일 아군을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2528,8 +2528,8 @@ var _monsterskill = {
     },
     "101302205": {
         "Key": "Skill09",
-        "Name": "Disintegration Order",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2546,8 +2546,8 @@ var _monsterskill = {
     },
     "101302206": {
         "Key": "Skill11",
-        "Name": "Dismantle",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 제거",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2564,8 +2564,8 @@ var _monsterskill = {
     },
     "101302203": {
         "Key": "Skill12",
-        "Name": "Targeting Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action.",
+        "Name": "조준 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -2574,8 +2574,8 @@ var _monsterskill = {
     },
     "101302204": {
         "Key": "Skill10",
-        "Name": "Teamwork Order",
-        "Desc": "Locks Onto 2 targets and casts Felling Order on them in the next action. At the same time, makes Automaton Grizzly enter the Charge state, which will cast \"Purge Order\" on all targets in the next action.",
+        "Name": "협력 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 해당 아군에게 [벌채 지령]을 발동한다. 이와 동시에 [자동 기갑병•그리즐리]는 차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -2596,8 +2596,8 @@ var _monsterskill = {
     },
     "101302208": {
         "Key": "PassiveSkill01",
-        "Name": "Combat Speed-Up",
-        "Desc": "Greatly increases SPD. Every time Targeting Order is used, SPD is slightly increased further.",
+        "Name": "작전 가속",
+        "Desc": "자신의 속도가 대폭 증가한다. [조준 지령]을 발동할 때마다 자신의 속도가 소폭 증가한다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -2612,8 +2612,8 @@ var _monsterskill = {
     },
     "101302301": {
         "Key": "Skill06",
-        "Name": "Felling Order",
-        "Desc": "Deals Physical DMG to a single target, with a chance to inflict Bleed with every hit to this target.",
+        "Name": "벌채 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 해당 목표를 명중할 때마다 일정 확률로 열상 상태에 빠지게 한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Phys",
@@ -2634,8 +2634,8 @@ var _monsterskill = {
     },
     "101302302": {
         "Key": "Skill07",
-        "Name": "Lock On Target",
-        "Desc": "Locks Onto a single target. The next action on the target will cast \"Felling Order.\"",
+        "Name": "목표 고정",
+        "Desc": "지정된 단일 아군을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -2644,8 +2644,8 @@ var _monsterskill = {
     },
     "101302305": {
         "Key": "Skill09",
-        "Name": "Disintegration Order",
-        "Desc": "Deals minor Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 지령",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2662,8 +2662,8 @@ var _monsterskill = {
     },
     "101302306": {
         "Key": "Skill11",
-        "Name": "Dismantle",
-        "Desc": "Deals minor Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 제거",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2680,8 +2680,8 @@ var _monsterskill = {
     },
     "101302303": {
         "Key": "Skill12",
-        "Name": "Targeting Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action.",
+        "Name": "조준 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -2690,8 +2690,8 @@ var _monsterskill = {
     },
     "101302304": {
         "Key": "Skill10",
-        "Name": "Teamwork Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action. At the same time, makes Automaton Grizzly enter the Charge state, which will cast Purge Order on all targets in the next action.",
+        "Name": "협력 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 해당 아군에게 [벌채 지령]을 발동한다. 이와 동시에 [자동 기갑병•그리즐리]는 차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -2712,8 +2712,8 @@ var _monsterskill = {
     },
     "101302308": {
         "Key": "PassiveSkill01",
-        "Name": "Combat Speed-Up",
-        "Desc": "Greatly increases SPD. Every time Targeting Order is used, SPD is slightly increased further.",
+        "Name": "작전 가속",
+        "Desc": "자신의 속도가 대폭 증가한다. [조준 지령]을 발동할 때마다 자신의 속도가 소폭 증가한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -2728,8 +2728,8 @@ var _monsterskill = {
     },
     "101401001": {
         "Key": "Skill01",
-        "Name": "Banishing Punch",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "제거의 주먹",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -2742,8 +2742,8 @@ var _monsterskill = {
     },
     "101401002": {
         "Key": "Skill02",
-        "Name": "Burning Beam",
-        "Desc": "Deals Physical DMG to a single target and delays their action.",
+        "Name": "연소 레이저",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -2757,8 +2757,8 @@ var _monsterskill = {
     },
     "101401003": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, preventing them from taking action or being targeted. The Restraint is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [구속] 상태에 빠진다. [구속] 상태에서는 행동할 수 없으며 목표로 지정될 수 없다. 보조 기계팔 유닛의 약점이 격파되면 아군의 [구속] 상태는 즉시 해제된다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2768,8 +2768,8 @@ var _monsterskill = {
     },
     "101401004": {
         "Key": "Skill04",
-        "Name": "Shrewd Bombing",
-        "Desc": "Deals massive Physical DMG to all targets, with a high chance to reduce their DEF.",
+        "Name": "고효율 폭격",
+        "Desc": "모든 아군에게 대량의 물리 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다",
         "P": "1",
         "SP": 2.0,
         "Elem": "Phys",
@@ -2788,8 +2788,8 @@ var _monsterskill = {
     },
     "101401005": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "",
         "SP": 25.0,
         "Elem": "Phys",
@@ -2799,8 +2799,8 @@ var _monsterskill = {
     },
     "101401006": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload Countdown, causing the next action to cast Controlled Blasting.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하 시간제한] 상태에 진입하며 해당 상태 진입 후 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "",
         "SP": 0,
         "Elem": "Phys",
@@ -2810,8 +2810,8 @@ var _monsterskill = {
     },
     "101401007": {
         "Key": "Skill07",
-        "Name": "Boost Deployment",
-        "Desc": "Summons Auxiliary Robot Arm Unit.",
+        "Name": "효과적 배치",
+        "Desc": "[보조 기계팔 유닛]을 소환한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
@@ -2847,8 +2847,8 @@ var _monsterskill = {
     },
     "101401101": {
         "Key": "Skill01",
-        "Name": "Banishing Punch",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "제거의 주먹",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -2861,8 +2861,8 @@ var _monsterskill = {
     },
     "101401102": {
         "Key": "Skill02",
-        "Name": "Burning Beam",
-        "Desc": "Deals Physical DMG to a single target and delays their action.",
+        "Name": "연소 레이저",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -2876,8 +2876,8 @@ var _monsterskill = {
     },
     "101401103": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, preventing them from taking action or being targeted. The Restraint is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [구속] 상태에 빠진다. [구속] 상태에서는 행동할 수 없으며 목표로 지정될 수 없다. 보조 기계팔 유닛의 약점이 격파되면 아군의 [구속] 상태는 즉시 해제된다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -2890,8 +2890,8 @@ var _monsterskill = {
     },
     "101401104": {
         "Key": "Skill04",
-        "Name": "Oversaturated Bombardment",
-        "Desc": "Deals massive Physical DMG to all targets, with a high chance to reduce their DEF. This debuff can stack.",
+        "Name": "과포화 폭격",
+        "Desc": "모든 아군에게 대량의 물리 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다. 해당 디버프 상태는 중첩 가능하다",
         "P": "2 3",
         "SP": 2.0,
         "Elem": "Phys",
@@ -2910,8 +2910,8 @@ var _monsterskill = {
     },
     "101401105": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "",
         "SP": 25.0,
         "Elem": "Phys",
@@ -2924,8 +2924,8 @@ var _monsterskill = {
     },
     "101401106": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload Countdown, causing the next action to cast Controlled Blasting.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하 시간제한] 상태에 진입하며 해당 상태 진입 후 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -2937,8 +2937,8 @@ var _monsterskill = {
     },
     "101401107": {
         "Key": "Skill07",
-        "Name": "Boost Deployment",
-        "Desc": "Summons Auxiliary Robot Arm Unit.",
+        "Name": "효과적 배치",
+        "Desc": "[보조 기계팔 유닛]을 소환한다",
         "P": "3",
         "SP": 0
     },
@@ -2977,8 +2977,8 @@ var _monsterskill = {
     },
     "101401112": {
         "Key": "Skill09",
-        "Name": "Power Amplification",
-        "Desc": "Slightly increases the DMG dealt by all friendly units. This DMG boosting effect is stackable.",
+        "Name": "출력 증폭",
+        "Desc": "모든 적이 가하는 피해를 소폭 증가시키며, 피해 증가 효과는 중첩 가능하다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -2987,22 +2987,22 @@ var _monsterskill = {
     },
     "101401113": {
         "Key": "Skill10",
-        "Name": "Emergency Support",
-        "Desc": "Summons Automaton Beetle and Automaton Hound at random.",
+        "Name": "응급 지원",
+        "Desc": "랜덤으로 [자동 기갑병•비틀], [자동 기갑병•워하운드]를 소환한다",
         "P": "1",
         "SP": 0
     },
     "101401114": {
         "Key": "Skill11",
-        "Name": "Tactical Support",
-        "Desc": "Summons Automaton Direwolf.",
+        "Name": "전술 지원",
+        "Desc": "[자동 기갑병•다이어울프]를 소환한다",
         "P": "2",
         "SP": 0
     },
     "101401201": {
         "Key": "Skill01",
-        "Name": "Banishing Punch",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "제거의 주먹",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -3015,8 +3015,8 @@ var _monsterskill = {
     },
     "101401202": {
         "Key": "Skill02",
-        "Name": "Burning Beam",
-        "Desc": "Deals massive Physical DMG to a single target and delays their action.",
+        "Name": "연소 레이저",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -3030,8 +3030,8 @@ var _monsterskill = {
     },
     "101401203": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, preventing them from taking action or being targeted. The Restraint is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [속박] 상태에 빠진다. [속박] 상태에서는 행동할 수 없으며 목표로 지정될 수 없다. 보조 기계팔 유닛의 약점이 격파되면 아군의 [속박] 상태는 즉시 해제된다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -3044,8 +3044,8 @@ var _monsterskill = {
     },
     "101401204": {
         "Key": "Skill04",
-        "Name": "Oversaturated Bombardment",
-        "Desc": "Deals massive Physical DMG to all targets, with a high chance to reduce their DEF. This debuff can stack.",
+        "Name": "과포화 폭격",
+        "Desc": "모든 아군에게 대량의 물리 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다. 해당 디버프 상태는 중첩 가능하다",
         "P": "2 3",
         "SP": 2.0,
         "Elem": "Phys",
@@ -3064,8 +3064,8 @@ var _monsterskill = {
     },
     "101401205": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "",
         "SP": 25.0,
         "Elem": "Phys",
@@ -3078,8 +3078,8 @@ var _monsterskill = {
     },
     "101401206": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload Countdown, causing the next action to cast Controlled Blasting.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하 시간제한] 상태에 진입하며 해당 상태 진입 후 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -3091,8 +3091,8 @@ var _monsterskill = {
     },
     "101401207": {
         "Key": "Skill07",
-        "Name": "Boost Deployment",
-        "Desc": "Summons Auxiliary Robot Arm Unit.",
+        "Name": "효과적 배치",
+        "Desc": "[보조 기계팔 유닛]을 소환한다",
         "P": "3",
         "SP": 0
     },
@@ -3131,8 +3131,8 @@ var _monsterskill = {
     },
     "101401212": {
         "Key": "Skill09",
-        "Name": "Power Amplification",
-        "Desc": "Increases the DMG dealt by all friendly units.",
+        "Name": "출력 증폭",
+        "Desc": "모든 적이 가하는 피해가 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -3141,22 +3141,22 @@ var _monsterskill = {
     },
     "101401213": {
         "Key": "Skill10",
-        "Name": "Emergency Support",
-        "Desc": "Summons Automaton Beetle and Automaton Hound at random.",
+        "Name": "응급 지원",
+        "Desc": "랜덤으로 [자동 기갑병•비틀], [자동 기갑병•워하운드]를 소환한다",
         "P": "1",
         "SP": 0
     },
     "101401214": {
         "Key": "Skill11",
-        "Name": "Tactical Support",
-        "Desc": "Summons Automaton Direwolf.",
+        "Name": "전술 지원",
+        "Desc": "[자동 기갑병•다이어울프]를 소환한다",
         "P": "2",
         "SP": 0
     },
     "102201001": {
         "Key": "Skill01",
-        "Name": "Frost Crush",
-        "Desc": "Deals Ice DMG to a single target and delays their action.",
+        "Name": "서리 강타",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -3170,8 +3170,8 @@ var _monsterskill = {
     },
     "102202001": {
         "Key": "Skill01",
-        "Name": "Scorching Crush",
-        "Desc": "Deals Fire DMG to a single target, with a high chance to Burn the target.",
+        "Name": "작염 강타",
+        "Desc": "지정된 단일 아군에게 화염 속성 피해를 가하며, 피격된 아군은 높은 확률로 연소 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -3191,8 +3191,8 @@ var _monsterskill = {
     },
     "102301001": {
         "Key": "Skill06",
-        "Name": "Crimson Blade",
-        "Desc": "Deals Fire DMG to a single target, with a high chance to Burn the target.",
+        "Name": "검붉은 칼날",
+        "Desc": "지정된 단일 아군에게 화염 속성 피해를 가하며, 피격된 아군은 높은 확률로 연소 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -3211,8 +3211,8 @@ var _monsterskill = {
     },
     "102301002": {
         "Key": "Skill07",
-        "Name": "Combustion Slash",
-        "Desc": "Deals Fire DMG to a single target and units adjacent to the target. This attack prioritizes targets afflicted with Burn.",
+        "Name": "타오르는 참격",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 화염 속성 피해를 준다. 해당 스킬은 연소 상태에 빠진 아군을 우선적으로 공격한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -3227,8 +3227,8 @@ var _monsterskill = {
     },
     "102301003": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Melt",
-        "Desc": "After attacking a Burned target, receives a DMG increase.",
+        "Name": "용해",
+        "Desc": "연소 상태에 빠진 단일 아군에게 공격 발동 후 자신이 가하는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3241,8 +3241,8 @@ var _monsterskill = {
     },
     "102301004": {
         "Key": "Skill01",
-        "Name": "High-Temperature Operation",
-        "Desc": "Slightly increases ATK and greatly increases SPD. This buff is dispelled upon Weakness Break.",
+        "Name": "고온 회전",
+        "Desc": "자신의 공격력을 소폭 증가시키며 속도는 대폭 증가시킨다. 약점 격파될 시 해당 버프 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3255,8 +3255,8 @@ var _monsterskill = {
     },
     "102301005": {
         "Key": "Skill02",
-        "Name": "Dancing Cinders",
-        "Desc": "Deals Fire DMG to all targets. Targets suffering from Burn are dealt an extra Fire DMG and have Burn removed.",
+        "Name": "춤추는 잔화",
+        "Desc": "모든 아군에게 화염 속성 피해를 준다. 연소 상태에 빠진 아군은 추가로 화염 속성 피해를 받는 동시에 해당 목표의 연소 상태가 해제된다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -3272,8 +3272,8 @@ var _monsterskill = {
     },
     "102301101": {
         "Key": "Skill06",
-        "Name": "Crimson Blade",
-        "Desc": "Deals Fire DMG to a single target, with a chance to Burn the target.",
+        "Name": "검붉은 칼날",
+        "Desc": "지정된 단일 아군에게 화염 속성 피해를 주며 피격된 아군은 일정 확률로 연소 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -3292,8 +3292,8 @@ var _monsterskill = {
     },
     "102301102": {
         "Key": "Skill07",
-        "Name": "Combustion Slash",
-        "Desc": "Deals Fire DMG to a single target and units adjacent to the target. This attack prioritizes targets afflicted with Burn.",
+        "Name": "타오르는 참격",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 화염 속성 피해를 준다. 해당 스킬은 연소 상태에 빠진 아군을 우선적으로 공격한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -3308,8 +3308,8 @@ var _monsterskill = {
     },
     "102301107": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Melt",
-        "Desc": "After attacking a Burned target, receives a DMG increase.",
+        "Name": "용해",
+        "Desc": "연소 상태에 빠진 단일 아군에게 공격 발동 후 자신이 가하는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3322,8 +3322,8 @@ var _monsterskill = {
     },
     "102301103": {
         "Key": "Skill01",
-        "Name": "High-Temperature Operation",
-        "Desc": "Slightly increases ATK and greatly increases SPD. This buff is dispelled upon Weakness Break.",
+        "Name": "고온 회전",
+        "Desc": "자신의 공격력을 소폭 증가시키며 속도는 대폭 증가시킨다. 약점 격파될 시 해당 버프 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3336,8 +3336,8 @@ var _monsterskill = {
     },
     "102301104": {
         "Key": "Skill02",
-        "Name": "Dancing Cinders",
-        "Desc": "Deals Fire DMG to all targets. Targets suffering from Burn are dealt an extra Fire DMG. And at the same time, there's a chance to Burn any targets that are attacked.",
+        "Name": "춤추는 잔화",
+        "Desc": "모든 아군에게 화염 속성 피해를 가한다. 연소 상태에 빠진 아군은 추가로 화염 속성 피해를 받고, 일정 확률로 피격된 아군이 연소 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -3353,8 +3353,8 @@ var _monsterskill = {
     },
     "102301106": {
         "Key": "Skill08",
-        "Name": "Scorching Burst",
-        "Desc": "Deals Fire DMG to all targets. Burned target will explode, subsequently dealing Fire DMG to the Burned target and units adjacent to the target. The Burn status will be removed afterward.",
+        "Name": "폭파 연작",
+        "Desc": "모든 아군에게 화염 속성 피해를 가한다. 연소 상태에 빠진 아군을 폭발시키고 자신 및 인접한 목표에게 화염 속성 피해를 가하는 동시에 해당 목표의 연소 상태를 해제한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -3372,15 +3372,15 @@ var _monsterskill = {
     },
     "102301105": {
         "Key": "Skill09",
-        "Name": "Augury of Fireburst",
-        "Desc": "The next action uses Scorching Burst.",
+        "Name": "폭파의 징조",
+        "Desc": "다음 행동에 [폭파 연작]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "102302001": {
         "Key": "Skill01",
-        "Name": "Ice Wheel Fist",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "빙륜 철권",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -3393,15 +3393,15 @@ var _monsterskill = {
     },
     "102302005": {
         "Key": "Skill05",
-        "Name": "Summon Otherling",
-        "Desc": "Summons Everwinter Shadewalker.",
+        "Name": "파생물 소환",
+        "Desc": "[영원한 겨울의 재난]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "102302006": {
         "Key": "Skill06",
-        "Name": "Frozen Storm",
-        "Desc": "Deals Ice DMG to all targets, with a high chance to Deep Freeze the targets.",
+        "Name": "빙결 폭풍",
+        "Desc": "모든 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Ice",
@@ -3420,8 +3420,8 @@ var _monsterskill = {
     },
     "102302007": {
         "Key": "Skill07",
-        "Name": "Devour Otherling",
-        "Desc": "Devours 1 Everwinter Shadewalker to increase ATK and Locks Onto a single target. If there are no Everwinter Shadewalkers on the field, DEF is decreased.",
+        "Name": "파생물 흡입",
+        "Desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력이 증가하고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3433,8 +3433,8 @@ var _monsterskill = {
     },
     "102302008": {
         "Key": "Skill08",
-        "Name": "Devour Otherling",
-        "Desc": "Devours 1 Everwinter Shadewalker to increase ATK and Locks Onto a single target. If there are no Everwinter Shadewalkers on the field, DEF is decreased.",
+        "Name": "파생물 흡입",
+        "Desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력이 증가하고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -3448,8 +3448,8 @@ var _monsterskill = {
     },
     "102302009": {
         "Key": "Skill09",
-        "Name": "Ice Wheel Crusher",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Deep Freeze the target.",
+        "Name": "빙륜 분쇄",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Ice",
@@ -3473,8 +3473,8 @@ var _monsterskill = {
     },
     "102302101": {
         "Key": "Skill01",
-        "Name": "Ice Wheel Fist",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "빙륜 철권",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -3487,15 +3487,15 @@ var _monsterskill = {
     },
     "102302105": {
         "Key": "Skill05",
-        "Name": "Summon Otherling",
-        "Desc": "Summons Everwinter Shadewalker.",
+        "Name": "파생물 소환",
+        "Desc": "[영원한 겨울의 재난]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "102302106": {
         "Key": "Skill06",
-        "Name": "Frozen Storm",
-        "Desc": "Deals Ice DMG to all targets, with a high chance to Deep Freeze the targets.",
+        "Name": "빙결 폭풍",
+        "Desc": "모든 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Ice",
@@ -3514,8 +3514,8 @@ var _monsterskill = {
     },
     "102302107": {
         "Key": "Skill07",
-        "Name": "Devour Otherling",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Deep Freeze the target.",
+        "Name": "파생물 흡입",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
         "P": "",
         "SP": 0,
         "S": [
@@ -3524,7 +3524,7 @@ var _monsterskill = {
     },
     "102302108": {
         "Key": "Skill08",
-        "Name": "Devour Otherling",
+        "Name": "파생물 흡입",
         "Desc": "",
         "P": "",
         "SP": 0,
@@ -3534,8 +3534,8 @@ var _monsterskill = {
     },
     "102302109": {
         "Key": "Skill09",
-        "Name": "Ice Wheel Crusher",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Deep Freeze the target.",
+        "Name": "빙륜 분쇄",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 혹한 상태에 빠진다",
         "P": "",
         "SP": 20.0,
         "Elem": "Ice",
@@ -3558,8 +3558,8 @@ var _monsterskill = {
     },
     "102302110": {
         "Key": "Skill10",
-        "Name": "Devour Otherling",
-        "Desc": "Devouring Everwinter Shadewalkers increases ATK and unleashes Blazing Freeze in the next action. The more Everwinter Shadewalkers devoured, the more times Blazing Freeze will be used in the next action. If there are no Everwinter Shadewalkers on the field, DEF is decreased.",
+        "Name": "파생물 흡입",
+        "Desc": "영원한 겨울의 재난을 잠식하여 자신의 공격력을 증가시키고 다음번 행동에서 [엄한 과도]를 발동한다. 영원한 겨울의 재난을 많이 잠식할수록, 다음번 행동이 발동하는 [엄한 과도]가 많아진다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3572,8 +3572,8 @@ var _monsterskill = {
     },
     "102302111": {
         "Key": "Skill11",
-        "Name": "Blazing Freeze",
-        "Desc": "Deals massive Ice DMG to all targets, with a high chance to Deep Freeze the targets.",
+        "Name": "엄한 과도",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Ice",
@@ -3593,8 +3593,8 @@ var _monsterskill = {
     },
     "200201001": {
         "Key": "Skill01",
-        "Name": "Cloud Edge",
-        "Desc": "Deals minor Wind DMG to a single target with a high chance to slightly increase the DMG taken by the target.",
+        "Name": "구름의 칼날",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 준다. 이때 대상은 높은 확률로 받는 피해가 소폭 증가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -3641,8 +3641,8 @@ var _monsterskill = {
     },
     "200203001": {
         "Key": "Skill01",
-        "Name": "Sawing Evil",
-        "Desc": "Deals minor Physical DMG to a single target and has a chance to inflict Reverberation to the target. After targets afflicted with Reverberation receive an attack, they enter Strong Reverberation and then have Reverberation dispelled. Targets with Strong Reverberation cannot take action.",
+        "Name": "거악(鋸惡)",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가하고 피격된 아군을 일정 확률로 [진탕] 상태에 빠트린다. [진탕] 상태의 목표가 피격되면 [강렬한 진탕] 상태에 빠지고 [진탕] 상태가 해제된다. [강렬한 진탕] 상태의 목표는 행동할 수 없다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -3661,8 +3661,8 @@ var _monsterskill = {
     },
     "800104001": {
         "Key": "Skill01",
-        "Name": "Thunderflash",
-        "Desc": "Deals minor Lightning DMG to a single target, with a high chance to Shock the target.",
+        "Name": "뇌광",
+        "Desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가하며, 피격된 아군은 높은 확률로 감전 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -3682,8 +3682,8 @@ var _monsterskill = {
     },
     "800105001": {
         "Key": "Skill01",
-        "Name": "Windpath",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict Wind Shear.",
+        "Name": "바람길",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 준다. 이때 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -3703,8 +3703,8 @@ var _monsterskill = {
     },
     "202201001": {
         "Key": "Skill01",
-        "Name": "Callous Tailwind",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict Wind Shear.",
+        "Name": "소살(梢殺)",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 준다. 이때 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -3725,8 +3725,8 @@ var _monsterskill = {
     },
     "202201002": {
         "Key": "PassiveSkill01",
-        "Name": "Rejuvenate",
-        "Desc": "Upon receiving a killing blow, restores a certain amount of HP. This effect does not have a time limit but can be dispelled. This effect can only trigger 1 time per battle.",
+        "Name": "복기",
+        "Desc": "치명적인 공격을 받을 시 일정 HP를 회복한다. 해당 효과는 시간 제한은 없으나 해제 가능하다. 해당 효과는 단일 전투에 1회만 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3741,8 +3741,8 @@ var _monsterskill = {
     },
     "202201003": {
         "Key": "Skill02",
-        "Name": "Callous Tailwind",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict Wind Shear.",
+        "Name": "소살(梢殺)",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 준다. 이때 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "",
         "SP": 15.0,
         "Elem": "Wind",
@@ -3763,8 +3763,8 @@ var _monsterskill = {
     },
     "202202001": {
         "Key": "Skill01",
-        "Name": "Seeding Core",
-        "Desc": "Inflicts a single target with Spur of Thunderwoe.",
+        "Name": "종단",
+        "Desc": "지정된 단일 아군을 [천둥 인도] 상태에 빠트린다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3773,8 +3773,8 @@ var _monsterskill = {
     },
     "202202002": {
         "Key": "Skill02",
-        "Name": "Thundering Reign",
-        "Desc": "Deals minor Lightning DMG to a single target.",
+        "Name": "뇌역",
+        "Desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -3787,8 +3787,8 @@ var _monsterskill = {
     },
     "202202003": {
         "Key": "PassiveSkill01",
-        "Name": "Core Rupture",
-        "Desc": "Upon receiving a killing blow, this unit deals Lightning DMG to any targets that were inflicted with Spur of Thunderwoe by them. Afterward, Spur of Thunderwoe on these targets will be removed.",
+        "Name": "단훼",
+        "Desc": "치명적인 공격을 받을 시 자신이 부여한 [천둥 인도] 상태에 빠진 아군에게 번개 속성 피해를 가하고, [천둥 인도] 상태를 해제한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -3804,8 +3804,8 @@ var _monsterskill = {
     },
     "202211001": {
         "Key": "Skill01",
-        "Name": "Sawing Evil: Chop",
-        "Desc": "Deals minor Wind DMG to a single target.",
+        "Name": "거악(鋸惡)•작",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -3818,8 +3818,8 @@ var _monsterskill = {
     },
     "202211002": {
         "Key": "Skill02",
-        "Name": "Sawing Evil: Sever",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "거악(鋸惡)•참",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Wind",
@@ -3833,8 +3833,8 @@ var _monsterskill = {
     },
     "202211003": {
         "Key": "SkillP01",
-        "Name": "Maddened",
-        "Desc": "Enters the Maddened state at the start of battle. While in the Maddened state, uses Sawing Evil: Sever.",
+        "Name": "진에",
+        "Desc": "전투 시작 시 [진에] 상태에 빠진다. [진에] 상태일 때는 [거악(鋸惡)•참]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3843,8 +3843,8 @@ var _monsterskill = {
     },
     "202301001": {
         "Key": "Skill01",
-        "Name": "Thunder-Shock",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "천둥의 일격",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -3857,8 +3857,8 @@ var _monsterskill = {
     },
     "202301002": {
         "Key": "Skill02",
-        "Name": "Punishing Bolts",
-        "Desc": "Deals Lightning DMG to a single target and units adjacent to the target.",
+        "Name": "천둥의 징벌",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -3871,8 +3871,8 @@ var _monsterskill = {
     },
     "202301003": {
         "Key": "Skill03",
-        "Name": "Thudding Calamity",
-        "Desc": "Deals massive Lightning DMG to a single target.",
+        "Name": "번개의 위협",
+        "Desc": "지정된 단일 아군에게 대량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
@@ -3886,8 +3886,8 @@ var _monsterskill = {
     },
     "202301004": {
         "Key": "Skill04",
-        "Name": "Mara-Summon",
-        "Desc": "Consumes HP to summon Mara-Struck Soldiers",
+        "Name": "소집",
+        "Desc": "자신의 HP를 소모하여 [마각의 몸 병사]를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -3896,8 +3896,8 @@ var _monsterskill = {
     },
     "202301005": {
         "Key": "SkillP01",
-        "Name": "Vigor Draining",
-        "Desc": "When there are other friendly units with Rebirth on the field, they have Draining Hit. When hitting a target, they will restore HP.",
+        "Name": "기력 수집",
+        "Desc": "필드 위 다른 적이 [부활] 효과 보유 시 [명중 회복]을 보유한다. 아군을 명중하면 자신의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -3910,8 +3910,8 @@ var _monsterskill = {
     },
     "201101001": {
         "Key": "Skill01",
-        "Name": "Lion's Roar",
-        "Desc": "Deals minor Fire DMG to a single target, with a chance to Weaken them.",
+        "Name": "사자후",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가하며, 피격된 아군은 일정 확률로 허약 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -3930,8 +3930,8 @@ var _monsterskill = {
     },
     "201102001": {
         "Key": "Skill01",
-        "Name": "Dense Fog",
-        "Desc": "Deals minor Imaginary DMG to a single target, with a chance to reduce the target's SPD.",
+        "Name": "안개",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가하며, 피격된 아군은 일정 확률로 속도가 감소한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -3950,8 +3950,8 @@ var _monsterskill = {
     },
     "201201001": {
         "Key": "Skill01",
-        "Name": "Nightly Luminosity",
-        "Desc": "Deals minor Fire DMG to all targets, with a high chance to reduce their DEF.",
+        "Name": "새벽 빛",
+        "Desc": "모든 아군에게 화염 속성 피해를 소량 주며 피격된 아군은 높은 확률로 방어력이 감소한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Fire",
@@ -3970,8 +3970,8 @@ var _monsterskill = {
     },
     "201201002": {
         "Key": "SkillP01",
-        "Name": "Candle Flame",
-        "Desc": "When receiving a killing blow, deals Fire DMG to all friendly units, with a high chance to reduce their DEF.",
+        "Name": "촉화",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 화염 속성 피해를 주며 피격된 적은 높은 확률로 방어력이 감소한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Fire",
@@ -3988,8 +3988,8 @@ var _monsterskill = {
     },
     "201301002": {
         "Key": "Skill01",
-        "Name": "Dread",
-        "Desc": "Increases Sanction Rate level and deals minor Imaginary DMG to all targets. Has a high chance to inflict Weaken on the targets.",
+        "Name": "공포",
+        "Desc": "[징벌도] 레벨을 올리고 모든 아군에게 소량의 허수 속성 피해를 가하며, 높은 확률로 아군 목표가 허약 상태에 빠진다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -4008,8 +4008,8 @@ var _monsterskill = {
     },
     "201301003": {
         "Key": "Skill02",
-        "Name": "Restraint",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "저지",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -4022,8 +4022,8 @@ var _monsterskill = {
     },
     "201301004": {
         "Key": "Skill03",
-        "Name": "Enchainment",
-        "Desc": "Deals massive Imaginary DMG to a single target, with a high chance of inflicting Imprisonment.",
+        "Name": "포박",
+        "Desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 주는 동시에 피격된 아군은 높은 확률로 속박 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -4040,8 +4040,8 @@ var _monsterskill = {
     },
     "201301001": {
         "Key": "SkillP01",
-        "Name": "Farewell Etiquette",
-        "Desc": "The Sanction Rate level increases when your team uses Skills or Ultimates to attack. When the Sanction Rate reaches its level cap, enters Sanction mode and summons Entranced Ingenium: Illumination Dragonfish.",
+        "Name": "고별의 예의",
+        "Desc": "아군이 전투 스킬 혹은 필살기를 발동해 공격 시 [징벌도] 레벨이 누적된다. [징벌도] 레벨이 최고 레벨에 도달하면 즉시 [처벌 모드]에 진입하며, 동시에 [신들린 기교 • 불빛 용물고기]를 소환한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -4053,8 +4053,8 @@ var _monsterskill = {
     },
     "201302001": {
         "Key": "Skill01",
-        "Name": "Adjudicate",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "판별",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -4067,8 +4067,8 @@ var _monsterskill = {
     },
     "201302002": {
         "Key": "Skill02",
-        "Name": "Subdue",
-        "Desc": "Deals Physical DMG to a single target and has a high chance to inflict Reverberation on the target. After targets afflicted with Reverberation receive an attack, they enter the Strong Reverberation state and then have the Reverberation state dispelled. Targets with Strong Reverberation cannot take action.",
+        "Name": "진혼",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하고 피격된 아군을 높은 확률로 [진탕] 상태에 빠트린다. [진탕] 상태의 목표가 피격되면 [강렬한 진탕] 상태에 빠지고 [진탕] 상태가 해제된다. [강렬한 진탕] 상태의 목표는 행동할 수 없다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -4087,8 +4087,8 @@ var _monsterskill = {
     },
     "201302003": {
         "Key": "Skill03",
-        "Name": "Revert Yin and Yang",
-        "Desc": "Deals Physical DMG to all targets and has a chance to inflict Reverberation.",
+        "Name": "음양전화",
+        "Desc": "모든 아군에게 물리 속성 피해를 가하고 피격된 아군을 일정 확률로 [진탕] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -4107,8 +4107,8 @@ var _monsterskill = {
     },
     "201302005": {
         "Key": "SkillP01",
-        "Name": "Soul Warrant",
-        "Desc": "When there are targets afflicted with Strong Reverberation on the field, lock on to those targets and during the next action, use Heaven's Fall on them.",
+        "Name": "구혼령",
+        "Desc": "필드 위 아군이 [강렬한 진탕] 상태에 빠지면 해당 목표를 고정하고 다음번 행동은 대상에게 [천공 추락]을 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -4118,8 +4118,8 @@ var _monsterskill = {
     },
     "200401001": {
         "Key": "Skill01",
-        "Name": "Midnight Tumult",
-        "Desc": "Deals minor Lightning DMG to a single target, with a high chance to Shock the target.",
+        "Name": "소란스러운 밤",
+        "Desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가하며, 피격된 아군은 높은 확률로 감전 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4139,8 +4139,8 @@ var _monsterskill = {
     },
     "200401002": {
         "Key": "Skill02",
-        "Name": "Caressing Moonlight",
-        "Desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the target is Shocked, inflicts Shock on the adjacent units.",
+        "Name": "달빛의 어루만짐",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 주며 주목표가 감전 상태일 경우 양옆에 있는 목표도 감전 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4158,8 +4158,8 @@ var _monsterskill = {
     },
     "200401003": {
         "Key": "Skill03",
-        "Name": "Silent and Sharp Mockery",
-        "Desc": "Deals minor Lightning DMG to all targets.",
+        "Name": "소리 없이 날카로운 조소",
+        "Desc": "모든 아군에게 소량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -4172,8 +4172,8 @@ var _monsterskill = {
     },
     "200401004": {
         "Key": "Skill05",
-        "Name": "Spirit Whisper",
-        "Desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately attack a random ally of theirs.",
+        "Name": "언령",
+        "Desc": "높은 확률로 지정된 단일 아군을 [지배] 상태에 빠트린다. 대상은 행동 게이지가 증가하며 즉시 랜덤으로 다른 아군 1명을 공격한다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -4190,8 +4190,8 @@ var _monsterskill = {
     },
     "200401005": {
         "Key": "Skill04",
-        "Name": "Tremble",
-        "Desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+        "Name": "전율",
+        "Desc": "공격 받은 목표가 감전 상태일 경우 바로 감전 피해를 1회 가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -4200,8 +4200,8 @@ var _monsterskill = {
     },
     "200401006": {
         "Key": "Skill06",
-        "Name": "Cruelty",
-        "Desc": "When friendly units (apart from Kafka) or Dominated targets attack the Shocked main target, unleash an extra Lightning attack. This can only be triggered 1 time per turn.",
+        "Name": "잔혹",
+        "Desc": "카프카를 제외한 적 혹은 [지배] 상태의 아군이 감전 상태의 아군에게 공격을 가할 시, 번개 속성 공격을 추가로 1회 발동한다. 해당 효과는 턴마다 1회만 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4215,8 +4215,8 @@ var _monsterskill = {
     },
     "200401101": {
         "Key": "Skill01",
-        "Name": "Midnight Tumult",
-        "Desc": "Deals minor Lightning DMG to a single target, with a high chance to Shock the target.",
+        "Name": "소란스러운 밤",
+        "Desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가하며, 피격된 아군은 높은 확률로 감전 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4236,8 +4236,8 @@ var _monsterskill = {
     },
     "200401102": {
         "Key": "Skill02",
-        "Name": "Caressing Moonlight",
-        "Desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the target is Shocked, inflicts Shock on the adjacent units.",
+        "Name": "달빛의 어루만짐",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 주며 주목표가 감전 상태일 경우 양옆에 있는 목표도 감전 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4255,8 +4255,8 @@ var _monsterskill = {
     },
     "200401103": {
         "Key": "Skill03",
-        "Name": "Silent and Sharp Mockery",
-        "Desc": "Deals minor Lightning DMG to all targets.",
+        "Name": "소리 없이 날카로운 조소",
+        "Desc": "모든 아군에게 소량의 번개 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Elec",
@@ -4269,8 +4269,8 @@ var _monsterskill = {
     },
     "200401104": {
         "Key": "Skill05",
-        "Name": "Spirit Whisper",
-        "Desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately attack a random ally of theirs.",
+        "Name": "언령",
+        "Desc": "높은 확률로 지정된 단일 아군을 [지배] 상태에 빠트린다. 대상은 행동 게이지가 증가하며 즉시 랜덤으로 다른 아군 1명을 공격한다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -4287,8 +4287,8 @@ var _monsterskill = {
     },
     "200401105": {
         "Key": "Skill04",
-        "Name": "Seething Whisper of the Fallen",
-        "Desc": "Deals Lightning DMG to a single target, with a high chance to Shock the target. At the same time, deals Lightning DMG to all other Shocked targets.",
+        "Name": "망자의 속삭임",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가하며, 피격된 아군은 높은 확률로 감전 상태에 빠진다. 동시에 모든 감전된 아군에게 번개 속성 피해를 가한다",
         "P": "3",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4307,8 +4307,8 @@ var _monsterskill = {
     },
     "200401106": {
         "Key": "Skill07",
-        "Name": "Psychological Suggestion",
-        "Desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the action bar. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+        "Name": "심리 암시",
+        "Desc": "여러 명의 아군을 [심리 암시] 상태에 빠트린다. 행동 게이지에 [제시]를 추가하고, 다음 번 [제시] 행동 시 심리 암시에 빠진 캐릭터는 [지배] 상태에 빠진다",
         "P": "2 3",
         "SP": 0,
         "Threat": true,
@@ -4324,8 +4324,8 @@ var _monsterskill = {
     },
     "200401107": {
         "Key": "PassiveSkill01",
-        "Name": "Tremble",
-        "Desc": "If the target is currently Shocked, directly cause Shock DMG 1 time.",
+        "Name": "전율",
+        "Desc": "공격 받은 목표가 감전 상태일 경우 바로 감전 피해를 1회 가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -4334,8 +4334,8 @@ var _monsterskill = {
     },
     "200401108": {
         "Key": "Skill06",
-        "Name": "Cruelty",
-        "Desc": "When friendly units (apart from Kafka) or Dominated targets attack the Shocked main target, unleash an extra Lightning attack.",
+        "Name": "잔혹",
+        "Desc": "카프카를 제외한 적 혹은 [지배] 상태의 아군이 감전 상태의 아군에게 공격을 가할 시, 번개 속성 공격을 추가로 1회 발동한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4348,8 +4348,8 @@ var _monsterskill = {
     },
     "200401109": {
         "Key": "PassiveSkill02",
-        "Name": "Griever",
-        "Desc": "Every time a target triggers the Shock state, DMG dealt by Kafka slightly increases.",
+        "Name": "추모",
+        "Desc": "아군이 감전 상태를 발동할 때마다 카프카 자신이 가하는 피해가 소폭 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -4364,8 +4364,8 @@ var _monsterskill = {
     },
     "200401201": {
         "Key": "Skill01",
-        "Name": "Midnight Tumult",
-        "Desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+        "Name": "소란스러운 밤",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가하며, 피격된 아군은 일정한 확률로 감전 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4385,8 +4385,8 @@ var _monsterskill = {
     },
     "200401202": {
         "Key": "Skill02",
-        "Name": "Caressing Moonlight",
-        "Desc": "Deals Lightning DMG to a single target and any adjacent targets. If the main target is Shocked, inflicts Shock on the adjacent targets.",
+        "Name": "달빛의 어루만짐",
+        "Desc": "지정된 단일 아군 및 양옆에 있는 목표에게 번개 속성 피해를 주며 주요 목표가 감전 상태일 경우 양옆에 있는 목표도 감전 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4404,8 +4404,8 @@ var _monsterskill = {
     },
     "200401203": {
         "Key": "Skill03",
-        "Name": "Silent and Sharp Mockery",
-        "Desc": "Deals Lightning DMG to all targets.",
+        "Name": "소리 없이 날카로운 조소",
+        "Desc": "모든 아군에게 번개 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Elec",
@@ -4418,8 +4418,8 @@ var _monsterskill = {
     },
     "200401204": {
         "Key": "Skill05",
-        "Name": "Spirit Whisper",
-        "Desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use Basic ATK on a random ally of theirs.",
+        "Name": "언령",
+        "Desc": "높은 확률로 지정된 단일 아군을 [지배] 상태에 빠트린다. 대상은 행동 게이지가 증가하며 즉시 랜덤으로 다른 아군 1명을 공격한다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -4436,8 +4436,8 @@ var _monsterskill = {
     },
     "200401205": {
         "Key": "Skill04",
-        "Name": "Seething Whisper of the Fallen",
-        "Desc": "Deals Lightning DMG to a single target, with a chance to Shock the target. And at the same time, deals Lightning DMG to any other Shocked targets.",
+        "Name": "망자의 속삭임",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가하며 피격된 아군은 일정 확률로 감전 상태에 빠진다. 동시에 모든 감전된 아군에게 번개 속성 피해를 가한다",
         "P": "3",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4456,8 +4456,8 @@ var _monsterskill = {
     },
     "200401206": {
         "Key": "Skill07",
-        "Name": "Psychological Suggestion",
-        "Desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the action bar. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+        "Name": "심리 암시",
+        "Desc": "여러 명의 아군을 [심리 암시] 상태에 빠트린다. 행동 게이지에 [제시]를 추가하고, 다음 번 [제시] 행동 시 심리 암시에 빠진 캐릭터는 [지배] 상태에 빠진다",
         "P": "2 3",
         "SP": 0,
         "Threat": true,
@@ -4473,8 +4473,8 @@ var _monsterskill = {
     },
     "200401207": {
         "Key": "PassiveSkill01",
-        "Name": "Tremble",
-        "Desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+        "Name": "전율",
+        "Desc": "공격 받은 목표가 감전 상태일 경우 바로 감전 피해를 1회 가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -4483,8 +4483,8 @@ var _monsterskill = {
     },
     "200401208": {
         "Key": "Skill06",
-        "Name": "Cruelty",
-        "Desc": "When friendly units (apart from Kafka) or Dominated targets attack the Shocked main target, unleash an extra Lightning attack.",
+        "Name": "잔혹",
+        "Desc": "카프카를 제외한 적 혹은 [지배] 상태의 아군이 감전 상태의 아군에게 공격을 가할 시, 번개 속성 공격을 추가로 1회 발동한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4497,8 +4497,8 @@ var _monsterskill = {
     },
     "200401209": {
         "Key": "PassiveSkill02",
-        "Name": "Griever",
-        "Desc": "Every time a target becomes afflicted with Shock, Kafka's DMG increases.",
+        "Name": "추모",
+        "Desc": "아군이 감전 상태를 발동할 때마다 카프카 자신의 피해가 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -4513,8 +4513,8 @@ var _monsterskill = {
     },
     "200402001": {
         "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "쾌재풍",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -4527,8 +4527,8 @@ var _monsterskill = {
     },
     "200402002": {
         "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect. Sword Formation increases Yanqing's SPD and applies Formation Core to the Flying Swords.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검] 4개를 소환한다. [검진] 효과를 획득해 자신의 속도를 올려 [비검]으로 [진안]을 획득한다",
         "P": "1",
         "SP": 10.0,
         "Status": [
@@ -4542,8 +4542,8 @@ var _monsterskill = {
     },
     "200402003": {
         "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "삼척수",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 목표는 높은 확률로 빙결 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -4560,8 +4560,8 @@ var _monsterskill = {
     },
     "200402004": {
         "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "Name": "파진가(破陣歌)",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -4576,15 +4576,15 @@ var _monsterskill = {
     },
     "200402005": {
         "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "Name": "검기 임박",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 「은하 폭포」를 발동한다",
         "P": "1",
         "SP": 0
     },
     "200402006": {
         "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "은하 폭포",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -4598,8 +4598,8 @@ var _monsterskill = {
     },
     "200202001": {
         "Key": "Skill01",
-        "Name": "Jadecarve Strike",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "탁옥격",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -4615,8 +4615,8 @@ var _monsterskill = {
     },
     "200202101": {
         "Key": "Skill01",
-        "Name": "Jadecarve Strike",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "탁옥격",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -4632,8 +4632,8 @@ var _monsterskill = {
     },
     "202401001": {
         "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+        "Name": "꽃자루 • 소슬바람",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -4642,8 +4642,8 @@ var _monsterskill = {
     },
     "202401002": {
         "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+        "Name": "꽃자루 • 담황색 잎",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -4652,8 +4652,8 @@ var _monsterskill = {
     },
     "202401003": {
         "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+        "Name": "꽃자루 • 무성한 꽃",
+        "Desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -4662,8 +4662,8 @@ var _monsterskill = {
     },
     "202401004": {
         "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits\"",
+        "Name": "꽃자루 • 탐스러운 과실",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -4672,8 +4672,8 @@ var _monsterskill = {
     },
     "202401005": {
         "Key": "Skill05",
-        "Name": "Wavering Bleat",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "울부짖음",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Elec",
@@ -4686,8 +4686,8 @@ var _monsterskill = {
     },
     "202401006": {
         "Key": "Skill06",
-        "Name": "Caress of Wind",
-        "Desc": "Deals minor Wind DMG to all targets.",
+        "Name": "부드러운 바람",
+        "Desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -4700,8 +4700,8 @@ var _monsterskill = {
     },
     "202401007": {
         "Key": "Skill07",
-        "Name": "Hardy Leaf Sheath",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Name": "교란",
+        "Desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -4714,8 +4714,8 @@ var _monsterskill = {
     },
     "202401008": {
         "Key": "Skill08",
-        "Name": "Flamboyant Gore",
-        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+        "Name": "반룡촉",
+        "Desc": "필드 위에 [탐스러운 과실] 2개가 존재할 시, 즉시 해당 스킬을 발동해 모든 아군에게 번개 속성 피해를 가한다. 필드 위 [불멸의 거목 우듬지]가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [불멸의 거목 우듬지]가 사라진다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Elec",
@@ -4734,15 +4734,15 @@ var _monsterskill = {
     },
     "202401009": {
         "Key": "Skill09",
-        "Name": "Rebirth",
-        "Desc": "Absorbs Ambrosial Arbor energy and restores all HP.",
+        "Name": "회생",
+        "Desc": "불멸의 거목 에너지를 흡수해 모든 HP를 회복한다",
         "P": "",
         "SP": 0
     },
     "202401101": {
         "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+        "Name": "꽃자루 • 소슬바람",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -4751,8 +4751,8 @@ var _monsterskill = {
     },
     "202401102": {
         "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+        "Name": "꽃자루 • 담황색 잎",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -4761,8 +4761,8 @@ var _monsterskill = {
     },
     "202401103": {
         "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+        "Name": "꽃자루 • 무성한 꽃",
+        "Desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -4771,8 +4771,8 @@ var _monsterskill = {
     },
     "202401104": {
         "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits\"",
+        "Name": "꽃자루 • 탐스러운 과실",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -4781,8 +4781,8 @@ var _monsterskill = {
     },
     "202401105": {
         "Key": "Skill05",
-        "Name": "Wavering Bleat",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "울부짖음",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Elec",
@@ -4795,8 +4795,8 @@ var _monsterskill = {
     },
     "202401106": {
         "Key": "Skill06",
-        "Name": "Caress of Wind",
-        "Desc": "Deals Wind DMG to all targets.",
+        "Name": "부드러운 바람",
+        "Desc": "모든 아군에게 바람 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Wind",
@@ -4809,8 +4809,8 @@ var _monsterskill = {
     },
     "202401107": {
         "Key": "Skill07",
-        "Name": "Hardy Leaf Sheath",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Name": "교란",
+        "Desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -4823,8 +4823,8 @@ var _monsterskill = {
     },
     "202401108": {
         "Key": "Skill08",
-        "Name": "Flamboyant Gore",
-        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals massive Lightning DMG to all targets. Deals more damage for every Ambrosial Arbor Branch on the field. After the ability is used, remove all Twigs of Lavish Fruits on the field.",
+        "Name": "반룡촉",
+        "Desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
         "P": "3",
         "SP": 20.0,
         "Elem": "Elec",
@@ -4843,8 +4843,8 @@ var _monsterskill = {
     },
     "202401109": {
         "Key": "Skill09",
-        "Name": "Everlife",
-        "Desc": "Immediately restores HP and gains 1 stack of Synwood Renewal.",
+        "Name": "영생",
+        "Desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -4857,8 +4857,8 @@ var _monsterskill = {
     },
     "202401110": {
         "Key": "Skill10",
-        "Name": "Pedicel: Ivy Allure",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 덩굴 유인",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -4868,8 +4868,8 @@ var _monsterskill = {
     },
     "202401111": {
         "Key": "Skill11",
-        "Name": "Pedicel: Willow Sprig",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf.\"",
+        "Name": "꽃자루 • 버드나무 가지",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -4879,8 +4879,8 @@ var _monsterskill = {
     },
     "202401112": {
         "Key": "Skill12",
-        "Name": "Pedicel: Hazel Lush",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" 1 Ambrosial Arbor Branch \"Twig of Wintry Wind,\" and 1 Ambrosial Arbor Branch \"Twig of Glorious Blooms.\"",
+        "Name": "꽃자루 • 무성한 초목",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -4892,8 +4892,8 @@ var _monsterskill = {
     },
     "202401113": {
         "Key": "Skill13",
-        "Name": "Pedicel: Entwined Vines",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Lavish Fruits,\" 1 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" and 1 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 뒤엉킨 덩굴",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -4905,8 +4905,8 @@ var _monsterskill = {
     },
     "202401114": {
         "Key": "Skill14",
-        "Name": "Vigor Overflow",
-        "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases by a small amount.",
+        "Name": "생기 충만",
+        "Desc": "풍요 현록이 버프 효과를 획득할 때마다 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -4920,8 +4920,8 @@ var _monsterskill = {
     },
     "202207001": {
         "Key": "Skill01",
-        "Name": "Outrage",
-        "Desc": "Deals minor Wind DMG to a single target, and has a high chance to inflict Outrage to the target. Targets afflicted by Outrage cannot take action for a number of turns and will use Basic ATK against a random unit friendly to the user.",
+        "Name": "노발대발",
+        "Desc": "단일 아군에게 소량의 바람 속성 피해를 가하고, 높은 확률로 해당 목표를 [노발대발] 상태에 빠트린다. [노발대발] 상태의 아군은 일정 턴 동안 행동할 수 없고 일반 공격을 발동해 랜덤으로 적을 공격한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -4938,8 +4938,8 @@ var _monsterskill = {
     },
     "202208001": {
         "Key": "Skill01",
-        "Name": "Engender",
-        "Desc": "Enhances the Abundant Ebon Deer and slightly increases its ATK.",
+        "Name": "번성",
+        "Desc": "[풍요 현록]을 강화해 공격력을 소폭 증가시킨다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -4952,8 +4952,8 @@ var _monsterskill = {
     },
     "202208002": {
         "Key": "Skill02",
-        "Name": "Retaliation",
-        "Desc": "Enters the Counter state: When attacked, immediately uses \"Leaf Hinging\" on the attacker.",
+        "Name": "복원",
+        "Desc": "반격 상태에 진입하며 아군에게 명중된 후 즉시 해당 목표에게 「잎사귀 꺾기」 스킬을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -4962,8 +4962,8 @@ var _monsterskill = {
     },
     "202208003": {
         "Key": "Skill03",
-        "Name": "Leaf Hinging",
-        "Desc": "Deals minor Lightning DMG to a single target.",
+        "Name": "잎사귀 꺾기",
+        "Desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -4976,8 +4976,8 @@ var _monsterskill = {
     },
     "202209001": {
         "Key": "Skill01",
-        "Name": "Last Spring",
-        "Desc": "Immediately restores all friendly units' HP.",
+        "Name": "봄의 끝",
+        "Desc": "즉시 모든 적의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -4986,8 +4986,8 @@ var _monsterskill = {
     },
     "202210001": {
         "Key": "Skill01",
-        "Name": "Crude Fruits",
-        "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "Name": "첫 결실",
+        "Desc": "[탐스러운 과실]은 풍요 현록이 [반룡촉]을 발동하는데 소모하는 에너지를 모은다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -4996,8 +4996,8 @@ var _monsterskill = {
     },
     "202210002": {
         "Key": "Skill02",
-        "Name": "Mellow Fruits",
-        "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "Name": "중후한 결실",
+        "Desc": "[탐스러운 과실]은 풍요 현록이 [반룡촉]을 발동하는데 소모하는 에너지를 모은다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5006,8 +5006,8 @@ var _monsterskill = {
     },
     "202207101": {
         "Key": "Skill01",
-        "Name": "Outrage",
-        "Desc": "Deals Wind DMG to a single target, and has a high chance to inflict Outrage and Wind Shear on the target. Targets afflicted by Outrage cannot take action for a number of turns and will use Basic ATK against a random unit friendly to the user.",
+        "Name": "노발대발",
+        "Desc": "단일 아군에게 바람 속성 피해를 가하고, 높은 확률로 해당 목표를 [노발대발] 상태와 [풍화] 상태에 빠트린다. [노발대발] 상태의 아군은 일정 턴 동안 행동할 수 없고 일반 공격을 발동해 랜덤으로 적을 공격한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -5029,8 +5029,8 @@ var _monsterskill = {
     },
     "202208101": {
         "Key": "Skill01",
-        "Name": "Engender",
-        "Desc": "Enhances the Abundant Ebon Deer and increases its ATK.",
+        "Name": "번창",
+        "Desc": "[풍요 현록]을 강화해 공격력을 증가시킨다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5043,8 +5043,8 @@ var _monsterskill = {
     },
     "202208102": {
         "Key": "Skill02",
-        "Name": "Retaliation",
-        "Desc": "Enters the Counter state: When attacked, immediately uses \"Leaf Hinging\" on the attacker.",
+        "Name": "복원",
+        "Desc": "반격 상태에 진입하며 아군에게 명중된 후 즉시 해당 목표에게 「잎사귀 꺾기」 스킬을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5053,8 +5053,8 @@ var _monsterskill = {
     },
     "202208103": {
         "Key": "Skill03",
-        "Name": "Leaf Hinging",
-        "Desc": "Deals minor Lightning DMG to a single target, with a high chance to Shock the target.",
+        "Name": "잎사귀 꺾기",
+        "Desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가하며, 해당 목표는 높은 확률로 [감전] 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -5074,8 +5074,8 @@ var _monsterskill = {
     },
     "202209101": {
         "Key": "Skill01",
-        "Name": "Last Spring",
-        "Desc": "Immediately restores all friendly units' HP.",
+        "Name": "봄의 끝",
+        "Desc": "즉시 모든 적의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -5084,8 +5084,8 @@ var _monsterskill = {
     },
     "202210101": {
         "Key": "Skill01",
-        "Name": "Crude Fruits",
-        "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "Name": "첫 결실",
+        "Desc": "[탐스러운 과실]은 풍요 현록이 [반룡촉]을 발동하는데 소모하는 에너지를 모은다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5094,8 +5094,8 @@ var _monsterskill = {
     },
     "202210102": {
         "Key": "Skill02",
-        "Name": "Mellow Fruits",
-        "Desc": "Produces Lavish Fruits to accumulate Energy for the Abundant Ebon Deer to launch Flamboyant Gore.",
+        "Name": "중후한 결실",
+        "Desc": "[탐스러운 과실]은 풍요 현록이 [반룡촉]을 발동하는데 소모하는 에너지를 모은다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5104,8 +5104,8 @@ var _monsterskill = {
     },
     "800101001": {
         "Key": "Skill01",
-        "Name": "Distract",
-        "Desc": "Deals minor Fire DMG to a single target.",
+        "Name": "방해",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -5118,8 +5118,8 @@ var _monsterskill = {
     },
     "800102001": {
         "Key": "Skill01",
-        "Name": "Distract",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "방해",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -5132,8 +5132,8 @@ var _monsterskill = {
     },
     "800103001": {
         "Key": "Skill01",
-        "Name": "Iridescent Beam",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "무지갯빛 광선",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -5146,8 +5146,8 @@ var _monsterskill = {
     },
     "800103002": {
         "Key": "Skill02",
-        "Name": "Focused Charge",
-        "Desc": "Increases the ATK of all friendly units.",
+        "Name": "집중 충전",
+        "Desc": "모든 적의 공격력이 증가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5160,8 +5160,8 @@ var _monsterskill = {
     },
     "800103003": {
         "Key": "PassiveSkill01",
-        "Name": "Energy Burst",
-        "Desc": "All targets' Energy gets regenerated after this unit suffers a killing blow.",
+        "Name": "솟아나는 에너지",
+        "Desc": "치명적인 공격을 받은 후 모든 아군의 에너지를 회복시킨다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -5170,8 +5170,8 @@ var _monsterskill = {
     },
     "800201001": {
         "Key": "Skill01",
-        "Name": "Carolbeam",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "송가의 빛",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -5184,8 +5184,8 @@ var _monsterskill = {
     },
     "800201002": {
         "Key": "Skill02",
-        "Name": "Carolburst",
-        "Desc": "Deals massive Imaginary DMG to a single target.",
+        "Name": "송가의 폭발",
+        "Desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -5198,8 +5198,8 @@ var _monsterskill = {
     },
     "800201003": {
         "Key": "Skill03",
-        "Name": "Reverberating Carol",
-        "Desc": "Deals Imaginary DMG to a single target and units adjacent to the target, and enters a Defensive Position. In the next turn, use Carolburst and massively increase the DMG dealt.",
+        "Name": "송가의 진동",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다. [후공] 상태에 진입해 다음번 행동 시 [송가 폭발]을 발동하고 자신이 가하는 피해가 대폭으로 증가시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -5216,8 +5216,8 @@ var _monsterskill = {
     },
     "800201004": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Imaginary Armor",
-        "Desc": "Receives reduced DMG from non-Weakness Type attacks.",
+        "Name": "허수의 아머",
+        "Desc": "약점 속성이 아닌 공격이 자신에게 가하는 피해가 감소한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -5226,134 +5226,134 @@ var _monsterskill = {
     },
     "800204001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800204002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800204003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205101": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205102": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205103": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205201": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205202": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205203": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205301": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205302": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205303": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800206001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800206002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800206003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800206004": {
         "Key": "SkillP01",
-        "Name": "T—Taking Revenge",
-        "Desc": "When a friendly unit is attacked, this unit will attack all targets. The attack count is equal to the number of the friendly units attacked.",
+        "Name": "보… 복수해줄게",
+        "Desc": "아군이 적을 공격하면 모든 아군을 공격한다. 공격 횟수는 이번 공격이 적에게 명중한 횟수와 같다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -5367,29 +5367,29 @@ var _monsterskill = {
     },
     "800207001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800207002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800207003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800207004": {
         "Key": "SkillP01",
-        "Name": "C—Cure You",
-        "Desc": "When a friendly unit other than the Trotter of Abundance is attacked, consumes HP to heal the attacked friendly unit.",
+        "Name": "치… 치료해줄게",
+        "Desc": "풍요 저금통을 제외한 적은 아군의 공격을 받은 후 자신의 HP를 소모해 피격된 목표의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5402,29 +5402,29 @@ var _monsterskill = {
     },
     "800208001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800208002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800208003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800208004": {
         "Key": "SkillP01",
-        "Name": "P—Protect You",
-        "Desc": "When entering battle, applies \"P—Protect You\" to all friendly units. Each stack of \"P—Protect You\" can nullify all DMG received from 1 incoming hit except for DoT. \"P—Protect You\" stacks are shared across the team.",
+        "Name": "지… 지켜줄게",
+        "Desc": "전투 진입 시 모든 적에게 [지… 지켜줄게]를 제공하며, [지… 지켜줄게] 스택마다 지속 피해를 제외한 모든 피해를 1회 저항할 수 있다. 모든 적은 [지… 지켜줄게] 스택 수를 공유한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5436,29 +5436,29 @@ var _monsterskill = {
     },
     "800208101": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Treasure Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800208102": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800208103": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800208104": {
         "Key": "SkillP01",
-        "Name": "P—Protect You",
-        "Desc": "When entering battle, applies \"P—Protect You\" to all friendly units. Each stack of \"P—Protect You\" can nullify all DMG received from 1 incoming hit except for DoT. \"P—Protect You\" stacks are shared across the team.",
+        "Name": "지… 지켜줄게",
+        "Desc": "전투 진입 시 모든 적에게 [지… 지켜줄게]를 제공하며, [지… 지켜줄게] 스택마다 지속 피해를 제외한 모든 피해를 1회 저항할 수 있다. 모든 적은 [지… 지켜줄게] 스택 수를 공유한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5470,29 +5470,29 @@ var _monsterskill = {
     },
     "800209001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800209002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800209003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800301001": {
         "Key": "Skill01",
-        "Name": "Chilling Lament",
-        "Desc": "Deals minor Ice DMG to a single target. Deals extra Ice DMG to the target if the target is currently Frozen and this unit is in the Freezing Point state.",
+        "Name": "탄식의 추위",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -5514,8 +5514,8 @@ var _monsterskill = {
     },
     "800301002": {
         "Key": "Skill02",
-        "Name": "Frosty Absorption",
-        "Desc": "Enters the Freezing Point state. Everwinter Rain can be used in subsequent attacks.",
+        "Name": "서리 흡수",
+        "Desc": "자신은 [빙점] 상태에 진입하고 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있다",
         "P": "1",
         "SP": 0,
         "Elem": "Ice",
@@ -5530,8 +5530,8 @@ var _monsterskill = {
     },
     "800301003": {
         "Key": "Skill03",
-        "Name": "Everwinter Rain",
-        "Desc": "This ability is only available while in the Freezing Point state. Deals minor Ice DMG to all targets, with a chance to Freeze the targets.",
+        "Name": "영원한 겨울의 비",
+        "Desc": "[빙점] 상태를 보유할 때만 해당 스킬을 발동할 수 있다. 모든 아군에게 소량의 얼음 속성 피해를 가하며, 피격된 아군은 일정 확률로 빙결 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -5555,8 +5555,8 @@ var _monsterskill = {
     },
     "800301004": {
         "Key": "Skill04",
-        "Name": "Chilling Lament",
-        "Desc": "Deals Ice DMG to a single target. There is a chance to Freeze the target if the user is in the Freezing Point state.",
+        "Name": "탄식의 추위",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정한 확률로 피격된 아군이 빙결 상태에 빠진다",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -5570,8 +5570,8 @@ var _monsterskill = {
     },
     "800301101": {
         "Key": "Skill01",
-        "Name": "Chilling Lament",
-        "Desc": "Deals minor Ice DMG to a single target. Deals extra Ice DMG to the target if the target is currently Frozen and this unit is in the Freezing Point state.",
+        "Name": "탄식의 추위",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -5593,8 +5593,8 @@ var _monsterskill = {
     },
     "800301102": {
         "Key": "Skill02",
-        "Name": "Frosty Absorption",
-        "Desc": "Enters the Freezing Point state. Everwinter Rain can be used in subsequent attacks.",
+        "Name": "서리 흡수",
+        "Desc": "자신은 [빙점] 상태에 진입하고 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있다",
         "P": "1",
         "SP": 0,
         "Elem": "Ice",
@@ -5609,8 +5609,8 @@ var _monsterskill = {
     },
     "800301103": {
         "Key": "Skill03",
-        "Name": "Everwinter Rain",
-        "Desc": "The ability will only be used when in the Freezing Point state. Casting the ability to deal Ice DMG to all targets, with a chance to Freeze the targets and delay their actions.",
+        "Name": "영원한 겨울의 비",
+        "Desc": "[빙점] 상태를 보유할 때만 이 스킬을 발동할 수 있다. 모든 아군에게 얼음 속성 피해를 주며 피격된 아군은 일정 확률로 빙결 상태에 빠지고 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -5634,8 +5634,8 @@ var _monsterskill = {
     },
     "800301104": {
         "Key": "Skill04",
-        "Name": "Chilling Lament",
-        "Desc": "Deals Ice DMG to a single target. There is a chance to Freeze the target if the user is in the Freezing Point state.",
+        "Name": "탄식의 추위",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정한 확률로 피격된 아군이 빙결 상태에 빠진다",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -5661,8 +5661,8 @@ var _monsterskill = {
     },
     "800301106": {
         "Key": "Skill06",
-        "Name": "Freeze Burst",
-        "Desc": "Deals Ice DMG to Frozen targets. This also removes their Frozen state and deals Ice DMG to their adjacent units.",
+        "Name": "쇄빙 한파",
+        "Desc": "빙결 상태에 빠진 아군에게 얼음 속성 피해를 가하는 동시에 대상의 빙결 상태를 해제하며 인접한 목표에 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -5678,8 +5678,8 @@ var _monsterskill = {
     },
     "800302001": {
         "Key": "Skill01",
-        "Name": "Bellowing Inferno",
-        "Desc": "Deals minor Fire DMG to a single target and has a high chance to inflict Enkindle.",
+        "Name": "포효의 불꽃",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가하며, 높은 확률로 피격된 아군은 [소각] 상태에 빠진다.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -5699,8 +5699,8 @@ var _monsterskill = {
     },
     "800302002": {
         "Key": "Skill03",
-        "Name": "Blazing Absorption",
-        "Desc": "Enters the Spontaneous Combustion state. Rain of Purifying Flames can be used in subsequent attacks.",
+        "Name": "염화 흡수",
+        "Desc": "자신은 [자연 발화] 상태에 진입하고 이후의 공격은 [정염의 비]를 발동할 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5715,8 +5715,8 @@ var _monsterskill = {
     },
     "800302003": {
         "Key": "Skill05",
-        "Name": "Rain of Purifying Flames",
-        "Desc": "Deals successive minor Fire DMG to a random single target, with a high chance to inflict Enkindle.",
+        "Name": "정염의 비",
+        "Desc": "연속으로 임의로 단일 아군에게 소량의 화염 속성 피해를 가하며, 높은 확률로 피격된 아군은 [소각] 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -5739,8 +5739,8 @@ var _monsterskill = {
     },
     "800302004": {
         "Key": "Skill07",
-        "Name": "Molten Fusion",
-        "Desc": "Gains ATK. This buff is dispelled upon Weakness Break.",
+        "Name": "융합",
+        "Desc": "자신의 공격력을 증가시키고 약점 격파 시 해당 버프 상태가 제거된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -5749,8 +5749,8 @@ var _monsterskill = {
     },
     "800302101": {
         "Key": "Skill01",
-        "Name": "Bellowing Inferno",
-        "Desc": "Deals minor Fire DMG to a single target and has a high chance to inflict Enkindle.",
+        "Name": "포효의 불꽃",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가하며, 높은 확률로 피격된 아군은 [소각] 상태에 빠진다.",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -5770,8 +5770,8 @@ var _monsterskill = {
     },
     "800302102": {
         "Key": "Skill03",
-        "Name": "Blazing Absorption",
-        "Desc": "Enters the Spontaneous Combustion state. Rain of Purifying Flames can be used in subsequent attacks.",
+        "Name": "염화 흡수",
+        "Desc": "자신은 [자연 발화] 상태에 진입하고 이후의 공격은 [정염의 비]를 발동할 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5786,8 +5786,8 @@ var _monsterskill = {
     },
     "800302103": {
         "Key": "Skill05",
-        "Name": "Rain of Purifying Flames",
-        "Desc": "Deals successive minor Fire DMG to a random single target, with a high chance to inflict Enkindle.",
+        "Name": "정염의 비",
+        "Desc": "연속으로 임의로 단일 아군에게 소량의 화염 속성 피해를 가하며, 높은 확률로 피격된 아군은 [소각] 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -5810,8 +5810,8 @@ var _monsterskill = {
     },
     "800302104": {
         "Key": "Skill07",
-        "Name": "Molten Fusion",
-        "Desc": "Increases this unit's ATK.",
+        "Name": "융합",
+        "Desc": "자신의 공격력이 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -5820,8 +5820,8 @@ var _monsterskill = {
     },
     "800302105": {
         "Key": "Skill08",
-        "Name": "Bomb Warning",
-        "Desc": "Starts charging, and absorbs all the Enkindle statuses that are inflicted on all targets.",
+        "Name": "폭격의 전조",
+        "Desc": "에너지를 모아 모든 아군이 보유한 [소각] 상태를 모두 흡수한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5830,8 +5830,8 @@ var _monsterskill = {
     },
     "800302106": {
         "Key": "Skill09",
-        "Name": "Bomb en Masse",
-        "Desc": "Deals Fire DMG to all targets and has a high chance to inflict Enkindle to all targets. The more Enkindle absorbed, the more DMG this attack will deal.",
+        "Name": "화염 폭격",
+        "Desc": "모든 아군에게 화염 속성 피해를 가하며, 높은 확률로 모든 아군을 [소각] 상태에 빠트린다. 흡수한 [소각] 상태가 많을수록 이번 공격으로 가하는 피해가 높아진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -5849,8 +5849,8 @@ var _monsterskill = {
     },
     "800303001": {
         "Key": "Skill01",
-        "Name": "Lightning Recollection",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "추억의 섬광",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -5863,8 +5863,8 @@ var _monsterskill = {
     },
     "800303002": {
         "Key": "Skill02",
-        "Name": "Lightning Condemnation",
-        "Desc": "Deals minor Lightning DMG to a single target and units adjacent to the target.",
+        "Name": "번개치는 징벌",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -5879,8 +5879,8 @@ var _monsterskill = {
     },
     "800303003": {
         "Key": "Skill03",
-        "Name": "Tranquil Ban",
-        "Desc": "Your team is imposed with a ban on attacking the Guardian Shadow. Should anyone do so, they immediately receive 1 attack.",
+        "Name": "적막 금지령",
+        "Desc": "모든 아군에게 수호자의 그림자를 공격할 수 없는 [금지령]을 내린다. 수호자의 그림자를 공격한 아군은 즉시 1회 공격을 받는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5889,8 +5889,8 @@ var _monsterskill = {
     },
     "800303004": {
         "Key": "Skill04",
-        "Name": "Disarm Ban",
-        "Desc": "Your team is imposed with a ban on using Basic ATK. Should anyone do so, they immediately receive 1 attack.",
+        "Name": "무장 해제 금지령",
+        "Desc": "모든 아군에게 일반 공격 [금지령]을 내린다. 일반 공격을 발동한 아군은 즉시 1회 공격을 받는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5899,8 +5899,8 @@ var _monsterskill = {
     },
     "800303005": {
         "Key": "Skill05",
-        "Name": "Silent Ban",
-        "Desc": "Your team is imposed with a ban on using Skill. Should anyone do so, they immediately receive 1 attack.",
+        "Name": "침묵 금지령",
+        "Desc": "모든 아군에게 전투 스킬 [금지령]을 내린다. 전투 스킬을 발동한 아군은 즉시 1회 공격을 받는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -5909,8 +5909,8 @@ var _monsterskill = {
     },
     "800303006": {
         "Key": "Skill06",
-        "Name": "Thunderstorm Condemnation",
-        "Desc": "Deals successive minor Lightning DMG to a random target, with a chance to inflict Shock.",
+        "Name": "견벌의 뇌우",
+        "Desc": "연속으로 임의의 단일 아군에게 소량의 번개 속성 피해를 가하며, 피격된 아군은 일정 확률로 감전 상태에 빠진다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Elec",
@@ -5932,8 +5932,8 @@ var _monsterskill = {
     },
     "800303007": {
         "Key": "Skill07",
-        "Name": "Inevitable Punishment",
-        "Desc": "Deals Lightning DMG to whoever violates the ban.",
+        "Name": "거역할 수 없는 처벌",
+        "Desc": "[금지령]을 훼손한 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -5960,8 +5960,8 @@ var _monsterskill = {
     },
     "800303101": {
         "Key": "Skill01",
-        "Name": "Lightning Recollection",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "추억의 섬광",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -5974,8 +5974,8 @@ var _monsterskill = {
     },
     "800303102": {
         "Key": "Skill02",
-        "Name": "Lightning Condemnation",
-        "Desc": "Deals minor Lightning DMG to a single target and units adjacent to the target.",
+        "Name": "번개치는 징벌",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -5990,8 +5990,8 @@ var _monsterskill = {
     },
     "800303103": {
         "Key": "Skill03",
-        "Name": "Tranquil Ban",
-        "Desc": "Your team is imposed with a ban on attacking the Guardian Shadow. Should anyone do so, they immediately receive 1 attack.",
+        "Name": "적막 금지령",
+        "Desc": "모든 아군에게 수호자의 그림자를 공격할 수 없는 [금지령]을 내린다. 수호자의 그림자를 공격한 아군은 즉시 1회 공격을 받는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6000,8 +6000,8 @@ var _monsterskill = {
     },
     "800303104": {
         "Key": "Skill04",
-        "Name": "Disarm Ban",
-        "Desc": "Your team is imposed with a ban on using Basic ATK. Should anyone do so, they immediately receive 1 attack.",
+        "Name": "무장 해제 금지령",
+        "Desc": "모든 아군에게 일반 공격 [금지령]을 내린다. 일반 공격을 발동한 아군은 즉시 1회 공격을 받는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6010,8 +6010,8 @@ var _monsterskill = {
     },
     "800303105": {
         "Key": "Skill05",
-        "Name": "Silent Ban",
-        "Desc": "Your team is imposed with a ban on using Skill. Should anyone do so, they immediately receive 1 attack.",
+        "Name": "침묵 금지령",
+        "Desc": "모든 아군에게 전투 스킬 [금지령]을 내린다. 전투 스킬을 발동한 아군은 즉시 1회 공격을 받는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6020,8 +6020,8 @@ var _monsterskill = {
     },
     "800303106": {
         "Key": "Skill06",
-        "Name": "Thunderstorm Condemnation",
-        "Desc": "Deals successive minor Lightning DMG to a random target, with a chance to inflict Shock.",
+        "Name": "견벌의 뇌우",
+        "Desc": "연속으로 임의의 단일 아군에게 소량의 번개 속성 피해를 가하며, 피격된 아군은 일정 확률로 감전 상태에 빠진다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Elec",
@@ -6043,8 +6043,8 @@ var _monsterskill = {
     },
     "800303107": {
         "Key": "Skill07",
-        "Name": "Inevitable Punishment",
-        "Desc": "Deals Lightning DMG to whoever violates the ban.",
+        "Name": "거역할 수 없는 처벌",
+        "Desc": "[금지령]을 훼손한 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -6076,8 +6076,8 @@ var _monsterskill = {
     },
     "800304002": {
         "Key": "Skill02",
-        "Name": "Fleeting Gilded Spikes",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "세월의 금가시",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -6090,8 +6090,8 @@ var _monsterskill = {
     },
     "800304003": {
         "Key": "Skill03",
-        "Name": "Fleeting Punishment",
-        "Desc": "Deals massive Imaginary DMG to a single target.",
+        "Name": "세월의 견벌",
+        "Desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -6104,8 +6104,8 @@ var _monsterskill = {
     },
     "800304005": {
         "Key": "Skill04",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "Deals successive minor Imaginary DMG to a random target. The number of attacks is equal to the \"Gauge Recollection\" stacks remaining. If there is no \"Gauge Recollection,\" this ability will fail.",
+        "Name": "황금 시대의 해방",
+        "Desc": "연속으로 임의의 단일 아군에게 소량의 허수 속성 피해를 가하며, 가하는 피해 횟수는 자신의 남은 [추억의 눈금] 스택 수와 일치한다. [추억의 눈금]이 없을 경우 스킬 발동에 실패한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -6122,8 +6122,8 @@ var _monsterskill = {
     },
     "800304006": {
         "Key": "PassiveSkill01",
-        "Name": "Fleeting Veil",
-        "Desc": "Slightly reduces DMG received from Basic ATKs, Skills, Ultimates, and follow-up attacks, with a small chance to inflict Imprisonment on the target attacked by Decaying Shadow.",
+        "Name": "세월의 베일",
+        "Desc": "자신이 받는 일반 공격, 전투 스킬, 필살기, 추가 공격 피해가 소폭 감소하고 낮은 확률로 잠식자의 그림자의 공격에 피격당한 아군 대상이 속박 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6137,8 +6137,8 @@ var _monsterskill = {
     },
     "800304004": {
         "Key": "Skill05",
-        "Name": "Binding of the Golden Age",
-        "Desc": "Enters the Charge state and gains 9 Gauge Recollection stacks. Casts Liberation of the Golden Age in the next action. Every time this unit is attacked, lose 1 stack of Gauge Recollection.",
+        "Name": "황금 시대의 구속",
+        "Desc": "자신은 차지 상태에 진입하고 [추억의 눈금]을 9스택 획득한다. 다음번 행동은 모든 아군에게 [황금 시대의 해방]을 발동한다. 피격 후마다 [추억의 눈금]을 1스택씩 잃는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6147,7 +6147,7 @@ var _monsterskill = {
     },
     "800304007": {
         "Key": "Skill06",
-        "Name": "Liberation of the Golden Age",
+        "Name": "황금 시대의 해방",
         "Desc": "",
         "P": "",
         "SP": 0
@@ -6161,8 +6161,8 @@ var _monsterskill = {
     },
     "800304102": {
         "Key": "Skill02",
-        "Name": "Fleeting Gilded Spikes",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "세월의 금가시",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -6175,8 +6175,8 @@ var _monsterskill = {
     },
     "800304103": {
         "Key": "Skill03",
-        "Name": "Fleeting Punishment",
-        "Desc": "Deals massive Imaginary DMG to a single target.",
+        "Name": "세월의 견벌",
+        "Desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -6189,8 +6189,8 @@ var _monsterskill = {
     },
     "800304108": {
         "Key": "Skill04",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "Deals successive Imaginary DMG to a random target. The number of attacks is equal to the \"Gauge Recollection\" stacks remaining. If there is no \"Gauge Recollection,\" this ability will fail.",
+        "Name": "황금 시대의 해방",
+        "Desc": "연속으로 임의의 단일 아군에게 허수 속성 피해를 주며, 가하는 피해 횟수는 자신의 남은 [추억의 눈금] 스택 수와 일치한다. [추억의 눈금]이 없을 경우 스킬 발동에 실패한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -6207,8 +6207,8 @@ var _monsterskill = {
     },
     "800304106": {
         "Key": "PassiveSkill01",
-        "Name": "Fleeting Veil",
-        "Desc": "Receives slightly reduced DMG from Basic ATKs, Skills, Ultimates, and follow-up attacks, with a small chance to inflict Imprisonment on the target attacked by Decaying Shadow.",
+        "Name": "세월의 베일",
+        "Desc": "자신이 받는 일반 공격, 전투 스킬, 필살기, 추가 공격 피해가 소폭 감소하고 일정 확률로 잠식자의 그림자의 공격에 피격당한 아군 대상이 속박 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6222,8 +6222,8 @@ var _monsterskill = {
     },
     "800304104": {
         "Key": "Skill05",
-        "Name": "Binding of the Golden Age",
-        "Desc": "Enters the Charge state and gains 9 Gauge Recollection stacks. Casts Liberation of the Golden Age in the next action. Every time this unit is attacked, lose 1 stack of Gauge Recollection.",
+        "Name": "황금 시대의 구속",
+        "Desc": "자신은 차지 상태에 진입하고 [추억의 눈금]을 9스택 획득한다. 다음번 행동은 모든 아군에게 [황금 시대의 해방]을 발동한다. 피격 후마다 [추억의 눈금]을 1스택씩 잃는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6232,15 +6232,15 @@ var _monsterskill = {
     },
     "800304107": {
         "Key": "Skill06",
-        "Name": "Liberation of the Golden Age",
+        "Name": "황금 시대의 해방",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "800304105": {
         "Key": "Skill07",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "Deals successive Imaginary DMG to a random target. If there are no Gauge Recollection stacks, this ability will fail.",
+        "Name": "황금 시대의 해방",
+        "Desc": "연속으로 임의의 단일 아군에게 허수 속성 피해를 가하며, [추억의 눈금]이 없을 경우 스킬 발동에 실패한다",
         "P": "",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -6251,7 +6251,7 @@ var _monsterskill = {
     },
     "800304109": {
         "Key": "Skill08",
-        "Name": "Fleeting Gilded Spikes",
+        "Name": "세월의 금가시",
         "Desc": "",
         "P": "",
         "SP": 10.0,
@@ -6262,8 +6262,8 @@ var _monsterskill = {
     },
     "801101001": {
         "Key": "Skill01",
-        "Name": "Obliterate",
-        "Desc": "Deals minor Quantum DMG to a single target.",
+        "Name": "인멸",
+        "Desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6276,8 +6276,8 @@ var _monsterskill = {
     },
     "801102001": {
         "Key": "Skill01",
-        "Name": "Obliterate",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "인멸",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -6290,8 +6290,8 @@ var _monsterskill = {
     },
     "801201001": {
         "Key": "Skill01",
-        "Name": "Hunting Blade",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "수렵의 블레이드",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -6304,8 +6304,8 @@ var _monsterskill = {
     },
     "801201002": {
         "Key": "Skill02",
-        "Name": "Vortex Leap",
-        "Desc": "Deals minor Imaginary DMG to a single target and units adjacent to the target.",
+        "Name": "소용돌이의 도약",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -6319,7 +6319,7 @@ var _monsterskill = {
     "801201003": {
         "Key": "PassiveSkill01",
         "Name": "",
-        "Desc": "Increases SPD after attacking.",
+        "Desc": "공격 발동 후 자신의 속도가 증가한다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -6333,8 +6333,8 @@ var _monsterskill = {
     },
     "801202001": {
         "Key": "Skill01",
-        "Name": "Nihility's Command",
-        "Desc": "Locks Onto a random unit on your team, making them the target for incoming attacks from all of their enemies.",
+        "Name": "허무의 숙명",
+        "Desc": "랜덤으로 단일 아군을 고정하며 모든 적의 공격 목표로 만든다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -6348,8 +6348,8 @@ var _monsterskill = {
     },
     "801202002": {
         "Key": "Skill02",
-        "Name": "Shadowless Void Strike",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "그림자 없는 습격",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -6362,8 +6362,8 @@ var _monsterskill = {
     },
     "801202101": {
         "Key": "Skill01",
-        "Name": "Nihility's Command",
-        "Desc": "Locks Onto a random unit on your team, making them the target for incoming attacks from all of their enemies.",
+        "Name": "허무의 숙명",
+        "Desc": "랜덤으로 단일 아군을 고정하며 모든 적의 공격 목표로 만든다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -6377,8 +6377,8 @@ var _monsterskill = {
     },
     "801202102": {
         "Key": "Skill02",
-        "Name": "Shadowless Void Strike",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "그림자 없는 습격",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -6391,8 +6391,8 @@ var _monsterskill = {
     },
     "801203001": {
         "Key": "Skill01",
-        "Name": "Void Cannon",
-        "Desc": "Deals Imaginary DMG to a single target, with a chance to afflict Detonated. This unit becomes Overloaded.",
+        "Name": "허무 캐논",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가하며, 자신은 [과열] 상태에 빠진다. 피격된 아군은 일정 확률로 [기폭] 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -6412,8 +6412,8 @@ var _monsterskill = {
     },
     "801203002": {
         "Key": "Skill02",
-        "Name": "Thermal Barrier",
-        "Desc": "Dispels this unit's Overloaded state.",
+        "Name": "열기 장막",
+        "Desc": "자신의 [과열] 상태를 해제한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -6422,8 +6422,8 @@ var _monsterskill = {
     },
     "801301001": {
         "Key": "Skill01",
-        "Name": "Unreal Projection",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "허실의 투영",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6436,8 +6436,8 @@ var _monsterskill = {
     },
     "801301002": {
         "Key": "Skill02",
-        "Name": "Rule of Force",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "침략의 폭력",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -6450,8 +6450,8 @@ var _monsterskill = {
     },
     "801301003": {
         "Key": "Skill03",
-        "Name": "War Trample",
-        "Desc": "Deals minor Quantum DMG to a single target and units adjacent to the target.",
+        "Name": "전쟁의 유린",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6464,8 +6464,8 @@ var _monsterskill = {
     },
     "801301004": {
         "Key": "Skill04",
-        "Name": "Spiral Arrow",
-        "Desc": "Locks on to a single target. Cast End of Bow to this target in the next action.",
+        "Name": "나선형 화살",
+        "Desc": "단일 아군을 고정하고 다음번 행동이 해당 목표에게 [활의 종결]을 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -6475,8 +6475,8 @@ var _monsterskill = {
     },
     "801301005": {
         "Key": "Skill05",
-        "Name": "End of Bow",
-        "Desc": "Deals massive Quantum DMG to a single target, with a high chance to inflict Entanglement.",
+        "Name": "활의 종결",
+        "Desc": "지정된 단일 아군에게 대량의 양자 속성 피해를 가하며, 피격된 아군은 높은 확률로 얽힘 상태에 빠진다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
@@ -6496,8 +6496,8 @@ var _monsterskill = {
     },
     "801301101": {
         "Key": "Skill01",
-        "Name": "Unreal Projection",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "허실의 투영",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6510,8 +6510,8 @@ var _monsterskill = {
     },
     "801301102": {
         "Key": "Skill02",
-        "Name": "Rule of Force",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "침략의 폭력",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -6524,8 +6524,8 @@ var _monsterskill = {
     },
     "801301103": {
         "Key": "Skill03",
-        "Name": "War Trample",
-        "Desc": "Deals Quantum DMG to a single target and units adjacent to the target.",
+        "Name": "전쟁의 유린",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6538,8 +6538,8 @@ var _monsterskill = {
     },
     "801301104": {
         "Key": "Skill04",
-        "Name": "Spiral Arrow",
-        "Desc": "Locks on to a single target. Cast End of Bow to this target in the next action.",
+        "Name": "나선형 화살",
+        "Desc": "단일 아군을 고정하고 다음번 행동이 해당 목표에게 [활의 종결]을 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -6549,8 +6549,8 @@ var _monsterskill = {
     },
     "801301105": {
         "Key": "Skill05",
-        "Name": "End of Bow",
-        "Desc": "Deals massive Quantum DMG to a single target, with a high chance to inflict Entanglement.",
+        "Name": "활의 종결",
+        "Desc": "지정된 단일 아군에게 대량의 양자 속성 피해를 가하며, 피격된 아군은 높은 확률로 얽힘 상태에 빠진다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
@@ -6570,8 +6570,8 @@ var _monsterskill = {
     },
     "801301201": {
         "Key": "Skill01",
-        "Name": "Unreal Projection",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "허실의 투영",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6584,8 +6584,8 @@ var _monsterskill = {
     },
     "801301202": {
         "Key": "Skill02",
-        "Name": "Rule of Force",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "침략의 폭력",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -6598,8 +6598,8 @@ var _monsterskill = {
     },
     "801301203": {
         "Key": "Skill03",
-        "Name": "War Trample",
-        "Desc": "Deals minor Quantum DMG to a single target and units adjacent to the target.",
+        "Name": "전쟁의 유린",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -6612,8 +6612,8 @@ var _monsterskill = {
     },
     "801301204": {
         "Key": "Skill04",
-        "Name": "Spiral Arrow",
-        "Desc": "Locks on to a single target. Cast End of Bow to this target in the next action.",
+        "Name": "나선형 화살",
+        "Desc": "단일 아군을 고정하고 다음번 행동이 해당 목표에게 [활의 종결]을 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -6623,8 +6623,8 @@ var _monsterskill = {
     },
     "801301205": {
         "Key": "Skill05",
-        "Name": "End of Bow",
-        "Desc": "Deals massive Quantum DMG to a single target.",
+        "Name": "활의 종결",
+        "Desc": "지정된 단일 아군에게 대량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
@@ -6640,8 +6640,8 @@ var _monsterskill = {
     },
     "801502001": {
         "Key": "Skill01",
-        "Name": "Acchata: Forming Winds",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "탄지•성풍",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -6654,8 +6654,8 @@ var _monsterskill = {
     },
     "801502002": {
         "Key": "Skill02",
-        "Name": "Cleansing Sweep",
-        "Desc": "Deals minor Wind DMG to all targets.",
+        "Name": "진운 소탕",
+        "Desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -6668,8 +6668,8 @@ var _monsterskill = {
     },
     "801502003": {
         "Key": "Skill03",
-        "Name": "Weaving Roots",
-        "Desc": "Deals Wind DMG to a single target and delays their action.",
+        "Name": "얽힌 뿌리",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -6683,8 +6683,8 @@ var _monsterskill = {
     },
     "801502004": {
         "Key": "Skill04",
-        "Name": "Burgeoning Bloom",
-        "Desc": "Summons Abundance Lotus.",
+        "Name": "생화",
+        "Desc": "[풍요의 현련]을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -6694,8 +6694,8 @@ var _monsterskill = {
     },
     "801502005": {
         "Key": "Skill05",
-        "Name": "Acchata: Roaring Thunder",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "탄지•명뢰",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -6708,8 +6708,8 @@ var _monsterskill = {
     },
     "801502006": {
         "Key": "Skill06",
-        "Name": "Starfall, Mooncry",
-        "Desc": "Deals Lightning DMG to all targets.",
+        "Name": "파성쇄월",
+        "Desc": "모든 아군에게 번개 속성 피해를 준다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Elec",
@@ -6723,8 +6723,8 @@ var _monsterskill = {
     },
     "801502007": {
         "Key": "Skill07",
-        "Name": "Kalpa Descend",
-        "Desc": "Locks on a target and causes Destruction Lotus to Bloom. At the same time, dispels Destruction Lotus' Weakness Protected effect. Destruction Lotus's will use Havoc during its next action.",
+        "Name": "겁파 도래",
+        "Desc": "단일 아군을 고정하고 [파멸의 현련]이 [개화] 상태가 되며, 동시에 [파멸의 현련]의 [약점 무효] 효과를 해제한다. [파멸의 현련]은 다음번 행동 시 [파멸]을 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -6746,8 +6746,8 @@ var _monsterskill = {
     },
     "801502009": {
         "Key": "Skill09",
-        "Name": "Furor",
-        "Desc": "Deals Imaginary DMG to a single target and any adjacent targets.",
+        "Name": "성노",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 준다",
         "P": "3",
         "SP": 25.0,
         "Elem": "Imaginary",
@@ -6762,8 +6762,8 @@ var _monsterskill = {
     },
     "801502010": {
         "Key": "Skill10",
-        "Name": "Arbor Apotheosis",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Name": "현근화생",
+        "Desc": "모든 아군에게 허수 속성 피해를 준다",
         "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
@@ -6777,8 +6777,8 @@ var _monsterskill = {
     },
     "801502011": {
         "Key": "Skill11",
-        "Name": "Weaving Roots",
-        "Desc": "Deals Imaginary DMG to a single target and delays their action.",
+        "Name": "얽힌 뿌리",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
         "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
@@ -6792,8 +6792,8 @@ var _monsterskill = {
     },
     "801502012": {
         "Key": "Skill12",
-        "Name": "Burgeoning Bloom",
-        "Desc": "Summons Abundance Lotus.",
+        "Name": "생화",
+        "Desc": "[풍요의 현련]을 소환한다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -6803,8 +6803,8 @@ var _monsterskill = {
     },
     "801502013": {
         "Key": "Skill13",
-        "Name": "Kalpa Descend",
-        "Desc": "Locks on a target and causes Destruction Lotus to Bloom. At the same time, dispels Destruction Lotus' Weakness Protected effect. Destruction Lotus's will use Havoc during its next action.",
+        "Name": "겁파 도래",
+        "Desc": "단일 아군을 고정하고 [파멸의 현련]이 [개화] 상태가 되며, 동시에 [파멸의 현련]의 [약점 무효] 효과를 해제한다. [파멸의 현련]은 다음번 행동 시 [파멸]을 발동한다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -6830,8 +6830,8 @@ var _monsterskill = {
     },
     "801502101": {
         "Key": "Skill01",
-        "Name": "Acchata: Forming Winds",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "탄지•성풍",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -6844,8 +6844,8 @@ var _monsterskill = {
     },
     "801502102": {
         "Key": "Skill02",
-        "Name": "Cleansing Sweep",
-        "Desc": "Deals minor Wind DMG to all targets.",
+        "Name": "진운 소탕",
+        "Desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -6858,8 +6858,8 @@ var _monsterskill = {
     },
     "801502103": {
         "Key": "Skill03",
-        "Name": "Weaving Roots",
-        "Desc": "Deals Wind DMG to a single target and delays their action.",
+        "Name": "얽힌 뿌리",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -6873,8 +6873,8 @@ var _monsterskill = {
     },
     "801502104": {
         "Key": "Skill04",
-        "Name": "Burgeoning Bloom",
-        "Desc": "Summons Abundance Lotus.",
+        "Name": "생화",
+        "Desc": "[풍요의 현련]을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -6884,8 +6884,8 @@ var _monsterskill = {
     },
     "801502105": {
         "Key": "Skill05",
-        "Name": "Acchata: Roaring Thunder",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "탄지•명뢰",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -6898,8 +6898,8 @@ var _monsterskill = {
     },
     "801502106": {
         "Key": "Skill06",
-        "Name": "Starfall, Mooncry",
-        "Desc": "Deals Lightning DMG to all targets.",
+        "Name": "파성쇄월",
+        "Desc": "모든 아군에게 번개 속성 피해를 준다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Elec",
@@ -6913,8 +6913,8 @@ var _monsterskill = {
     },
     "801502107": {
         "Key": "Skill07",
-        "Name": "Kalpa Descend",
-        "Desc": "Locks on a target and causes Destruction Lotus to Bloom. At the same time, dispels Destruction Lotus' Weakness Protected effect. Destruction Lotus's will use Havoc during its next action.",
+        "Name": "겁파 도래",
+        "Desc": "단일 아군을 고정하고 [파멸의 현련]이 [개화] 상태가 되며, 동시에 [파멸의 현련]의 [약점 무효] 효과를 해제한다. [파멸의 현련]은 다음번 행동 시 [파멸]을 발동한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -6936,8 +6936,8 @@ var _monsterskill = {
     },
     "801502109": {
         "Key": "Skill09",
-        "Name": "Furor",
-        "Desc": "Deals Imaginary DMG to a single target and any adjacent targets.",
+        "Name": "성노",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 준다",
         "P": "3",
         "SP": 25.0,
         "Elem": "Imaginary",
@@ -6952,8 +6952,8 @@ var _monsterskill = {
     },
     "801502110": {
         "Key": "Skill10",
-        "Name": "Arbor Apotheosis",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Name": "현근화생",
+        "Desc": "모든 아군에게 허수 속성 피해를 준다",
         "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
@@ -6967,8 +6967,8 @@ var _monsterskill = {
     },
     "801502111": {
         "Key": "Skill11",
-        "Name": "Weaving Roots",
-        "Desc": "Deals Imaginary DMG to a single target and delays their action.",
+        "Name": "얽힌 뿌리",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
         "P": "3",
         "SP": 30.0,
         "Elem": "Imaginary",
@@ -6982,8 +6982,8 @@ var _monsterskill = {
     },
     "801502112": {
         "Key": "Skill12",
-        "Name": "Burgeoning Bloom",
-        "Desc": "Summons Abundance Lotus.",
+        "Name": "생화",
+        "Desc": "[풍요의 현련]을 소환한다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -6993,8 +6993,8 @@ var _monsterskill = {
     },
     "801502113": {
         "Key": "Skill13",
-        "Name": "Kalpa Descend",
-        "Desc": "Locks on a target and causes Destruction Lotus to Bloom. At the same time, dispels Destruction Lotus' Weakness Protected effect. Destruction Lotus's will use Havoc during its next action.",
+        "Name": "겁파 도래",
+        "Desc": "단일 아군을 고정하고 [파멸의 현련]이 [개화] 상태가 되며, 동시에 [파멸의 현련]의 [약점 무효] 효과를 해제한다. [파멸의 현련]은 다음번 행동 시 [파멸]을 발동한다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -7019,8 +7019,8 @@ var _monsterskill = {
     },
     "801220001": {
         "Key": "Skill01",
-        "Name": "Samsara",
-        "Desc": "Reduces the target's Skill Point by 1.",
+        "Name": "전생",
+        "Desc": "아군의 전투 스킬 포인트가 1개 감소한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7029,8 +7029,8 @@ var _monsterskill = {
     },
     "801220003": {
         "Key": "PassiveSkill01",
-        "Name": "Moksha",
-        "Desc": "After suffering a killing blow, recovers 3 Skill Points of the target.",
+        "Name": "귀원",
+        "Desc": "치명적인 공격을 받은 후 아군의 전투 스킬 포인트를 3개 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7039,8 +7039,8 @@ var _monsterskill = {
     },
     "801220002": {
         "Key": "PassiveSkill02",
-        "Name": "Mend",
-        "Desc": "At the start of each turn, restores HP.",
+        "Name": "치료",
+        "Desc": "턴이 시작될 때마다 자신의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7052,8 +7052,8 @@ var _monsterskill = {
     },
     "801220101": {
         "Key": "Skill01",
-        "Name": "Samsara",
-        "Desc": "Reduces the target's Skill Point by 1.",
+        "Name": "전생",
+        "Desc": "아군의 전투 스킬 포인트가 1개 감소한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7062,8 +7062,8 @@ var _monsterskill = {
     },
     "801220103": {
         "Key": "PassiveSkill01",
-        "Name": "Moksha",
-        "Desc": "After suffering a killing blow, recovers 3 Skill Points of the target.",
+        "Name": "귀원",
+        "Desc": "치명적인 공격을 받은 후 아군의 전투 스킬 포인트를 3개 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7072,8 +7072,8 @@ var _monsterskill = {
     },
     "801220102": {
         "Key": "PassiveSkill02",
-        "Name": "Mend",
-        "Desc": "At the start of each turn, restores HP.",
+        "Name": "치료",
+        "Desc": "턴이 시작될 때마다 자신의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7085,8 +7085,8 @@ var _monsterskill = {
     },
     "801220201": {
         "Key": "Skill01",
-        "Name": "Samsara",
-        "Desc": "Reduces the target's Skill Point by 1.",
+        "Name": "전생",
+        "Desc": "아군의 전투 스킬 포인트가 1개 감소한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7095,8 +7095,8 @@ var _monsterskill = {
     },
     "801220203": {
         "Key": "PassiveSkill01",
-        "Name": "Moksha",
-        "Desc": "After suffering a killing blow, recovers 3 Skill Points of the target.",
+        "Name": "귀원",
+        "Desc": "치명적인 공격을 받은 후 아군의 전투 스킬 포인트를 3개 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7105,8 +7105,8 @@ var _monsterskill = {
     },
     "801220202": {
         "Key": "PassiveSkill02",
-        "Name": "Mend",
-        "Desc": "At the start of each turn, restores HP.",
+        "Name": "치료",
+        "Desc": "턴이 시작될 때마다 자신의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7118,8 +7118,8 @@ var _monsterskill = {
     },
     "801220301": {
         "Key": "Skill01",
-        "Name": "Samsara",
-        "Desc": "Reduces the target's Skill Point by 1.",
+        "Name": "전생",
+        "Desc": "아군의 전투 스킬 포인트가 1개 감소한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7128,8 +7128,8 @@ var _monsterskill = {
     },
     "801220303": {
         "Key": "PassiveSkill01",
-        "Name": "Moksha",
-        "Desc": "After suffering a killing blow, recovers 3 Skill Points of the target.",
+        "Name": "귀원",
+        "Desc": "치명적인 공격을 받은 후 아군의 전투 스킬 포인트를 3개 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7138,8 +7138,8 @@ var _monsterskill = {
     },
     "801220302": {
         "Key": "PassiveSkill02",
-        "Name": "Mend",
-        "Desc": "At the start of each turn, restores HP.",
+        "Name": "치료",
+        "Desc": "턴이 시작될 때마다 자신의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7151,8 +7151,8 @@ var _monsterskill = {
     },
     "801221001": {
         "Key": "Skill03",
-        "Name": "Black Prana's Snare",
-        "Desc": "High chance of inflicting Prana-Siphon to a single target.",
+        "Name": "현기서신(玄氣噬身)",
+        "Desc": "높은 확률로 지정된 단일 아군을 [영혼 흡취] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Status": [
@@ -7176,8 +7176,8 @@ var _monsterskill = {
     },
     "801221003": {
         "Key": "Skill04",
-        "Name": "Havoc",
-        "Desc": "Deals Lightning DMG to a single target based on a percentage of their Max HP. This DMG ignores the target's DEF.",
+        "Name": "파멸",
+        "Desc": "지정된 단일 아군에게 HP 최대치 백분율의 번개 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
@@ -7188,8 +7188,8 @@ var _monsterskill = {
     },
     "801221005": {
         "Key": "PassiveSkill01",
-        "Name": "Repose",
-        "Desc": "After suffering a killing blow, enters Repose.",
+        "Name": "휴면",
+        "Desc": "치명적인 공격을 받은 후 [휴면] 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7198,8 +7198,8 @@ var _monsterskill = {
     },
     "801221004": {
         "Key": "PassiveSkill02",
-        "Name": "Bloom",
-        "Desc": "When in the Bloom status, uses Havoc during the next action. When the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives increased DMG and have their action delayed.",
+        "Name": "개화",
+        "Desc": "「개화」 상태일 때 다음번 행동에서 「파멸」을 발동한다. [파멸의 현련]이 [개화] 상태에서 약점 격파, 소멸 또는 [개화] 상태가 해제되면「불사의 열매•팬틸리아」가 받는 피해가 증가하고 행동 게이지가 감소한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7214,8 +7214,8 @@ var _monsterskill = {
     },
     "801221101": {
         "Key": "Skill03",
-        "Name": "Black Prana's Snare",
-        "Desc": "High chance of inflicting Prana-Siphon to a single target.",
+        "Name": "현기서신(玄氣噬身)",
+        "Desc": "높은 확률로 지정된 단일 아군을 [영혼 흡취] 상태에 빠트린다",
         "P": "1",
         "SP": 20.0,
         "Status": [
@@ -7239,8 +7239,8 @@ var _monsterskill = {
     },
     "801221103": {
         "Key": "Skill04",
-        "Name": "Havoc",
-        "Desc": "Deals Imaginary DMG to a target based on a percentage of their Max HP. This DMG ignores the target's DEF.",
+        "Name": "파멸",
+        "Desc": "지정된 단일 아군에게 HP 최대치 백분율의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "1",
         "SP": 40.0,
         "Elem": "Imaginary",
@@ -7251,8 +7251,8 @@ var _monsterskill = {
     },
     "801221105": {
         "Key": "PassiveSkill01",
-        "Name": "Repose",
-        "Desc": "After suffering a killing blow, enters Repose.",
+        "Name": "휴면",
+        "Desc": "치명적인 공격을 받은 후 [휴면] 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7261,8 +7261,8 @@ var _monsterskill = {
     },
     "801221104": {
         "Key": "PassiveSkill02",
-        "Name": "Bloom",
-        "Desc": "When in the Bloom status, uses Havoc during the next action. When the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives increased DMG and have their action delayed.",
+        "Name": "개화",
+        "Desc": "「개화」 상태일 때 다음번 행동에서 「파멸」을 발동한다. [파멸의 현련]이 [개화] 상태에서 약점 격파, 소멸 또는 [개화] 상태가 해제되면「불사의 열매•팬틸리아」가 받는 피해가 증가하고 행동 게이지가 감소한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7277,8 +7277,8 @@ var _monsterskill = {
     },
     "801221201": {
         "Key": "Skill03",
-        "Name": "Black Prana's Snare",
-        "Desc": "High chance of inflicting Prana-Siphon to a single target.",
+        "Name": "현기서신(玄氣噬身)",
+        "Desc": "높은 확률로 지정된 단일 아군을 [영혼 흡취] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Status": [
@@ -7302,8 +7302,8 @@ var _monsterskill = {
     },
     "801221203": {
         "Key": "Skill04",
-        "Name": "Havoc",
-        "Desc": "Deals Lightning DMG to a single target based on a percentage of their Max HP. This DMG ignores the target's DEF.",
+        "Name": "파멸",
+        "Desc": "지정된 단일 아군에게 HP 최대치 백분율의 번개 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
@@ -7314,8 +7314,8 @@ var _monsterskill = {
     },
     "801221205": {
         "Key": "PassiveSkill01",
-        "Name": "Repose",
-        "Desc": "After suffering a killing blow, enters Repose.",
+        "Name": "휴면",
+        "Desc": "치명적인 공격을 받은 후 [휴면] 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7324,8 +7324,8 @@ var _monsterskill = {
     },
     "801221204": {
         "Key": "PassiveSkill02",
-        "Name": "Bloom",
-        "Desc": "When in the Bloom status, uses Havoc during the next action. When the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives increased DMG and have their action delayed.",
+        "Name": "개화",
+        "Desc": "「개화」 상태일 때 다음번 행동에서 「파멸」을 발동한다. [파멸의 현련]이 [개화] 상태에서 약점 격파, 소멸 또는 [개화] 상태가 해제되면「불사의 열매•팬틸리아」가 받는 피해가 증가하고 행동 게이지가 감소한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7340,8 +7340,8 @@ var _monsterskill = {
     },
     "801221301": {
         "Key": "Skill03",
-        "Name": "Black Prana's Snare",
-        "Desc": "High chance of inflicting Prana-Siphon to a single target.",
+        "Name": "현기서신(玄氣噬身)",
+        "Desc": "높은 확률로 지정된 단일 아군을 [영혼 흡취] 상태에 빠트린다",
         "P": "1",
         "SP": 20.0,
         "Status": [
@@ -7365,8 +7365,8 @@ var _monsterskill = {
     },
     "801221303": {
         "Key": "Skill04",
-        "Name": "Havoc",
-        "Desc": "Deals Imaginary DMG to a target based on a percentage of their Max HP. This DMG ignores the target's DEF.",
+        "Name": "파멸",
+        "Desc": "지정된 단일 아군에게 HP 최대치 백분율의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "1",
         "SP": 40.0,
         "Elem": "Imaginary",
@@ -7377,8 +7377,8 @@ var _monsterskill = {
     },
     "801221305": {
         "Key": "PassiveSkill01",
-        "Name": "Repose",
-        "Desc": "After suffering a killing blow, enters Repose.",
+        "Name": "휴면",
+        "Desc": "치명적인 공격을 받은 후 [휴면] 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7387,8 +7387,8 @@ var _monsterskill = {
     },
     "801221304": {
         "Key": "PassiveSkill02",
-        "Name": "Bloom",
-        "Desc": "When in the Bloom status, uses Havoc during the next action. When the Destruction Lotus is Weakness Broken, defeated, or having the Bloom dispelled while in Bloom, Phantylia the Undying receives increased DMG and have their action delayed.",
+        "Name": "개화",
+        "Desc": "「개화」 상태일 때 다음번 행동에서 「파멸」을 발동한다. [파멸의 현련]이 [개화] 상태에서 약점 격파, 소멸 또는 [개화] 상태가 해제되면「불사의 열매•팬틸리아」가 받는 피해가 증가하고 행동 게이지가 감소한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7403,8 +7403,8 @@ var _monsterskill = {
     },
     "802201001": {
         "Key": "Skill01",
-        "Name": "Wingflap",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict Wind Shear.",
+        "Name": "날갯짓",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7425,8 +7425,8 @@ var _monsterskill = {
     },
     "802201002": {
         "Key": "Skill02",
-        "Name": "Meiotic Division",
-        "Desc": "Produces 1 spawn of itself. This effect can be triggered again after 2 turns.",
+        "Name": "불완전 분열",
+        "Desc": "증식을 통해 증식체 1개를 만들어 낸다. 해당 효과는 2턴 후 다시 발동할 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7449,8 +7449,8 @@ var _monsterskill = {
     },
     "802201004": {
         "Key": "PassiveSkill01",
-        "Name": "Entomon Eulogy",
-        "Desc": "When receiving a killing blow, deals Wind DMG to all friendly units, with a high chance to slightly increase their DMG received.",
+        "Name": "칩충의 망어(亡語)",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 바람 속성 피해를 주며 높은 확률로 피격된 적이 받는 피해가 소폭 증가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Wind",
@@ -7468,16 +7468,16 @@ var _monsterskill = {
     },
     "802202001": {
         "Key": "Skill01",
-        "Name": "Prepare to Fight",
-        "Desc": "Enters the Charge state. Uses Bursting Detonation for the next action.",
+        "Name": "병기 준비",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [기폭 확산]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": []
     },
     "802202002": {
         "Key": "Skill02",
-        "Name": "Bursting Detonation",
-        "Desc": "Detonates self and deals Wind DMG to a target and its adjacent targets, with a high chance to cause Outrage to the target.",
+        "Name": "기폭 확산",
+        "Desc": "자폭하여 지정된 단일 아군 및 인접한 목표에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 [노발대발] 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7512,8 +7512,8 @@ var _monsterskill = {
     },
     "802202004": {
         "Key": "PassiveSkill01",
-        "Name": "Entomon Eulogy",
-        "Desc": "When receiving a killing blow, deals Wind DMG to all friendly units, with a high chance to slightly increase their DMG received.",
+        "Name": "칩충의 망어(亡語)",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 바람 속성 피해를 주며 높은 확률로 피격된 적이 받는 피해가 소폭 증가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Wind",
@@ -7531,8 +7531,8 @@ var _monsterskill = {
     },
     "802401001": {
         "Key": "Skill01",
-        "Name": "Time to Battle",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict 2 stacks of Wind Shear.",
+        "Name": "작전 시간",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 2스택의 풍화 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7565,8 +7565,8 @@ var _monsterskill = {
     },
     "802401002": {
         "Key": "Skill02",
-        "Name": "War Gear",
-        "Desc": "Deals minor Wind DMG to a single target. If the target is currently suffering from Wind Shear, Wind Shear immediately causes DMG 1 time.",
+        "Name": "전쟁 병기",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다. 피격된 아군이 풍화 상태면 바로 풍화 피해를 1회 가한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Wind",
@@ -7582,8 +7582,8 @@ var _monsterskill = {
     },
     "802401003": {
         "Key": "Skill03",
-        "Name": "Cyclonic Swarm",
-        "Desc": "Deals Wind DMG to all targets, with a high chance to cause Wind Shear.",
+        "Name": "허리케인",
+        "Desc": "모든 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7601,22 +7601,22 @@ var _monsterskill = {
     },
     "802401004": {
         "Key": "Skill04",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "Name": "증식",
+        "Desc": "완전체 칩충 떼를 증식한다",
         "P": "1 2 3",
         "SP": 0
     },
     "802401005": {
         "Key": "Skill05",
-        "Name": "Ready Order",
-        "Desc": "Enters the Charge state. Uses Swarm Onslaught for the next action.",
+        "Name": "지휘 준비",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [곤충 떼 급습]을 발동한다",
         "P": "2 3",
         "SP": 0
     },
     "802401006": {
         "Key": "Skill06",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Break affecting True Stings. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they take DMG.",
+        "Name": "곤충 떼 급습",
+        "Desc": "필드 위의 모든 완전체 칩충 떼의 제어류 디버프 상태와 약점 격파 상태를 해제하고, 아군에게 바람 속성 피해를 가하며, 아군이 피격될 때마다 높은 확률로 1스택의 풍화 상태에 빠뜨린다",
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7635,16 +7635,16 @@ var _monsterskill = {
     },
     "802401007": {
         "Key": "Skill07",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Break affecting True Stings. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they take DMG.",
+        "Name": "곤충 떼 급습",
+        "Desc": "필드 위의 모든 완전체 칩충 떼의 제어류 디버프 상태와 약점 격파 상태를 해제하고, 아군에게 바람 속성 피해를 가하며, 아군이 피격될 때마다 높은 확률로 1스택의 풍화 상태에 빠뜨린다",
         "P": "",
         "SP": 10.0,
         "Elem": "Wind"
     },
     "802401008": {
         "Key": "PassiveSkill01",
-        "Name": "Transmission Pheromone",
-        "Desc": "Each time a True Sting is spawned, increases all True Stings' DMG dealt by 1 stack. Only 1 Transmission Pheromone effect can exist in battle at once.",
+        "Name": "계승 페로몬",
+        "Desc": "필드 위에 완전체 칩충 곤충 떼를 1개 증식할 때마다 모든 완전체 칩충 떼가 피해 증가를 1스택 획득한다. [계승 페로몬] 효과는 필드 내 1개만 적용될 수 있다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -7657,8 +7657,8 @@ var _monsterskill = {
     },
     "802401009": {
         "Key": "PassiveSkill02",
-        "Name": "Entomon Eulogy",
-        "Desc": "When receiving a killing blow, deals Wind DMG to all friendly units, with a high chance to slightly increase their DMG received.",
+        "Name": "칩충의 망어(亡語)",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 바람 속성 피해를 주며 높은 확률로 피격된 적이 받는 피해가 소폭 증가한다",
         "P": "3",
         "SP": 0,
         "Elem": "Wind",
@@ -7676,8 +7676,8 @@ var _monsterskill = {
     },
     "803201001": {
         "Key": "Skill01",
-        "Name": "Clock In",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "출근 시간 기록",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -7690,8 +7690,8 @@ var _monsterskill = {
     },
     "803201002": {
         "Key": "PassiveSkill01",
-        "Name": "Performance Boost",
-        "Desc": "Receives 1 Performance Point after unleashing an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Name": "업무 성과 향상",
+        "Desc": "공격을 발동할 때마다 [성과 점수]를 1개 획득한다. [성과 점수]는 자신의 약점이 격파될 때 또는 치명적인 공격을 받을 때 공격자에게 빼앗길 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7710,8 +7710,8 @@ var _monsterskill = {
     },
     "803202001": {
         "Key": "Skill01",
-        "Name": "Appeal",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Name": "이의신청",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -7726,8 +7726,8 @@ var _monsterskill = {
     },
     "803202002": {
         "Key": "PassiveSkill01",
-        "Name": "Performance Boost",
-        "Desc": "Receives 1 Performance Point after unleashing an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Name": "업무 성과 향상",
+        "Desc": "공격을 발동할 때마다 [성과 점수]를 1개 획득한다. [성과 점수]는 자신의 약점이 격파될 때 또는 치명적인 공격을 받을 때 공격자에게 빼앗길 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7746,8 +7746,8 @@ var _monsterskill = {
     },
     "803301001": {
         "Key": "Skill01",
-        "Name": "Disciplined",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "처분",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -7760,15 +7760,15 @@ var _monsterskill = {
     },
     "803301003": {
         "Key": "Skill02",
-        "Name": "In Training...",
-        "Desc": "Enters the Charge state. Uses Work Culture Shock in the next action.",
+        "Name": "연수 중…",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [기업문화 충격]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "803301004": {
         "Key": "Skill03",
-        "Name": "Work Culture Shock",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "기업문화 충격",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -7782,8 +7782,8 @@ var _monsterskill = {
     },
     "803301005": {
         "Key": "Skill04",
-        "Name": "720-Degree Review",
-        "Desc": "Seizes all Performance Points from Grunt: Field Personnel and Grunt: Security Personnel.",
+        "Name": "720도 다면 평가",
+        "Desc": "모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]의 [성과 점수]를 빼앗는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7792,8 +7792,8 @@ var _monsterskill = {
     },
     "803301006": {
         "Key": "Skill05",
-        "Name": "Team Building",
-        "Desc": "Summons Grunt: Field Personnel or Grunt: Security Personnel, then cause all Grunts: Field Personnel and Grunts: Security Personnel to acquire 1 Performance Point.",
+        "Name": "팀 빌딩",
+        "Desc": "[일반 직원•현장 요원] 또는 [일반 직원•보안 요원]을 소환하고, 모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]이 [성과 점수]를 1개 획득한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -7803,8 +7803,8 @@ var _monsterskill = {
     },
     "803301002": {
         "Key": "Skill06",
-        "Name": "Cost Reduction",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "비용절감",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -7817,8 +7817,8 @@ var _monsterskill = {
     },
     "803301007": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Performance Boost",
-        "Desc": "Receives 1 Performance Point after unleashing an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Name": "업무 성과 향상",
+        "Desc": "공격을 발동할 때마다 [성과 점수]를 1개 획득한다. [성과 점수]는 자신의 약점이 격파될 때 또는 치명적인 공격을 받을 때 공격자에게 빼앗길 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7830,8 +7830,8 @@ var _monsterskill = {
     },
     "800305001": {
         "Key": "Skill01",
-        "Name": "Watchful Meteor",
-        "Desc": "Deals Wind DMG to a single target and has a high chance to inflict Wind Shear.",
+        "Name": "회오리 광선",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7848,8 +7848,8 @@ var _monsterskill = {
     },
     "800305002": {
         "Key": "Skill03",
-        "Name": "Wind Walker",
-        "Desc": "Deals minor Wind DMG to the target and units adjacent to the target, with a chance to inflict Wind Shear.",
+        "Name": "바람을 걷다",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 일정 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7866,8 +7866,8 @@ var _monsterskill = {
     },
     "800305003": {
         "Key": "Skill04",
-        "Name": "Wind-Twisting Crossbow",
-        "Desc": "Enters the Charge state and locks on to all targets currently suffering Wind Shear. Cast Windfall Storm in the next action.",
+        "Name": "바람을 잡는 활시위",
+        "Desc": "차지 상태에 진입하고 풍화 상태에 빠진 모든 아군을 고정한다. 다음번 행동은 [떨어지는 폭풍]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7877,8 +7877,8 @@ var _monsterskill = {
     },
     "800305004": {
         "Key": "Skill05",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
+        "Name": "떨어지는 폭풍",
+        "Desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -7895,8 +7895,8 @@ var _monsterskill = {
     },
     "800305005": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Storm Cyclone",
-        "Desc": "Slightly increases ATK after attacking a target afflicted with Wind Shear. This buff is dispelled upon Weakness Break.",
+        "Name": "폭풍 사이클론",
+        "Desc": "풍화 상태에 빠진 아군을 공격한 후 자신의 공격력이 소폭 증가한다. 약점 격파 시 해당 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7913,15 +7913,15 @@ var _monsterskill = {
     },
     "800305006": {
         "Key": "Skill06",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
+        "Name": "떨어지는 폭풍",
+        "Desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
         "P": "",
         "SP": 10.0
     },
     "800305101": {
         "Key": "Skill01",
-        "Name": "Watchful Meteor",
-        "Desc": "Deals Wind DMG to a single target and has a high chance to inflict Wind Shear.",
+        "Name": "회오리 광선",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 높은 확률로 풍화 상태에 빠진다",
         "P": "",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7938,8 +7938,8 @@ var _monsterskill = {
     },
     "800305102": {
         "Key": "Skill03",
-        "Name": "Wind Walker",
-        "Desc": "Deals minor Wind DMG to the target and units adjacent to the target, with a chance to inflict Wind Shear.",
+        "Name": "바람을 걷다",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 일정 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -7956,8 +7956,8 @@ var _monsterskill = {
     },
     "800305103": {
         "Key": "Skill04",
-        "Name": "Wind-Twisting Crossbow",
-        "Desc": "Enters the Charge state and locks on to all targets currently suffering Wind Shear. Cast Windfall Storm in the next action.",
+        "Name": "바람을 잡는 활시위",
+        "Desc": "차지 상태에 진입하고 풍화 상태에 빠진 모든 아군을 고정한다. 다음번 행동은 [떨어지는 폭풍]을 발동한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -7967,8 +7967,8 @@ var _monsterskill = {
     },
     "800305104": {
         "Key": "Skill05",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear, with a chance to inflict the attacked targets with Wind Shear again. This ability fails if no one on the target team suffers Wind Shear.",
+        "Name": "떨어지는 폭풍",
+        "Desc": "풍화 상태에 빠진 아군에게 바람 속성 피해를 가한다. 피격된 아군은 일정 확률로 다시 풍화 상태에 빠진다. 필드 위에 풍화 상태에 빠진 아군이 없을 경우 해당 스킬은 발동에 실패한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -7985,8 +7985,8 @@ var _monsterskill = {
     },
     "800305105": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Storm Cyclone",
-        "Desc": "Slightly increases ATK after attacking a target afflicted with Wind Shear. This buff is dispelled upon Weakness Break.",
+        "Name": "폭풍 사이클론",
+        "Desc": "풍화 상태에 빠진 아군을 공격한 후 자신의 공격력이 소폭 증가한다. 약점 격파 시 해당 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -8003,8 +8003,8 @@ var _monsterskill = {
     },
     "800305106": {
         "Key": "Skill06",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
+        "Name": "떨어지는 폭풍",
+        "Desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
         "P": "",
         "SP": 10.0
     },
@@ -8028,8 +8028,8 @@ var _monsterskill = {
     },
     "800305109": {
         "Key": "Skill09",
-        "Name": "Willing Wind",
-        "Desc": "Summons Windspawn.",
+        "Name": "다가오는 바람",
+        "Desc": "[바람 조물]을 소환한다",
         "P": "1",
         "SP": 0,
         "Elem": "Wind",
@@ -8040,8 +8040,8 @@ var _monsterskill = {
     },
     "202303001": {
         "Key": "Skill01",
-        "Name": "Rite of Great Arbor Metamorphosis",
-        "Desc": "Continuously deal Wind DMG to a random target, with a high chance to cause Wind Shear.",
+        "Name": "신수 환생 의식",
+        "Desc": "연속으로 랜덤 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 높은 확률로 풍화 상태에 진입한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
@@ -8061,8 +8061,8 @@ var _monsterskill = {
     },
     "202303002": {
         "Key": "Skill02",
-        "Name": "Guiding Vulturnus",
-        "Desc": "Deals Wind DMG to the targeted and adjacent allies, with a high chance to cause Wind Shear.",
+        "Name": "인도의 바람",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 바람 속성 피해를 주며 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -8082,8 +8082,8 @@ var _monsterskill = {
     },
     "202303003": {
         "Key": "Skill03",
-        "Name": "Arboreal Thorns",
-        "Desc": "Deals Wind DMG to a single target, with a high chance to cause Wind Shear.",
+        "Name": "신수 가시",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -8103,8 +8103,8 @@ var _monsterskill = {
     },
     "202303004": {
         "Key": "Skill04",
-        "Name": "Rite of Subduing Prana",
-        "Desc": "Enters Japa. Cast \"Black Prana's Snare\" on all targets during the next action.",
+        "Name": "현기주염법",
+        "Desc": "[저주 들림] 상태에 진입한다. 다음번 행동은 모든 아군에게 [현기서신]을 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -8114,8 +8114,8 @@ var _monsterskill = {
     },
     "202303005": {
         "Key": "Skill05",
-        "Name": "Black Prana's Snare",
-        "Desc": "Has a high chance for all targets to become afflicted with Prana-Siphon.",
+        "Name": "현기서신(玄氣噬身)",
+        "Desc": "높은 확률로 모든 아군을 [영혼 흡취] 상태에 빠뜨린다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -8131,8 +8131,8 @@ var _monsterskill = {
     },
     "801501001": {
         "Key": "PassiveSkill02",
-        "Name": "Leviathan's Lingering Power",
-        "Desc": "The Doomsday Beast cannot be attacked until the Antimatter Engine, Disaster's Right Hand, and Dawn's Left Hand have all been destroyed.",
+        "Name": "고대 괴수의 여세",
+        "Desc": "[반물질 엔진], [재해의 오른손], [여명의 왼손]이 전부 격파되기 전까지 종말 괴수를 공격할 수 없다",
         "P": "1 2",
         "SP": 0,
         "Elem": "Quantum",
@@ -8145,8 +8145,8 @@ var _monsterskill = {
     },
     "801214001": {
         "Key": "Skill01",
-        "Name": "Calamity Tear",
-        "Desc": "Deals minor Imaginary DMG to all targets.",
+        "Name": "찢겨진 재앙",
+        "Desc": "모든 아군에게 소량의 허수 속성 피해를 준다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -8159,8 +8159,8 @@ var _monsterskill = {
     },
     "801214002": {
         "Key": "Skill02",
-        "Name": "Tough Cuts",
-        "Desc": "Deals minor Imaginary DMG to all targets, with a small chance to inflict Imprisonment on the target.",
+        "Name": "베어버린 흉년",
+        "Desc": "모든 아군에게 소량의 허수 속성 피해를 가하며, 낮은 확률로 아군 목표가 속박 상태에 빠진다",
         "P": "1 2",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -8180,8 +8180,8 @@ var _monsterskill = {
     },
     "801214003": {
         "Key": "Skill03",
-        "Name": "The Breakdown of Tyranny",
-        "Desc": "Deals Imaginary DMG to all targets, with a small chance to cause Imprisonment.",
+        "Name": "갈라진 재앙의 시간",
+        "Desc": "모든 아군에게 허수 속성 피해를 주며 낮은 확률로 아군 목표가 속박 상태에 빠진다",
         "P": "2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -8201,8 +8201,8 @@ var _monsterskill = {
     },
     "801314101": {
         "Key": "Skill07",
-        "Name": "Void Fission",
-        "Desc": "Enhances Disaster's Right Hand, restoring its Toughness.",
+        "Name": "허무의 분열",
+        "Desc": "단일 적의 [재해의 오른손]에 강화 상태를 부여하고 해당 목표의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -8215,8 +8215,8 @@ var _monsterskill = {
     },
     "801314102": {
         "Key": "Skill08",
-        "Name": "Calamity Strike",
-        "Desc": "Enhances Dawn's Left Hand, restoring its Toughness.",
+        "Name": "침습하는 재난",
+        "Desc": "단일 적의 [여명의 왼손]에 강화 상태를 부여하고 해당 목표의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -8229,8 +8229,8 @@ var _monsterskill = {
     },
     "801314103": {
         "Key": "Skill09",
-        "Name": "Engine Boost",
-        "Desc": "Grants the Enhanced status to all friendly units except the user, restoring their Toughness.",
+        "Name": "엔진 부스트",
+        "Desc": "자신을 제외한 모든 적에게 강화 상태를 부여하고 해당 목표의 강인성을 회복한다.",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -8243,8 +8243,8 @@ var _monsterskill = {
     },
     "801314104": {
         "Key": "Skill10",
-        "Name": "Total Annihilation",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "역순 인멸",
+        "Desc": "단일 아군에게 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -8257,8 +8257,8 @@ var _monsterskill = {
     },
     "801314105": {
         "Key": "Skill11",
-        "Name": "Cataclysm Precursor",
-        "Desc": "Enters the Charge state. The next action uses \"Impending Doom\" on all targets.",
+        "Name": "재해의 전조",
+        "Desc": "차지 상태에 진입한다. 다음번 행동 시 모든 아군에게 [다가온 심판의 날]을 발동한다",
         "P": "2",
         "SP": 0,
         "Elem": "Quantum",
@@ -8269,8 +8269,8 @@ var _monsterskill = {
     },
     "801314106": {
         "Key": "Skill12",
-        "Name": "Impending Doom",
-        "Desc": "Deals Quantum DMG to all targets.",
+        "Name": "다가온 심판의 날",
+        "Desc": "모든 아군에게 양자 속성 피해를 가한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -8284,8 +8284,8 @@ var _monsterskill = {
     },
     "801314107": {
         "Key": "PassiveSkill03",
-        "Name": "Engine Slit",
-        "Desc": "The Antimatter Engine will change its Weakness Type every time it recovers from Weakness Break.",
+        "Name": "엔진 틈새",
+        "Desc": "[반물질 엔진]이 약점 격파 상태에서 회복할 때마다 약점 속성에 변화가 생긴다",
         "P": "",
         "SP": 0,
         "Elem": "Quantum",
@@ -8299,8 +8299,8 @@ var _monsterskill = {
     },
     "801214201": {
         "Key": "Skill04",
-        "Name": "Fallen Forge Hammer",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "낙하하는 단조 망치",
+        "Desc": "단일 아군에게 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -8313,8 +8313,8 @@ var _monsterskill = {
     },
     "801214202": {
         "Key": "Skill05",
-        "Name": "Fallen Star's Visit",
-        "Desc": "Deals Quantum DMG to a single target, with a small chance to inflict Entanglement.",
+        "Name": "떨어지는 별의 물음",
+        "Desc": "단일 아군에게 양자 속성 피해를 가하며, 해당 목표는 낮은 확률로 얽힘 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -8335,8 +8335,8 @@ var _monsterskill = {
     },
     "801214203": {
         "Key": "Skill06",
-        "Name": "When the Dawn Is Dark",
-        "Desc": "Deals Quantum DMG to a single target, with a chance to inflict Entanglement.",
+        "Name": "어두운 서광",
+        "Desc": "단일 아군에게 양자 속성 피해를 가하고, 해당 목표가는 일정 확률로 얽힘 상태에 빠진다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -8357,8 +8357,8 @@ var _monsterskill = {
     },
     "801501101": {
         "Key": "PassiveSkill02",
-        "Name": "Leviathan's Lingering Power",
-        "Desc": "The Doomsday Beast cannot be attacked until the Antimatter Engine, Disaster's Right Hand, and Dawn's Left Hand have all been destroyed.",
+        "Name": "고대 괴수의 여세",
+        "Desc": "[반물질 엔진], [재해의 오른손], [여명의 왼손]이 전부 격파되기 전까지 종말 괴수를 공격할 수 없다",
         "P": "1 2",
         "SP": 0,
         "Elem": "Quantum",
@@ -8371,8 +8371,8 @@ var _monsterskill = {
     },
     "801214301": {
         "Key": "Skill01",
-        "Name": "Calamity Tear",
-        "Desc": "Deals minor Imaginary DMG to all targets.",
+        "Name": "찢겨진 재앙",
+        "Desc": "모든 아군에게 소량의 허수 속성 피해를 준다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -8385,8 +8385,8 @@ var _monsterskill = {
     },
     "801214302": {
         "Key": "Skill02",
-        "Name": "Tough Cuts",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Name": "베어버린 흉년",
+        "Desc": "모든 아군에게 허수 속성 피해를 준다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -8403,8 +8403,8 @@ var _monsterskill = {
     },
     "801214303": {
         "Key": "Skill03",
-        "Name": "The Breakdown of Tyranny",
-        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "Name": "갈라진 재앙의 시간",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 준다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -8421,8 +8421,8 @@ var _monsterskill = {
     },
     "801314401": {
         "Key": "Skill07",
-        "Name": "Void Fission",
-        "Desc": "Enhances Disaster's Right Hand, restoring its Toughness.",
+        "Name": "허무의 분열",
+        "Desc": "단일 적의 [재해의 오른손]에 강화 상태를 부여하고 해당 목표의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -8435,8 +8435,8 @@ var _monsterskill = {
     },
     "801314402": {
         "Key": "Skill08",
-        "Name": "Calamity Strike",
-        "Desc": "Enhances Dawn's Left Hand, restoring its Toughness.",
+        "Name": "침습하는 재난",
+        "Desc": "단일 적의 [여명의 왼손]에 강화 상태를 부여하고 해당 목표의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -8449,8 +8449,8 @@ var _monsterskill = {
     },
     "801314403": {
         "Key": "Skill09",
-        "Name": "Engine Boost",
-        "Desc": "Grants the Enhanced status to all friendly units except the user, restoring their Toughness.",
+        "Name": "엔진 부스트",
+        "Desc": "자신을 제외한 모든 적에게 강화 상태를 부여하고 해당 목표의 강인성을 회복한다.",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -8463,8 +8463,8 @@ var _monsterskill = {
     },
     "801314404": {
         "Key": "Skill10",
-        "Name": "Total Annihilation",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "역순 인멸",
+        "Desc": "단일 아군에게 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -8477,8 +8477,8 @@ var _monsterskill = {
     },
     "801314405": {
         "Key": "Skill11",
-        "Name": "Cataclysm Precursor",
-        "Desc": "Enters the Charge state. The next action uses \"Impending Doom\" on all targets.",
+        "Name": "재해의 전조",
+        "Desc": "차지 상태에 진입한다. 다음번 행동 시 모든 아군에게 [다가온 심판의 날]을 발동한다",
         "P": "2",
         "SP": 0,
         "Elem": "Quantum",
@@ -8489,8 +8489,8 @@ var _monsterskill = {
     },
     "801314406": {
         "Key": "Skill12",
-        "Name": "Impending Doom",
-        "Desc": "Deals Quantum DMG to all targets.",
+        "Name": "다가온 심판의 날",
+        "Desc": "모든 아군에게 양자 속성 피해를 가한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -8504,8 +8504,8 @@ var _monsterskill = {
     },
     "801314407": {
         "Key": "PassiveSkill03",
-        "Name": "Engine Slit",
-        "Desc": "The Antimatter Engine will change its Weakness Type every time it recovers from Weakness Break.",
+        "Name": "엔진 틈새",
+        "Desc": "[반물질 엔진]이 약점 격파 상태에서 회복할 때마다 약점 속성에 변화가 생긴다",
         "P": "",
         "SP": 0,
         "Elem": "Quantum",
@@ -8519,8 +8519,8 @@ var _monsterskill = {
     },
     "801214501": {
         "Key": "Skill04",
-        "Name": "Fallen Forge Hammer",
-        "Desc": "Deals minor Quantum DMG to a single target.",
+        "Name": "낙하하는 단조 망치",
+        "Desc": "단일 아군에게 소량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -8533,8 +8533,8 @@ var _monsterskill = {
     },
     "801214502": {
         "Key": "Skill05",
-        "Name": "Fallen Star's Visit",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "떨어지는 별의 물음",
+        "Desc": "단일 아군에게 양자 속성 피해를 가한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Quantum",
@@ -8551,8 +8551,8 @@ var _monsterskill = {
     },
     "801214503": {
         "Key": "Skill06",
-        "Name": "When the Dawn Is Dark",
-        "Desc": "Deals massive Quantum DMG to a single target.",
+        "Name": "어두운 서광",
+        "Desc": "단일 아군에게 대량의 양자 속성 피해를 가한다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Quantum",
@@ -8569,8 +8569,8 @@ var _monsterskill = {
     },
     "202204001": {
         "Key": "Skill01",
-        "Name": "Horn Gore",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "뿔 찌르기",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -8583,15 +8583,15 @@ var _monsterskill = {
     },
     "202204002": {
         "Key": "SkillP01",
-        "Name": "Rebound Roar",
-        "Desc": "Upon receiving a killing blow, Advances Forward friendly units adjacent to self.",
+        "Name": "울부짖기",
+        "Desc": "치명적인 공격을 받을 시 자신의 인접한 적의 행동 게이지가 증가한다",
         "P": "1",
         "SP": 0
     },
     "202205001": {
         "Key": "Skill01",
-        "Name": "Wolf Predation",
-        "Desc": "Deals Lightning DMG to a single target, with a high chance to Shock the target.",
+        "Name": "늑대의 포식",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가하며 피격된 아군은 높은 확률로 감전 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -8610,8 +8610,8 @@ var _monsterskill = {
     },
     "202205002": {
         "Key": "Skill02",
-        "Name": "Rallying Howl",
-        "Desc": "Summons 1 Shadow Jackhyena with the same Current HP as itself.",
+        "Name": "소집의 포효",
+        "Desc": "자신과 현재 HP가 같은 [그림자 이리] 1기를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -8627,8 +8627,8 @@ var _monsterskill = {
     },
     "202205101": {
         "Key": "Skill01",
-        "Name": "Wolf Predation",
-        "Desc": "Deals Lightning DMG to a single target, with a high chance to Shock the target.",
+        "Name": "늑대의 포식",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가하며 피격된 아군은 높은 확률로 감전 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -8647,8 +8647,8 @@ var _monsterskill = {
     },
     "202206001": {
         "Key": "Skill01",
-        "Name": "Mounted Crossbow",
-        "Desc": "Deals successive Lightning DMG to random targets.",
+        "Name": "무소 석궁",
+        "Desc": "임의의 단일 아군에게 연속으로 번개 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -8662,8 +8662,8 @@ var _monsterskill = {
     },
     "202302001": {
         "Key": "Skill01",
-        "Name": "Simian Strike",
-        "Desc": "Consumes 1 stack of Gusto and deals Quantum DMG to a Monitored target.",
+        "Name": "잔나비 공격",
+        "Desc": "[원기]를 1스택 소모하고 감시 대상으로 표시된 단일 아군에게 양자 속성 피해를 준다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -8679,8 +8679,8 @@ var _monsterskill = {
     },
     "202302002": {
         "Key": "Skill02",
-        "Name": "Simian Strike",
-        "Desc": "Consumes 1 stack of Gusto and deals Quantum DMG to a Monitored target.",
+        "Name": "잔나비 공격",
+        "Desc": "[원기]를 1스택 소모하고 감시 대상으로 표시된 단일 아군에게 양자 속성 피해를 준다",
         "P": "",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -8696,8 +8696,8 @@ var _monsterskill = {
     },
     "202302003": {
         "Key": "Skill03",
-        "Name": "Fiery Majesty",
-        "Desc": "Increases DMG dealt. This DMG boosting effect is stackable.",
+        "Name": "맹렬한 위엄",
+        "Desc": "자신이 가하는 피해가 증가하고, 피해 증가 효과는 중첩 가능하다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -8711,8 +8711,8 @@ var _monsterskill = {
     },
     "202302004": {
         "Key": "Skill04",
-        "Name": "Wrathful Roar",
-        "Desc": "Gains 3 stacks of Gusto and marks a random target for Monitoring. Until Gusto is exhausted, any target that uses their Skill will become the new Monitored target.",
+        "Name": "노호",
+        "Desc": "[원기]를 3스택 획득하고 단일 아군을 랜덤으로 감시 대상으로 표시한다. 아군이 전투 스킬을 발동할 때마다 [원기]가 소진될 때까지 전투 스킬을 발동한 목표를 새로 표시한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -8737,8 +8737,8 @@ var _monsterskill = {
     },
     "200402101": {
         "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increases DMG dealt.",
+        "Name": "쾌재풍",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주고 연경과 모든 비검이 [서늘한 빛]을 1스택 획득하며, 가하는 피해가 소폭 증가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -8755,8 +8755,8 @@ var _monsterskill = {
     },
     "200402102": {
         "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검]을 4개 소환한다. [검진] 효과를 획득해 자신의 속도를 올리고, [비검]으로 [진안]을 획득한다. 3단계 시 일정 수량의 [비검]이 추가로 [연마]를 획득한다",
         "P": "2 3",
         "SP": 10.0,
         "Status": [
@@ -8774,8 +8774,8 @@ var _monsterskill = {
     },
     "200402103": {
         "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "삼척수",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며, 피격된 목표를 높은 확률로 빙결 상태에 빠트린다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -8792,8 +8792,8 @@ var _monsterskill = {
     },
     "200402104": {
         "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "Name": "파진가(破陣歌)",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 얼음 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -8808,15 +8808,15 @@ var _monsterskill = {
     },
     "200402105": {
         "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "Name": "검기 임박",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [은하 폭포]를 발동한다",
         "P": "1 2 3",
         "SP": 10.0
     },
     "200402106": {
         "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "은하 폭포",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -8830,15 +8830,15 @@ var _monsterskill = {
     },
     "200402107": {
         "Key": "Skill07",
-        "Name": "Qi Converge",
-        "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+        "Name": "검기 응집",
+        "Desc": "단일 아군을 고정하고 2턴 후 [흐르는 구름, 범람하는 은하]를 발동한다",
         "P": "3",
         "SP": 0
     },
     "200402108": {
         "Key": "Skill08",
-        "Name": "Aethereal Dreamflux",
-        "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+        "Name": "흐르는 구름, 범람하는 은하",
+        "Desc": "지정된 단일 아군에게 연속으로 얼음 속성 피해를 가한다. 해당 스킬 발동 시 추가로 필드 위 [비검]의 수만큼 피해를 가한다. 스킬 발동 후 필드 위의 모든 [비검]이 제거된다",
         "P": "3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -8901,15 +8901,15 @@ var _monsterskill = {
     },
     "802401011": {
         "Key": "Skill10",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "Name": "증식",
+        "Desc": "완전체 칩충 떼를 증식한다",
         "P": "",
         "SP": 0
     },
     "300101001": {
         "Key": "Skill01",
-        "Name": "Throw Die",
-        "Desc": "Deals minor Physical DMG to a single target, with a chance to reduce the target's Effect RES.",
+        "Name": "주사위 투척",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가하며, 피격된 아군은 일정 확률로 효과 저항이 감소한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -8927,8 +8927,8 @@ var _monsterskill = {
     },
     "300102001": {
         "Key": "Skill01",
-        "Name": "Dance Invite",
-        "Desc": "Deals minor Physical DMG to a single target, with a chance to inflict Bleed on them.",
+        "Name": "무도에의 권유",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가하고, 일정 확률로 피격된 아군을 열상 상태에 빠뜨린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -8945,8 +8945,8 @@ var _monsterskill = {
     },
     "201301102": {
         "Key": "Skill01",
-        "Name": "Dread",
-        "Desc": "Increases Sanction Rate level and deals minor Imaginary DMG to all targets. Has a high chance to inflict Weaken on the targets.",
+        "Name": "공포",
+        "Desc": "[징벌도] 레벨을 올리고 모든 아군에게 소량의 허수 속성 피해를 가하며, 높은 확률로 아군 목표가 허약 상태에 빠진다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -8976,8 +8976,8 @@ var _monsterskill = {
     },
     "201301104": {
         "Key": "Skill03",
-        "Name": "Track Down",
-        "Desc": "Deals massive Imaginary DMG to the locked-on single target, with a high chance of inflicting Imprisonment on the attacked target.",
+        "Name": "체포",
+        "Desc": "고정된 단일 아군에게 대량의 허수 속성 피해를 주는 동시에 피격된 아군은 높은 확률로 속박 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -8998,8 +8998,8 @@ var _monsterskill = {
     },
     "201301101": {
         "Key": "SkillP01",
-        "Name": "Penal Code",
-        "Desc": "Sanction Rate level increases when allies use Skills or Ultimates to attack. When Sanction Rate reaches its level cap, this unit enters Sanction Mode: Punisher, locks on to 3 targets, and summons Entranced Ingenium: Illumination Dragonfish.",
+        "Name": "엄한 법",
+        "Desc": "아군이 전투 스킬 혹은 필살기를 발동해 공격 시 [징벌도] 레벨이 누적된다. [징벌도] 레벨이 최고 레벨에 도달하면 즉시 [처벌 모드•형벌]에 진입하며 아군 3명을 고정하고, 동시에 [신들린 기교 • 불빛 용물고기]를 소환한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -9012,8 +9012,8 @@ var _monsterskill = {
     },
     "202301101": {
         "Key": "Skill01",
-        "Name": "Thunder-Shock",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "천둥의 일격",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Elec",
@@ -9026,8 +9026,8 @@ var _monsterskill = {
     },
     "202301102": {
         "Key": "Skill02",
-        "Name": "Punishing Bolts",
-        "Desc": "Deals Lightning DMG to a single target and adjacent units.",
+        "Name": "천둥의 징벌",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Elec",
@@ -9040,8 +9040,8 @@ var _monsterskill = {
     },
     "202301103": {
         "Key": "Skill03",
-        "Name": "Thudding Calamity",
-        "Desc": "Deals massive Lightning DMG to a single target.",
+        "Name": "번개의 위협",
+        "Desc": "지정된 단일 아군에게 대량의 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
@@ -9065,8 +9065,8 @@ var _monsterskill = {
     },
     "202301105": {
         "Key": "Skill05",
-        "Name": "Sympathicus",
-        "Desc": "Consumes this unit's own HP to summon Mara-Struck Soldier and Disciples of Sanctus Medicus: Internal Alchemist. At the same time, lock on to the target with the lowest current HP percentage and make all friendly units focus their attacks on this target.",
+        "Name": "교감",
+        "Desc": "자신의 HP를 소모해 마각의 몸 병사와 「약왕의 비전」 내단사를 소환한다. 동시에 현재 HP 백분율이 가장 낮은 아군을 고정하고, 모든 적은 해당 아군을 집중 공격한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -9081,8 +9081,8 @@ var _monsterskill = {
     },
     "202301106": {
         "Key": "SkillP01",
-        "Name": "Vigor Draining",
-        "Desc": "While there are other friendly units with Rebirth on the field, this unit will possess Draining Hit. When hitting a target, this unit will restore HP.",
+        "Name": "기력 수집",
+        "Desc": "필드 위 다른 적이 [부활] 효과 보유 시 [명중 회복]을 보유한다. 아군을 명중하면 자신의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -9105,29 +9105,29 @@ var _monsterskill = {
     },
     "800206101": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800206102": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800206103": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800206104": {
         "Key": "SkillP01",
-        "Name": "T—Taking Revenge",
-        "Desc": "When a friendly unit is attacked, this unit will attack all targets. The attack count is equal to the number of friendly units hit by the previous attack.",
+        "Name": "보… 복수해줄게",
+        "Desc": "아군이 적을 공격하면 모든 아군을 공격한다. 공격 횟수는 이번 공격이 적에게 명중한 횟수와 같다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -9138,29 +9138,29 @@ var _monsterskill = {
     },
     "800207101": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800207102": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800207103": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800207104": {
         "Key": "SkillP01",
-        "Name": "C—Cure You",
-        "Desc": "When a friendly unit other than the Trotter of Abundance is attacked, consumes this unit's own HP to heal the attacked friendly unit.",
+        "Name": "치… 치료해줄게",
+        "Desc": "풍요 저금통을 제외한 적이 아군의 공격을 받은 후 자신의 HP를 소모해 피격된 목표의 HP를 회복한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -9170,29 +9170,29 @@ var _monsterskill = {
     },
     "800208201": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800208202": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800208203": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800208204": {
         "Key": "SkillP01",
-        "Name": "P—Protect You",
-        "Desc": "When entering battle, applies \"P—Protect You\" to all friendly units. Each stack of \"P—Protect You\" can nullify all DMG received from 1 incoming hit except for DoTs. \"P—Protect You\" stacks are shared across the team.",
+        "Name": "지… 지켜줄게",
+        "Desc": "전투 진입 시 모든 적에게 [지… 지켜줄게]를 제공하며, [지… 지켜줄게] 스택마다 지속 피해를 제외한 모든 피해에 1회 저항할 수 있다. 모든 적은 [지… 지켜줄게] 스택 수를 공유한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -9201,85 +9201,85 @@ var _monsterskill = {
     },
     "800205401": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205402": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205403": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205501": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205502": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205503": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205601": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205602": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205603": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205701": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205702": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205703": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
@@ -9311,29 +9311,29 @@ var _monsterskill = {
     },
     "800209101": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800209102": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800209103": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800305201": {
         "Key": "Skill01",
-        "Name": "Watchful Meteor",
-        "Desc": "Deals Wind DMG to a single target and has a high chance to inflict Wind Shear.",
+        "Name": "회오리 광선",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 높은 확률로 풍화 상태에 빠뜨린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -9343,8 +9343,8 @@ var _monsterskill = {
     },
     "800305202": {
         "Key": "Skill03",
-        "Name": "Wind Walker",
-        "Desc": "Deals minor Wind DMG to the target and units adjacent to the target, with a chance to inflict Wind Shear.",
+        "Name": "바람을 걷다",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 일정 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -9354,15 +9354,15 @@ var _monsterskill = {
     },
     "800305203": {
         "Key": "Skill04",
-        "Name": "Wind-Twisting Crossbow",
-        "Desc": "Enters the Charge state and locks on to all targets currently suffering Wind Shear. Cast Windfall Storm in the next action.",
+        "Name": "바람을 잡는 활시위",
+        "Desc": "차지 상태에 진입하고 풍화 상태에 빠진 모든 아군을 고정한다. 다음번 행동에 [떨어지는 폭풍]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "800305204": {
         "Key": "Skill05",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
+        "Name": "떨어지는 폭풍",
+        "Desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -9373,8 +9373,8 @@ var _monsterskill = {
     },
     "800305205": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Storm Cyclone",
-        "Desc": "Slightly increases ATK after attacking a target afflicted with Wind Shear. This buff is dispelled upon Weakness Break.",
+        "Name": "폭풍 사이클론",
+        "Desc": "풍화 상태에 빠진 아군을 공격한 후 자신의 공격력이 소폭 증가한다. 약점을 격파당할 시 해당 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -9388,15 +9388,15 @@ var _monsterskill = {
     },
     "800305206": {
         "Key": "Skill06",
-        "Name": "Windfall Storm",
-        "Desc": "Deals Wind DMG to targets afflicted with Wind Shear. This ability fails if no one on the target team suffers Wind Shear.",
+        "Name": "떨어지는 폭풍",
+        "Desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
         "P": "",
         "SP": 10.0
     },
     "801301301": {
         "Key": "Skill01",
-        "Name": "Unreal Projection",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "허실의 투영",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -9406,8 +9406,8 @@ var _monsterskill = {
     },
     "801301302": {
         "Key": "Skill02",
-        "Name": "Rule of Force",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "침략의 폭력",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -9417,8 +9417,8 @@ var _monsterskill = {
     },
     "801301303": {
         "Key": "Skill03",
-        "Name": "War Trample",
-        "Desc": "Deals minor Quantum DMG to a single target and units adjacent to the target.",
+        "Name": "전쟁의 유린",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -9428,16 +9428,16 @@ var _monsterskill = {
     },
     "801301304": {
         "Key": "Skill04",
-        "Name": "Spiral Arrow",
-        "Desc": "Locks on to a single target. Cast End of Bow to this target in the next action.",
+        "Name": "나선형 화살",
+        "Desc": "단일 아군을 고정하고 다음번 행동이 해당 목표에게 [활의 종결]을 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum"
     },
     "801301305": {
         "Key": "Skill05",
-        "Name": "End of Bow",
-        "Desc": "Deals massive Quantum DMG to a single target, with a high chance to inflict Entanglement.",
+        "Name": "활의 종결",
+        "Desc": "지정된 단일 아군에게 대량의 양자 속성 피해를 가하며, 피격된 아군은 높은 확률로 얽힘 상태에 빠진다",
         "P": "1",
         "SP": 25.0,
         "Elem": "Quantum",
@@ -9450,8 +9450,8 @@ var _monsterskill = {
     },
     "300203001": {
         "Key": "Skill01",
-        "Name": "Drink Invite",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "시음 초대",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -9465,8 +9465,8 @@ var _monsterskill = {
     },
     "300203002": {
         "Key": "Skill02",
-        "Name": "Libation of Sweetness",
-        "Desc": "Upon taking a killing blow, deals Physical DMG to adjacent friendly units, increases their SPD, and inflicts them with Bleed.",
+        "Name": "달콤함의 해방",
+        "Desc": "치명적인 공격을 받을 시 인접한 적에게 물리 속성 피해를 가하고, 속도를 증가시키며 열상 상태에 빠트린다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -9480,113 +9480,113 @@ var _monsterskill = {
     },
     "800205801": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205802": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205803": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800205901": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205902": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800205903": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800210001": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800210002": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800210003": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800210101": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800210102": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800210103": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "800210201": {
         "Key": "Skill01",
-        "Name": "S—S—S—Scared",
-        "Desc": "The Trotter got spooked and will flee in 2 turns.",
+        "Name": "무… 무서워",
+        "Desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800210202": {
         "Key": "Skill02",
-        "Name": "Run... Run!",
-        "Desc": "The Treasure Trotter is panicking and will flee in 1 turn.",
+        "Name": "도… 도망쳐",
+        "Desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
         "P": "1",
         "SP": 0
     },
     "800210203": {
         "Key": "Skill03",
-        "Name": "Phew... Escaped",
-        "Desc": "The Trotter flees in an instant.",
+        "Name": "후… 도망쳤다",
+        "Desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
         "P": "1",
         "SP": 0
     },
     "300203003": {
         "Key": "SkillP01",
-        "Name": "Hearty Revelry",
-        "Desc": "Upon being attacked or taking DMG from DoT effects, gains a stack of SoulGlad Revel. Each stack increases DMG dealt.",
+        "Name": "상쾌",
+        "Desc": "피격되거나 지속 피해를 받을 경우 중첩 가능한 [황홀한 솔글래드] 1스택을 획득한다. [황홀한 솔글래드] 스택 수가 높을수록 가하는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -9598,8 +9598,8 @@ var _monsterskill = {
     },
     "302401001": {
         "Key": "Skill01",
-        "Name": "Piety",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "경건",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -9612,8 +9612,8 @@ var _monsterskill = {
     },
     "302401002": {
         "Key": "Skill02",
-        "Name": "Imbue Devotion",
-        "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "Name": "더해가는 경건",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -9628,8 +9628,8 @@ var _monsterskill = {
     },
     "302401003": {
         "Key": "Skill03",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "Name": "창과 방패",
+        "Desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -9640,8 +9640,8 @@ var _monsterskill = {
     },
     "302401004": {
         "Key": "Skill04",
-        "Name": "Soul of Tenacity",
-        "Desc": "Casts a Soul of Beauty from one of the statues and causes the ability of the statue that cast the soul to be enhanced.",
+        "Name": "강인한 영혼",
+        "Desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
         "P": "1 2",
         "SP": 0,
         "Threat": true,
@@ -9654,8 +9654,8 @@ var _monsterskill = {
     },
     "302401005": {
         "Key": "Skill05",
-        "Name": "Hymn of Gorgeous Courage",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "미(美)의 용기 찬가",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -9669,15 +9669,15 @@ var _monsterskill = {
     },
     "302401007": {
         "Key": "Skill07",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "Name": "창과 방패",
+        "Desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
         "P": "",
         "SP": 0
     },
     "202302101": {
         "Key": "Skill01",
-        "Name": "Simian Strike",
-        "Desc": "Deals Quantum DMG to a single target.",
+        "Name": "잔나비 공격",
+        "Desc": "단일 아군에게 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -9697,8 +9697,8 @@ var _monsterskill = {
     },
     "202302102": {
         "Key": "Skill02",
-        "Name": "Wrathful Roar",
-        "Desc": "Locks onto a random target. Whenever any target uses their Skill, they will become the new lock-on target, and this unit gains 1 stack of Gusto. The next time this unit uses Simian Strike, consume all current Gusto stacks and increase this unit's ATK based on the number of stacks consumed. Accumulated Gusto stacks will be cleared when this unit has its Weakness Broken.",
+        "Name": "노호",
+        "Desc": "랜덤 단일 아군을 고정한다. 아군이 전투 스킬을 발동할 때마다 고정 대상이 마지막으로 전투 스킬을 발동한 아군으로 전환되며 [원기]가 1스택 증가한다. 다음번에 [잔나비 공격]을 발동할 때 모든 [원기]가 소모되고, [원기] 수량에 따라 공격력이 증가한다. 약점이 격파되면 누적된 [원기]가 소실된다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -9719,8 +9719,8 @@ var _monsterskill = {
     },
     "202302104": {
         "Key": "Skill05",
-        "Name": "Simian Howl",
-        "Desc": "Deals minor Quantum DMG to all targets.",
+        "Name": "잔나비의 울음",
+        "Desc": "모든 아군에게 소량의 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -9740,8 +9740,8 @@ var _monsterskill = {
     },
     "202303101": {
         "Key": "Skill01",
-        "Name": "Rite of Great Arbor Metamorphosis",
-        "Desc": "Continuously deal Wind DMG to a random target, with a high chance to cause Wind Shear.",
+        "Name": "신수 환생 의식",
+        "Desc": "연속으로 랜덤 단일 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
@@ -9761,8 +9761,8 @@ var _monsterskill = {
     },
     "202303102": {
         "Key": "Skill02",
-        "Name": "Guiding Vulturnus",
-        "Desc": "Deals Wind DMG to a target and its adjacent targets, with a high chance to cause Wind Shear.",
+        "Name": "인도의 바람",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -9782,8 +9782,8 @@ var _monsterskill = {
     },
     "202303103": {
         "Key": "Skill03",
-        "Name": "Arboreal Thorns",
-        "Desc": "Deals Wind DMG to a single target, with a high chance to cause Wind Shear.",
+        "Name": "신수 가시",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -9803,8 +9803,8 @@ var _monsterskill = {
     },
     "202303104": {
         "Key": "Skill05",
-        "Name": "Black Prana's Snare",
-        "Desc": "Has a high chance for all targets to become afflicted with Prana-Siphon.",
+        "Name": "현기서신",
+        "Desc": "높은 확률로 모든 아군을 [영혼 흡취] 상태에 빠뜨린다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -9820,8 +9820,8 @@ var _monsterskill = {
     },
     "202303105": {
         "Key": "SkillP01",
-        "Name": "Vitals Drained",
-        "Desc": "When attacking targets in the Prana-Siphon state, the DMG dealt by this attack will be converted to the extent of Max HP reduced by Prana-Siphon, and refresh Prana-Siphon's duration. Prana-Siphon can reduce Max HP by up to 50%.",
+        "Name": "생기 허약",
+        "Desc": "[영혼 흡취] 상태의 목표 공격 시, 이번 공격으로 가하는 피해가 [영혼 흡취]로 감소하는 HP 최대치로 전환되고, [영혼 흡취] 지속 시간이 갱신된다. [영혼 흡취]는 회복 가능한 HP 최대치를 최고 50% 감소시킨다",
         "P": "1",
         "SP": 0,
         "Elem": "Wind",
@@ -9832,8 +9832,8 @@ var _monsterskill = {
     },
     "301402001": {
         "Key": "Skill01",
-        "Name": "Funereal Kiss",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "장례의 입맞춤",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -9846,8 +9846,8 @@ var _monsterskill = {
     },
     "301402002": {
         "Key": "Skill02",
-        "Name": "Sunken Rain",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "죽음의 검은 비",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -9860,8 +9860,8 @@ var _monsterskill = {
     },
     "301402003": {
         "Key": "Skill03",
-        "Name": "Biting Obituary",
-        "Desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+        "Name": "날카로운 추도사",
+        "Desc": "자신이 가하는 피해를 대폭 증가시킨다. 지속 시간: 1턴. 약점 격파 상태에 빠지면 해제된다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -9874,8 +9874,8 @@ var _monsterskill = {
     },
     "301402004": {
         "Key": "Skill04",
-        "Name": "Fading Radiance",
-        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "Name": "빛의 소멸",
+        "Desc": "[일몰] 상태에 진입한다. 아군이 일반 공격, 전투 스킬, 필살기를 발동할 때마다 1스택 중첩되며, [일몰]이 3스택까지 중첩되면 직전에 행동한 아군에게 즉시 [소실된 황혼의 색채]를 발동한다. [소실된 황혼의 색채]를 1회 발동하거나 약점이 격파되면 해당 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -9885,8 +9885,8 @@ var _monsterskill = {
     },
     "301402005": {
         "Key": "Skill05",
-        "Name": "Losing Eventide Light",
-        "Desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+        "Name": "소실된 황혼의 색채",
+        "Desc": "직전에 일반 공격, 전투 스킬, 필살기를 발동한 아군 1명에게 즉시 치명적인 공격을 발동하여 [꿈의 죽음] 상태에 빠뜨린다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -9902,8 +9902,8 @@ var _monsterskill = {
     },
     "301402006": {
         "Key": "Skill06",
-        "Name": "Go Into That Good Night",
-        "Desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+        "Name": "어두운 밤 속으로",
+        "Desc": "[드리워지는 밤의 장막] 상태에 진입하고 모든 아군의 에너지를 회복한다. 상태가 지속되는 동안 가장 먼저 행동한 아군 캐릭터 2명을 고정한다. 다음번 행동 시 [물이 물에 사라지듯]을 사용한다",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -9913,8 +9913,8 @@ var _monsterskill = {
     },
     "301402007": {
         "Key": "Skill07",
-        "Name": "Watery Dissolution",
-        "Desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+        "Name": "물이 물에 사라지듯",
+        "Desc": "고정된 모든 아군에게 치명적인 공격을 즉시 발동하여 [꿈의 죽음] 상태에 빠뜨린다. 고정된 목표가 없을 경우 랜덤 아군 2명에게 치명적인 공격을 발동하고 [꿈의 죽음] 상태에 빠뜨린다",
         "P": "2",
         "SP": 0,
         "Threat": true
@@ -9931,8 +9931,8 @@ var _monsterskill = {
     },
     "301402009": {
         "Key": "PassiveSkill02",
-        "Name": "Sad True Lover Never Find My Grave",
-        "Desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+        "Name": "슬픈 참사랑이 추모할 수 없는 곳",
+        "Desc": "아군이 [꿈의 죽음] 상태에 빠질 때마다 대응하는 [영면의 묘비] 1개를 소환한다. 모든 아군이 [꿈의 죽음] 상태에 빠지거나 전투 불능 상태일 경우 전투에 실패한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -9978,8 +9978,8 @@ var _monsterskill = {
     },
     "800304202": {
         "Key": "Skill02",
-        "Name": "Fleeting Gilded Spikes",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "세월의 금가시",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -9992,8 +9992,8 @@ var _monsterskill = {
     },
     "800304203": {
         "Key": "Skill03",
-        "Name": "Fleeting Punishment",
-        "Desc": "Deals massive Imaginary DMG to a single target.",
+        "Name": "세월의 견벌",
+        "Desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -10006,8 +10006,8 @@ var _monsterskill = {
     },
     "800304205": {
         "Key": "Skill04",
-        "Name": "Liberation of the Golden Age",
-        "Desc": "Deals successive minor Imaginary DMG to a random target. The number of attacks is equal to the Gauge Recollection stacks remaining. If there is no Gauge Recollection, this ability will fail.",
+        "Name": "황금 시대의 해방",
+        "Desc": "연속으로 임의의 단일 아군에게 소량의 허수 속성 피해를 가하며, 가하는 피해 횟수는 자신의 남은 [추억의 눈금] 스택 수와 일치한다. [추억의 눈금]이 없을 경우 스킬 발동에 실패한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -10024,8 +10024,8 @@ var _monsterskill = {
     },
     "800304206": {
         "Key": "PassiveSkill01",
-        "Name": "Fleeting Veil",
-        "Desc": "Slightly reduces DMG received from Basic ATKs, Skills, Ultimates, and follow-up attacks, with a small chance to inflict Imprisonment on the target attacked by Decaying Shadow.",
+        "Name": "세월의 베일",
+        "Desc": "자신이 받는 일반 공격, 전투 스킬, 필살기, 추가 공격 피해가 소폭 감소하고 낮은 확률로 잠식자의 그림자의 공격에 피격당한 아군 대상이 속박 상태에 빠진다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10039,8 +10039,8 @@ var _monsterskill = {
     },
     "800304204": {
         "Key": "Skill05",
-        "Name": "Binding of the Golden Age",
-        "Desc": "Enters the Charge state and gains 9 Gauge Recollection stacks. Casts Liberation of the Golden Age in the next action. Every time this unit is attacked, lose 1 stack of Gauge Recollection.",
+        "Name": "황금 시대의 구속",
+        "Desc": "자신은 차지 상태에 진입하고 [추억의 눈금]을 9스택 획득한다. 다음번 행동은 모든 아군에게 [황금 시대의 해방]을 발동한다. 피격 후마다 [추억의 눈금]을 1스택씩 잃는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10049,15 +10049,15 @@ var _monsterskill = {
     },
     "800304207": {
         "Key": "Skill06",
-        "Name": "Liberation of the Golden Age",
+        "Name": "황금 시대의 해방",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "200203002": {
         "Key": "Skill01",
-        "Name": "Sawing Evil",
-        "Desc": "Deals minor Physical DMG to a single target and has a high chance to inflict Reverberation.",
+        "Name": "거악(鋸惡)",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가하고 피격된 아군을 높은 확률로 [진탕] 상태에 빠트린다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -10072,8 +10072,8 @@ var _monsterskill = {
     },
     "200203101": {
         "Key": "Skill01",
-        "Name": "Sawing Evil",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "거악(鋸惡)",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -10088,8 +10088,8 @@ var _monsterskill = {
     },
     "802401101": {
         "Key": "Skill01",
-        "Name": "Time to Battle",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict 2 stacks of Wind Shear.",
+        "Name": "작전 시간",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 2스택의 풍화 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Wind",
@@ -10122,8 +10122,8 @@ var _monsterskill = {
     },
     "802401102": {
         "Key": "Skill02",
-        "Name": "War Gear",
-        "Desc": "Deals minor Wind DMG to a single target. If the target is currently suffering from Wind Shear, Wind Shear immediately causes DMG 1 time.",
+        "Name": "전쟁 병기",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다. 피격된 아군이 풍화 상태면 바로 풍화 피해를 1회 가한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Wind",
@@ -10139,8 +10139,8 @@ var _monsterskill = {
     },
     "802401103": {
         "Key": "Skill03",
-        "Name": "Cyclonic Swarm",
-        "Desc": "Deals Wind DMG to all targets, with a high chance to cause Wind Shear.",
+        "Name": "허리케인",
+        "Desc": "모든 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Wind",
@@ -10158,29 +10158,29 @@ var _monsterskill = {
     },
     "802401104": {
         "Key": "Skill04",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "Name": "증식",
+        "Desc": "완전체 칩충 떼를 증식한다",
         "P": "1 2",
         "SP": 0
     },
     "802401111": {
         "Key": "Skill10",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "Name": "증식",
+        "Desc": "완전체 칩충 떼를 증식한다",
         "P": "",
         "SP": 0
     },
     "802401105": {
         "Key": "Skill05",
-        "Name": "Ready Order",
-        "Desc": "Enters the Charge state. Uses Swarm Onslaught for the next action.",
+        "Name": "지휘 준비",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [곤충 떼 급습]을 발동한다",
         "P": "2",
         "SP": 0
     },
     "802401106": {
         "Key": "Skill06",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
+        "Name": "곤충 떼 급습",
+        "Desc": "필드 위의 모든 완전체 칩충 떼의 제어류 디버프 상태와 약점 격파 상태를 해제하고, 아군에게 바람 속성 피해를 가하며, 아군이 피격될 때마다 높은 확률로 1스택의 풍화 상태에 빠지게 한다",
         "P": "2",
         "SP": 10.0,
         "Elem": "Wind",
@@ -10199,16 +10199,16 @@ var _monsterskill = {
     },
     "802401107": {
         "Key": "Skill07",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
+        "Name": "곤충 떼 급습",
+        "Desc": "필드 위의 모든 완전체 칩충 떼의 제어류 디버프 상태와 약점 격파 상태를 해제하고, 아군에게 바람 속성 피해를 가하며, 아군이 피격될 때마다 높은 확률로 1스택의 풍화 상태에 빠지게 한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Wind"
     },
     "802401108": {
         "Key": "PassiveSkill01",
-        "Name": "Transmission Pheromone",
-        "Desc": "For every True Stings spawned on the field, all True Stings gain 1 stack of DMG Boost. Only 1 Transmission Pheromone can take effect in battle at a time.",
+        "Name": "계승 페로몬",
+        "Desc": "필드 위에 완전체 칩충 곤충 떼를 1개 증식할 때마다 모든 완전체 칩충 떼가 피해 증가를 1스택 획득한다. [계승 페로몬] 효과는 필드 내 1개만 적용될 수 있다",
         "P": "",
         "SP": 0,
         "Status": [
@@ -10221,8 +10221,8 @@ var _monsterskill = {
     },
     "802401109": {
         "Key": "PassiveSkill02",
-        "Name": "Entomon Eulogy",
-        "Desc": "When receiving a killing blow, deals Wind DMG to all friendly units, with a high chance to slightly increase their DMG received.",
+        "Name": "칩충의 망어(亡語)",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 바람 속성 피해를 주며 높은 확률로 피격된 적이 받는 피해가 소폭 증가한다",
         "P": "2",
         "SP": 0,
         "Elem": "Wind",
@@ -10240,22 +10240,22 @@ var _monsterskill = {
     },
     "301203001": {
         "Key": "Skill01",
-        "Name": "Slumber Awakening",
-        "Desc": "After Sombrous Sepulcher receives a killing blow, dispels Morbid Dream from the corresponding target, restoring their HP and regenerating Energy.",
+        "Name": "고요히 깨어난 영면",
+        "Desc": "영면의 묘비가 치명적인 공격을 받으면 대응하는 아군의 [꿈의 죽음] 상태가 해제되고 HP와 에너지가 회복된다",
         "P": "1",
         "SP": 0
     },
     "301203002": {
         "Key": "Skill02",
-        "Name": "Temporal Departure",
-        "Desc": "Sombrous Sepulcher will not take action.",
+        "Name": "모든 지나간 시간",
+        "Desc": "영면의 묘비는 행동하지 않는다",
         "P": "",
         "SP": 0
     },
     "301203003": {
         "Key": "SkillP01",
-        "Name": "Eternal Continuation",
-        "Desc": "Sombrous Sepulcher has a fixed amount of HP bars. Each time it is attacked, Weakness Broken, or receives DMG from DoT, 1 bar of HP will be depleted.",
+        "Name": "계속 이어지는 영원",
+        "Desc": "영면의 묘비는 고정 칸의 HP를 보유한다. 공격을 받거나, 약점이 격파되거나, 지속 피해를 받을 때마다 HP가 1칸 차감된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10272,8 +10272,8 @@ var _monsterskill = {
     },
     "302102001": {
         "Key": "Skill01",
-        "Name": "Honors of the Red Queen",
-        "Desc": "Applies 1 stack of DMG Boost to enemy Argenti. When in the Soulfreed state, increases DMG Boost stacks.",
+        "Name": "핏빛 여왕의 수훈",
+        "Desc": "적 아젠티에게 중첩 가능한 피해 증가 효과를 1스택 부여한다. [영혼 해방] 상태에서 부여하는 피해 증가 효과 스택 수가 증가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10288,8 +10288,8 @@ var _monsterskill = {
     },
     "302102002": {
         "Key": "SkillP01",
-        "Name": "Stone of Plummeting Foundation",
-        "Desc": "When receiving a killing blow, applies 1 stack of DMG Boost to the attacker. When in the Soulfreed state, increases DMG Boost stacks.",
+        "Name": "꽃과 별의 계단",
+        "Desc": "치명적인 공격을 받으면 공격자에게 중첩 가능한 피해 증가 효과를 1스택 부여한다. [영혼 해방] 상태에서 부여하는 피해 증가 효과 스택 수가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10301,8 +10301,8 @@ var _monsterskill = {
     },
     "302103001": {
         "Key": "Skill01",
-        "Name": "So Cometh Beauty's Knight",
-        "Desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the Soulfreed state.",
+        "Name": "미(美)의 기사의 당도",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다. [영혼 해방] 상태에서 가하는 피해가 증가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -10317,8 +10317,8 @@ var _monsterskill = {
     },
     "302103002": {
         "Key": "SkillP01",
-        "Name": "Amor of Destined Death",
-        "Desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the Soulfreed state.",
+        "Name": "죽은 운명의 정취",
+        "Desc": "치명적인 공격을 받으면 모든 적에게 물리 속성 피해를 가한다. [영혼 해방] 상태에서 가하는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -10331,8 +10331,8 @@ var _monsterskill = {
     },
     "302104001": {
         "Key": "Skill01",
-        "Name": "Diadem of the Stale",
-        "Desc": "Applies a Barrier to enemy Argenti. Applies Barriers to all friendly units while in the Soulfreed state.",
+        "Name": "수호의 면류관",
+        "Desc": "적 아젠티에게 배리어를 부여한다. [영혼 해방] 상태에서 모든 적에게 배리어를 부여한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10341,8 +10341,8 @@ var _monsterskill = {
     },
     "302104002": {
         "Key": "SkillP01",
-        "Name": "Imitation of Alacritous Desire",
-        "Desc": "When receiving a killing blow, applies a Barrier to the attacker. Applies Barriers to all targets while in the Soulfreed state.",
+        "Name": "신속한 욕망 모사",
+        "Desc": "치명적인 공격을 받으면 공격자에게 배리어를 부여한다. [영혼 해방] 상태에서 모든 아군에게 배리어를 부여한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10351,8 +10351,8 @@ var _monsterskill = {
     },
     "300201001": {
         "Key": "Skill01",
-        "Name": "Surprise Variety Show",
-        "Desc": "Regenerates Energy for a target. This ability can only be used while under the Surprise Channel state.",
+        "Name": "서프라이즈 예능",
+        "Desc": "지정된 단일 아군의 에너지를 회복시킨다. [서프라이즈 채널] 상태에서만 사용할 수 있다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10361,8 +10361,8 @@ var _monsterskill = {
     },
     "300201002": {
         "Key": "Skill02",
-        "Name": "Startling Broadcast",
-        "Desc": "Deals minor Quantum DMG to all targets and causes all targets' Energy to be reduced. This ability can only be used while in the Fright Channel state.",
+        "Name": "호러 방송",
+        "Desc": "모든 아군에게 소량의 양자 속성 피해를 가하고 모든 아군의 에너지를 감소시킨다. [호러 채널] 상태에서만 사용할 수 있다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -10376,8 +10376,8 @@ var _monsterskill = {
     },
     "300201003": {
         "Key": "Skill03",
-        "Name": "Channel Switch",
-        "Desc": "Switches the Surprise Channel status to the Fright Channel status.",
+        "Name": "채널 변경",
+        "Desc": "[서프라이즈 채널] 상태를 [호러 채널] 상태로 변경한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10387,15 +10387,15 @@ var _monsterskill = {
     },
     "300201004": {
         "Key": "SkillP01",
-        "Name": "Channel Crossover",
-        "Desc": "After being attacked, this unit will switch from the Surprise Channel status to the Fright Channel status, or vice versa.",
+        "Name": "혼선",
+        "Desc": "피격 후 [서프라이즈 채널] 상태에서 [호러 채널] 상태로 변경하거나 [호러 채널] 상태에서 [서프라이즈 채널] 상태로 변경된다",
         "P": "1",
         "SP": 0
     },
     "802203001": {
         "Key": "Skill01",
-        "Name": "Horn Clash",
-        "Desc": "Deals Quantum DMG to a single target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+        "Name": "뿔 공격",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가한다. 얽힘 효과를 지닌 목표를 우선 공격하며 얽힘 1회를 추가로 중첩한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -10405,8 +10405,8 @@ var _monsterskill = {
     },
     "802203002": {
         "Key": "PassiveSkill01",
-        "Name": "Decay Eulogy",
-        "Desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG received.",
+        "Name": "침식의 망어(亡語)",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 양자 속성 피해를 가하며 피격된 적이 받는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Quantum",
@@ -10421,8 +10421,8 @@ var _monsterskill = {
     },
     "802501001": {
         "Key": "Skill01",
-        "Name": "Swarm King Cannon",
-        "Desc": "Deals Quantum DMG to a single target",
+        "Name": "충왕포",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -10432,8 +10432,8 @@ var _monsterskill = {
     },
     "802501002": {
         "Key": "Skill02",
-        "Name": "Radiating Venom",
-        "Desc": "Deals Quantum DMG to a single target, with a high chance to inflict Entanglement. Also summons 1 Gnaw Sting.",
+        "Name": "분열독",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 피격된 아군을 높은 확률로 얽힘 상태에 빠뜨린다. 동시에 [침식 칩충]을 1마리 소환한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Quantum",
@@ -10447,8 +10447,8 @@ var _monsterskill = {
     },
     "802501003": {
         "Key": "Skill03",
-        "Name": "Pyrolysis Death Beam",
-        "Desc": "Deals Quantum DMG to a single target and units adjacent to the target.",
+        "Name": "열분해 광선",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 양자 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -10469,8 +10469,8 @@ var _monsterskill = {
     },
     "802501005": {
         "Key": "Skill04",
-        "Name": "Carapace of Begotten Spawn",
-        "Desc": "Enters the Multiply state until the next action. During this time, DMG taken is greatly reduced, and each attack taken summons a Gnaw Sting. If this unit is Weakness Broken while in the Multiply state, it will reduce all friendly units' Toughness by an amount equal to this unit's Max Toughness and increase the DMG taken by all other friendly units besides the target themselves.",
+        "Name": "번식하는 충갑",
+        "Desc": "다음 행동까지 [증식] 상태에 진입한다. 그동안 입는 피해량이 대폭 감소하고 공격을 받을 때마다 [침식 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10484,8 +10484,8 @@ var _monsterskill = {
     },
     "802501006": {
         "Key": "Skill06",
-        "Name": "Ovum of Collapsed Star",
-        "Desc": "Deals massive Quantum DMG to all targets.",
+        "Name": "부서진 별의 알",
+        "Desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Quantum",
@@ -10496,8 +10496,8 @@ var _monsterskill = {
     },
     "802501007": {
         "Key": "Skill05",
-        "Name": "Carapace of Nurtured Disaster",
-        "Desc": "Charges and enters the Multiply state until the next action, whereupon Ovum of Collapsed Star will be used on all targets. During the Multiply state, DMG received is greatly reduced, and each attack taken will cause a Gnaw Sting and/or Lesser Sting to be summoned. If this unit is Weakness Broken while in the Multiply state, it will reduce all friendly units' Toughness by an amount equal to this unit's Max Toughness and increase the DMG taken by all other friendly units besides the target themselves.",
+        "Name": "재난을 낳는 충갑",
+        "Desc": "차지 후 다음 행동까지 [증식] 상태에 진입한다. 다음 행동 시 모든 아군에게 [부서진 별의 알]을 발동한다. 상태 지속 기간에 받는 피해가 대폭 감소하며, 공격을 받을 때마다 [침식 칩충] 또는 [불완전 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -10533,8 +10533,8 @@ var _monsterskill = {
     },
     "202401201": {
         "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+        "Name": "꽃자루 • 소슬바람",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -10543,8 +10543,8 @@ var _monsterskill = {
     },
     "202401202": {
         "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+        "Name": "꽃자루 • 담황색 잎",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -10553,8 +10553,8 @@ var _monsterskill = {
     },
     "202401203": {
         "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+        "Name": "꽃자루 • 무성한 꽃",
+        "Desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -10563,8 +10563,8 @@ var _monsterskill = {
     },
     "202401204": {
         "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+        "Name": "꽃자루 • 탐스러운 과실",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -10573,8 +10573,8 @@ var _monsterskill = {
     },
     "202401205": {
         "Key": "Skill05",
-        "Name": "Wavering Bleat",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "울부짖음",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Elec",
@@ -10587,8 +10587,8 @@ var _monsterskill = {
     },
     "202401206": {
         "Key": "Skill06",
-        "Name": "Caress of Wind",
-        "Desc": "Deals Wind DMG to all targets.",
+        "Name": "부드러운 바람",
+        "Desc": "모든 아군에게 바람 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Wind",
@@ -10601,8 +10601,8 @@ var _monsterskill = {
     },
     "202401207": {
         "Key": "Skill07",
-        "Name": "Hardy Leaf Sheath",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Name": "교란",
+        "Desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
         "P": "3",
         "SP": 0,
         "Status": [
@@ -10615,8 +10615,8 @@ var _monsterskill = {
     },
     "202401208": {
         "Key": "Skill08",
-        "Name": "Flamboyant Gore",
-        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals massive Lightning DMG to all targets. Deals more damage for every Ambrosial Arbor Branch on the field. After the ability is used, removes all Twigs of Lavish Fruits on the field.",
+        "Name": "반룡촉",
+        "Desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
         "P": "3",
         "SP": 20.0,
         "Elem": "Elec",
@@ -10635,8 +10635,8 @@ var _monsterskill = {
     },
     "202401209": {
         "Key": "Skill09",
-        "Name": "Everlife",
-        "Desc": "Immediately restores HP and gains 1 stack of Synwood Renewal.",
+        "Name": "영생",
+        "Desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
         "P": "2",
         "SP": 0,
         "Status": [
@@ -10649,8 +10649,8 @@ var _monsterskill = {
     },
     "202401210": {
         "Key": "Skill10",
-        "Name": "Pedicel: Ivy Allure",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 덩굴 유인",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10660,8 +10660,8 @@ var _monsterskill = {
     },
     "202401211": {
         "Key": "Skill11",
-        "Name": "Pedicel: Willow Sprig",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf.\"",
+        "Name": "꽃자루 • 버드나무 가지",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10671,8 +10671,8 @@ var _monsterskill = {
     },
     "202401212": {
         "Key": "Skill12",
-        "Name": "Pedicel: Hazel Lush",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" 1 Ambrosial Arbor Branch \"Twig of Wintry Wind,\" and 1 Ambrosial Arbor Branch \"Twig of Glorious Blooms.\"",
+        "Name": "꽃자루 • 무성한 초목",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -10684,8 +10684,8 @@ var _monsterskill = {
     },
     "202401213": {
         "Key": "Skill13",
-        "Name": "Pedicel: Entwined Vines",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Lavish Fruits,\" 1 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" and 1 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 뒤엉킨 덩굴",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -10697,8 +10697,8 @@ var _monsterskill = {
     },
     "202401214": {
         "Key": "Skill14",
-        "Name": "Vigor Overflow",
-        "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases slightly.",
+        "Name": "생기 충만",
+        "Desc": "풍요 현록이 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "Status": [
@@ -10712,8 +10712,8 @@ var _monsterskill = {
     },
     "100202101": {
         "Key": "Skill01",
-        "Name": "Shovel Attack",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "삽 공격",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -10723,8 +10723,8 @@ var _monsterskill = {
     },
     "100202102": {
         "Key": "Skill02",
-        "Name": "Inspire",
-        "Desc": "Increases a friendly unit's ATK and causes them to act immediately.",
+        "Name": "격려",
+        "Desc": "지정된 단일 적의 공격력이 증가하고 즉시 행동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10735,8 +10735,8 @@ var _monsterskill = {
     },
     "201302101": {
         "Key": "Skill01",
-        "Name": "Adjudicate",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "판별",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -10749,8 +10749,8 @@ var _monsterskill = {
     },
     "201302102": {
         "Key": "Skill02",
-        "Name": "Subdue",
-        "Desc": "Deals Physical DMG to a single target and has a high chance to inflict Reverberation on the target. After targets afflicted with Reverberation receive an attack, they enter the Strong Reverberation state and then have the Reverberation state dispelled. Targets with Strong Reverberation cannot take action.",
+        "Name": "진혼",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하고 피격된 아군을 높은 확률로 [진탕] 상태에 빠트린다. [진탕] 상태의 목표가 피격되면 [강렬한 진탕] 상태에 빠지고 [진탕] 상태가 해제된다. [강렬한 진탕] 상태의 목표는 행동할 수 없다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -10769,8 +10769,8 @@ var _monsterskill = {
     },
     "201302103": {
         "Key": "Skill03",
-        "Name": "Revert Yin and Yang",
-        "Desc": "Deals Physical DMG to all targets and has a chance to inflict Reverberation.",
+        "Name": "음양전화",
+        "Desc": "모든 아군에게 물리 속성 피해를 가하고 피격된 아군을 일정 확률로 [진탕] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -10789,8 +10789,8 @@ var _monsterskill = {
     },
     "201302105": {
         "Key": "SkillP01",
-        "Name": "Soul Warrant",
-        "Desc": "When there are targets afflicted with Strong Reverberation on the field, lock on to those targets and during the next action, use Heaven's Fall on them",
+        "Name": "구혼령",
+        "Desc": "필드 위 아군이 [강렬한 진탕] 상태에 빠지면 해당 목표를 고정하고 다음번 행동은 대상에게 [천공 추락]을 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -10800,16 +10800,16 @@ var _monsterskill = {
     },
     "201302106": {
         "Key": "Skill05",
-        "Name": "Summons Prison Guard",
-        "Desc": "Summons Wraith Warden.",
+        "Name": "옥졸 소집",
+        "Desc": "[명부 무관]을 소환한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys"
     },
     "803301101": {
         "Key": "Skill01",
-        "Name": "Disciplined",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "처분",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -10822,15 +10822,15 @@ var _monsterskill = {
     },
     "803301103": {
         "Key": "Skill02",
-        "Name": "In Training...",
-        "Desc": "Enters the Charge state. Uses Work Culture Shock in the next action.",
+        "Name": "연수 중…",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [기업문화 충격]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "803301104": {
         "Key": "Skill03",
-        "Name": "Work Culture Shock",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "기업문화 충격",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -10844,8 +10844,8 @@ var _monsterskill = {
     },
     "803301105": {
         "Key": "Skill04",
-        "Name": "720-Degree Review",
-        "Desc": "Seizes all Performance Points from all Grunt: Field Personnel and Grunt: Security Personnel.",
+        "Name": "720도 다면 평가",
+        "Desc": "모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]의 [성과 점수]를 빼앗는다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10854,8 +10854,8 @@ var _monsterskill = {
     },
     "803301106": {
         "Key": "Skill05",
-        "Name": "Worst Performer Is Fired",
-        "Desc": "Eliminates 1 Grunt: Field Personnel or Grunt: Security Personnel that does not have Performance Points, and summons a maximum of 4 Grunts: Field Personnel or Grunt: Security Personnel. At the same time, all Grunts: Field Personnel and Grunts: Security Personnel acquire 1 Performance Point.",
+        "Name": "꼴찌 탈락",
+        "Desc": "[성과 점수]가 없는 [일반 직원•현장 요원] 또는 [일반 직원•보안 요원]을 1명 처치하고, [일반 직원•현장 요원] 또는 [일반 직원•보안 요원]을 최대 4명 소환하며, 동시에 필드 위의 모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]이 [성과 점수]를 1개 획득한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10865,8 +10865,8 @@ var _monsterskill = {
     },
     "803301102": {
         "Key": "Skill06",
-        "Name": "Cost Reduction",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "비용절감",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -10879,15 +10879,15 @@ var _monsterskill = {
     },
     "803301107": {
         "Key": "Skill07",
-        "Name": "Worst Performer Is Fired",
-        "Desc": "Eliminates 1 Grunt: Field Personnel or Grunt: Security Personnel that does not have Performance Points, and summons a maximum of 4 Grunts: Field Personnel or Grunt: Security Personnel. At the same time, all Grunts: Field Personnel and Grunts: Security Personnel acquire 1 Performance Point.",
+        "Name": "꼴찌 탈락",
+        "Desc": "[성과 점수]가 없는 [일반 직원•현장 요원] 또는 [일반 직원•보안 요원]을 1명 처치하고, [일반 직원•현장 요원] 또는 [일반 직원•보안 요원]을 최대 4명 소환하며, 동시에 필드 위의 모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]이 [성과 점수]를 1개 획득한다",
         "P": "",
         "SP": 0
     },
     "201301202": {
         "Key": "Skill01",
-        "Name": "Dread",
-        "Desc": "Increases Sanction Rate level and deals minor Imaginary DMG to all targets. Has a high chance to inflict Weaken on the targets.",
+        "Name": "공포",
+        "Desc": "[징벌도] 레벨을 올리고 모든 아군에게 소량의 허수 속성 피해를 가하며, 높은 확률로 아군이 허약 상태에 빠진다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -10906,8 +10906,8 @@ var _monsterskill = {
     },
     "201301203": {
         "Key": "Skill02",
-        "Name": "Restraint",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "저지",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -10920,8 +10920,8 @@ var _monsterskill = {
     },
     "201301204": {
         "Key": "Skill03",
-        "Name": "Enchainment",
-        "Desc": "Deals massive Imaginary DMG to a single target, with a small chance of inflicting Imprisonment.",
+        "Name": "포박",
+        "Desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 주는 동시에 피격된 아군을 낮은 확률로 속박 상태에 빠트린다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -10938,8 +10938,8 @@ var _monsterskill = {
     },
     "201301201": {
         "Key": "SkillP01",
-        "Name": "Farewell Etiquette",
-        "Desc": "The Sanction Rate level increases when your team uses Skills or Ultimates to attack. When the Sanction Rate reaches its level cap, enters Sanction mode and summons Entranced Ingenium: Illumination Dragonfish.",
+        "Name": "고별의 예의",
+        "Desc": "아군이 전투 스킬 혹은 필살기를 발동해 공격 시 [징벌도] 레벨이 누적된다. [징벌도] 레벨이 최고 레벨에 도달하면 즉시 [처벌 모드]에 진입하며, 동시에 [신들린 기교 • 불빛 용물고기]를 소환한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -10951,8 +10951,8 @@ var _monsterskill = {
     },
     "202402001": {
         "Key": "SkillP01",
-        "Name": "Soulsplit",
-        "Desc": "Cannot be selected or attacked directly. Loses some HP when other enemies on the field are eliminated.",
+        "Name": "영력",
+        "Desc": "자신은 선택되거나 피격될 수 없으며 필드 위 적이 처치될 때 HP를 잃는다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10961,8 +10961,8 @@ var _monsterskill = {
     },
     "202402002": {
         "Key": "Skill01",
-        "Name": "Rapid Gambit",
-        "Desc": "Causes all friendly units to immediately take action.",
+        "Name": "빠른 한 수",
+        "Desc": "즉시 모든 적이 행동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10973,15 +10973,15 @@ var _monsterskill = {
     },
     "202402003": {
         "Key": "Skill02",
-        "Name": "Hesitation",
-        "Desc": "Tries to use an ability, but nothing happens.",
+        "Name": "우왕좌왕",
+        "Desc": "스킬을 발동하려 하지만 아무 일도 일어나지 않는다",
         "P": "1",
         "SP": 0
     },
     "300302003": {
         "Key": "Skill03",
-        "Name": "SoulGlad Party",
-        "Desc": "Summons 2 Bubble Hounds.",
+        "Name": "솔글래드 파티",
+        "Desc": "[버블 도그] 2기를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -10991,8 +10991,8 @@ var _monsterskill = {
     },
     "300302004": {
         "Key": "Skill04",
-        "Name": "Celebration Fountain",
-        "Desc": "Enters the Charge stage and gains Toughness Protection. Uses Unlimited Free Drinks during the next action.",
+        "Name": "파티 분수",
+        "Desc": "차지 상태에 진입하고 강인성 보호를 획득한다. 다음번 행동 시 [음료 무한 리필]을 발동한다",
         "P": "1",
         "SP": 0
     },
@@ -11008,8 +11008,8 @@ var _monsterskill = {
     },
     "803401001": {
         "Key": "Skill01",
-        "Name": "Heavy Stakes",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "거액의 베팅",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -11022,8 +11022,8 @@ var _monsterskill = {
     },
     "803401002": {
         "Key": "Skill02",
-        "Name": "Distributed Investment",
-        "Desc": "Deals successive minor Imaginary DMG to random targets.",
+        "Name": "분산 투자",
+        "Desc": "연속으로 임의의 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -11038,8 +11038,8 @@ var _monsterskill = {
     },
     "803401003": {
         "Key": "Skill03",
-        "Name": "Points Fountain",
-        "Desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy.",
+        "Name": "주사위 분수",
+        "Desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다",
         "P": "1 2",
         "SP": 0,
         "Elem": "Imaginary",
@@ -11053,8 +11053,8 @@ var _monsterskill = {
     },
     "803401004": {
         "Key": "Skill04",
-        "Name": "Time For A Bet",
-        "Desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target that is in the Gamble, the target will receive a random number between 1 and 6. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+        "Name": "갬블 타임",
+        "Desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군의 공격을 받을 때마다 목표에게 1~6 중 랜덤 포인트를 준다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -11065,8 +11065,8 @@ var _monsterskill = {
     },
     "803401005": {
         "Key": "Skill05",
-        "Name": "Big Spenders' Mad Party",
-        "Desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+        "Name": "갬블 파티",
+        "Desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 준다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -11079,8 +11079,8 @@ var _monsterskill = {
     },
     "803401006": {
         "Key": "Skill06",
-        "Name": "The Loser's Time Is Over",
-        "Desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+        "Name": "패자 퇴장",
+        "Desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -11095,8 +11095,8 @@ var _monsterskill = {
     },
     "803401007": {
         "Key": "Skill07",
-        "Name": "The Winner Takes It All",
-        "Desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+        "Name": "승자 독식",
+        "Desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -11111,22 +11111,22 @@ var _monsterskill = {
     },
     "803401008": {
         "Key": "Skill08",
-        "Name": "Stratagems' Wagering",
-        "Desc": "Every time a target wins the Gamble, they receive the \"Favored by Fortune\" effect that increases their DMG dealt. Every time a target loses the Gamble, they receive the \"Down on Your Luck\" effect that increases DMG taken.",
+        "Name": "모략의 내기",
+        "Desc": "게임을 진행할 때마다 승리한 아군은 [운수대통] 효과를 획득하고, 가하는 피해가 증가한다. 게임에서 패배한 아군은 [시운불행] 효과를 획득하고, 받는 피해가 증가한다",
         "P": "1 2",
         "SP": 0
     },
     "803203001": {
         "Key": "Skill01",
-        "Name": "Fickle Fortune",
-        "Desc": "Immune to DMG. When this unit is attacked by a target that has entered the Gamble, apply 1 random number (between 1 and 6) to the target.",
+        "Name": "예측 불가한 운명",
+        "Desc": "피해를 받지 않으며, 게임에 진입한 목표의 공격을 받을 시 목표에게 1~6 중 랜덤 포인트를 준다",
         "P": "1",
         "SP": 0
     },
     "200203201": {
         "Key": "Skill01",
-        "Name": "Sawing Evil",
-        "Desc": "Deals minor Physical DMG to a single target and has a high chance to inflict Reverberation on the target. After targets afflicted with Reverberation receive an attack, they enter Strong Reverberation and then have Reverberation dispelled. Targets with Strong Reverberation cannot take action.",
+        "Name": "거악(鋸惡)",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가하고 피격된 아군을 높은 확률로 [진탕] 상태에 빠트린다. [진탕] 상태에서 목표가 피격되면 [강렬한 진탕] 상태에 빠지고 [진탕] 상태가 해제된다. [강렬한 진탕] 상태의 목표는 행동할 수 없다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -11153,8 +11153,8 @@ var _monsterskill = {
     },
     "803301108": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Performance Boost",
-        "Desc": "Receives 1 Performance Point after unleashing an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Name": "업무 성과 향상",
+        "Desc": "공격을 발동할 때마다 [성과 점수]를 1개 획득한다. [성과 점수]는 자신의 약점이 격파될 때 또는 치명적인 공격을 받을 때 공격자에게 빼앗길 수 있다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -11166,8 +11166,8 @@ var _monsterskill = {
     },
     "300301001": {
         "Key": "Skill01",
-        "Name": "Ladle Swirl",
-        "Desc": "Deals Fire DMG to a single target.",
+        "Name": "강력한 뒤집기",
+        "Desc": "단일 아군에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -11180,8 +11180,8 @@ var _monsterskill = {
     },
     "300301002": {
         "Key": "Skill02",
-        "Name": "Tornado Toss",
-        "Desc": "Deals minor Fire DMG to a single target and adjacent targets.",
+        "Name": "토네이도 뒤집기",
+        "Desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -11196,8 +11196,8 @@ var _monsterskill = {
     },
     "300301003": {
         "Key": "Skill06",
-        "Name": "Ignite Stove",
-        "Desc": "Enters the Charge state. In the next action, uses Flaming Stir-Fry if Stove Heating has not reached a certain number of stacks, then clears all Stove Heating stacks.",
+        "Name": "화로 점화",
+        "Desc": "차지 상태에 진입한다. 다음 행동 시 [화로 가열] 스택 수가 일정 수준에 달하지 않으면 [맹렬한 볶기]를 발동하고 모든 [화로 가열] 스택 수가 제거된다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -11207,8 +11207,8 @@ var _monsterskill = {
     },
     "300301004": {
         "Key": "Skill04",
-        "Name": "Flaming Stir-Fry",
-        "Desc": "Deals massive Fire DMG to all targets.",
+        "Name": "맹렬한 볶기",
+        "Desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
@@ -11222,8 +11222,8 @@ var _monsterskill = {
     },
     "300301005": {
         "Key": "Skill05",
-        "Name": "Kitchen Mishap",
-        "Desc": "After entering the Charge state, deals massive Fire DMG to all friendly units and decreases this unit's DEF once Stove Heating has a certain number of stacks. Then, clears all Stove Heating stacks.",
+        "Name": "주방 사고",
+        "Desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -11236,8 +11236,8 @@ var _monsterskill = {
     },
     "300301006": {
         "Key": "Skill03",
-        "Name": "Flame-Forged Feast",
-        "Desc": "While not under the Charge state, upon reaching a certain number of Stove Heating stacks, immediately takes action and uses Ignite Stove.",
+        "Name": "불에서 탄생한 최상의 요리",
+        "Desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 점화]를 발동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11246,8 +11246,8 @@ var _monsterskill = {
     },
     "300301007": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Inferno Stove",
-        "Desc": "When attacking, this unit has a chance to Slow the target. When this unit is attacked or takes DoT, gains 1 stack of Stove Heating.",
+        "Name": "맹화 화로",
+        "Desc": "자신이 공격할 시 일정 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -11263,22 +11263,22 @@ var _monsterskill = {
     },
     "300204001": {
         "Key": "Skill01",
-        "Name": "Set Alarm",
-        "Desc": "Enters the Charge state. Uses Wake-Up Alarm for the next action.",
+        "Name": "알람 예약",
+        "Desc": "차지 상태에 진입하며, 다음번 행동 시 [기상 알람]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "300204002": {
         "Key": "Skill02",
-        "Name": "Wake-Up Alarm",
-        "Desc": "Causes all friendly units apart from this unit to immediately take action.",
+        "Name": "기상 알람",
+        "Desc": "자신을 제외한 모든 적이 즉시 행동하게 한다",
         "P": "1",
         "SP": 0
     },
     "300204003": {
         "Key": "Skill03",
-        "Name": "Wake-Up Punch",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "잠을 깨우는 펀치",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11291,8 +11291,8 @@ var _monsterskill = {
     },
     "301202001": {
         "Key": "Skill03",
-        "Name": "Structural Deviation",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "거부",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11305,8 +11305,8 @@ var _monsterskill = {
     },
     "301202002": {
         "Key": "SkillP01",
-        "Name": "Aegis of the Unyielding",
-        "Desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+        "Name": "단단한 방패",
+        "Desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -11320,8 +11320,8 @@ var _monsterskill = {
     },
     "302402001": {
         "Key": "Skill01",
-        "Name": "BHF: Fiery Advance",
-        "Desc": "Deals minor Fire DMG to a single target.",
+        "Name": "BHF-굉염 추진",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -11334,8 +11334,8 @@ var _monsterskill = {
     },
     "302402002": {
         "Key": "Skill02",
-        "Name": "BHF: Heavenly Fire",
-        "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "Name": "BHF-천공의 불길",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -11352,8 +11352,8 @@ var _monsterskill = {
     },
     "302402003": {
         "Key": "Skill03",
-        "Name": "BBHF: Scorched Earth",
-        "Desc": "Deals minor Fire DMG to all targets.",
+        "Name": "BBHF-초토화 작전",
+        "Desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -11366,8 +11366,8 @@ var _monsterskill = {
     },
     "302402004": {
         "Key": "Skill04",
-        "Name": "DHGDR: Secondary Combustion",
-        "Desc": "Consumes HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful in this state, but all attacks consume HP.",
+        "Name": "DHGDR-2차 연소",
+        "Desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -11382,8 +11382,8 @@ var _monsterskill = {
     },
     "302402005": {
         "Key": "Skill05",
-        "Name": "DHGDR: Supernova Overload",
-        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "Name": "DHGDR-초신성 과부하",
+        "Desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
@@ -11401,8 +11401,8 @@ var _monsterskill = {
     },
     "302402006": {
         "Key": "PassiveSkill01",
-        "Name": "SGE: Molten Core",
-        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Name": "SGE-용암 코어",
+        "Desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 다른 캐릭터의 치유를 받을 때 HP 회복량이 대폭 감소한다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -11419,8 +11419,8 @@ var _monsterskill = {
     },
     "302401101": {
         "Key": "Skill01",
-        "Name": "Piety",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "경건",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -11430,8 +11430,8 @@ var _monsterskill = {
     },
     "302401102": {
         "Key": "Skill02",
-        "Name": "Imbue Devotion",
-        "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "Name": "더해가는 경건",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11442,8 +11442,8 @@ var _monsterskill = {
     },
     "302401103": {
         "Key": "Skill03",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "Name": "창과 방패",
+        "Desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -11454,8 +11454,8 @@ var _monsterskill = {
     },
     "302401104": {
         "Key": "Skill04",
-        "Name": "Thus Spoke The Spirit of Love",
-        "Desc": "Casts a Soul of Beauty from one of the statues. Causes the ability of the Soulfreed statue to be enhanced and to immediately take action.",
+        "Name": "사랑의 영혼이 말하길",
+        "Desc": "조각상 속의 미(美)의 영혼을 1개 승화시킨다. 영혼이 승화된 조각상의 스킬 효과는 강화되고 즉시 행동한다",
         "P": "1 2",
         "SP": 0,
         "Threat": true,
@@ -11465,8 +11465,8 @@ var _monsterskill = {
     },
     "302401105": {
         "Key": "Skill05",
-        "Name": "Hymn of Gorgeous Courage",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "미(美)의 용기 찬가",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11484,8 +11484,8 @@ var _monsterskill = {
     },
     "302102101": {
         "Key": "Skill01",
-        "Name": "Honors of the Red Queen",
-        "Desc": "Applies 1 stack of stackable DMG Boost effect to enemy Argenti. When in the Soulfreed state, increases the applied DMG Boost stacks.",
+        "Name": "핏빛 여왕의 수훈",
+        "Desc": "적 아젠티에게 중첩 가능한 피해 증가 효과를 1스택 부여한다. [영혼 해방] 상태에서 부여하는 피해 증가 효과 스택 수가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11497,8 +11497,8 @@ var _monsterskill = {
     },
     "302102102": {
         "Key": "SkillP01",
-        "Name": "Stone of Plummeting Foundation",
-        "Desc": "When receiving a killing blow, applies 1 stack of stackable DMG Boost effect to the attacker. When in the Soulfreed state, increases the applied DMG Boost stacks.",
+        "Name": "꽃과 별의 계단",
+        "Desc": "치명적인 공격을 받으면 공격자에게 중첩 가능한 피해 증가 효과를 1스택 부여한다. [영혼 해방] 상태에서 부여하는 피해 증가 효과 스택 수가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11510,8 +11510,8 @@ var _monsterskill = {
     },
     "302103101": {
         "Key": "Skill01",
-        "Name": "So Cometh Beauty's Knight",
-        "Desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the Soulfreed state.",
+        "Name": "미(美)의 기사의 당도",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다. [영혼 해방] 상태에서 가하는 피해가 증가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11522,8 +11522,8 @@ var _monsterskill = {
     },
     "302103102": {
         "Key": "SkillP01",
-        "Name": "Amor of Destined Death",
-        "Desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the Soulfreed state.",
+        "Name": "죽은 운명의 정취",
+        "Desc": "치명적인 공격을 받으면 모든 적에게 물리 속성 피해를 가한다. [영혼 해방] 상태에서 가하는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -11536,22 +11536,22 @@ var _monsterskill = {
     },
     "302104101": {
         "Key": "Skill01",
-        "Name": "Diadem of the Stale",
-        "Desc": "Applies a Barrier to enemy Argenti. Applies Barriers to all friendly units while in the Soulfreed state.",
+        "Name": "수호의 면류관",
+        "Desc": "적 아젠티에게 배리어를 부여한다. [영혼 해방] 상태에서 모든 적에게 배리어를 부여한다",
         "P": "1",
         "SP": 0
     },
     "302104102": {
         "Key": "SkillP01",
-        "Name": "Imitation of Alacritous Desire",
-        "Desc": "When receiving a killing blow, applies a Barrier to the attacker. Applies Barriers to all targets while in the Soulfreed state.",
+        "Name": "신속한 욕망 모사",
+        "Desc": "치명적인 공격을 받으면 공격자에게 배리어를 부여한다. [영혼 해방] 상태에서 모든 아군에게 배리어를 부여한다",
         "P": "1",
         "SP": 0
     },
     "200402201": {
         "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increases DMG dealt.",
+        "Name": "쾌재풍",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주고 연경과 모든 비검이 [서늘한 빛]을 1스택 획득하며, 가하는 피해가 소폭 증가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -11562,8 +11562,8 @@ var _monsterskill = {
     },
     "200402202": {
         "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검]을 4개 소환한다. [검진] 효과를 획득해 자신의 속도를 올리고, [비검]으로 [진안]을 획득한다. 3단계 시 일정 수량의 [비검]이 추가로 [연마]를 획득한다",
         "P": "2 3",
         "SP": 10.0,
         "S": [
@@ -11573,8 +11573,8 @@ var _monsterskill = {
     },
     "200402203": {
         "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "삼척수",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 목표는 높은 확률로 빙결 상태에 빠진다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -11587,8 +11587,8 @@ var _monsterskill = {
     },
     "200402204": {
         "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "Name": "파진가(破陣歌)",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 얼음 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -11599,15 +11599,15 @@ var _monsterskill = {
     },
     "200402205": {
         "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "Name": "검기 임박",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [은하 폭포]를 발동한다",
         "P": "1 2 3",
         "SP": 10.0
     },
     "200402206": {
         "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "은하 폭포",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Ice",
@@ -11618,15 +11618,15 @@ var _monsterskill = {
     },
     "200402207": {
         "Key": "Skill07",
-        "Name": "Qi Converge",
-        "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+        "Name": "검기 응집",
+        "Desc": "단일 아군을 고정하고 2턴 후 [흐르는 구름, 범람하는 은하]를 발동한다",
         "P": "3",
         "SP": 0
     },
     "200402208": {
         "Key": "Skill08",
-        "Name": "Aethereal Dreamflux",
-        "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+        "Name": "흐르는 구름, 범람하는 은하",
+        "Desc": "지정된 단일 아군에게 연속으로 얼음 속성 피해를 가한다. 해당 스킬 발동 시 추가로 필드 위 [비검]의 수만큼 피해를 가한다. 스킬 발동 후 필드 위의 모든 [비검]이 제거된다",
         "P": "3",
         "SP": 15.0,
         "Elem": "Ice",
@@ -11652,8 +11652,8 @@ var _monsterskill = {
     },
     "300205001": {
         "Key": "Skill01",
-        "Name": "The Can's Trials",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "통의 수련",
+        "Desc": "단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -11666,8 +11666,8 @@ var _monsterskill = {
     },
     "300205002": {
         "Key": "Skill02",
-        "Name": "The Can's Tribulations",
-        "Desc": "Increases this unit's ATK. This effect is stackable and unremovable.",
+        "Name": "통의 연마",
+        "Desc": "자신의 공격력이 증가한다. 해당 효과는 중첩 가능하며, 해제될 수 없다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -11676,22 +11676,22 @@ var _monsterskill = {
     },
     "300205003": {
         "Key": "SkillP01",
-        "Name": "The Can's Creed",
-        "Desc": "When this unit is Weakness Broken, it will leave the battle. When attacked, Weaknesses corresponding to the attack's Type will be implanted, up to 2 Weaknesses.",
+        "Name": "통의 신조",
+        "Desc": "자신의 약점이 격파되면 전투에서 떠난다. 자신이 아군에 의해 피격될 시 이번 공격에 대응하는 약점 속성이 추가되며, 최대 2개의 약점이 추가된다",
         "P": "1",
         "SP": 0
     },
     "101301403": {
         "Key": "Skill05",
-        "Name": "Detonation Order",
-        "Desc": "Summons Automaton Spider or Automaton Beetle.",
+        "Name": "폭파 지령",
+        "Desc": "[자동 기갑병•스파이더] 또는 [자동 기갑병•비틀]을 소환한다",
         "P": "1 2 3",
         "SP": 0
     },
     "101301404": {
         "Key": "Skill04",
-        "Name": "Enrage Order",
-        "Desc": "Has a chance to Taunt every single target.",
+        "Name": "분노 지령",
+        "Desc": "일정 확률로 각 단일 아군을 도발 상태에 빠트린다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -11702,8 +11702,8 @@ var _monsterskill = {
     },
     "101301405": {
         "Key": "Skill02",
-        "Name": "Overcombust Order",
-        "Desc": "Enters the Charge state. In the next action, use \"Purge Order\" on all targets.",
+        "Name": "과부하 지령",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -11712,8 +11712,8 @@ var _monsterskill = {
     },
     "101301406": {
         "Key": "Skill03",
-        "Name": "Purge Order",
-        "Desc": "Deals Massive Physical DMG to all targets.",
+        "Name": "섬멸 지령",
+        "Desc": "모든 아군에게 대량의 물리 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
@@ -11731,8 +11731,8 @@ var _monsterskill = {
     },
     "101301401": {
         "Key": "Skill01",
-        "Name": "Destruction Order",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "파괴 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 준다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11753,8 +11753,8 @@ var _monsterskill = {
     },
     "101301408": {
         "Key": "PassiveSkill01",
-        "Name": "Obliteration Order",
-        "Desc": "Greatly increases DMG dealt. Each time this unit enters the Charge state, further increase DMG dealt. The DMG boost is stackable.",
+        "Name": "파멸 지령",
+        "Desc": "자신이 가하는 피해가 대폭 증가한다. 차지 상태에 진입할 때마다 자신이 가하는 피해가 한 단계 증가하며, 피해 증가 효과는 중첩 가능하다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -11765,8 +11765,8 @@ var _monsterskill = {
     },
     "101302401": {
         "Key": "Skill06",
-        "Name": "Felling Order",
-        "Desc": "Deals massive Physical DMG to a single target, with a chance to afflict Bleed for every hit on the target.",
+        "Name": "벌채 지령",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 주며 해당 목표를 명중할 때마다 해당 목표를 일정 확률로 열상 상태에 빠트린다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Phys",
@@ -11780,15 +11780,15 @@ var _monsterskill = {
     },
     "101302402": {
         "Key": "Skill07",
-        "Name": "Lock On Target",
-        "Desc": "Locks Onto a single target. In the next action, use \"Felling Order\" on the target.",
+        "Name": "목표 고정",
+        "Desc": "지정된 단일 아군을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "101302405": {
         "Key": "Skill09",
-        "Name": "Disintegration Order",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 지령",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11798,8 +11798,8 @@ var _monsterskill = {
     },
     "101302406": {
         "Key": "Skill11",
-        "Name": "Dismantle",
-        "Desc": "Deals Physical DMG to a single target, with a high chance to inflict 1 stack of Bleed.",
+        "Name": "해체 제거",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -11809,15 +11809,15 @@ var _monsterskill = {
     },
     "101302403": {
         "Key": "Skill12",
-        "Name": "Targeting Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action.",
+        "Name": "조준 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
         "P": "",
         "SP": 0
     },
     "101302404": {
         "Key": "Skill10",
-        "Name": "Teamwork Order",
-        "Desc": "Locks on to 2 targets and casts Felling Order on them in the next action. At the same time, makes Automaton Grizzly enter the Charge state, which will cast Purge Order on all targets in the next action.",
+        "Name": "협력 지령",
+        "Desc": "아군 2명을 고정하고 다음번 행동은 해당 아군에게 [벌채 지령]을 발동한다. 이와 동시에 [자동 기갑병•그리즐리]는 차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
         "P": "2 3",
         "SP": 0
     },
@@ -11835,8 +11835,8 @@ var _monsterskill = {
     },
     "101302408": {
         "Key": "PassiveSkill01",
-        "Name": "Combat Speed-Up",
-        "Desc": "Greatly increases SPD. Every time Teamwork Order is used, SPD is slightly increased further. SPD boost is stackable.",
+        "Name": "작전 가속",
+        "Desc": "자신의 속도가 대폭 증가한다. [협력 지령]을 발동할 때마다 자신의 속도가 소폭 증가하며, 속도 증가 효과는 중첩 가능하다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -11847,8 +11847,8 @@ var _monsterskill = {
     },
     "101301409": {
         "Key": "Skill07",
-        "Name": "Firepower Refactor",
-        "Desc": "Enters Firepower Recovery state when downed, returning to battle after a certain number of turns and further increasing DMG dealt. The DMG boost effects are stackable.",
+        "Name": "화력 재구성",
+        "Desc": "처치된 후 [화력 복구] 상태에 진입해 일정 턴 후 일어난다. 자신이 가하는 피해가 한 단계 증가하며, 피해 증가 효과는 중첩 가능하다",
         "P": "2 3",
         "SP": 0,
         "S": [
@@ -11862,8 +11862,8 @@ var _monsterskill = {
     },
     "101302409": {
         "Key": "Skill13",
-        "Name": "Speed Refactor",
-        "Desc": "Enters Speedy Recovery state when downed, returning to battle after a certain number of turns and further increasing SPD by a slight amount. The SPD boost is stackable.",
+        "Name": "속도 재구성",
+        "Desc": "처치된 후 [속도 복구] 상태에 진입해 일정 턴 후 일어난다. 자신의 속도가 소폭 증가하며, 속도 증가 효과는 중첩 가능하다",
         "P": "2 3",
         "SP": 0,
         "S": [
@@ -11877,8 +11877,8 @@ var _monsterskill = {
     },
     "802401201": {
         "Key": "Skill01",
-        "Name": "Time to Battle",
-        "Desc": "Deals minor Wind DMG to a single target, with a high chance to inflict 2 stacks of Wind Shear.",
+        "Name": "작전 시간",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 2스택의 풍화 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind",
@@ -11904,8 +11904,8 @@ var _monsterskill = {
     },
     "802401202": {
         "Key": "Skill02",
-        "Name": "War Gear",
-        "Desc": "Deals minor Wind DMG to a single target. If the target is currently suffering from Wind Shear, Wind Shear immediately causes DMG 1 time.",
+        "Name": "전쟁 병기",
+        "Desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다. 피격된 아군이 풍화 상태면 바로 풍화 피해를 1회 가한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Wind",
@@ -11915,8 +11915,8 @@ var _monsterskill = {
     },
     "802401203": {
         "Key": "Skill03",
-        "Name": "Cyclonic Swarm",
-        "Desc": "Deals Wind DMG to all targets, with a high chance to cause Wind Shear.",
+        "Name": "허리케인",
+        "Desc": "모든 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 풍화 상태에 빠진다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Wind",
@@ -11927,29 +11927,29 @@ var _monsterskill = {
     },
     "802401204": {
         "Key": "Skill04",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "Name": "증식",
+        "Desc": "완전체 칩충 떼를 증식한다",
         "P": "1 2 3",
         "SP": 0
     },
     "802401211": {
         "Key": "Skill10",
-        "Name": "Propagation",
-        "Desc": "Spawns True Stings.",
+        "Name": "증식",
+        "Desc": "완전체 칩충 떼를 증식한다",
         "P": "",
         "SP": 0
     },
     "802401205": {
         "Key": "Skill05",
-        "Name": "Ready Order",
-        "Desc": "Enters the Charge state. Uses Swarm Onslaught for the next action.",
+        "Name": "지휘 준비",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [곤충 떼 급습]을 발동한다",
         "P": "2 3",
         "SP": 0
     },
     "802401206": {
         "Key": "Skill06",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings on the field. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
+        "Name": "곤충 떼 급습",
+        "Desc": "필드 위의 모든 완전체 칩충 떼의 제어류 디버프 상태와 약점 격파 상태를 해제하고, 아군에게 바람 속성 피해를 가하며, 아군이 피격될 때마다 높은 확률로 1스택의 풍화 상태에 빠뜨린다",
         "P": "2 3",
         "SP": 10.0,
         "Elem": "Wind",
@@ -11964,16 +11964,16 @@ var _monsterskill = {
     },
     "802401207": {
         "Key": "Skill07",
-        "Name": "Swarm Onslaught",
-        "Desc": "Dispels all Crowd Control debuffs and Weakness Breaks affecting True Stings on the field. Deals Wind DMG to the target, and causes the target to have a high chance of being inflicted with 1 stack of Wind Shear every time they get attacked.",
+        "Name": "곤충 떼 급습",
+        "Desc": "필드 위의 모든 완전체 칩충 떼의 제어류 디버프 상태와 약점 격파 상태를 해제하고, 아군에게 바람 속성 피해를 가하며, 아군이 피격될 때마다 높은 확률로 1스택의 풍화 상태에 빠뜨린다",
         "P": "",
         "SP": 10.0,
         "Elem": "Wind"
     },
     "802401208": {
         "Key": "PassiveSkill01",
-        "Name": "Transmission Pheromone",
-        "Desc": "For every True Stings propagated on the field, all True Stings gain 1 stack of DMG Boost. Only 1 Transmission Pheromone can take effect in battle at a time.",
+        "Name": "계승 페로몬",
+        "Desc": "필드 위에 완전체 칩충 곤충 떼를 1개 증식할 때마다 모든 완전체 칩충 떼가 피해 증가를 1스택 획득한다. [계승 페로몬] 효과는 필드 내 1개만 적용될 수 있다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -11983,8 +11983,8 @@ var _monsterskill = {
     },
     "802401209": {
         "Key": "PassiveSkill02",
-        "Name": "Entomon Eulogy",
-        "Desc": "When receiving a killing blow, deals Wind DMG to all friendly units, with a high chance to slightly increase their DMG received.",
+        "Name": "칩충의 망어(亡語)",
+        "Desc": "치명적인 공격을 받을 시 모든 적에게 바람 속성 피해를 주며 높은 확률로 피격된 적이 받는 피해가 소폭 증가한다",
         "P": "3",
         "SP": 0,
         "Elem": "Wind",
@@ -11999,8 +11999,8 @@ var _monsterskill = {
     },
     "302401106": {
         "Key": "Skill06",
-        "Name": "Sin and Absolution",
-        "Desc": "Casts the Souls of Beauty from all statues. Causes the ability of the Soulfreed statue to be enhanced.",
+        "Name": "죄와 정화",
+        "Desc": "적의 모든 조각상 속의 미(美)의 영혼을 승화시킨다. 영혼이 승화된 조각상의 스킬 효과가 강화된다",
         "P": "3",
         "SP": 0,
         "Threat": true,
@@ -12010,8 +12010,8 @@ var _monsterskill = {
     },
     "302401108": {
         "Key": "Skill08",
-        "Name": "Knights",
-        "Desc": "Summons 4 Speartips. If statues are currently present on the field, heal their HP back to full.",
+        "Name": "기사단",
+        "Desc": "[창끝]을 4개 소환한다. 필드 위에 이미 조각상이 있다면 조각상의 모든 HP를 회복한다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -12031,8 +12031,8 @@ var _monsterskill = {
     },
     "100201502": {
         "Key": "SkillP01",
-        "Name": "Frigid Gaze",
-        "Desc": "Locks on to a target. Some of Cocolia (Illusion)'s abilities will be released for one more time on the locked-on target until Ice Edge (Illusion) had their Weakness Broken or defeated.",
+        "Name": "차디찬 응시",
+        "Desc": "목표 하나를 고정하고 [쿠쿠리아(환상)]의 일부 스킬이 고정된 목표에게 추가로 1회 발동된다. 얼음 서슬(환상)이 약점 격파되거나 처치될 때까지 지속된다",
         "P": "",
         "SP": 0,
         "Elem": "Ice",
@@ -12044,8 +12044,8 @@ var _monsterskill = {
     },
     "100201602": {
         "Key": "SkillP01",
-        "Name": "Frigid Gaze",
-        "Desc": "Locks on to a target. Some of Cocolia (Illusion)'s abilities will be released for one more time on the locked-on target until Ice Edge (Illusion) had their Weakness Broken or defeated.",
+        "Name": "차디찬 응시",
+        "Desc": "목표 하나를 고정하고 [쿠쿠리아(환상)]의 일부 스킬이 고정된 목표에게 추가로 1회 발동된다. 얼음 서슬(환상)이 약점 격파되거나 처치될 때까지 지속된다",
         "P": "",
         "SP": 0,
         "Elem": "Ice",
@@ -12057,8 +12057,8 @@ var _monsterskill = {
     },
     "100201702": {
         "Key": "SkillP01",
-        "Name": "Subzero Pursuit",
-        "Desc": "Locks on to a target. Some of Cocolia, Mother of Deception (Illusion)'s abilities will be released for one more time on the locked-on target until Lance of the Eternal Freeze (Illusion) had their Weakness Broken or defeated.",
+        "Name": "냉혹한 추격",
+        "Desc": "목표 하나를 고정하고 [쿠쿠리아, 허망의 어머니(환상)]의 일부 스킬이 고정된 목표에게 추가로 1회 발동된다. 끝없는 혹한의 창(환상)이 약점 격파되거나 처치될 때까지 지속된다",
         "P": "",
         "SP": 0,
         "Elem": "Ice",
@@ -12069,8 +12069,8 @@ var _monsterskill = {
     },
     "100201802": {
         "Key": "SkillP01",
-        "Name": "Subzero Pursuit",
-        "Desc": "Locks on to a target. Some of Cocolia, Mother of Deception (Illusion)'s abilities will be released for one more time on the locked-on target until Lance of the Eternal Freeze (Illusion) had their Weakness Broken or defeated.",
+        "Name": "냉혹한 추격",
+        "Desc": "목표 하나를 고정하고 [쿠쿠리아, 허망의 어머니(환상)]의 일부 스킬이 고정된 목표에게 추가로 1회 발동된다. 끝없는 혹한의 창(환상)이 약점 격파되거나 처치될 때까지 지속된다",
         "P": "",
         "SP": 0,
         "Elem": "Ice",
@@ -12081,8 +12081,8 @@ var _monsterskill = {
     },
     "100401301": {
         "Key": "Skill01",
-        "Name": "Chill of Bone-Piercing Coagulation",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈에 사무치는 추위",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12092,15 +12092,15 @@ var _monsterskill = {
     },
     "100401302": {
         "Key": "Skill02",
-        "Name": "Omen of Everlasting Freeze",
-        "Desc": "Summons Ice Edges (Illusion)",
+        "Name": "기나긴 빙하기의 전조",
+        "Desc": "[얼음 서슬(환상)]을 소환한다",
         "P": "1 2",
         "SP": 0
     },
     "100401303": {
         "Key": "Skill03",
-        "Name": "Punishment of Endless Winter",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "끝없는 겨울의 징벌",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Ice",
@@ -12111,8 +12111,8 @@ var _monsterskill = {
     },
     "100401304": {
         "Key": "Skill04",
-        "Name": "Hoarfrost of Eternal Isolation",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target. This ability will be additionally released on targets locked-on by Ice Edge (Illusion).",
+        "Name": "영원히 고립된 서리",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 아군은 높은 확률로 빙결 상태에 빠진다. 해당 스킬은 [얼음 서슬(환상)]이 고정한 목표에게 추가로 발동된다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12126,8 +12126,8 @@ var _monsterskill = {
     },
     "100401305": {
         "Key": "Skill05",
-        "Name": "Wrath of Winterland Saints",
-        "Desc": "Enters the Charge state. In the next action, use \"Punishment of Endless Winter\" on all targets.",
+        "Name": "설국 성도의 격노",
+        "Desc": "차지 상태에 진입한다. 다음번 행동 시 모든 아군에게 [끝없는 겨울의 징벌]을 발동한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -12136,8 +12136,8 @@ var _monsterskill = {
     },
     "100401306": {
         "Key": "Skill07",
-        "Name": "Reverberating Ice",
-        "Desc": "Deals Ice DMG to Frozen targets and their adjacent units. This also removes the main target's Frozen state. If the adjacent units are frozen, then this ability is used again on the main target.",
+        "Name": "진동하는 쇄빙",
+        "Desc": "빙결 상태인 아군 및 인접한 목표에게 얼음 속성 피해를 가하고 주목표의 빙결 상태를 해제한다. 인접한 목표가 빙결 상태인 경우 주목표에게 해당 스킬을 다시 발동한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12148,8 +12148,8 @@ var _monsterskill = {
     },
     "100401307": {
         "Key": "PassiveSkill01",
-        "Name": "Intensifying Cold",
-        "Desc": "This unit and all its summoned objects gain increased DMG for each Frozen target on the opposing team.",
+        "Name": "더욱 차갑게 더욱 격렬하게",
+        "Desc": "빙결 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -12170,15 +12170,15 @@ var _monsterskill = {
     },
     "100401309": {
         "Key": "SkillP02",
-        "Name": "Shield of the Winterlands",
-        "Desc": "In the second phase, Gepard joins the battle.",
+        "Name": "설국의 방패",
+        "Desc": "2단계, 게파드를 전투에 투입한다",
         "P": "",
         "SP": 0
     },
     "100402401": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12188,8 +12188,8 @@ var _monsterskill = {
     },
     "100402402": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -12199,8 +12199,8 @@ var _monsterskill = {
     },
     "100402403": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Name": "방위 기세",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성이 감소되지 않는다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12249,8 +12249,8 @@ var _monsterskill = {
     },
     "100402408": {
         "Key": "Skill08",
-        "Name": "Tit for Tat",
-        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker.",
+        "Name": "이에는 이",
+        "Desc": "반격 상태에 진입한다. 지속 시간: 1턴. 해당 상태에서는 아군에게 공격을 받은 후, 즉시 해당 목표에게 [서리 징벌]을 발동한다",
         "P": "1",
         "SP": 0
     },
@@ -12291,8 +12291,8 @@ var _monsterskill = {
     },
     "100501301": {
         "Key": "Skill01",
-        "Name": "Bone-Shattering Cold",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈를 부수는 한파",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12302,15 +12302,15 @@ var _monsterskill = {
     },
     "100501302": {
         "Key": "Skill10",
-        "Name": "Harbinger of Annihilation",
-        "Desc": "Locks Onto a single target. In the next action, use \"Soulrend Coldstream.\"",
+        "Name": "절멸기의 전조",
+        "Desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
         "P": "1",
         "SP": 0
     },
     "100501303": {
         "Key": "Skill06",
-        "Name": "Soulrend Coldstream",
-        "Desc": "Deals massive Ice DMG to a single target, with a high chance to Freeze the target. This ability will be additionally released on targets locked-on by Lance of the Eternal Freeze (Illusion).",
+        "Name": "혼을 찢는 한파",
+        "Desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다. 해당 스킬은 [끝없는 혹한의 창(환상)]이 고정한 목표에게 추가로 발동된다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -12332,8 +12332,8 @@ var _monsterskill = {
     },
     "100501305": {
         "Key": "Skill02",
-        "Name": "Heartless Annihilator Call",
-        "Desc": "Summons Lances of the Eternal Freeze (Illusion).",
+        "Name": "냉혹한 절멸자의 부름",
+        "Desc": "[끝없는 혹한의 창(환상)]을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12343,8 +12343,8 @@ var _monsterskill = {
     },
     "100501306": {
         "Key": "Skill11",
-        "Name": "Creator's Resolve",
-        "Desc": "Converts to Imaginary-Type, increases SPD and DMG dealt, and removes the Toughness Protection state.",
+        "Name": "창조주의 결의",
+        "Desc": "허수 속성으로 전환하여 속도와 공격으로 가하는 피해가 증가하고 강인성 보호 효과가 해제된다",
         "P": "1",
         "SP": 0,
         "Elem": "Imaginary",
@@ -12356,8 +12356,8 @@ var _monsterskill = {
     },
     "100501307": {
         "Key": "Skill07",
-        "Name": "Genesis Chord",
-        "Desc": "Deals Imaginary DMG to a single target, with a high chance to Imprison the target. This ability will be additionally released on targets locked-on by Lance of the Eternal Freeze (Illusion).",
+        "Name": "창세의 화음",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가하며, 피격된 아군은 높은 확률로 속박 상태에 빠진다. 해당 스킬은 [끝없는 혹한의 창(환상)]이 고정한 목표에게 추가로 발동된다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -12370,15 +12370,15 @@ var _monsterskill = {
     },
     "100501308": {
         "Key": "Skill08",
-        "Name": "The Creation's Prelude",
-        "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "Name": "창세기의 전주",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
         "P": "1",
         "SP": 0
     },
     "100501309": {
         "Key": "Skill09",
-        "Name": "Last Choir of Genesis",
-        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "Name": "창세의 마지막 노래",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -12402,8 +12402,8 @@ var _monsterskill = {
     },
     "100501311": {
         "Key": "SkillP01",
-        "Name": "Blizzardous Crisis",
-        "Desc": "This unit and all its summoned objects gain increased DMG for each Frozen or Imprisoned target on the opposing team.",
+        "Name": "폭설의 재앙",
+        "Desc": "빙결이나 속박 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12429,8 +12429,8 @@ var _monsterskill = {
     },
     "200401301": {
         "Key": "Skill01",
-        "Name": "Midnight Tumult",
-        "Desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+        "Name": "소란스러운 밤",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가하며, 피격된 아군은 일정한 확률로 감전 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -12443,8 +12443,8 @@ var _monsterskill = {
     },
     "200401302": {
         "Key": "Skill02",
-        "Name": "Caressing Moonlight",
-        "Desc": "Deals Lightning DMG to a single target and any adjacent targets. If the main target is Shocked, inflicts Shock on the adjacent targets.",
+        "Name": "달빛의 어루만짐",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 주며 주목표가 감전 상태일 경우 양옆에 있는 목표도 감전 상태에 빠진다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -12455,8 +12455,8 @@ var _monsterskill = {
     },
     "200401303": {
         "Key": "Skill03",
-        "Name": "Silent and Sharp Mockery",
-        "Desc": "Deals Lightning DMG to all targets.",
+        "Name": "소리 없이 날카로운 조소",
+        "Desc": "모든 아군에게 번개 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Elec",
@@ -12466,8 +12466,8 @@ var _monsterskill = {
     },
     "200401304": {
         "Key": "Skill05",
-        "Name": "Spirit Whisper",
-        "Desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+        "Name": "언령",
+        "Desc": "높은 확률로 지정된 단일 아군을 [지배] 상태에 빠트린다. 대상은 행동 게이지가 증가하며 즉시 랜덤으로 다른 아군 1명을 공격한다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -12493,8 +12493,8 @@ var _monsterskill = {
     },
     "200401306": {
         "Key": "PassiveSkill01",
-        "Name": "Oppression",
-        "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons 2.0 IPC Workers. Up to 2.0 IPC Workers can exist on the battlefield at one time.",
+        "Name": "압박",
+        "Desc": "행동 게이지에 [외주]가 추가된다. [외주]가 행동을 할 때마다 스타피스 컴퍼니 직원 2.0명을 소환한다. 필드 위 직원은 최대 2.0명까지 존재할 수 있다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12504,8 +12504,8 @@ var _monsterskill = {
     },
     "200401307": {
         "Key": "Skill07",
-        "Name": "Psychological Suggestion",
-        "Desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the action bar. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+        "Name": "심리 암시",
+        "Desc": "여러 명의 아군을 [심리 암시] 상태에 빠트린다. 행동 게이지에 [제시]를 추가하고, 다음 번 [제시] 행동 시 심리 암시에 빠진 캐릭터는 [지배] 상태에 빠진다",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -12517,15 +12517,15 @@ var _monsterskill = {
     },
     "200401308": {
         "Key": "PassiveSkill03",
-        "Name": "Tremble",
-        "Desc": "If the target is currently Shocked, immediately cause Shock DMG 1 time.",
+        "Name": "전율",
+        "Desc": "공격 받은 목표가 감전 상태일 경우 바로 감전 피해를 1회 가한다",
         "P": "1 2",
         "SP": 0
     },
     "200401309": {
         "Key": "Skill06",
-        "Name": "Cruelty",
-        "Desc": "When friendly units (apart from Kafka) or Dominated targets attack the Shocked main target, unleash an extra Lightning attack.",
+        "Name": "잔혹",
+        "Desc": "카프카를 제외한 적 혹은 [지배] 상태의 아군이 감전 상태의 아군에게 공격을 가할 시, 번개 속성 공격을 추가로 1회 발동한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Elec",
@@ -12535,8 +12535,8 @@ var _monsterskill = {
     },
     "200401310": {
         "Key": "PassiveSkill02",
-        "Name": "Griever",
-        "Desc": "Every time a target becomes afflicted with Shock, Kafka's DMG increases.",
+        "Name": "추모",
+        "Desc": "아군이 감전 상태를 발동할 때마다 카프카 자신의 피해가 증가한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -12548,8 +12548,8 @@ var _monsterskill = {
     },
     "200401311": {
         "Key": "PassiveSkill04",
-        "Name": "Oppression",
-        "Desc": "Attaches Outsourcing to the action bar. Every time Outsourcing takes action, summons 4.0 IPC Workers. Up to 4.0 IPC Workers can exist on the battlefield at one time.",
+        "Name": "압박",
+        "Desc": "행동 게이지에 [외주]가 추가된다. [외주]가 행동을 할 때마다 스타피스 컴퍼니 직원 4.0명을 소환한다. 필드 위 직원은 최대 4.0명까지 존재할 수 있다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -12559,8 +12559,8 @@ var _monsterskill = {
     },
     "200401312": {
         "Key": "Skill08",
-        "Name": "Deprivation",
-        "Desc": "When Kafka acts, if any IPC Workers possess Performance Points, Kafka will seize the points and cast Caressing Moonlight. Seized Performance Points can greatly increase the DMG Kafka deals in this attack.",
+        "Name": "박탈",
+        "Desc": "카프카가 행동할 때 필드 위의 스타피스 컴퍼니 직원이 [성과 점수]를 보유한 경우, 카프카는 성과 점수를 빼앗고 [달빛의 어루만짐]을 발동할 수 있다. [성과 점수]는 카프카가 이번 공격으로 가하는 피해를 대폭 증가시킨다",
         "P": "1 2",
         "SP": 0,
         "Threat": true,
@@ -12570,8 +12570,8 @@ var _monsterskill = {
     },
     "200402301": {
         "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target, and causes all Flying Swords (Illusion) to carry out follow-up attacks that deal extra DMG.",
+        "Name": "쾌재풍",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며, 모든 [비검(환상)]에 공격을 명령하여 추가 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12582,8 +12582,8 @@ var _monsterskill = {
     },
     "200402302": {
         "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords (Illusion) and gains the Sword Formation effect that increases this unit's SPD. Flying Swords (Illusion) can only be destroyed once they are Weakness Broken, and their Weaknesses will be transferred to the remaining Flying Swords. After inflicting Weakness Break on all Flying Swords (Illusion), the Sword Formation effect will be dispelled.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검(환상)] 4개를 소환하고 [검진] 효과를 획득해 자신의 속도를 증가시킨다. [비검(환상)]은 약점이 격파된 후에만 처치될 수 있으며, 처치 시 남은 랜덤 비검에게 자신의 약점을 이전시킨다. 모든 [비검(환상)]의 약점이 격파되면 [검진]이 해제된다",
         "P": "1",
         "SP": 10.0,
         "Threat": true,
@@ -12595,8 +12595,8 @@ var _monsterskill = {
     },
     "200402303": {
         "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "삼척수",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 목표는 높은 확률로 빙결 상태에 빠진다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -12609,8 +12609,8 @@ var _monsterskill = {
     },
     "200402304": {
         "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "Name": "파진가(破陣歌)",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12621,15 +12621,15 @@ var _monsterskill = {
     },
     "200402305": {
         "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Cast Cascading Laceration on all targets in the next action.",
+        "Name": "검기 임박",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [은하 폭포]를 발동한다",
         "P": "1 2",
         "SP": 10.0
     },
     "200402306": {
         "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "은하 폭포",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -12640,15 +12640,15 @@ var _monsterskill = {
     },
     "200402307": {
         "Key": "Skill07",
-        "Name": "Qi Converge",
-        "Desc": "Locks on to a single target. After 2 turns, use Aethereal Dreamflux on the target.",
+        "Name": "검기 응집",
+        "Desc": "단일 아군을 고정하고 2턴 후 [흐르는 구름, 범람하는 은하]를 발동한다",
         "P": "2",
         "SP": 0
     },
     "200402308": {
         "Key": "Skill08",
-        "Name": "Aethereal Dreamflux",
-        "Desc": "Continuously deals massive Ice DMG to a single target.",
+        "Name": "흐르는 구름, 범람하는 은하",
+        "Desc": "지정된 단일 아군에게 연속으로 대량의 얼음 속성 피해를 가한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -12659,8 +12659,8 @@ var _monsterskill = {
     },
     "200402309": {
         "Key": "SkillP03",
-        "Name": "Shadowless Sword Swirl",
-        "Desc": "All attacks from Yanqing and his Flying Swords (Illusion) inflict the Frostthorn state on the attacked targets, increasing Ice DMG received.",
+        "Name": "검화무영",
+        "Desc": "연경과 [비검(환상)]의 모든 공격은 피격된 아군을 [서리 가시] 상태에 빠뜨리고 받는 얼음 속성 피해를 증가시킨다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -12713,8 +12713,8 @@ var _monsterskill = {
     },
     "202401305": {
         "Key": "Skill05",
-        "Name": "Wavering Bleat",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "울부짖음",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Elec",
@@ -12724,8 +12724,8 @@ var _monsterskill = {
     },
     "202401306": {
         "Key": "Skill06",
-        "Name": "Caress of Wind",
-        "Desc": "Deals Wind DMG to all targets.",
+        "Name": "부드러운 바람",
+        "Desc": "모든 아군에게 바람 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -12746,8 +12746,8 @@ var _monsterskill = {
     },
     "202401308": {
         "Key": "Skill08",
-        "Name": "Flamboyant Gore",
-        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more DMG for every Ambrosial Arbor Branch (Illusion) on the field. After the ability is used, removes all Twigs of Lavish Fruits (Illusion) on the field.",
+        "Name": "반룡촉",
+        "Desc": "필드 위에 [탐스러운 과실] 2개가 존재할 시 즉시 해당 스킬을 발동해 모든 아군에게 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지(환상)]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지(환상)]가 제거된다",
         "P": "2",
         "SP": 20.0,
         "Elem": "Elec",
@@ -12770,8 +12770,8 @@ var _monsterskill = {
     },
     "202401310": {
         "Key": "Skill10",
-        "Name": "Pedicel: Fragrant Verdure",
-        "Desc": "Summons Ambrosial Arbor Branches: 2 Twigs of Marple Leaf (Illusion), 1 Twig of Glorious Blooms (Illusion), and 1 Twig of Wintry Wind (Illusion). When Abundant Ebon Deer's Weakness is broken, all the Ambrosial Arbor Branches will be eliminated.",
+        "Name": "꽃자루 • 풀내음",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지(환상)] 2개, 불멸의 거목 우듬지 [무성한 꽃의 가지(환상)] 1개, 불멸의 거목 우듬지 [소슬바람의 가지(환상)] 1개를 소환한다. 풍요 현록의 약점 격파 시 필드 위의 모든 불멸의 거목 우듬지가 제거된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -12781,8 +12781,8 @@ var _monsterskill = {
     },
     "202401311": {
         "Key": "Skill11",
-        "Name": "Pedicel: Exuberant Shade",
-        "Desc": "Summons Ambrosial Arbor Branches: 2 Twigs of Marple Leaf (Illusion), 1 Twig of Lavish Fruits (Illusion), and 1 Twig of Wintry Wind (Illusion). When Abundant Ebon Deer's Weakness is broken, all the Ambrosial Arbor Branches will be eliminated.",
+        "Name": "꽃자루 • 은혜",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지(환상)] 2개, 불멸의 거목 우듬지 [탐스러운 과실의 가지(환상)] 1개, 불멸의 거목 우듬지 [소슬바람의 가지(환상)] 1개를 소환한다. 풍요 현록의 약점 격파 시 필드 위의 모든 불멸의 거목 우듬지가 제거된다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -12792,8 +12792,8 @@ var _monsterskill = {
     },
     "202401312": {
         "Key": "Skill12",
-        "Name": "Glorious Blooms",
-        "Desc": "Summons an Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion). Twig of Glorious Blooms (Illusion) prevents friendly units' Toughness from being reduced. This effect is removed when Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion) is defeated.",
+        "Name": "무성한 꽃",
+        "Desc": "불멸의 거목 우듬지 [무성한 꽃의 가지(환상)] 1개를 소환한다. [무성한 꽃의 가지(환상)]은 다른 적의 강인성이 감소되지 않게 하며, [무성한 꽃의 가지(환상)]가 처치된 후 모든 강인성이 감소되지 않는 효과가 해제된다",
         "P": "",
         "SP": 0,
         "S": [
@@ -12818,8 +12818,8 @@ var _monsterskill = {
     },
     "202401314": {
         "Key": "Skill14",
-        "Name": "Vigor Overflow",
-        "Desc": "Every time the Abundant Ebon Deer gains a buff, DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor branches is slightly increased.",
+        "Name": "생기 충만",
+        "Desc": "풍요 현록이 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -12830,8 +12830,8 @@ var _monsterskill = {
     },
     "302501001": {
         "Key": "Skill01",
-        "Name": "Grazioso",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "그라치오소",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -12844,8 +12844,8 @@ var _monsterskill = {
     },
     "302501002": {
         "Key": "Skill02",
-        "Name": "Maestoso",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Name": "마에스토소",
+        "Desc": "모든 아군에게 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -12858,8 +12858,8 @@ var _monsterskill = {
     },
     "302501003": {
         "Key": "Skill03",
-        "Name": "Vaneggiando",
-        "Desc": "Makes a single target have a high chance of entering <u>Alien Dream</u>.",
+        "Name": "바네지안도",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -12876,22 +12876,22 @@ var _monsterskill = {
     },
     "302501004": {
         "Key": "Skill04",
-        "Name": "Accelerando",
-        "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
+        "Name": "아첼레란도",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [볼테지안도]를 발동한다",
         "P": "1",
         "SP": 0
     },
     "302501005": {
         "Key": "Skill042",
-        "Name": "Accrescendo",
-        "Desc": "Enters the Charge state. Uses \"Tempestoso\" in the next turn.",
+        "Name": "아크레셴도",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [템페스토소]를 발동한다",
         "P": "2",
         "SP": 0
     },
     "302501006": {
         "Key": "Skill05",
-        "Name": "Volteggiando",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
+        "Name": "볼테지안도",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -12904,15 +12904,15 @@ var _monsterskill = {
     },
     "302501007": {
         "Key": "Skill052",
-        "Name": "Volteggiando",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
+        "Name": "볼테지안도",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "",
         "SP": 0
     },
     "302501008": {
         "Key": "Skill06",
-        "Name": "Tempestoso",
-        "Desc": "Deals Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to all targets. After using this ability, restores Toughness for Echoes of Faded Dreams.",
+        "Name": "템페스토소",
+        "Desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 「옛꿈의 메아리」가 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -12929,8 +12929,8 @@ var _monsterskill = {
     },
     "302501009": {
         "Key": "Skill07",
-        "Name": "Allargando",
-        "Desc": "Enters the \"If We Live In the Light\" state, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Name": "알라르간도",
+        "Desc": "자신이 [그대는 참빛 속에서] 상태에 진입하고 실드를 획득한다. 가하는 피해가 증가하고 받는 피해가 감소하며, 강인성이 감소되지 않는다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -12951,15 +12951,15 @@ var _monsterskill = {
     },
     "302501011": {
         "Key": "Skill09",
-        "Name": "Im Anfang war das Wort",
-        "Desc": "Enters the Charge state. After 7 turns, uses \"Im Anfang war die Tat.\"",
+        "Name": "태초에 말씀이 있었노라",
+        "Desc": "차지 상태에 진입한다. 7턴 후에 [태초에 행동이 있었노라]를 발동한다",
         "P": "3",
         "SP": 0
     },
     "302501012": {
         "Key": "Skill10",
-        "Name": "Im Anfang war die Tat",
-        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores the targets' DEF.",
+        "Name": "태초에 행동이 있었노라",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "3",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -12974,8 +12974,8 @@ var _monsterskill = {
     },
     "302501013": {
         "Key": "SkillP01",
-        "Name": "Work of Creation",
-        "Desc": "\"Embryo of Philosophy\" Sunday has weaknesses of all Types. While \"Embryo of Philosophy\" Sunday is in the \"Im Anfang war die Kraft\" state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>Walk in the Light</u> to targets.",
+        "Name": "창조 작업",
+        "Desc": "「『철학의 태아』 선데이」가 모든 속성의 약점을 보유한다. 「『철학의 태아』 선데이」가 [태초에 힘이 있었노라] 상태일 시 아군이 행동할 때마다 즉시 행동하고, 아군이 가하는 행동 게이지 감소 효과에 면역된다. 자신의 약점이 격파되면 행동 게이지가 추가로 감소하며, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -12990,8 +12990,8 @@ var _monsterskill = {
     },
     "302501014": {
         "Key": "SkillP02",
-        "Name": "Come Un Sogno",
-        "Desc": "\"Harmonious Choir\" The Great Septimus summons 4 \"Echoes of Faded Dreams.\" The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Septimus instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>Walk in the Light</u> state to targets.",
+        "Name": "코메 운 소뇨",
+        "Desc": "「『하모니 성가대』 신주의 날」이 「옛꿈의 메아리」를 4기 소환하며, 「옛꿈의 메아리」가 받는 피해를 전부 「『하모니 성가대』 신주의 날」이 받게 된다. 자신과 「옛꿈의 메아리」의 약점이 격파되면 행동 게이지가 추가로 감소한다. 또한, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "1 2",
         "SP": 0,
         "DMG": [
@@ -13011,8 +13011,8 @@ var _monsterskill = {
     },
     "302501101": {
         "Key": "Skill01",
-        "Name": "Grazioso",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "그라치오소",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -13022,8 +13022,8 @@ var _monsterskill = {
     },
     "302501102": {
         "Key": "Skill02",
-        "Name": "Maestoso",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Name": "마에스토소",
+        "Desc": "모든 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -13033,8 +13033,8 @@ var _monsterskill = {
     },
     "302501103": {
         "Key": "Skill03",
-        "Name": "Vaneggiando",
-        "Desc": "Makes a single target have a high chance of entering <u>Alien Dream</u>.",
+        "Name": "바네지안도",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -13047,8 +13047,8 @@ var _monsterskill = {
     },
     "202401315": {
         "Key": "Skill15",
-        "Name": "Seeking Immortality",
-        "Desc": "Upon summoning Ambrosial Arbor Branch — Twig of Marple Leaf (Illusion), it gains \"Cultivation,\" greatly increasing its Retaliation DMG.",
+        "Name": "장수의 꿈",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지(환상)] 소환 시, [재배]를 부여하고 [복원]이 가하는 피해가 증가한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -13064,8 +13064,8 @@ var _monsterskill = {
     },
     "302201001": {
         "Key": "Skill01",
-        "Name": "Afflitto",
-        "Desc": "Deals minor Imaginary DMG to a single target and delays their action slightly.",
+        "Name": "아플리토",
+        "Desc": "단일 아군에게 소량의 허수 속성 피해를 가하고, 소량의 행동 게이지를 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -13076,15 +13076,15 @@ var _monsterskill = {
     },
     "302201002": {
         "Key": "SkillP01",
-        "Name": "Come In Incubo",
-        "Desc": "All DMG dealt to this unit is taken by the Harmonious Choir instead.",
+        "Name": "코메 인 인쿠보",
+        "Desc": "자신이 받는 피해를 전부 「하모니 성가대」가 받는 것으로 간주한다",
         "P": "1",
         "SP": 0
     },
     "100402501": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -13094,8 +13094,8 @@ var _monsterskill = {
     },
     "100402502": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13105,15 +13105,15 @@ var _monsterskill = {
     },
     "100402503": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+        "Name": "방위 기세",
+        "Desc": "자신 외의 적에게 배리어를 제공한다. 배리어 상태의 목표는 지속 피해를 제외한 모든 피해에 저항하며, 피격 후 해제된다",
         "P": "2",
         "SP": 0
     },
     "100402504": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13124,8 +13124,8 @@ var _monsterskill = {
     },
     "100402513": {
         "Key": "Skill04Insert",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 준다",
         "P": "",
         "SP": 15.0,
         "Elem": "Ice",
@@ -13171,8 +13171,8 @@ var _monsterskill = {
     },
     "100402508": {
         "Key": "Skill12",
-        "Name": "Siege Support",
-        "Desc": "Summons Silvermane Cannoneers and locks onto a single target. All friend units will attack this locked target.",
+        "Name": "포위 지원",
+        "Desc": "[실버메인 포격병]을 소환하고 단일 아군을 고정하며 모든 적은 해당 목표를 집중 공격한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -13181,8 +13181,8 @@ var _monsterskill = {
     },
     "100402509": {
         "Key": "SkillP04",
-        "Name": "Will of Steel",
-        "Desc": "Slightly increases Gepard's SPD and ATK at the start of Gepard's turn. This effect is stackable, but is dispelled when Gepard's Weakness is broken.",
+        "Name": "강철의 의지",
+        "Desc": "게파드의 턴 시작 시 자신의 속도와 공격력이 소폭 증가하며, 이 효과는 중첩된다. 해당 효과는 게파드의 약점이 격파될 시 제거된다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13195,8 +13195,8 @@ var _monsterskill = {
     },
     "100402510": {
         "Key": "SkillP01",
-        "Name": "Thick and Thin",
-        "Desc": "When Bronya is downed, Gepard immediately takes action again and becomes Enhanced, increasing his SPD. When in this state, Frigid Waterfall has a slight chance to Freeze the attacked target.",
+        "Name": "공동 작전",
+        "Desc": "브로냐가 전투 불능 상태가 될 시 즉시 행동하고 강화 상태에 진입해 자신의 속도를 증가시킨다. 해당 상태에서는 [극한 폭류]가 낮은 확률로 피격된 아군을 빙결 상태에 빠뜨린다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13210,8 +13210,8 @@ var _monsterskill = {
     },
     "100402511": {
         "Key": "SkillP02",
-        "Name": "Balanced Warfare",
-        "Desc": "Gepard and Bronya take turns switching between the Main Attacker and Support state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Support state, their SPD is reduced, they gain Toughness Protection, and they can only use Siege Support.",
+        "Name": "적절한 공방",
+        "Desc": "게파드와 브로냐가 번갈아서 공격 상태와 서포트 상태에 진입한다. 공격 상태일 시 자신은 강인성 보호가 해제되고 정상적으로 행동한다. 서포트 상태일 시 자신의 속도가 감소하고 강인성 보호를 획득하며 [포위 지원]만 발동된다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13221,8 +13221,8 @@ var _monsterskill = {
     },
     "100402512": {
         "Key": "SkillP03",
-        "Name": "Balanced Warfare",
-        "Desc": "Gepard and Bronya take turns switching between the Main Attacker and Support state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Support state, their SPD is reduced, they gain Toughness Protection, and they can only use Garrison Aura Field and Siege Support.",
+        "Name": "적절한 공방",
+        "Desc": "게파드와 브로냐가 번갈아서 공격 상태와 서포트 상태에 진입한다. 공격 상태일 시 자신은 강인성 보호가 해제되고 정상적으로 행동한다. 서포트 상태일 시 자신의 속도가 감소하고 강인성 보호를 획득하며 [방위 기세]와 [포위 지원]만 발동된다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13235,8 +13235,8 @@ var _monsterskill = {
     },
     "100403201": {
         "Key": "Skill01",
-        "Name": "Windrider Bullet",
-        "Desc": "Deals Wind DMG to a single target.",
+        "Name": "바람의 탄환",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 준다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Wind",
@@ -13246,22 +13246,22 @@ var _monsterskill = {
     },
     "100403202": {
         "Key": "Skill02",
-        "Name": "Combat Redeployment",
-        "Desc": "Dispels all debuffs on a friendly unit except Bronya, and causes this unit to take action immediately.",
+        "Name": "작전 재배치",
+        "Desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
         "P": "1 2",
         "SP": 0
     },
     "100403203": {
         "Key": "Skill03",
-        "Name": "Coordinated Reinforcement",
-        "Desc": "Summons Silvermane Cannoneers.",
+        "Name": "증원 협력",
+        "Desc": "[실버메인 포격병]을 소환한다",
         "P": "1 2",
         "SP": 0
     },
     "100403204": {
         "Key": "Skill04",
-        "Name": "Suppressive Fire",
-        "Desc": "Deals Wind DMG to a single target and delays their action.",
+        "Name": "억제 사격",
+        "Desc": "지정된 단일 아군에게 바람 속성 피해를 주며 피격된 아군은 행동 게이지가 감소한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13273,8 +13273,8 @@ var _monsterskill = {
     },
     "100403205": {
         "Key": "Skill05",
-        "Name": "Marching Orders",
-        "Desc": "Increases SPD of all friendly units.",
+        "Name": "행군 명령",
+        "Desc": "모든 적의 속도가 증가한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -13284,8 +13284,8 @@ var _monsterskill = {
     },
     "100403206": {
         "Key": "SkillP04",
-        "Name": "Carried By Inertia",
-        "Desc": "Slightly increases Bronya's SPD and ATK at the start of her turn. This effect is stackable, but is dispelled when Bronya's Weakness is broken.",
+        "Name": "작심",
+        "Desc": "브로냐의 턴 시작 시 자신의 속도와 공격력이 소폭 증가하며, 이 효과는 중첩된다. 해당 효과는 브로냐가 격파될 시 제거된다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13298,8 +13298,8 @@ var _monsterskill = {
     },
     "100403207": {
         "Key": "SkillP01",
-        "Name": "Shared Hatred",
-        "Desc": "When Gepard is downed, Bronya immediately takes action again and becomes Enhanced, increasing her SPD. When in this state, Bronya will summon even more Silvermane Cannoneers.",
+        "Name": "공동의 적개심",
+        "Desc": "게파드가 전투 불능 상태가 될 시 즉시 행동하고 강화 상태에 진입해 자신의 속도를 증가시킨다. 해당 상태에서 브로냐는 더 많은 [실버메인 포격병]을 소환한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13310,8 +13310,8 @@ var _monsterskill = {
     },
     "100403208": {
         "Key": "SkillP02",
-        "Name": "Tacit Teamwork",
-        "Desc": "Gepard and Bronya take turns switching between the Main Attacker and Support state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Support state, their SPD is reduced, they gain Toughness Protection, and they can only use Coordinated Reinforcement and Combat Redeployment.",
+        "Name": "환상의 파트너",
+        "Desc": "게파드와 브로냐가 번갈아서 공격 상태와 서포트 상태에 진입한다. 공격 상태일 시 자신은 강인성 보호가 해제되고 정상적으로 행동한다. 서포트 상태일 시 자신의 속도가 감소하고 강인성 보호를 획득하며 [증원 협력] 또는 [작전 재배치]만 발동된다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13335,8 +13335,8 @@ var _monsterskill = {
     },
     "301201001": {
         "Key": "Skill01",
-        "Name": "Mirror Cognition",
-        "Desc": "Transforms into other friendly units and copies their abilities. After the transformation, this unit's Base Stats are inherited.",
+        "Name": "거울상 동일화",
+        "Desc": "다른 적 유닛으로 변신하고 스킬을 복제한다. 변신 후 자신의 기초 속성을 계승한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13352,8 +13352,8 @@ var _monsterskill = {
     },
     "302401110": {
         "Key": "SkillP01",
-        "Name": "Martyrdom of Grandiosity",
-        "Desc": "After every use of Hymn of Gorgeous Courage, increases DMG. This effect is stackable.",
+        "Name": "거룩한 희생",
+        "Desc": "[미(美)의 용기 찬가]를 사용할 때마다 자신이 가하는 피해가 증가한다. 피해 증가 효과는 중첩 가능하다",
         "P": "2 3",
         "SP": 0,
         "S": [
@@ -13362,8 +13362,8 @@ var _monsterskill = {
     },
     "302401201": {
         "Key": "Skill01",
-        "Name": "Piety",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "경건",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13373,8 +13373,8 @@ var _monsterskill = {
     },
     "302401202": {
         "Key": "Skill02",
-        "Name": "Imbue Devotion",
-        "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "Name": "더해가는 경건",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13385,8 +13385,8 @@ var _monsterskill = {
     },
     "302401203": {
         "Key": "Skill03",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "Name": "창과 방패",
+        "Desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13397,8 +13397,8 @@ var _monsterskill = {
     },
     "302401204": {
         "Key": "Skill04",
-        "Name": "Soul of Tenacity",
-        "Desc": "Casts a Soul of Beauty from one of the statues and causes the ability of the Soulfreed statue to be enhanced.",
+        "Name": "강인한 영혼",
+        "Desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -13408,8 +13408,8 @@ var _monsterskill = {
     },
     "302401205": {
         "Key": "Skill05",
-        "Name": "Hymn of Gorgeous Courage",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "미(美)의 용기 찬가",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13420,15 +13420,15 @@ var _monsterskill = {
     },
     "302401207": {
         "Key": "Skill07",
-        "Name": "Spear & Shield",
-        "Desc": "Randomly summons statues of \"Speartip,\" \"The Shield,\" and \"The Honored.\"",
+        "Name": "창과 방패",
+        "Desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
         "P": "",
         "SP": 0
     },
     "301101001": {
         "Key": "Skill01",
-        "Name": "Glare of the Other",
-        "Desc": "Deals minor Quantum DMG to a single target and delays the attacked target's action.",
+        "Name": "타인의 응시",
+        "Desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가하고 피격된 아군은 행동 게이지가 감소한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -13443,8 +13443,8 @@ var _monsterskill = {
     },
     "201302004": {
         "Key": "Skill04",
-        "Name": "Heaven's Fall",
-        "Desc": "Deals massive Physical DMG to a single ally. If the target is afflicted with Strong Reverberation, they additionally take Physical DMG, and Strong Reverberation is then dispelled.",
+        "Name": "천공 추락",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다. 만약 해당 목표가 [강렬한 진탕] 상태인 경우 추가로 해당 목표에게 물리 속성 피해를 가하며 동시에 해당 목표의 [강렬한 진탕] 상태를 해제한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -13463,8 +13463,8 @@ var _monsterskill = {
     },
     "201302006": {
         "Key": "Skill06",
-        "Name": "Heaven's Fall",
-        "Desc": "Deals massive Physical DMG to a single ally. If the target is afflicted with Strong Reverberation, they additionally take Physical DMG, and Strong Reverberation is then dispelled.",
+        "Name": "천공 추락",
+        "Desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다. 만약 해당 목표가 [강렬한 진탕] 상태인 경우 추가로 해당 목표에게 물리 속성 피해를 가하며 동시에 해당 목표의 [강렬한 진탕] 상태를 해제한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13481,8 +13481,8 @@ var _monsterskill = {
     },
     "201302104": {
         "Key": "Skill04",
-        "Name": "Heaven's Fall",
-        "Desc": "Deals Physical DMG to a single ally. If the target is afflicted with Strong Reverberation, they additionally take Physical DMG, and Strong Reverberation is then dispelled.",
+        "Name": "천공 추락",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다. 만약 해당 목표가 [강렬한 진탕] 상태인 경우 추가로 해당 목표에게 물리 속성 피해를 가하며 동시에 해당 목표의 [강렬한 진탕] 상태를 해제한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -13501,8 +13501,8 @@ var _monsterskill = {
     },
     "201302107": {
         "Key": "Skill06",
-        "Name": "Heaven's Fall",
-        "Desc": "Deals Physical DMG to a single ally. If the target is afflicted with Strong Reverberation, they additionally take Physical DMG, and Strong Reverberation is then dispelled.",
+        "Name": "천공 추락",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다. 만약 해당 목표가 [강렬한 진탕] 상태인 경우 추가로 해당 목표에게 물리 속성 피해를 가하며 동시에 해당 목표의 [강렬한 진탕] 상태를 해제한다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13519,8 +13519,8 @@ var _monsterskill = {
     },
     "803301201": {
         "Key": "Skill01",
-        "Name": "Disciplined",
-        "Desc": "Deals minor Physical DMG to a single target.",
+        "Name": "처분",
+        "Desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 준다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13530,15 +13530,15 @@ var _monsterskill = {
     },
     "803301203": {
         "Key": "Skill02",
-        "Name": "In Training...",
-        "Desc": "Enters the Charge state. Uses Work Culture Shock in the next action.",
+        "Name": "연수 중…",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [기업문화 충격]을 발동한다",
         "P": "1",
         "SP": 0
     },
     "803301204": {
         "Key": "Skill03",
-        "Name": "Work Culture Shock",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "기업문화 충격",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Phys",
@@ -13549,15 +13549,15 @@ var _monsterskill = {
     },
     "803301205": {
         "Key": "Skill04",
-        "Name": "720-Degree Review",
-        "Desc": "Seizes all Performance Points from all Grunt: Field Personnel and Grunt: Security Personnel.",
+        "Name": "720도 다면 평가",
+        "Desc": "모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]의 [성과 점수]를 빼앗는다",
         "P": "",
         "SP": 0
     },
     "803301206": {
         "Key": "Skill05",
-        "Name": "Team Building",
-        "Desc": "Summons Grunt: Field Personnel or Grunt: Security Personnel, then cause all Grunts: Field Personnel and Grunts: Security Personnel to acquire 1 Performance Point.",
+        "Name": "팀 빌딩",
+        "Desc": "[일반 직원•현장 요원] 또는 [일반 직원•보안 요원]을 소환하고, 모든 [일반 직원•현장 요원]과 [일반 직원•보안 요원]이 [성과 점수]를 1개 획득한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -13567,8 +13567,8 @@ var _monsterskill = {
     },
     "803301202": {
         "Key": "Skill06",
-        "Name": "Cost Reduction",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "비용절감",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13578,8 +13578,8 @@ var _monsterskill = {
     },
     "803301207": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Performance Boost",
-        "Desc": "Receives 1 Performance Point after unleashing an attack. Performance Points can be seized by the attacker when this unit's Weakness is Broken or this unit receives a killing blow.",
+        "Name": "업무 성과 향상",
+        "Desc": "공격을 발동할 때마다 [성과 점수]를 1개 획득한다. [성과 점수]는 자신의 약점이 격파될 때 또는 치명적인 공격을 받을 때 공격자에게 빼앗길 수 있다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13588,15 +13588,15 @@ var _monsterskill = {
     },
     "202401316": {
         "Key": "Skill16",
-        "Name": "Surrounded Protection",
-        "Desc": "When there are 4 Ambrosial Arbor branches on the field, the Toughness of the Abundant Ebon Deer cannot be reduced. The effect expires when any Ambrosial Arbor branch is defeated.",
+        "Name": "호위",
+        "Desc": "필드 위에 불멸의 거목 우듬지가 4개 존재할 시 풍요 현록의 강인성이 감소되지 않으며, 임의의 불멸의 거목 우듬지를 처치하면 해당 효과를 해제할 수 있다",
         "P": "1 2",
         "SP": 0
     },
     "300303001": {
         "Key": "Skill01",
-        "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "악을 정화하는 채찍질",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13607,8 +13607,8 @@ var _monsterskill = {
     },
     "300303002": {
         "Key": "Skill03",
-        "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Name": "마음에 새기는 징계",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -13619,16 +13619,16 @@ var _monsterskill = {
     },
     "300303003": {
         "Key": "Skill04",
-        "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state. In the next action, uses \"Desmios Evangelion\". During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
+        "Name": "사자의 쇠사슬",
+        "Desc": "목표 하나를 고정하고 차지 상태에 진입한다. 다음번 행동에 [새장 속의 복음]을 발동한다. 차지 기간 동안 다른 유닛의 공격을 받으면 공격을 발동한 아군 유닛을 동시에 고정한다. 차지 기간 동안 자신의 약점이 격파되면, 공격한 목표의 행동 게이지가 감소한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
     "300303004": {
         "Key": "Skill05",
-        "Name": "Desmios Evangelion",
-        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "Name": "새장 속의 복음",
+        "Desc": "대량의 물리 속성 피해를 가하고, 고정된 모든 아군이 피해를 분담한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13665,8 +13665,8 @@ var _monsterskill = {
     },
     "300304001": {
         "Key": "Skill01",
-        "Name": "All Is Bright",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "눈부신 광채",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -13676,8 +13676,8 @@ var _monsterskill = {
     },
     "300304002": {
         "Key": "Skill02",
-        "Name": "All Is Calm",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "Name": "깊은 어둠 속",
+        "Desc": "높은 확률로 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -13692,8 +13692,8 @@ var _monsterskill = {
     },
     "300304003": {
         "Key": "Skill03",
-        "Name": "Redeeming Grace",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "은혜 구원",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -13703,15 +13703,15 @@ var _monsterskill = {
     },
     "300304004": {
         "Key": "Skill04",
-        "Name": "Holy Night",
-        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
+        "Name": "거룩한 밤",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [안면의 은총]을 발동한다",
         "P": "1",
         "SP": 10.0
     },
     "300304005": {
         "Key": "Skill05",
-        "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "Name": "안면의 은총",
+        "Desc": "높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -13747,8 +13747,8 @@ var _monsterskill = {
     },
     "300305001": {
         "Key": "Skill01",
-        "Name": "Precious Blood Shed For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to a single target.",
+        "Name": "그대를 위해 보혈을 흘리리",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
@@ -13766,8 +13766,8 @@ var _monsterskill = {
     },
     "300305002": {
         "Key": "Skill02",
-        "Name": "Feast That Is Set For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
+        "Name": "그대를 위해 상을 차리니",
+        "Desc": "높은 확률로 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -13796,8 +13796,8 @@ var _monsterskill = {
     },
     "300305004": {
         "Key": "Skill04",
-        "Name": "A Cup Runneth Over For You",
-        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
+        "Name": "그대의 잔을 넘치게 하니",
+        "Desc": "차지 상태에 진입하고, 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -13813,8 +13813,8 @@ var _monsterskill = {
     },
     "300305005": {
         "Key": "Skill05",
-        "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time and dispels all DoT effects on all targets.",
+        "Name": "그대의 모든 죄를 씻으리",
+        "Desc": "모든 아군이 현재 받는 모든 지속 피해 효과가 즉시 피해를 1회 생성하고, 모든 아군의 지속 피해 효과를 해제한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -13847,8 +13847,8 @@ var _monsterskill = {
     },
     "200402310": {
         "Key": "Skill02_Extra",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords (Illusion) and gains the Sword Formation effect that increases this unit's SPD. The Flying Swords' Weaknesses will be hidden initially and are revealed once they are attacked by the correct DMG type. Flying Swords (Illusion) can only be destroyed once they are Weakness Broken, and their Weaknesses will be transferred to the remaining Flying Swords. After inflicting Weakness Break on all Flying Swords (Illusion), the Sword Formation effect will be dispelled.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검(환상)] 4개를 소환하고 [검진] 효과를 획득해 자신의 속도를 증가시킨다. [비검(환상)]은 초기에 약점이 비공개이며, 올바른 속성의 공격을 받으면 해당 효과가 해제된다. [비검(환상)]은 약점이 격파된 후에만 처치될 수 있으며, 남은 랜덤 비검에게 자신의 약점을 이전시킨다. 모든 [비검(환상)]의 약점이 격파되면 [검진]이 해제된다",
         "P": "2",
         "SP": 10.0,
         "Threat": true,
@@ -13860,8 +13860,8 @@ var _monsterskill = {
     },
     "300202001": {
         "Key": "Skill04",
-        "Name": "Lottery Warmup",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "추첨 준비",
+        "Desc": "단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -13871,8 +13871,8 @@ var _monsterskill = {
     },
     "300202003": {
         "Key": "Skill01",
-        "Name": "Lost the 50/50!",
-        "Desc": "After suffering a killing blow from a Basic ATK or DoT, recovers Skill Points for targets.",
+        "Name": "픽업 실패!",
+        "Desc": "일반 공격 또는 지속 피해로 인한 치명적인 공격을 받을 시, 아군의 전투 스킬 포인트를 회복시킨다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13881,8 +13881,8 @@ var _monsterskill = {
     },
     "300202004": {
         "Key": "Skill02",
-        "Name": "Hit the Guarantee!",
-        "Desc": "After suffering a killing blow from a Skill or follow-up attack, regenerates Energy for all targets.",
+        "Name": "천장!",
+        "Desc": "전투 스킬 또는 추가 공격으로 인한 치명적인 공격을 받을 시, 모든 아군의 에너지를 회복시킨다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13891,8 +13891,8 @@ var _monsterskill = {
     },
     "300202005": {
         "Key": "Skill03",
-        "Name": "Jackpot!",
-        "Desc": "After suffering a killing blow from an Ultimate, regenerates Energy and Skill Points for all targets.",
+        "Name": "나왔다!",
+        "Desc": "필살기로 인한 치명적인 공격을 받을 시, 모든 아군의 에너지와 전투 스킬 포인트를 회복시킨다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13902,22 +13902,22 @@ var _monsterskill = {
     },
     "301203101": {
         "Key": "Skill01",
-        "Name": "Slumber Awakening",
-        "Desc": "After Sombrous Sepulcher receives a killing blow, dispels Morbid Dream from the corresponding target, restoring their HP and regenerating Energy.",
+        "Name": "고요히 깨어난 영면",
+        "Desc": "영면의 묘비가 치명적인 공격을 받으면 대응하는 아군의 [꿈의 죽음] 상태가 해제되고 HP와 에너지가 회복된다",
         "P": "1",
         "SP": 0
     },
     "301203102": {
         "Key": "Skill02",
-        "Name": "Temporal Departure",
-        "Desc": "Sombrous Sepulcher will not take action.",
+        "Name": "모든 지나간 시간",
+        "Desc": "영면의 묘비는 행동하지 않는다",
         "P": "",
         "SP": 0
     },
     "301203103": {
         "Key": "SkillP01",
-        "Name": "Eternal Continuation",
-        "Desc": "Sombrous Sepulcher has a fixed amount of HP bars. Each time it is attacked, Weakness Broken, or receives DMG from DoT, 1 bar of HP will be depleted.",
+        "Name": "계속 이어지는 영원",
+        "Desc": "영면의 묘비는 고정 칸의 HP를 보유한다. 공격을 받거나, 약점이 격파되거나, 지속 피해를 받을 때마다 HP가 1칸 차감된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13934,8 +13934,8 @@ var _monsterskill = {
     },
     "301204001": {
         "Key": "Skill01",
-        "Name": "Crowned in Mortal Name",
-        "Desc": "Possesses a single friendly target and applies the Deception's Crown state, dispels the target's control effect and restoring their Toughness.",
+        "Name": "헛된 명성",
+        "Desc": "지정된 단일 적에게 빙의하고 [교만의 면류관] 상태를 부여한다. 제어 상태를 해제하고 해당 목표의 강인성을 회복시킨다",
         "P": "1",
         "SP": 0
     },
@@ -13948,8 +13948,8 @@ var _monsterskill = {
     },
     "301204003": {
         "Key": "SkillP01",
-        "Name": "The Authentic Plunges",
-        "Desc": "Friendly units in the Deception's Crown state restore HP after being attacked but additionally gain Physical and Fire-Type Weaknesses, and take increased Break DMG. When this unit is defeated or Weakness Broken, dispels the Deception's Crown state and defeats Insatiable Vanity.",
+        "Name": "본질의 타락",
+        "Desc": "[교만의 면류관] 상태의 적은 피격되면 HP를 회복하지만 추가로 물리 속성과 화염 속성 약점을 획득하고, 받는 격파 피해가 증가한다. 해당 목표가 처치 또는 약점 격파될 시 [교만의 면류관] 상태를 해제하고 「영원히 채워지지 않는 허영」도 처치된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -13959,8 +13959,8 @@ var _monsterskill = {
     },
     "300301101": {
         "Key": "Skill01",
-        "Name": "Ladle Swirl",
-        "Desc": "Deals Fire DMG to a single target.",
+        "Name": "강력한 뒤집기",
+        "Desc": "단일 아군에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -13973,8 +13973,8 @@ var _monsterskill = {
     },
     "300301102": {
         "Key": "Skill02",
-        "Name": "Tornado Toss",
-        "Desc": "Deals minor Fire DMG to a single target and adjacent targets.",
+        "Name": "토네이도 뒤집기",
+        "Desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -13989,8 +13989,8 @@ var _monsterskill = {
     },
     "300301103": {
         "Key": "Skill06",
-        "Name": "Ignite Stove",
-        "Desc": "Enters the Charge state. Uses Flaming Stir-Fry for the next action.",
+        "Name": "화로 점화",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [맹렬한 볶기]를 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -14000,8 +14000,8 @@ var _monsterskill = {
     },
     "300301104": {
         "Key": "Skill04",
-        "Name": "Flaming Stir-Fry",
-        "Desc": "Deals massive Fire DMG to all targets.",
+        "Name": "맹렬한 볶기",
+        "Desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
@@ -14015,8 +14015,8 @@ var _monsterskill = {
     },
     "300301105": {
         "Key": "Skill05",
-        "Name": "Kitchen Mishap",
-        "Desc": "After entering the Charge state, deals massive Fire DMG to all friendly units and decreases this unit's DEF once Stove Heating has a certain number of stacks. Then, regenerate Energy to all allies.",
+        "Name": "주방 사고",
+        "Desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시키며, 모든 아군의 에너지를 회복시킨다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -14030,8 +14030,8 @@ var _monsterskill = {
     },
     "300301106": {
         "Key": "Skill03",
-        "Name": "Flame-Forged Feast",
-        "Desc": "While not under the Charge state, upon reaching a certain number of Stove Heating stacks, immediately takes action and uses Ignite Stove.",
+        "Name": "불에서 탄생한 최상의 요리",
+        "Desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 점화]를 발동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14040,8 +14040,8 @@ var _monsterskill = {
     },
     "300301107": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Inferno Stove",
-        "Desc": "When attacking, this unit has a chance to Slow the target. When this unit is attacked or takes DoT, gains 1 stack of Stove Heating.",
+        "Name": "맹화 화로",
+        "Desc": "자신이 공격할 시 일정 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -14058,8 +14058,8 @@ var _monsterskill = {
     },
     "300302103": {
         "Key": "Skill03",
-        "Name": "SoulGlad Party",
-        "Desc": "Summons 2 Bubble Hounds.",
+        "Name": "솔글래드 파티",
+        "Desc": "[버블 도그] 2기를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -14069,8 +14069,8 @@ var _monsterskill = {
     },
     "300302104": {
         "Key": "Skill04",
-        "Name": "Celebration Fountain",
-        "Desc": "Enters the Charge state and gains Toughness Protection. When taking action the next time, uses Unlimited Free Drinks. At the same time, marks a random target for Monitoring. Any target that uses their Skill will become the new Monitored target. While in this state, this unit's action will be Advanced Forward when attacked.",
+        "Name": "파티 분수",
+        "Desc": "차지 상태에 진입하고 강인성 보호를 획득하며, 다음번 행동 시 [음료 무한 리필]을 발동한다. 랜덤 단일 아군을 감시 대상으로 표시한다. 아군이 전투 스킬을 발동할 때마다 전투 스킬을 발동한 목표를 새로 표시한다. 해당 상태에서 자신이 피격되면 행동 게이지가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14080,8 +14080,8 @@ var _monsterskill = {
     },
     "302402101": {
         "Key": "Skill01",
-        "Name": "BHF: Fiery Advance",
-        "Desc": "Deals minor Fire DMG to a single target.",
+        "Name": "BHF-굉염 추진",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -14094,8 +14094,8 @@ var _monsterskill = {
     },
     "302402102": {
         "Key": "Skill02",
-        "Name": "BHF: Heavenly Fire",
-        "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "Name": "BHF-천공의 불길",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -14112,8 +14112,8 @@ var _monsterskill = {
     },
     "302402103": {
         "Key": "Skill03",
-        "Name": "BBHF: Scorched Earth",
-        "Desc": "Deals minor Fire DMG to all targets.",
+        "Name": "BBHF-초토화 작전",
+        "Desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Fire",
@@ -14126,8 +14126,8 @@ var _monsterskill = {
     },
     "302402104": {
         "Key": "Skill04",
-        "Name": "DHGDR: Secondary Combustion",
-        "Desc": "Consumes HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful in this state, but all attacks consume HP.",
+        "Name": "DHGDR-2차 연소",
+        "Desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -14142,8 +14142,8 @@ var _monsterskill = {
     },
     "302402105": {
         "Key": "Skill05",
-        "Name": "DHGDR: Supernova Overload",
-        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "Name": "DHGDR-초신성 과부하",
+        "Desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
@@ -14161,8 +14161,8 @@ var _monsterskill = {
     },
     "302402106": {
         "Key": "PassiveSkill01",
-        "Name": "SGE: Molten Core",
-        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Name": "SGE-용암 코어",
+        "Desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 다른 캐릭터의 치유를 받을 때 HP 회복량이 대폭 감소한다",
         "P": "1",
         "SP": 0,
         "DMG": [
@@ -14178,8 +14178,8 @@ var _monsterskill = {
     },
     "202401401": {
         "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+        "Name": "꽃자루 • 소슬바람",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14188,8 +14188,8 @@ var _monsterskill = {
     },
     "202401402": {
         "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+        "Name": "꽃자루 • 담황색 잎",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14198,8 +14198,8 @@ var _monsterskill = {
     },
     "202401403": {
         "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+        "Name": "꽃자루 • 무성한 꽃",
+        "Desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14208,8 +14208,8 @@ var _monsterskill = {
     },
     "202401404": {
         "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+        "Name": "꽃자루 • 탐스러운 과실",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14218,8 +14218,8 @@ var _monsterskill = {
     },
     "202401405": {
         "Key": "Skill05",
-        "Name": "Wavering Bleat",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "울부짖음",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
@@ -14229,8 +14229,8 @@ var _monsterskill = {
     },
     "202401406": {
         "Key": "Skill06",
-        "Name": "Caress of Wind",
-        "Desc": "Deals minor Wind DMG to all targets.",
+        "Name": "부드러운 바람",
+        "Desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -14240,8 +14240,8 @@ var _monsterskill = {
     },
     "202401407": {
         "Key": "Skill07",
-        "Name": "Hardy Leaf Sheath",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Name": "교란",
+        "Desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14251,8 +14251,8 @@ var _monsterskill = {
     },
     "202401408": {
         "Key": "Skill08",
-        "Name": "Flamboyant Gore",
-        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+        "Name": "반룡촉",
+        "Desc": "필드 위에 [탐스러운 과실] 2개가 존재할 시, 즉시 해당 스킬을 발동해 모든 아군에게 번개 속성 피해를 가한다. 필드 위 [불멸의 거목 우듬지]가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [불멸의 거목 우듬지]가 사라진다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Elec",
@@ -14264,15 +14264,15 @@ var _monsterskill = {
     },
     "202401409": {
         "Key": "Skill09",
-        "Name": "Rebirth",
+        "Name": "회생",
         "Desc": "",
         "P": "",
         "SP": 0
     },
     "300205101": {
         "Key": "Skill01",
-        "Name": "The Can's Trials",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "통의 수련",
+        "Desc": "단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -14285,8 +14285,8 @@ var _monsterskill = {
     },
     "300205102": {
         "Key": "Skill02",
-        "Name": "The Can's Tribulations",
-        "Desc": "Increases this unit's ATK. This effect is stackable and unremovable.",
+        "Name": "통의 연마",
+        "Desc": "자신의 공격력이 증가한다. 해당 효과는 중첩 가능하며, 해제될 수 없다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14295,15 +14295,15 @@ var _monsterskill = {
     },
     "300205103": {
         "Key": "SkillP01",
-        "Name": "The Can's Creed",
-        "Desc": "When this unit's Weakness is Broken, Weakness will be Broken for all friendly units except Lordly Trashcan (Projection). At the same time, this unit will exit the battle. When attacked, Weaknesses corresponding to the attack's Type will be implanted.",
+        "Name": "통의 신조",
+        "Desc": "자신의 약점이 격파되면 [왕의 쓰레기통(투영)]을 제외한 모든 적의 약점이 격파되고 전투에서 떠난다. 아군에게 피격될 시 이번 공격에 대응하는 속성의 약점이 추가된다",
         "P": "1",
         "SP": 0
     },
     "301402101": {
         "Key": "Skill01",
-        "Name": "Funereal Kiss",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "장례의 입맞춤",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -14316,8 +14316,8 @@ var _monsterskill = {
     },
     "301402102": {
         "Key": "Skill02",
-        "Name": "Sunken Rain",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "죽음의 검은 비",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -14330,8 +14330,8 @@ var _monsterskill = {
     },
     "301402103": {
         "Key": "Skill03",
-        "Name": "Biting Obituary",
-        "Desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+        "Name": "날카로운 추도사",
+        "Desc": "자신이 가하는 피해를 대폭 증가시킨다. 지속 시간: 1턴. 약점 격파 상태에 빠지면 해제된다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -14344,8 +14344,8 @@ var _monsterskill = {
     },
     "301402104": {
         "Key": "Skill04",
-        "Name": "Fading Radiance",
-        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "Name": "빛의 소멸",
+        "Desc": "[일몰] 상태에 진입한다. 아군이 일반 공격, 전투 스킬, 필살기를 발동할 때마다 1스택 중첩되며, [일몰]이 3스택까지 중첩되면 직전에 행동한 아군에게 즉시 [소실된 황혼의 색채]를 발동한다. [소실된 황혼의 색채]를 1회 발동하거나 약점이 격파되면 해당 효과는 해제된다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -14355,8 +14355,8 @@ var _monsterskill = {
     },
     "301402105": {
         "Key": "Skill05",
-        "Name": "Losing Eventide Light",
-        "Desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+        "Name": "소실된 황혼의 색채",
+        "Desc": "직전에 일반 공격, 전투 스킬, 필살기를 발동한 아군 1명에게 즉시 치명적인 공격을 발동하여 [꿈의 죽음] 상태에 빠뜨린다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -14372,8 +14372,8 @@ var _monsterskill = {
     },
     "301402106": {
         "Key": "Skill06",
-        "Name": "Go Into That Good Night",
-        "Desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+        "Name": "어두운 밤 속으로",
+        "Desc": "[드리워지는 밤의 장막] 상태에 진입하고 모든 아군의 에너지를 회복한다. 상태가 지속되는 동안 가장 먼저 행동한 아군 캐릭터 2명을 고정한다. 다음번 행동 시 [물이 물에 사라지듯]을 사용한다",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -14383,8 +14383,8 @@ var _monsterskill = {
     },
     "301402107": {
         "Key": "Skill07",
-        "Name": "Watery Dissolution",
-        "Desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+        "Name": "물이 물에 사라지듯",
+        "Desc": "고정된 모든 아군에게 치명적인 공격을 즉시 발동하여 [꿈의 죽음] 상태에 빠뜨린다. 고정된 목표가 없을 경우 랜덤 아군 2명에게 치명적인 공격을 발동하고 [꿈의 죽음] 상태에 빠뜨린다",
         "P": "2",
         "SP": 0,
         "Threat": true
@@ -14401,8 +14401,8 @@ var _monsterskill = {
     },
     "301402109": {
         "Key": "PassiveSkill02",
-        "Name": "Sad True Lover Never Find My Grave",
-        "Desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+        "Name": "슬픈 참사랑이 추모할 수 없는 곳",
+        "Desc": "아군이 [꿈의 죽음] 상태에 빠질 때마다 대응하는 [영면의 묘비] 1개를 소환한다. 모든 아군이 [꿈의 죽음] 상태에 빠지거나 전투 불능 상태일 경우 전투에 실패한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -14411,8 +14411,8 @@ var _monsterskill = {
     },
     "301301001": {
         "Key": "Skill01",
-        "Name": "Grudging Courtesy",
-        "Desc": "Deals Quantum DMG to a single target and gains 1 stack of Obscure Blaze.",
+        "Name": "증오가 담긴 선물",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -14428,8 +14428,8 @@ var _monsterskill = {
     },
     "301301002": {
         "Key": "Skill04",
-        "Name": "Roar of Furious Thunder",
-        "Desc": "Gains 3 stacks of Obscure Blaze.",
+        "Name": "천둥 같은 질타",
+        "Desc": "[불같은 분노]를 3스택 획득한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -14438,8 +14438,8 @@ var _monsterskill = {
     },
     "301301003": {
         "Key": "Skill06",
-        "Name": "Tide of Enduring Grudges",
-        "Desc": "Deals minor Quantum DMG to all targets and gains 1 stack of Obscure Blaze.",
+        "Name": "파도 같은 원한",
+        "Desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -14455,8 +14455,8 @@ var _monsterskill = {
     },
     "301301004": {
         "Key": "Skill07",
-        "Name": "Bonepiercing Odium",
-        "Desc": "Deals minor successive Quantum DMG to a random target. Each stack of Obscure Blaze additionally deals DMG 1 time.",
+        "Name": "뼈를 찌르는 고통",
+        "Desc": "랜덤 단일 아군에게 연속으로 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Quantum",
@@ -14474,8 +14474,8 @@ var _monsterskill = {
     },
     "301301005": {
         "Key": "SkillP01",
-        "Name": "Disembodied Shell",
-        "Desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be additionally delayed. After Weakness is Broken, increases DMG received.",
+        "Name": "히스테릭 껍데기",
+        "Desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14486,8 +14486,8 @@ var _monsterskill = {
     },
     "302402007": {
         "Key": "Skill06",
-        "Name": "SGE: Molten Engine",
-        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "Name": "SGE-용암 엔진",
+        "Desc": "샘은 [2차 연소] 상태에서 [용암 에너지]를 보유한다. 피격 시 해당 공격이 전투 스킬 포인트를 소모했을 경우 대응하는 수량의 [용암 에너지]가 차감된다. [용암 에너지]가 전부 차감되거나 약점이 격파되면 [2차 연소]가 해제된다. [2차 연소]가 해제되면 샘이 받는 피해가 증가하고 아군은 모든 전투 스킬 포인트를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -14499,8 +14499,8 @@ var _monsterskill = {
     },
     "302402107": {
         "Key": "Skill06",
-        "Name": "SGE: Molten Engine",
-        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "Name": "SGE-용암 엔진",
+        "Desc": "샘은 [2차 연소] 상태에서 [용암 에너지]를 보유한다. 피격 시 해당 공격이 전투 스킬 포인트를 소모했을 경우 대응하는 수량의 [용암 에너지]가 차감된다. [용암 에너지]가 전부 차감되거나 약점이 격파되면 [2차 연소]가 해제된다. [2차 연소]가 해제되면 샘이 받는 피해가 증가하고 아군은 모든 전투 스킬 포인트를 회복한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -14512,8 +14512,8 @@ var _monsterskill = {
     },
     "300303101": {
         "Key": "Skill01",
-        "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "악을 정화하는 채찍질",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -14524,8 +14524,8 @@ var _monsterskill = {
     },
     "300303102": {
         "Key": "Skill03",
-        "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Name": "마음에 새기는 징계",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -14536,16 +14536,16 @@ var _monsterskill = {
     },
     "300303103": {
         "Key": "Skill04",
-        "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state. In the next action, uses \"Desmios Evangelion\". During the Charge state, if this unit is attacked by another target, it will also lock onto the attacking target. Delays the unit's action when they are Weakness Broken during the Charge state.",
+        "Name": "사자의 쇠사슬",
+        "Desc": "목표 하나를 고정하고 차지 상태에 진입한다. 다음번 행동에 [새장 속의 복음]을 발동한다. 차지 기간 동안 다른 유닛의 공격을 받으면 공격을 발동한 아군 유닛을 동시에 고정한다. 차지 기간 동안 자신의 약점이 격파되면, 공격한 목표의 행동 게이지가 감소한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys"
     },
     "300303104": {
         "Key": "Skill05",
-        "Name": "Desmios Evangelion",
-        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "Name": "새장 속의 복음",
+        "Desc": "대량의 물리 속성 피해를 가하고, 고정된 모든 아군이 피해를 분담한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -14582,8 +14582,8 @@ var _monsterskill = {
     },
     "300304101": {
         "Key": "Skill01",
-        "Name": "All Is Bright",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "눈부신 광채",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -14593,8 +14593,8 @@ var _monsterskill = {
     },
     "300304102": {
         "Key": "Skill02",
-        "Name": "All Is Calm",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "Name": "깊은 어둠 속",
+        "Desc": "높은 확률로 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -14609,8 +14609,8 @@ var _monsterskill = {
     },
     "300304103": {
         "Key": "Skill03",
-        "Name": "Redeeming Grace",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "은혜 구원",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -14620,15 +14620,15 @@ var _monsterskill = {
     },
     "300304104": {
         "Key": "Skill04",
-        "Name": "Holy Night",
-        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
+        "Name": "거룩한 밤",
+        "Desc": "차지 상태에 진입한다. 다음번 행동에 [안면의 은총]을 발동한다",
         "P": "1",
         "SP": 10.0
     },
     "300304105": {
         "Key": "Skill05",
-        "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "Name": "안면의 은총",
+        "Desc": "높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -14664,8 +14664,8 @@ var _monsterskill = {
     },
     "300305101": {
         "Key": "Skill01",
-        "Name": "Precious Blood Shed For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to a single target.",
+        "Name": "그대를 위해 보혈을 흘리리",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Wind",
@@ -14683,8 +14683,8 @@ var _monsterskill = {
     },
     "300305102": {
         "Key": "Skill02",
-        "Name": "Feast That Is Set For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
+        "Name": "그대를 위해 상을 차리니",
+        "Desc": "높은 확률로 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트린다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -14713,8 +14713,8 @@ var _monsterskill = {
     },
     "300305104": {
         "Key": "Skill04",
-        "Name": "A Cup Runneth Over For You",
-        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
+        "Name": "그대의 잔을 넘치게 하니",
+        "Desc": "차지 상태에 진입하고, 높은 확률로 모든 아군을 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠트린다. 다음번 행동에 [그대의 모든 죄를 씻으리]를 발동한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Wind",
@@ -14730,8 +14730,8 @@ var _monsterskill = {
     },
     "300305105": {
         "Key": "Skill05",
-        "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time and dispels all DoT effects on all targets.",
+        "Name": "그대의 모든 죄를 씻으리",
+        "Desc": "모든 아군이 현재 받는 모든 지속 피해 효과가 즉시 피해를 1회 생성하고, 모든 아군의 지속 피해 효과를 해제한다",
         "P": "1",
         "SP": 15.0,
         "Elem": "Wind",
@@ -14764,8 +14764,8 @@ var _monsterskill = {
     },
     "300303201": {
         "Key": "Skill01",
-        "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "악을 정화하는 채찍질KR0W",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다KR0W",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -14776,8 +14776,8 @@ var _monsterskill = {
     },
     "300303202": {
         "Key": "Skill03",
-        "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Name": "마음에 새기는 징계KR0W",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 준다KR0W",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -14788,8 +14788,8 @@ var _monsterskill = {
     },
     "300303203": {
         "Key": "Skill04",
-        "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state, then receives a certain number of stacks of ATK Boost. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will reduce the number of ATK Boost stacks and lock onto the attacking single target.",
+        "Name": "사도의 쇠사슬KR0W",
+        "Desc": "1개 목표를 고정하여 차지 상태에 진입하고 일정 스택 수의 공격력 증가를 획득하며, 다음 행동 시 [새장 속의 복음]을 발동한다. 차지하는 동안 다른 유닛에게 피격 시 공격력 증가 스택이 감소하며 공격한 아군 유닛을 고정한다KR0W",
         "P": "1",
         "SP": 0,
         "S": [
@@ -14799,8 +14799,8 @@ var _monsterskill = {
     },
     "300303204": {
         "Key": "Skill05",
-        "Name": "Desmios Evangelion",
-        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "Name": "새장 속의 복음KR0W",
+        "Desc": "대량의 물리 속성 피해를 가하고 고정된 모든 아군 유닛이 피해를 나누어 분담한다KR0W",
         "P": "1",
         "SP": 15.0,
         "Elem": "Phys",
@@ -14820,8 +14820,8 @@ var _monsterskill = {
     },
     "300303206": {
         "Key": "Skill06",
-        "Name": "Lamentation Like the Jackals",
-        "Desc": "Summons 2 Bubble Hounds.",
+        "Name": "들개처럼 울부짖기KR0W",
+        "Desc": "[버블 도그] 2마리를 소환한다KR0W",
         "P": "1",
         "SP": 0
     },
@@ -14839,15 +14839,15 @@ var _monsterskill = {
     },
     "302501104": {
         "Key": "Skill04",
-        "Name": "Accelerando",
-        "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
+        "Name": "아첼레란도",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [볼테지안도]를 발동한다",
         "P": "1",
         "SP": 0
     },
     "302501105": {
         "Key": "Skill05",
-        "Name": "Volteggiando",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
+        "Name": "볼테지안도",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -14857,15 +14857,15 @@ var _monsterskill = {
     },
     "302501106": {
         "Key": "Skill052",
-        "Name": "Volteggiando",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
+        "Name": "볼테지안도",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "",
         "SP": 0
     },
     "302501107": {
         "Key": "SkillP02",
-        "Name": "Come Un Sogno",
-        "Desc": "\"Harmonious Choir\" The Great Septimus summons 4 \"Echoes of Faded Dreams.\" The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Septimus instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>Walk in the Light</u> state to targets.",
+        "Name": "코메 운 소뇨",
+        "Desc": "「『하모니 성가대』 신주의 날」이 「옛꿈의 메아리」를 4기 소환하며, 「옛꿈의 메아리」가 받는 피해를 전부 「『하모니 성가대』 신주의 날」이 받게 된다. 자신과 「옛꿈의 메아리」의 약점이 격파되면 행동 게이지가 추가로 감소한다. 또한, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -14881,8 +14881,8 @@ var _monsterskill = {
     },
     "300302001": {
         "Key": "Skill01",
-        "Name": "Limited Free Drinks",
-        "Desc": "Deals Ice DMG to a single target. If the target has Shield, additionally deal Ice DMG to this unit with a high chance to decrease this unit's DEF.",
+        "Name": "음료 수량 한정 증정",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 목표가 실드를 보유할 시 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -14899,8 +14899,8 @@ var _monsterskill = {
     },
     "300302002": {
         "Key": "Skill02",
-        "Name": "Unlimited Free Drinks",
-        "Desc": "Deals 4 hits of Ice DMG to one random target. If the target has Shield, additionally deal Ice DMG to self with a high chance to decrease this unit's DEF.",
+        "Name": "음료 무한 리필",
+        "Desc": "임의의 단일 아군에게 얼음 속성 피해를 4회 가한다. 목표가 실드를 보유할 시 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -14918,8 +14918,8 @@ var _monsterskill = {
     },
     "300302101": {
         "Key": "Skill01",
-        "Name": "Limited Free Drinks",
-        "Desc": "Deals Ice DMG to a single target and Advances the target's action Forward. If the target has Shield, additionally deal Ice DMG to this unit with a high chance to decrease this unit's DEF.",
+        "Name": "음료 수량 한정 증정",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가하고, 해당 목표의 행동 게이지를 증가시킨다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -14936,8 +14936,8 @@ var _monsterskill = {
     },
     "300302102": {
         "Key": "Skill02",
-        "Name": "Unlimited Free Drinks",
-        "Desc": "Deals 4 hits of Ice DMG to one Monitored target and Advances the target's action Forward. If the target has Shield, additionally deal Ice DMG to a random friendly unit with a high chance to decrease the affected unit's DEF.",
+        "Name": "음료 무한 리필",
+        "Desc": "감시 대상으로 표시된 단일 아군에게 얼음 속성 피해를 4회 가하고, 해당 목표의 행동 게이지를 증가시킨다. 목표가 실드를 보유할 시 피해를 가한 후 임의의 단일 적에게 얼음 속성 피해를 가하며, 높은 확률로 피격된 적의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -14956,8 +14956,8 @@ var _monsterskill = {
     },
     "302401301": {
         "Key": "Skill01",
-        "Name": "Piety",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "경건KR0W",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -14967,8 +14967,8 @@ var _monsterskill = {
     },
     "302401302": {
         "Key": "Skill02",
-        "Name": "Imbue Devotion",
-        "Desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+        "Name": "더해가는 경건KR0W",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -15001,8 +15001,8 @@ var _monsterskill = {
     },
     "302401305": {
         "Key": "Skill05",
-        "Name": "Hymn of Gorgeous Courage",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "미의 용기 찬가KR0W",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -15057,8 +15057,8 @@ var _monsterskill = {
     },
     "301402201": {
         "Key": "Skill01",
-        "Name": "Funereal Kiss",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "장례의 입맞춤",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -15071,8 +15071,8 @@ var _monsterskill = {
     },
     "301402202": {
         "Key": "Skill02",
-        "Name": "Sunken Rain",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "죽음의 검은 비",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -15085,8 +15085,8 @@ var _monsterskill = {
     },
     "301402203": {
         "Key": "Skill03",
-        "Name": "Harrowing Obituary",
-        "Desc": "Increases the DMG dealt by this unit for 1 turn. This effect is removed when this unit becomes Weakness Broken. Every time this ability is used, gains 1 stack of DMG Boost, and increases the HP of any subsequently summoned Sombrous Sepulcher by 1 bar.",
+        "Name": "마음을 담은 애도문",
+        "Desc": "자신이 가하는 피해를 증가시킨다. 지속 시간: 1턴. 약점 격파 상태에 빠지면 해제된다. 발동할 때마다 피해 증가를 1스택 획득하며, 이후 소환되는 [영면의 묘비]의 HP가 1칸 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -15099,16 +15099,16 @@ var _monsterskill = {
     },
     "301402204": {
         "Key": "Skill04",
-        "Name": "Fading Radiance",
-        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately uses Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "Name": "빛의 소멸",
+        "Desc": "[일몰] 상태에 진입한다. 아군이 일반 공격, 전투 스킬, 필살기를 발동할 때마다 1스택 중첩되며, [일몰]이 3스택까지 중첩되면 직전에 행동한 아군에게 즉시 [소실된 황혼의 색채]를 발동한다. [소실된 황혼의 색채]를 1회 발동하거나 약점이 격파되면 해당 효과는 해제된다",
         "P": "1 3",
         "SP": 0,
         "Threat": true
     },
     "301402205": {
         "Key": "Skill05",
-        "Name": "Losing Eventide Light",
-        "Desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+        "Name": "소실된 황혼의 색채",
+        "Desc": "직전에 일반 공격, 전투 스킬, 필살기를 발동한 아군 1명에게 즉시 치명적인 공격을 발동하여 [꿈의 죽음] 상태에 빠뜨린다",
         "P": "1 3",
         "SP": 0,
         "Threat": true,
@@ -15121,16 +15121,16 @@ var _monsterskill = {
     },
     "301402206": {
         "Key": "Skill06",
-        "Name": "Go Into That Good Night",
-        "Desc": "Enters the Nightfall state, gains the Weakness Protected effect, regenerates energy for all characters, and locks onto the 2 characters who are due to act next. Uses Watery Dissolution in the next action.",
+        "Name": "어두운 밤 속으로",
+        "Desc": "[드리워지는 밤의 장막] 상태에 진입하고 [약점 무효] 효과를 획득하며, 모든 아군의 에너지를 회복한다. 상태가 지속되는 동안 가장 먼저 행동한 아군 캐릭터 2명을 고정한다. 다음번 행동 시 [물이 물에 사라지듯]을 사용한다",
         "P": "2 3",
         "SP": 0,
         "Threat": true
     },
     "301402207": {
         "Key": "Skill07",
-        "Name": "Watery Dissolution",
-        "Desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launch a killing blow on 2 random targets and inflict Morbid Dream on them.",
+        "Name": "물이 물에 사라지듯",
+        "Desc": "고정된 모든 아군에게 치명적인 공격을 즉시 발동하여 [꿈의 죽음] 상태에 빠뜨린다. 고정된 목표가 없을 경우 랜덤 아군 2명에게 치명적인 공격을 발동하고 [꿈의 죽음] 상태에 빠뜨린다",
         "P": "2 3",
         "SP": 0,
         "Threat": true
@@ -15147,8 +15147,8 @@ var _monsterskill = {
     },
     "301402209": {
         "Key": "PassiveSkill02",
-        "Name": "Sad True Lover Never Find My Grave",
-        "Desc": "Whenever a character gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all characters get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+        "Name": "슬픈 참사랑이 추모할 수 없는 곳",
+        "Desc": "아군이 [꿈의 죽음] 상태에 빠질 때마다 대응하는 [영면의 묘비] 1개를 소환한다. 모든 아군이 [꿈의 죽음] 상태에 빠지거나 전투 불능 상태일 경우 전투에 실패한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -15158,8 +15158,8 @@ var _monsterskill = {
     },
     "300301201": {
         "Key": "Skill01",
-        "Name": "Ladle Swirl",
-        "Desc": "Deals Fire DMG to a single target.",
+        "Name": "강력한 뒤집기",
+        "Desc": "단일 아군에게 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -15169,8 +15169,8 @@ var _monsterskill = {
     },
     "300301202": {
         "Key": "Skill02",
-        "Name": "Tornado Toss",
-        "Desc": "Deals minor Fire DMG to a single target and adjacent targets.",
+        "Name": "토네이도 뒤집기",
+        "Desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
@@ -15181,8 +15181,8 @@ var _monsterskill = {
     },
     "300301203": {
         "Key": "Skill06",
-        "Name": "Stove Detonation",
-        "Desc": "Enters the Charge state and increases SPD. Until Stove Heating has reached a certain number of stacks, this unit will use Flaming Stir-Fry at every turn.",
+        "Name": "화로 폭파",
+        "Desc": "차지 상태에 진입하고 속도가 증가한다. [화로 가열]이 일정 스택까지 중첩되기 전까지 행동할 때마다 [맹렬한 볶기]를 발동한다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -15193,8 +15193,8 @@ var _monsterskill = {
     },
     "300301204": {
         "Key": "Skill04",
-        "Name": "Flaming Stir-Fry",
-        "Desc": "Deals massive Fire DMG to all targets.",
+        "Name": "맹렬한 볶기",
+        "Desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
         "P": "1",
         "SP": 20.0,
         "Elem": "Fire",
@@ -15205,8 +15205,8 @@ var _monsterskill = {
     },
     "300301205": {
         "Key": "Skill05",
-        "Name": "Kitchen Mishap",
-        "Desc": "After entering the Charge state, deals massive Fire DMG to all friendly units and decreases this unit's DEF if Stove Heating has a certain number of stacks. Then, clears all Stove Heating stacks.",
+        "Name": "주방 사고",
+        "Desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
         "P": "1",
         "SP": 0,
         "Elem": "Fire",
@@ -15219,8 +15219,8 @@ var _monsterskill = {
     },
     "300301206": {
         "Key": "Skill03",
-        "Name": "Flame-Forged Feast",
-        "Desc": "While not under the Charge state, upon reaching a certain number of Stove Heating stacks, immediately takes action and uses Stove Detonation.",
+        "Name": "불에서 탄생한 최상의 요리",
+        "Desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 폭파]를 발동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15229,8 +15229,8 @@ var _monsterskill = {
     },
     "300301207": {
         "Key": "PassiveSkillInitiate",
-        "Name": "Inferno Stove",
-        "Desc": "When attacking, this unit has a high chance to Slow the target. When this unit is attacked or takes DoT, gains 1 stack of Stove Heating.",
+        "Name": "맹화 화로",
+        "Desc": "자신이 공격할 시 높은 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15242,8 +15242,8 @@ var _monsterskill = {
     },
     "300302201": {
         "Key": "Skill01",
-        "Name": "Limitless Free Drinks",
-        "Desc": "Deals Ice DMG to a single target. When hitting targets without a Shield, there is a small chance of Freezing the attacked target. If the target has a Shield, additionally deals Ice DMG to this unit with a high chance to decrease this unit's DEF.",
+        "Name": "무제한 음료 제공",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며, 실드가 없는 목표 명중 시 낮은 확률로 목표를 빙결 상태에 빠트린다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -15260,8 +15260,8 @@ var _monsterskill = {
     },
     "300302202": {
         "Key": "Skill02",
-        "Name": "Frenzied Free Drinks",
-        "Desc": "Deals Ice DMG to a random single target for 4 times. When each hit lands on a target that has no Shield, there is a high chance of Freezing the target. If the target has a Shield, then after dealing DMG, this attacking unit also deals Ice DMG on itself, with a high chance to decrease its own DEF.",
+        "Name": "광란의 음료 리필",
+        "Desc": "랜덤 단일 아군에게 4회의 얼음 속성 피해를 가하며, 공격 단수마다 실드가 없는 목표 명중 시 높은 확률로 목표를 빙결 상태에 빠트린다. 목표가 실드를 보유한 경우 피해를 가한 후 자신에게 얼음 속성 피해를 가하며, 높은 확률로 자신의 방어력을 감소시킨다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -15279,8 +15279,8 @@ var _monsterskill = {
     },
     "300302203": {
         "Key": "Skill03",
-        "Name": "SoulGlad Party",
-        "Desc": "Summons 2 Bubble Hounds.",
+        "Name": "솔글래드 파티",
+        "Desc": "[버블 도그] 2기를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15290,8 +15290,8 @@ var _monsterskill = {
     },
     "300302204": {
         "Key": "Skill04",
-        "Name": "Celebration Fountain",
-        "Desc": "Enters the Charge state and gains Toughness Protection. Uses Frenzied Free Drinks during the next action.",
+        "Name": "파티 분수",
+        "Desc": "차지 상태에 진입하고 강인성 보호를 획득한다. 다음번 행동 시 [광란의 음료 리필]을 발동한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15305,8 +15305,8 @@ var _monsterskill = {
     },
     "302102201": {
         "Key": "Skill01",
-        "Name": "Honors of the Red Queen",
-        "Desc": "Apply 1 stack of Wreath to Silver Knight of Virtuous Gallantry and greatly increase the DMG from the next use of Undeniable Fate.",
+        "Name": "핏빛 여왕의 수훈KR0W",
+        "Desc": "고결한 실버 기사에게 [월계관]을 1스택 부여해 다음 [막을 수 없는 운명]의 피해를 대폭 증가시킨다KR0W",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15318,8 +15318,8 @@ var _monsterskill = {
     },
     "302102202": {
         "Key": "SkillP01",
-        "Name": "Stone of Plummeting Foundation",
-        "Desc": "When receiving a killing blow, targets will additionally gain one stack of Soul Enhancement.",
+        "Name": "꽃과 별의 계단KR0W",
+        "Desc": "치명적인 공격을 받으면 아군이 [영혼 강화]를 추가로 획득한다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -15331,8 +15331,8 @@ var _monsterskill = {
     },
     "302103201": {
         "Key": "Skill01",
-        "Name": "So Cometh Beauty's Knight",
-        "Desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the Soulfreed state.",
+        "Name": "미의 기사의 당도KR0W",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다. [영혼 해방] 상태에서 가하는 피해가 증가한다KR0W",
         "P": "1",
         "SP": 10.0,
         "Elem": "Phys",
@@ -15343,8 +15343,8 @@ var _monsterskill = {
     },
     "302103202": {
         "Key": "SkillP01",
-        "Name": "Amor of Destined Death",
-        "Desc": "When receiving a killing blow, deals Physical DMG to all friendly units.",
+        "Name": "죽은 운명의 정취KR0W",
+        "Desc": "치명적인 공격을 받으면 모든 적에게 물리 속성 피해를 가한다KR0W",
         "P": "",
         "SP": 0,
         "Elem": "Phys",
@@ -15357,8 +15357,8 @@ var _monsterskill = {
     },
     "302104201": {
         "Key": "Skill01",
-        "Name": "Diadem of the Stale",
-        "Desc": "Applies a Shield to this unit. The Shield effect increases when under the Soulfreed state.",
+        "Name": "수호의 면류관KR0W",
+        "Desc": "자신에게 실드를 부여하며, [영혼 해방] 상태에서 실드량이 증가한다KR0W",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15369,8 +15369,8 @@ var _monsterskill = {
     },
     "302104202": {
         "Key": "SkillP01",
-        "Name": "Imitation of Alacritous Desire",
-        "Desc": "When receiving a killing blow, provide all targets with a stackable Shield.",
+        "Name": "신속한 욕망 모사KR0W",
+        "Desc": "치명적인 공격을 받으면 모든 아군에게 실드를 부여하며, 실드는 중첩이 가능하다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -15379,8 +15379,8 @@ var _monsterskill = {
     },
     "301301101": {
         "Key": "Skill01",
-        "Name": "Grudging Courtesy",
-        "Desc": "Deals Quantum DMG to a single target and gains 1 stack of Obscure Blaze.",
+        "Name": "증오가 담긴 선물",
+        "Desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -15396,8 +15396,8 @@ var _monsterskill = {
     },
     "301301102": {
         "Key": "Skill04",
-        "Name": "Roar of Furious Thunder",
-        "Desc": "Gains 3 stacks of Obscure Blaze.",
+        "Name": "천둥 같은 질타",
+        "Desc": "[불같은 분노]를 3스택 획득한다",
         "P": "1",
         "SP": 0,
         "Status": [
@@ -15406,8 +15406,8 @@ var _monsterskill = {
     },
     "301301103": {
         "Key": "Skill06",
-        "Name": "Tide of Enduring Grudges",
-        "Desc": "Deals minor Quantum DMG to all targets and gains 1 stack of Obscure Blaze.",
+        "Name": "파도 같은 원한",
+        "Desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Quantum",
@@ -15423,8 +15423,8 @@ var _monsterskill = {
     },
     "301301104": {
         "Key": "Skill07",
-        "Name": "Bonepiercing Odium",
-        "Desc": "Deals minor successive Quantum DMG to a random target. Each stack of Obscure Blaze additionally deals DMG 1 time.",
+        "Name": "뼈를 찌르는 고통",
+        "Desc": "랜덤 단일 아군에게 연속으로 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
         "P": "1",
         "SP": 5.0,
         "Elem": "Quantum",
@@ -15442,8 +15442,8 @@ var _monsterskill = {
     },
     "301301105": {
         "Key": "SkillP01",
-        "Name": "Disembodied Shell",
-        "Desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be additionally delayed. After Weakness is Broken, increases DMG received.",
+        "Name": "히스테릭 껍데기",
+        "Desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15454,8 +15454,8 @@ var _monsterskill = {
     },
     "302501201": {
         "Key": "Skill01",
-        "Name": "Grazioso",
-        "Desc": "Deals minor Imaginary DMG to a single target.",
+        "Name": "그라치오소",
+        "Desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -15468,8 +15468,8 @@ var _monsterskill = {
     },
     "302501202": {
         "Key": "Skill02",
-        "Name": "Maestoso",
-        "Desc": "Deals Imaginary DMG to all targets.",
+        "Name": "마에스토소",
+        "Desc": "모든 아군에게 허수 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -15482,8 +15482,8 @@ var _monsterskill = {
     },
     "302501203": {
         "Key": "Skill03",
-        "Name": "Vaneggiando",
-        "Desc": "Makes a single target have a high chance of entering <u>Alien Dream</u>.",
+        "Name": "바네지안도",
+        "Desc": "높은 확률로 지정된 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
         "P": "1 2",
         "SP": 0,
         "Status": [
@@ -15500,22 +15500,22 @@ var _monsterskill = {
     },
     "302501204": {
         "Key": "Skill04",
-        "Name": "Accelerando",
-        "Desc": "Enters the Charge state. Uses \"Volteggiando\" in the next turn.",
+        "Name": "아첼레란도",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [볼테지안도]를 발동한다",
         "P": "1",
         "SP": 0
     },
     "302501205": {
         "Key": "Skill042",
-        "Name": "Accrescendo",
-        "Desc": "Enters the Charge state. Uses \"Tempestoso\" in the next turn.",
+        "Name": "아크레셴도",
+        "Desc": "차지 상태에 진입한다. 다음 턴에 [템페스토소]를 발동한다",
         "P": "2",
         "SP": 0
     },
     "302501206": {
         "Key": "Skill05",
-        "Name": "Volteggiando",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
+        "Name": "볼테지안도",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -15528,15 +15528,15 @@ var _monsterskill = {
     },
     "302501207": {
         "Key": "Skill052",
-        "Name": "Volteggiando",
-        "Desc": "Makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to a single target. If there are no Echoes of Faded Dreams that can take action, then this ability will fail to launch. After using this ability, restore Toughness for Echoes of Faded Dreams.",
+        "Name": "볼테지안도",
+        "Desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "",
         "SP": 0
     },
     "302501208": {
         "Key": "Skill06",
-        "Name": "Tempestoso",
-        "Desc": "Deals Imaginary DMG to all targets, and makes all Echoes of Faded Dreams that can take action deal Imaginary DMG to all targets. After using this ability, restores Toughness for Echoes of Faded Dreams.",
+        "Name": "템페스토소",
+        "Desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 「옛꿈의 메아리」가 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
         "P": "2",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -15553,8 +15553,8 @@ var _monsterskill = {
     },
     "302501209": {
         "Key": "Skill07",
-        "Name": "Allargando",
-        "Desc": "Enters the \"If We Live In the Light\" state, gains a Shield, increases the DMG dealt, decreases the DMG taken, and makes Toughness immune to reduction.",
+        "Name": "알라르간도",
+        "Desc": "자신이 [그대는 참빛 속에서] 상태에 진입하고 실드를 획득한다. 가하는 피해가 증가하고 받는 피해가 감소하며, 강인성이 감소되지 않는다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -15575,15 +15575,15 @@ var _monsterskill = {
     },
     "302501211": {
         "Key": "Skill09",
-        "Name": "Im Anfang war das Wort",
-        "Desc": "Enters the Charge state. After 7 turns, uses \"Im Anfang war die Tat.\"",
+        "Name": "태초에 말씀이 있었노라",
+        "Desc": "차지 상태에 진입한다. 7턴 후에 [태초에 행동이 있었노라]를 발동한다",
         "P": "3",
         "SP": 0
     },
     "302501212": {
         "Key": "Skill10",
-        "Name": "Im Anfang war die Tat",
-        "Desc": "Deals massive Imaginary DMG to all targets. This DMG application ignores the targets' DEF.",
+        "Name": "태초에 행동이 있었노라",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
         "P": "3",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -15598,8 +15598,8 @@ var _monsterskill = {
     },
     "302501213": {
         "Key": "SkillP01",
-        "Name": "Work of Creation",
-        "Desc": "\"Embryo of Philosophy\" Sunday has weaknesses of all Types. While \"Embryo of Philosophy\" Sunday is in the \"Im Anfang war die Kraft\" state, it will immediately take action after every action taken by targets and becomes immune to action delay effects caused by targets. When it becomes Weakness Broken, its action is additionally delayed. Moreover, after one stack of its Toughness is Broken, it applies <u>Walk in the Light</u> to targets.",
+        "Name": "창조 작업",
+        "Desc": "「『철학의 태아』 선데이」가 모든 속성의 약점을 보유한다. 「『철학의 태아』 선데이」가 [태초에 힘이 있었노라] 상태일 시 아군이 행동할 때마다 즉시 행동하고, 아군이 가하는 행동 게이지 감소 효과에 면역된다. 자신의 약점이 격파되면 행동 게이지가 추가로 감소하며, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -15614,8 +15614,8 @@ var _monsterskill = {
     },
     "302501214": {
         "Key": "SkillP02",
-        "Name": "Come Un Sogno",
-        "Desc": "\"Harmonious Choir\" The Great Septimus summons 4 \"Echoes of Faded Dreams.\" The DMG dealt to the Echoes of Faded Dreams is completely redistributed to \"Harmonious Choir\" The Great Septimus instead. When this unit and Echoes of Faded Dreams become Weakness Broken, additionally delays action. For every stack of this unit's Toughness that is broken, apply the <u>Walk in the Light</u> state to targets.",
+        "Name": "코메 운 소뇨",
+        "Desc": "「『하모니 성가대』 신주의 날」이 「옛꿈의 메아리」를 4기 소환하며, 「옛꿈의 메아리」가 받는 피해를 전부 「『하모니 성가대』 신주의 날」이 받게 된다. 자신과 「옛꿈의 메아리」의 약점이 격파되면 행동 게이지가 추가로 감소한다. 또한, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
         "P": "1 2",
         "SP": 0,
         "DMG": [
@@ -15635,8 +15635,8 @@ var _monsterskill = {
     },
     "302401311": {
         "Key": "Skill11",
-        "Name": "Lance's Summon",
-        "Desc": "Summons 4 statues of Speartips. If no spots are available on the field, use Sweeping Lance.",
+        "Name": "창의 소환KR0W",
+        "Desc": "[창끝]의 조각상 4개를 소환한다. 필드 위에 빈자리가 없는 경우에는 [창의 휩쓸기]를 시전한다KR0W",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -15649,8 +15649,8 @@ var _monsterskill = {
     },
     "302401312": {
         "Key": "Skill12",
-        "Name": "Shield's Summon",
-        "Desc": "Summons 4 statues of The Shield.",
+        "Name": "방패의 소환KR0W",
+        "Desc": "[방패]의 조각을 4개 소환한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -15663,8 +15663,8 @@ var _monsterskill = {
     },
     "302401313": {
         "Key": "Skill13",
-        "Name": "Honored Multitudes",
-        "Desc": "Summon 4 statues of The Honored.",
+        "Name": "수훈 운집KR0W",
+        "Desc": "[수훈]의 조각을 4개 소환한다KR0W",
         "P": "2",
         "SP": 0,
         "S": [
@@ -15676,8 +15676,8 @@ var _monsterskill = {
     },
     "302401314": {
         "Key": "Skill14",
-        "Name": "Sweeping Lance",
-        "Desc": "Release the power in the Speartip statue and deal Physical DMG to all targets.",
+        "Name": "창의 휩쓸기KR0W",
+        "Desc": "[창끝]의 조각의 힘을 시전해 모든 아군에 물리 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 0,
         "Threat": true,
@@ -15687,8 +15687,8 @@ var _monsterskill = {
     },
     "302401315": {
         "Key": "Skill15",
-        "Name": "Shield's Retribution",
-        "Desc": "Release the power in The Shield statue. Commands The Shield statue to Taunt the character directly facing the statue, and adjust the statue's Weakness Type according to the character facing it.",
+        "Name": "방패의 봉환KR0W",
+        "Desc": "[방패]의 조각의 힘을 릴리즈해 [방패]의 조각이 반대편 유저를 도발하게 하고, 해당 위치에 있는 유저 캐릭터에 따라 자신의 약점 속성을 조정한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -15699,16 +15699,16 @@ var _monsterskill = {
     },
     "302401316": {
         "Key": "Skill09",
-        "Name": "Strength of Honor",
-        "Desc": "Enters an untargetable state. In the next turn, use Undeniable Fate.",
+        "Name": "수훈의 힘KR0W",
+        "Desc": "선택 불가 상태에 진입해 다음 행동 시 [막을 수 없는 운명]을 릴리즈한다KR0W",
         "P": "1 2",
         "SP": 0,
         "Threat": true
     },
     "302401317": {
         "Key": "Skill16",
-        "Name": "Soul Regained",
-        "Desc": "Regains Soulfreed from all statues and Enhances this unit based on the number of Soulfreed, lasting for 1 turn.",
+        "Name": "영혼 회수KR0W",
+        "Desc": "모든 조각의 [영혼 해방]을 회수하고, [영혼 해방]의 수량에 따라 자신을 강화한다. 지속 시간: 1턴KR0W",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -15717,8 +15717,8 @@ var _monsterskill = {
     },
     "302401318": {
         "Key": "Skill17",
-        "Name": "Soulfreed",
-        "Desc": "Silver Knight of Virtuous Gallantry will apply Soulfreed to the summoned statues. When the unit with Soulfreed is defeated, apply Soul Enhancement to all targets and increase all DMG dealt. If Silver Knight of Virtuous Gallantry regains Soulfreed, it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in the next turn.",
+        "Name": "영혼 해방KR0W",
+        "Desc": "고결한 실버 기사가 소환한 조각에 [영혼 해방]을 추가한다. 추가된 유닛이 처치당할 시 모든 아군에게 [영혼 강화]를 추가하며, 모든 가하는 피해가 증가한다. 고결한 실버 기사에게 회수되면 고결한 실버 기사의 다음 행동 시 가하는 피해가 증가한다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -15728,8 +15728,8 @@ var _monsterskill = {
     },
     "302401319": {
         "Key": "Skill10",
-        "Name": "Undeniable Fate",
-        "Desc": "Deals massive amounts of Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+        "Name": "막을 수 없는 운명KR0W",
+        "Desc": "모든 아군에게 대량의 물리 속성 피해를 주고, [월계관] 1스택마다 물리 속성 피해를 1회 추가로 부여한다KR0W",
         "P": "2",
         "SP": 0,
         "Elem": "Phys",
@@ -15750,8 +15750,8 @@ var _monsterskill = {
     },
     "300305201": {
         "Key": "Skill01",
-        "Name": "Precious Blood Shed For You",
-        "Desc": "High chance of reducing a single target's DEF, and inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to it.",
+        "Name": "그대를 위해 보혈을 흘리리KR0W",
+        "Desc": "높은 확률로 지정한 아군 유닛 방어력이 감소하고 [<u>만취한 연회</u>] 혹은 [<u>연회의 죄</u>] 상태에 빠진다KR0W",
         "P": "1",
         "SP": 5.0,
         "EE": [
@@ -15769,8 +15769,8 @@ var _monsterskill = {
     },
     "300305202": {
         "Key": "Skill02",
-        "Name": "Feast That Is Set For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
+        "Name": "그대를 위해 상을 차리니KR0W",
+        "Desc": "높은 확률로 모든 아군이 [<u>만취한 연회</u>] 혹은 [<u>연회의 죄</u>] 상태에 빠진다KR0W",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -15797,8 +15797,8 @@ var _monsterskill = {
     },
     "300305204": {
         "Key": "Skill04",
-        "Name": "A Cup Runneth Over For You",
-        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
+        "Name": "그대의 잔을 넘치게 하니KR0W",
+        "Desc": "차지 상태에 진입하면 높은 확률로 모든 아군이 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠지며, 다음 행동 시 [그대의 모든 죄를 씻으리]를 발동한다KR0W",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -15813,8 +15813,8 @@ var _monsterskill = {
     },
     "300305205": {
         "Key": "Skill05",
-        "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time.",
+        "Name": "그대의 모든 죄를 씻으리KR0W",
+        "Desc": "모든 아군이 현재 받는 모든 지속 피해 효과가 즉시 1회의 피해를 생성한다KR0W",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -15844,8 +15844,8 @@ var _monsterskill = {
     },
     "300304201": {
         "Key": "Skill01",
-        "Name": "All Is Bright",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "눈부신 광채KR0W",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다KR0W",
         "P": "1",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -15855,8 +15855,8 @@ var _monsterskill = {
     },
     "300304202": {
         "Key": "Skill02",
-        "Name": "All Is Calm",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "Name": "깊은 어둠 속KR0W",
+        "Desc": "높은 확률로 단일 아군을 [<u>이몽</u>] 상태에 빠트린다KR0W",
         "P": "1",
         "SP": 10.0,
         "EE": [
@@ -15871,8 +15871,8 @@ var _monsterskill = {
     },
     "300304203": {
         "Key": "Skill03",
-        "Name": "Redeeming Grace",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "은혜 구원KR0W",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다KR0W",
         "P": "1",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -15882,15 +15882,15 @@ var _monsterskill = {
     },
     "300304204": {
         "Key": "Skill04",
-        "Name": "Holy Night",
-        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
+        "Name": "거룩한 밤KR0W",
+        "Desc": "차지 상태에 진입하고, 다음 행동에 [안면의 은총]을 발동한다KR0W",
         "P": "1",
         "SP": 10.0
     },
     "300304205": {
         "Key": "Skill05",
-        "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "Name": "안면의 은총KR0W",
+        "Desc": "높은 확률로 모든 아군이 [<u>이몽</u>] 상태에 빠진다KR0W",
         "P": "1",
         "SP": 15.0,
         "Threat": true,
@@ -15926,8 +15926,8 @@ var _monsterskill = {
     },
     "300401002": {
         "Key": "Skill01",
-        "Name": "Appeal, Singular Grace",
-        "Desc": "When entering battle, choose a friendly unit to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "Name": "신의 은혜로 시작되는 음률",
+        "Desc": "전투 진입 시, 아군 1명을 선택하여 [악장]으로 만든다. [악장]은 턴마다 재행동할 수 있으며, 속도가 소폭 증가한다. 목표의 약점이 격파되면 행동 게이지가 감소하며, 「질서의 꼭두각시」 1기를 다시 선택하여 [악장]으로 만든다. 만약 이때 모든 「질서의 꼭두각시」가 약점 격파 상태일 시, 자신에게 피해를 가하고 추가로 모든 「질서의 꼭두각시」의 행동 게이지가 감소하며, 해당 목표가 받는 피해가 증가한다. 임의의 「질서의 꼭두각시」가 약점 격파 상태에서 회복될 시, [악장]으로 다시 선택된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -15940,8 +15940,8 @@ var _monsterskill = {
     },
     "300401004": {
         "Key": "Skill02",
-        "Name": "Enact, Heed Thy Command",
-        "Desc": "Adds Commandment to the Action Order. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes \"Dance for Synchrony\". Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
+        "Name": "계명 아래 완성되는 음률",
+        "Desc": "행동 서열에 [훈시]가 추가된다. [훈시]가 행동할 때마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, [하나의 음률을 위해 바치는 춤]을 발동한다. 약점이 격파된 「질서의 꼭두각시」가 1기 있을 때마다 [훈시]의 행동 게이지가 소폭 감소한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -15951,22 +15951,22 @@ var _monsterskill = {
     },
     "300401003": {
         "Key": "Skill03",
-        "Name": "Decree, Unified with Divine",
-        "Desc": "Causes all Puppets of the Order to become Impresario, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppets of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "Name": "하늘과 백성의 조화로 끝나는 음률",
+        "Desc": "모든 「질서의 꼭두각시」가 [악장]이 된다. [악장]은 턴마다 재행동할 수 있으며, 속도가 소폭 증가한다. 목표의 약점이 격파되면 행동 게이지가 감소한다. 만약 이때 모든 「질서의 꼭두각시」가 약점 격파 상태일 시, 자신에게 피해를 가하고 추가로 모든 「질서의 꼭두각시」의 행동 게이지가 감소하며, 해당 목표가 받는 피해가 증가한다. 「질서의 꼭두각시」가 약점 격파 상태에서 회복될 시, [악장]으로 다시 선택된다",
         "P": "2",
         "SP": 0
     },
     "300401001": {
         "Key": "Skill04",
-        "Name": "Hearing, Together As One",
-        "Desc": "In this battle, \"The Past, Present, and Eternal Show\" shares HP with all \"Puppets of the Order\"",
+        "Name": "음률 속 하나가 되리",
+        "Desc": "이번 전투에서 「과거, 현재, 영원히 존재하는 연극」과 모든 「질서의 꼭두각시」는 HP를 공유한다",
         "P": "1 2",
         "SP": 0
     },
     "300304208": {
         "Key": "PassiveSkill02",
-        "Name": "Silent Night",
-        "Desc": "When \"Future\" attacks a target afflicted by <u>Alien Dream</u>, it will not cause the target to awaken. Every target on the field afflicted by <u>Alien Dream</u> will increase the ATK of \"Future\".",
+        "Name": "평안한 밤",
+        "Desc": "「미래」가 [<u>이몽</u>] 상태의 목표를 공격할 시 목표를 깨우지 않는다. 필드 위에 [<u>이몽</u>] 상태의 목표가 존재할 때마다 [미래]의 공격력이 증가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Imaginary",
@@ -15981,15 +15981,15 @@ var _monsterskill = {
     },
     "300401101": {
         "Key": "Skill04",
-        "Name": "Hearing, Together As One",
-        "Desc": "In this battle, \"The Past, Present, and Eternal Show\" shares HP with all \"Puppets of the Order.\"",
+        "Name": "음률 속 하나가 되리KR0W",
+        "Desc": "이번 전투에서 「과거, 현재, 영원히 존재하는 연극」이 모든 「질서의 꼭두각시」와 HP를 공유한다KR0W",
         "P": "1 2 3",
         "SP": 0
     },
     "300401102": {
         "Key": "Skill01",
-        "Name": "Appeal, Singular Grace",
-        "Desc": "When entering battle, choose a friendly unit to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "Name": "신의 은혜로 시작되는 음률KR0W",
+        "Desc": "전투에 입장하면 아군 1명을 [악장]으로 선택하고, 턴마다 재행동이 가능하며 속도가 소폭 증가한다. 목표의 약점이 격파되면 행동 게이지가 감소하고 다시 「질서의 꼭두각시」 1명을 [악장]으로 선택한다. 이때 모든 「질서의 꼭두각시」가 약점 격파 상태면 자신에게 피해를 가하고 모든 「질서의 꼭두각시」의 행동 게이지가 추가로 감소하며, 받은 피해가 증가한다. 임의의 「질서의 꼭두각시」 1명이 약점 격파 상태에서 회복하면 다시 [악장]으로 선택된다KR0W",
         "P": "1",
         "SP": 0,
         "S": [
@@ -16002,8 +16002,8 @@ var _monsterskill = {
     },
     "300401103": {
         "Key": "Skill03",
-        "Name": "Decree, Unified with Divine",
-        "Desc": "Causes all Puppets of the Order to become Impresario and enter the Safeguard state, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+        "Name": "하늘과 백성의 조화로 끝나는 음률KR0W",
+        "Desc": "모든 「질서의 꼭두각시」를 [악장]으로 선택하고 [방비] 상태에 진입한다. 턴마다 재행동이 가능하고 속도가 소폭 증가한다. 목표의 약점이 격파되면 행동 게이지가 감소한다. 만약 이때 모든 「질서의 꼭두각시」가 약점 격파 상태면 자신에게 피해를 가하고 모든 「질서의 꼭두각시」의 행동 게이지가 추가로 감소하고 받은 피해가 증가한다. 「질서의 꼭두각시」가 약점 격파 상태에서 회복하면 다시 [악장]으로 선택된다KR0W",
         "P": "2 3",
         "SP": 0,
         "S": [
@@ -16013,8 +16013,8 @@ var _monsterskill = {
     },
     "300401104": {
         "Key": "Skill02",
-        "Name": "Enact, Heed Thy Command",
-        "Desc": "Adds Commandment to the Action Order. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes \"Dance for Synchrony\". Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
+        "Name": "계명 아래 완성되는 음률KR0W",
+        "Desc": "행동 서열에 [훈시] 가 추가되며, [훈시] 행동 시마다 필드 위 모든 「질서의 꼭두각시」의 제어류 디버프 상태와 약점 격파 상태가 해제되고 [하나의 음률을 위해 바치는 춤]을 릴리즈한다. 「질서의 꼭두각시」 1명의 약점이 격파될 때마다 [훈시]의 행동 게이지가 소폭 감소한다KR0W",
         "P": "2 3",
         "SP": 0,
         "Threat": true,
@@ -16025,46 +16025,46 @@ var _monsterskill = {
     },
     "803203101": {
         "Key": "Skill01",
-        "Name": "Fickle Fortune",
-        "Desc": "HP cannot be reduced to lower than 1. When this unit is attacked by a target that has entered the Gamble, the target will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. While in possession of Winds of Fortune, this unit is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends.",
+        "Name": "예측 불가한 운명",
+        "Desc": "HP 최저치: 1. 게임에 진입한 목표의 공격을 받을 시 목표에게 1~6 중 랜덤 포인트를 준다. HP가 1로 감소하면 [최적의 타이밍] 효과를 획득한다. [최적의 타이밍] 효과 보유 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
         "P": "1",
         "SP": 0,
         "EE": [
             280340111
         ],
         "S": [
-            0.5,
+            1.5,
             15.0
         ]
     },
     "803401101": {
         "Key": "Skill01",
-        "Name": "Heavy Stakes",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "거액의 베팅KR0W",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다KR0W",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Imaginary",
         "S": [
-            3.0
+            2.5
         ]
     },
     "803401102": {
         "Key": "Skill02",
-        "Name": "Distributed Investment",
-        "Desc": "Deals successive minor Imaginary DMG to random targets.",
+        "Name": "분산 투자KR0W",
+        "Desc": "랜덤 단일 아군에게 연속으로 소량의 허수 속성 피해를 준다KR0W",
         "P": "1 2 3",
         "SP": 5.0,
         "Elem": "Imaginary",
         "S": [
-            1.1,
+            1.0,
             5.0,
             8.0
         ]
     },
     "803401103": {
         "Key": "Skill03",
-        "Name": "Points Fountain",
-        "Desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy.",
+        "Name": "주사위 분수KR0W",
+        "Desc": "모든 아군에게 소량의 허수 속성 피해를 주고, 모든 아군의 에너지가 감소한다KR0W",
         "P": "1 2 3",
         "SP": 0,
         "Elem": "Imaginary",
@@ -16075,8 +16075,8 @@ var _monsterskill = {
     },
     "803401104": {
         "Key": "Skill04",
-        "Name": "Time For A Bet",
-        "Desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+        "Name": "갬블 타임KR0W",
+        "Desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 주고, HP가 1pt로 감소한 후 [최적의 타이밍] 효과를 획득한다. 첫 번째 [「모 아니면 도」]가 피격될 때마다 게임의 배당률이 배가 된다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -16090,8 +16090,8 @@ var _monsterskill = {
     },
     "803401105": {
         "Key": "Skill05",
-        "Name": "Big Spenders' Mad Party",
-        "Desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+        "Name": "갬블 파티KR0W",
+        "Desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 주고, HP가 1pt로 감소한 후 [최적의 타이밍] 효과를 획득한다. 첫 번째 [「모 아니면 도」]가 피격될 때마다 게임의 배당률이 배가 된다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
         "P": "2",
         "SP": 0,
         "Threat": true,
@@ -16108,8 +16108,8 @@ var _monsterskill = {
     },
     "803401106": {
         "Key": "Skill08",
-        "Name": "The Mad Abyss",
-        "Desc": "Summons \"All or Nothing\", multiplies the numbers received, and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. The next time \"Aventurine of Stratagems\" takes a turn, if the sum of all targets' numbers is lower than that of \"Aventurine of Stratagems\", they are considered to have lost the bet and will be attacked. If the sum of all targets' numbers is higher than that of \"Aventurine of Stratagems\", they are considered to have won the bet and will have their Ultimates activated.",
+        "Name": "열광 심연KR0W",
+        "Desc": "[「모 아니면 도」]를 소환하고 포인트를 배로 획득하며, 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 주고, HP가 1pt로 감소한 후 [최적의 타이밍] 효과를 획득한다. 첫 번째 [「모 아니면 도」]가 피격될 때마다 게임의 배당률이 배가 된다. 모략의 사금의 다음 행동 시 아군의 포인트 총합이 모략의 사금보다 낮을 시 모두가 게임에서 패배한 것으로 간주돼 피격되며, 포인트 총합이 모략의 사금보다 높을 시 모두가 게임에서 승리한 것으로 간주돼 필살기가 활성화된다",
         "P": "3",
         "SP": 0,
         "Threat": true,
@@ -16119,8 +16119,8 @@ var _monsterskill = {
     },
     "803401107": {
         "Key": "Skill06",
-        "Name": "The Loser's Time Is Over",
-        "Desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+        "Name": "패자 퇴장KR0W",
+        "Desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다KR0W",
         "P": "1",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -16132,8 +16132,8 @@ var _monsterskill = {
     },
     "803401108": {
         "Key": "Skill07",
-        "Name": "The Winner Takes It All",
-        "Desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+        "Name": "승자 독식KR0W",
+        "Desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다KR0W",
         "P": "2 3",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -16145,8 +16145,8 @@ var _monsterskill = {
     },
     "803401109": {
         "Key": "PassiveSkill02",
-        "Name": "Eyes Once Closed For Lies",
-        "Desc": "The initial odds for the gamble is 1, up to a maximum of 4. Every time an ally wins the gamble, they receive a number of the Fenge's Gift effect stacks equal to the odds. Every time an ally loses the gamble, they receive a number of the Fenge's Curse effect stacks equal to the odds.",
+        "Name": "첫 번째 눈속임용 거짓말KR0W",
+        "Desc": "게임의 초기 배율은 1이며, 최대치는 4다. 게임에서 승리할 때마다 아군은 배율 스택의 [핀고의 선물] 효과를 획득한다. 게임에서 패배할 때마다 아군은 배율 스택의 [핀고의 저주] 효과를 획득한다",
         "P": "1",
         "SP": 0,
         "EE": [
@@ -16163,15 +16163,15 @@ var _monsterskill = {
     },
     "803203102": {
         "Key": "PassiveSkill01",
-        "Name": "Defeat Penalty",
-        "Desc": "Self-destructs, dealing Imaginary DMG to Aventurine of Stratagems.",
+        "Name": "벌칙",
+        "Desc": "자신을 폭발시키고 모략의 사금에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 0
     },
     "300303301": {
         "Key": "Skill01",
-        "Name": "Cleansing Flagellation",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "악을 정화하는 채찍질KR0W",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다KR0W",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -16182,8 +16182,8 @@ var _monsterskill = {
     },
     "300303302": {
         "Key": "Skill03",
-        "Name": "Admonishment of the Masses",
-        "Desc": "Deals minor Physical DMG to a single target and units adjacent to the target.",
+        "Name": "마음에 새기는 징계KR0W",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 물리 속성 피해를 준다KR0W",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Phys",
@@ -16194,8 +16194,8 @@ var _monsterskill = {
     },
     "300303303": {
         "Key": "Skill04",
-        "Name": "Shackle-Bearing Messenger",
-        "Desc": "Locks onto one target and enters the Charge state, then receives a certain number of stacks of ATK Boost. In the next action, use Desmios Evangelion. During the Charge state, if this unit is attacked by another target, it will reduce the number of ATK Boost stacks and lock onto the attacking single target.",
+        "Name": "사도의 쇠사슬KR0W",
+        "Desc": "1개 목표를 고정하여 차지 상태에 진입하고 일정 스택 수의 공격력 증가를 획득하며, 다음 행동 시 [새장 속의 복음]을 발동한다. 차지하는 동안 다른 유닛에게 피격 시 공격력 증가 스택이 감소하며 공격한 아군 유닛을 고정한다KR0W",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -16205,8 +16205,8 @@ var _monsterskill = {
     },
     "300303304": {
         "Key": "Skill05",
-        "Name": "Desmios Evangelion",
-        "Desc": "Deals massive Physical DMG that is equally distributed across all locked targets.",
+        "Name": "새장 속의 복음KR0W",
+        "Desc": "대량의 물리 속성 피해를 가하고 고정된 모든 아군 유닛이 피해를 나누어 분담한다KR0W",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Phys",
@@ -16226,8 +16226,8 @@ var _monsterskill = {
     },
     "300303306": {
         "Key": "Skill06",
-        "Name": "Lamentation Like the Jackals",
-        "Desc": "Summons 2 Bubble Hounds.",
+        "Name": "들개처럼 울부짖기KR0W",
+        "Desc": "[버블 도그] 2마리를 소환한다KR0W",
         "P": "",
         "SP": 0
     },
@@ -16245,8 +16245,8 @@ var _monsterskill = {
     },
     "300304301": {
         "Key": "Skill01",
-        "Name": "All Is Bright",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "눈부신 광채KR0W",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다KR0W",
         "P": "1 2 3",
         "SP": 5.0,
         "Elem": "Imaginary",
@@ -16256,8 +16256,8 @@ var _monsterskill = {
     },
     "300304302": {
         "Key": "Skill02",
-        "Name": "All Is Calm",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to a single target.",
+        "Name": "깊은 어둠 속KR0W",
+        "Desc": "높은 확률로 단일 아군을 [<u>이몽</u>] 상태에 빠트린다KR0W",
         "P": "1 2 3",
         "SP": 10.0,
         "EE": [
@@ -16272,8 +16272,8 @@ var _monsterskill = {
     },
     "300304303": {
         "Key": "Skill03",
-        "Name": "Redeeming Grace",
-        "Desc": "Deals Imaginary DMG to a single target.",
+        "Name": "은혜 구원KR0W",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 가한다KR0W",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Imaginary",
@@ -16283,15 +16283,15 @@ var _monsterskill = {
     },
     "300304304": {
         "Key": "Skill04",
-        "Name": "Holy Night",
-        "Desc": "Enters the Charge state. Uses \"Sleep In Heavenly Peace\" for the next action.",
+        "Name": "거룩한 밤KR0W",
+        "Desc": "차지 상태에 진입하고, 다음 행동에 [안면의 은총]을 발동한다KR0W",
         "P": "1 2 3",
         "SP": 10.0
     },
     "300304305": {
         "Key": "Skill05",
-        "Name": "Sleep In Heavenly Peace",
-        "Desc": "High chance of inflicting <u>Alien Dream</u> to all targets.",
+        "Name": "안면의 은총KR0W",
+        "Desc": "높은 확률로 모든 아군이 [<u>이몽</u>] 상태에 빠진다KR0W",
         "P": "1 2 3",
         "SP": 15.0,
         "Threat": true,
@@ -16327,8 +16327,8 @@ var _monsterskill = {
     },
     "300304308": {
         "Key": "PassiveSkill02",
-        "Name": "Silent Night",
-        "Desc": "Every target on the field afflicted by <u>Alien Dream</u> will increase the ATK of \"Future\".",
+        "Name": "평안한 밤",
+        "Desc": "필드 위에 [<u>이몽</u>] 상태의 목표가 존재할 때마다 [미래]의 공격력이 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "Elem": "Imaginary",
@@ -16343,8 +16343,8 @@ var _monsterskill = {
     },
     "300305301": {
         "Key": "Skill01",
-        "Name": "Precious Blood Shed For You",
-        "Desc": "High chance of reducing a single target's DEF, and inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to it.",
+        "Name": "그대를 위해 보혈을 흘리리KR0W",
+        "Desc": "높은 확률로 지정한 아군 유닛 방어력이 감소하고 [<u>만취한 연회</u>] 혹은 [<u>연회의 죄</u>] 상태에 빠진다KR0W",
         "P": "1 2 3",
         "SP": 5.0,
         "EE": [
@@ -16362,8 +16362,8 @@ var _monsterskill = {
     },
     "300305302": {
         "Key": "Skill02",
-        "Name": "Feast That Is Set For You",
-        "Desc": "High chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets.",
+        "Name": "그대를 위해 상을 차리니KR0W",
+        "Desc": "높은 확률로 모든 아군이 [<u>만취한 연회</u>] 혹은 [<u>연회의 죄</u>] 상태에 빠진다KR0W",
         "P": "1 2 3",
         "SP": 10.0,
         "EE": [
@@ -16390,8 +16390,8 @@ var _monsterskill = {
     },
     "300305304": {
         "Key": "Skill04",
-        "Name": "A Cup Runneth Over For You",
-        "Desc": "Enters the Charge state, with a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> to all targets. In the next Action, uses \"Wash Away All Sins For You\".",
+        "Name": "그대의 잔을 넘치게 하니KR0W",
+        "Desc": "차지 상태에 진입하면 높은 확률로 모든 아군이 [<u>만취한 연회</u>]와 [<u>연회의 죄</u>] 상태에 빠지며, 다음 행동 시 [그대의 모든 죄를 씻으리]를 발동한다KR0W",
         "P": "1 2 3",
         "SP": 10.0,
         "EE": [
@@ -16406,8 +16406,8 @@ var _monsterskill = {
     },
     "300305305": {
         "Key": "Skill05",
-        "Name": "Wash Away All Sins For You",
-        "Desc": "Immediately causes all DoT effects currently active on all targets to deal damage 1 time.",
+        "Name": "그대의 모든 죄를 씻으리KR0W",
+        "Desc": "모든 아군이 현재 받는 모든 지속 피해 효과가 즉시 1회의 피해를 생성한다KR0W",
         "P": "1 2 3",
         "SP": 15.0,
         "Threat": true,
@@ -16448,8 +16448,8 @@ var _monsterskill = {
     },
     "300401105": {
         "Key": "Skill05",
-        "Name": "Verdict, Eternal Life",
-        "Desc": "Adds Commandment to the Action Order once.",
+        "Name": "끊이지 않는 음률의 조합KR0W",
+        "Desc": "행동 서열에 [훈시]를 1회 추가한다KR0W",
         "P": "3",
         "SP": 0,
         "Threat": true,
@@ -16463,8 +16463,8 @@ var _monsterskill = {
     },
     "300205201": {
         "Key": "Skill01",
-        "Name": "The Can's Trials",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "통의 수련",
+        "Desc": "단일 아군에게 물리 속성 피해를 가한다",
         "P": "1",
         "SP": 0,
         "Elem": "Phys",
@@ -16474,8 +16474,8 @@ var _monsterskill = {
     },
     "300205202": {
         "Key": "Skill02",
-        "Name": "The Can's Tribulations",
-        "Desc": "Increases this unit's ATK. This effect is stackable and unremoveable.",
+        "Name": "통의 연마",
+        "Desc": "자신의 공격력이 증가한다. 해당 효과는 중첩 가능하며, 해제될 수 없다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -16484,15 +16484,15 @@ var _monsterskill = {
     },
     "300205203": {
         "Key": "SkillP01",
-        "Name": "The Can's Creed",
-        "Desc": "When this unit is Weakness Broken, it will leave the battle. When attacked, Weaknesses corresponding to the attack's Type will be implanted, up to 2 Weaknesses.",
+        "Name": "통의 신조",
+        "Desc": "자신의 약점이 격파되면 전투에서 떠난다. 자신이 아군에 의해 피격될 시 이번 공격에 대응하는 약점 속성이 추가되며, 최대 2개의 약점이 추가된다",
         "P": "1",
         "SP": 0
     },
     "100401401": {
         "Key": "Skill01",
-        "Name": "Chill of Bone-Piercing Coagulation",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈에 사무치는 추위KR0W",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -16502,15 +16502,15 @@ var _monsterskill = {
     },
     "100401402": {
         "Key": "Skill02",
-        "Name": "Omen of Everlasting Freeze",
-        "Desc": "Summons Ice Edges.",
+        "Name": "기나긴 빙하기의 전조KR0W",
+        "Desc": "[얼음 서슬]을 소환한다KR0W",
         "P": "1 2",
         "SP": 0
     },
     "100401403": {
         "Key": "Skill03",
-        "Name": "Punishment of Endless Winter",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "끝없는 겨울의 징벌KR0W",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Ice",
@@ -16521,8 +16521,8 @@ var _monsterskill = {
     },
     "100401404": {
         "Key": "Skill04",
-        "Name": "Hoarfrost of Eternal Isolation",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "영원히 고립된 서리KR0W",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 빙결 상태에 빠진다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -16536,8 +16536,8 @@ var _monsterskill = {
     },
     "100401405": {
         "Key": "Skill05",
-        "Name": "Wrath of Winterland Saints",
-        "Desc": "Enters the Charge state. The next action uses \"Punishment of Endless Winter\" on all targets.",
+        "Name": "설국 성도의 격노KR0W",
+        "Desc": "차지 상태에 진입한다. 다음 행동 시 모든 아군에게 [끝없는 겨울의 징벌]을 발동한다KR0W",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -16546,8 +16546,8 @@ var _monsterskill = {
     },
     "100401406": {
         "Key": "Skill07",
-        "Name": "Reverberating Ice",
-        "Desc": "Deals Ice DMG to Frozen targets and their adjacent units. This also removes the main target's Frozen state. If the adjacent units are frozen, then this ability is used again on the main target.",
+        "Name": "진동하는 쇄빙KR0W",
+        "Desc": "빙결 상태의 아군 및 인접한 목표에게 얼음 속성 피해를 가하고 주목표의 빙결 상태를 해제한다. 인접한 목표가 빙결 상태인 경우 주목표에게 해당 스킬을 다시 발동한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -16558,8 +16558,8 @@ var _monsterskill = {
     },
     "100401407": {
         "Key": "PassiveSkill01",
-        "Name": "Intensifying Cold",
-        "Desc": "The caster and all summoned objects gain increased DMG for each Frozen unit on their enemies' team.",
+        "Name": "더욱 차갑게 더욱 격렬하게KR0W",
+        "Desc": "단일 아군이 빙결 상태에 빠질 때마다 자신 및 소환물이 가하는 피해가 증가한다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -16573,15 +16573,15 @@ var _monsterskill = {
     },
     "100401409": {
         "Key": "SkillP02",
-        "Name": "Shield of the Winterlands",
-        "Desc": "Gepard joins the battle.",
+        "Name": "설국의 방패KR0W",
+        "Desc": "게파드를 전투에 투입한다KR0W",
         "P": "",
         "SP": 0
     },
     "100501401": {
         "Key": "Skill01",
-        "Name": "Bone-Shattering Cold",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "뼈를 부수는 한파KR0W",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다KR0W",
         "P": "",
         "SP": 10.0,
         "Elem": "Ice",
@@ -16591,15 +16591,15 @@ var _monsterskill = {
     },
     "100501402": {
         "Key": "Skill10",
-        "Name": "Harbinger of Annihilation",
-        "Desc": "Locks Onto a single target. The next action uses \"Soulrend Coldstream.\"",
+        "Name": "절멸기의 전조KR0W",
+        "Desc": "지정된 단일 아군을 고정하고 다음 행동은 해당 목표에 [혼을 찢는 한파]를 발동한다KR0W",
         "P": "1 2",
         "SP": 0
     },
     "100501403": {
         "Key": "Skill06",
-        "Name": "Soulrend Coldstream",
-        "Desc": "Deals massive Ice DMG to a single target, with a high chance to Freeze the attacked target.",
+        "Name": "혼을 찢는 한파KR0W",
+        "Desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다KR0W",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -16621,8 +16621,8 @@ var _monsterskill = {
     },
     "100501405": {
         "Key": "Skill02",
-        "Name": "Heartless Annihilator Call",
-        "Desc": "Summons Lances of the Eternal Freeze.",
+        "Name": "냉혹한 절멸자의 부름KR0W",
+        "Desc": "[끝없는 혹한의 창]을 소환한다KR0W",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -16632,8 +16632,8 @@ var _monsterskill = {
     },
     "100501406": {
         "Key": "Skill11",
-        "Name": "Creator's Resolve",
-        "Desc": "Converts to Imaginary-Type, increase SPD and DMG dealt, and removes the Toughness Protection state.",
+        "Name": "창조주의 결의KR0W",
+        "Desc": "허수 속성으로 전환하여 속도와 공격으로 가하는 피해가 증가하고 강인성 보호 효과가 해제된다KR0W",
         "P": "",
         "SP": 0,
         "Elem": "Imaginary",
@@ -16645,8 +16645,8 @@ var _monsterskill = {
     },
     "100501407": {
         "Key": "Skill07",
-        "Name": "Genesis Chord",
-        "Desc": "Deals Imaginary DMG to a single target, with a high chance of causing Imprisonment.",
+        "Name": "창세의 화음KR0W",
+        "Desc": "지정된 단일 아군에게 허수 속성 피해를 주며 피격된 아군은 높은 확률로 속박 상태에 빠진다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Imaginary",
@@ -16659,15 +16659,15 @@ var _monsterskill = {
     },
     "100501408": {
         "Key": "Skill08",
-        "Name": "The Creation's Prelude",
-        "Desc": "Enters the Charge state. The next action uses \"Last Choir of Genesis\" on all targets.",
+        "Name": "창세기의 전주KR0W",
+        "Desc": "차지 상태에 진입한다. 다음 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다KR0W",
         "P": "1 2",
         "SP": 0
     },
     "100501409": {
         "Key": "Skill09",
-        "Name": "Last Choir of Genesis",
-        "Desc": "Deals massive Imaginary DMG to all targets.",
+        "Name": "창세의 마지막 노래KR0W",
+        "Desc": "모든 아군에게 대량의 허수 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Imaginary",
@@ -16691,8 +16691,8 @@ var _monsterskill = {
     },
     "100501411": {
         "Key": "SkillP01",
-        "Name": "Blizzardous Crisis",
-        "Desc": "This unit and all its summoned objects gain increased DMG for each Frozen or Imprisoned target on the opposing team.",
+        "Name": "광설의 뿔KR0W",
+        "Desc": "단일 아군이 빙결이나 속박 상태에 빠질 때마다 자신 및 소환물이 가하는 피해가 증가한다KR0W",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -16703,8 +16703,8 @@ var _monsterskill = {
     },
     "100401410": {
         "Key": "SkillEX01",
-        "Name": "Unstoppable Momentum",
-        "Desc": "Damage received by Annihilator of Desolation Mistral is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "Name": "파죽지세KR0W",
+        "Desc": "매서운 바람의 환멸자가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소한다. 받는 피해가 추가 증가하고 아군 전체의 전투 스킬 포인트가 회복되며 필살기가 활성화된다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -16715,8 +16715,8 @@ var _monsterskill = {
     },
     "100401411": {
         "Key": "SkillEX02",
-        "Name": "Desolation Mistral",
-        "Desc": "The Annihilator of Desolation Mistral will <u>transfer</u> their own Weakness-Type to Ice Edge. When Ice Edge is defeated, Annihilator of Desolation Mistral will take additional Toughness Reduction.",
+        "Name": "매서운 바람KR0W",
+        "Desc": "매서운 바람의 환멸자는 자신의 약점 속성을 [얼음 서슬]에게 이전시킨다. [얼음 서슬]이 처치되면 자신이 추가로 강인성 감소 수치를 받는다",
         "P": "",
         "SP": 0,
         "EE": [
@@ -16730,8 +16730,8 @@ var _monsterskill = {
     },
     "100401412": {
         "Key": "SkillEX03",
-        "Name": "Nowhere to Escape",
-        "Desc": "When Annihilator of Desolation Mistral uses Chill of Bone-Piercing Coagulation or Hoarfrost of Eternal Isolation, these abilities will be <u>unleashed additional times</u> against targets locked on by Ice Edge.",
+        "Name": "피할 수 없어KR0W",
+        "Desc": "매서운 바람의 환멸자가 [뼈에 사무치는 추위]와 [영원히 고립된 서리]를 발동하면 [얼음 서슬]이 고정한 목표에 <u>추가 발동</u>된다KR0W",
         "P": "",
         "SP": 0,
         "EE": [
@@ -16740,8 +16740,8 @@ var _monsterskill = {
     },
     "100401413": {
         "Key": "SkillEX04",
-        "Name": "Tenacious Resolve",
-        "Desc": "Reduces DMG received by all enemies, but every Weakness-Type they have increases DMG received.",
+        "Name": "강인한 의지KR0W",
+        "Desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -16751,8 +16751,8 @@ var _monsterskill = {
     },
     "100501413": {
         "Key": "SkillEX01",
-        "Name": "Unstoppable Momentum",
-        "Desc": "Damage received by Annihilator of Desolation Mistral: Mother of Deception is greatly reduced. However, after being Weakness Broken, its action is additionally delayed, and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "Name": "파죽지세KR0W",
+        "Desc": "매서운 바람의 환멸자•허망의 어머니가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소한다. 받는 피해가 추가 증가하고 아군 전체의 전투 스킬 포인트가 회복되며 필살기가 활성화된다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -16763,8 +16763,8 @@ var _monsterskill = {
     },
     "100501414": {
         "Key": "SkillEX02",
-        "Name": "Desolation Mistral",
-        "Desc": "The Annihilator of Desolation Mistral: Mother of Deception's will <u>transfer</u> their Weakness Type to Lance of the Eternal Freeze.",
+        "Name": "매서운 바람KR0W",
+        "Desc": "매서운 바람의 환멸자•허망의 어머니가 자신의 약점 속성을 [끝없는 혹한의 창]에 <u>전이</u>한다KR0W",
         "P": "",
         "SP": 0,
         "EE": [
@@ -16778,8 +16778,8 @@ var _monsterskill = {
     },
     "100501415": {
         "Key": "SkillEX03",
-        "Name": "Nowhere to Escape",
-        "Desc": "When Annihilator of Desolation Mistral: Mother of Deception uses Soulrend Coldstream or Genesis Chord, these abilities will be <u>unleashed additional times</u> against targets locked on by Lance of the Eternal Freeze.",
+        "Name": "피할 수 없어KR0W",
+        "Desc": "매서운 바람의 환멸자•허망의 어머니가 [혼을 찢는 한파]와 [창세의 화음]을 발동할 때 [끝없는 혹한의 창]이 고정한 목표에 <u>추가 발동</u>한다KR0W",
         "P": "",
         "SP": 0,
         "EE": [
@@ -16794,8 +16794,8 @@ var _monsterskill = {
     },
     "100501416": {
         "Key": "SkillEX04",
-        "Name": "Tenacious Resolve",
-        "Desc": "Reduces DMG received by all enemies, but every Weakness-Type they have increases DMG received.",
+        "Name": "강인한 의지KR0W",
+        "Desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -16805,8 +16805,8 @@ var _monsterskill = {
     },
     "100402601": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹KR0W",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다KR0W",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -16816,8 +16816,8 @@ var _monsterskill = {
     },
     "100402602": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌KR0W",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다KR0W",
         "P": "1",
         "SP": 15.0,
         "Elem": "Ice",
@@ -16827,8 +16827,8 @@ var _monsterskill = {
     },
     "100402603": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units (except this unit) from receiving Reduction to their Toughness.",
+        "Name": "방위 기세KR0W",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 자신을 제외한 모든 적의 강인성 수치가 감소되지 않는다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -16852,15 +16852,15 @@ var _monsterskill = {
     },
     "100402608": {
         "Key": "Skill08",
-        "Name": "Tit for Tat",
-        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker.",
+        "Name": "이에는 이KR0W",
+        "Desc": "반격 상태에 진입한다. 지속 시간: 1턴. 해당 상태에서는 아군에게 공격받은 후, 즉시 해당 목표에게 [서리 징벌]을 발동한다KR0W",
         "P": "1",
         "SP": 0
     },
     "302402201": {
         "Key": "Skill01",
-        "Name": "BHF: Fiery Advance",
-        "Desc": "Deals minor Fire DMG to a single target.",
+        "Name": "BHF-굉염 추진",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Fire",
@@ -16870,8 +16870,8 @@ var _monsterskill = {
     },
     "302402202": {
         "Key": "Skill02",
-        "Name": "BHF: Heavenly Fire",
-        "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "Name": "BHF-천공의 불길",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Fire",
@@ -16884,8 +16884,8 @@ var _monsterskill = {
     },
     "302402203": {
         "Key": "Skill03",
-        "Name": "BBHF: Scorched Earth",
-        "Desc": "Deals minor Fire DMG to all targets.",
+        "Name": "BBHF-초토화 작전",
+        "Desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Fire",
@@ -16895,8 +16895,8 @@ var _monsterskill = {
     },
     "302402204": {
         "Key": "Skill04",
-        "Name": "DHGDR: Secondary Combustion",
-        "Desc": "Consumes own HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful after entering the Secondary Combustion state, but all attacks consume own HP.",
+        "Name": "DHGDR-2차 연소",
+        "Desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
         "P": "1 2",
         "SP": 0,
         "Threat": true,
@@ -16911,8 +16911,8 @@ var _monsterskill = {
     },
     "302402205": {
         "Key": "Skill05",
-        "Name": "DHGDR: Supernova Overload",
-        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "Name": "DHGDR-초신성 과부하",
+        "Desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
         "P": "1 2",
         "SP": 20.0,
         "Elem": "Fire",
@@ -16926,8 +16926,8 @@ var _monsterskill = {
     },
     "302402206": {
         "Key": "PassiveSkill01",
-        "Name": "SGE: Molten Core",
-        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Name": "SGE-용암 코어",
+        "Desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 다른 캐릭터의 치유를 받을 때 HP 회복량이 대폭 감소한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -16940,20 +16940,20 @@ var _monsterskill = {
     },
     "302402207": {
         "Key": "Skill06",
-        "Name": "SGE: Molten Engine",
-        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumed Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for targets.",
+        "Name": "SGE-용암 엔진",
+        "Desc": "샘은 [2차 연소] 상태에서 [용암 에너지]를 보유한다. 피격 시 해당 공격이 전투 스킬 포인트를 소모했을 경우 대응하는 수량의 [용암 에너지]가 차감된다. [용암 에너지]가 전부 차감되거나 약점이 격파되면 [2차 연소]가 해제된다. [2차 연소]가 해제되면 샘이 받는 피해가 증가하고 아군은 모든 전투 스킬 포인트를 회복한다",
         "P": "1 2",
         "SP": 0
     },
     "300401005": {
         "Key": "Skill05",
-        "Name": "Dance for Synchrony",
-        "Desc": "There is a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> on the selected target. There is a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+        "Name": "하나의 음률을 위해 바치는 춤",
+        "Desc": "높은 확률로 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트리고, 높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트리며, 모든 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "2",
         "SP": 0,
         "Threat": true,
         "DMG": [
-            2.1
+            2.0
         ],
         "EE": [
             23025011,
@@ -16963,8 +16963,8 @@ var _monsterskill = {
     },
     "302401322": {
         "Key": "SkillEX01",
-        "Name": "Unstoppable Momentum",
-        "Desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "Name": "파죽지세KR0W",
+        "Desc": "고결한 실버 기사가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소하고, 받는 피해가 추가로 증가한다. 아군 전체의 전투 스킬 포인트가 회복되며 필살기가 활성화된다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -16975,8 +16975,8 @@ var _monsterskill = {
     },
     "302401323": {
         "Key": "SkillEX02",
-        "Name": "Reversal of Fortune",
-        "Desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>combat stance</u> in battle and summon different statues to fight. When allies defeat statues in the Soulfreed state, DMG dealt by all allies in this battle will be increased.",
+        "Name": "공수 교체KR0W",
+        "Desc": "고결한 실버 기사가 전투 중 자신의 <u>전투 상태</u>를 전환하고 다양한 조각을 소환하여 전투를 진행한다. 아군이 [영혼 해방] 상태의 조각을 제거하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다KR0W",
         "P": "",
         "SP": 0,
         "EE": [
@@ -16990,15 +16990,15 @@ var _monsterskill = {
     },
     "302401324": {
         "Key": "SkillEX03",
-        "Name": "Turn Back the Tide",
-        "Desc": "When the Silver Knight of Virtuous Gallantry uses Soulfreed in their second phase, they will target all the statues.",
+        "Name": "곤경의 역전KR0W",
+        "Desc": "고결한 실버 기사 2단계 [영혼 해방] 릴리즈 시 모든 조각을 목표로 선택한다KR0W",
         "P": "",
         "SP": 0
     },
     "302401325": {
         "Key": "SkillEX04",
-        "Name": "Stellar Protector",
-        "Desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
+        "Name": "별들의 호위KR0W",
+        "Desc": "고결한 실버 기사 외에 적 유닛이 1명 더 있을 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다KR0W",
         "P": "",
         "SP": 0,
         "S": [
@@ -17008,8 +17008,8 @@ var _monsterskill = {
     },
     "100402701": {
         "Key": "Skill01",
-        "Name": "Fist of Conviction",
-        "Desc": "Deals minor Ice DMG to a single target.",
+        "Name": "의지의 주먹",
+        "Desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17019,8 +17019,8 @@ var _monsterskill = {
     },
     "100402702": {
         "Key": "Skill02",
-        "Name": "Smite of Frost",
-        "Desc": "Deals Ice DMG to a single target.",
+        "Name": "서리 징벌",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -17030,8 +17030,8 @@ var _monsterskill = {
     },
     "100402703": {
         "Key": "Skill03",
-        "Name": "Garrison Aura Field",
-        "Desc": "Unleashes the Collective Shield and absorbs DMG taken by all friendly units, as well as preventing all friendly units from receiving damage to their Toughness.",
+        "Name": "방위 기세",
+        "Desc": "[전체 실드]를 발동해 모든 적이 받는 피해를 흡수하고, 모든 적의 강인성이 감소되지 않는다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -17043,8 +17043,8 @@ var _monsterskill = {
     },
     "100402704": {
         "Key": "Skill04",
-        "Name": "Frigid Waterfall",
-        "Desc": "Deals Ice DMG to all targets and slightly increases the DMG dealt. This DMG boosting effect is stackable.",
+        "Name": "극한 폭류",
+        "Desc": "모든 아군에게 얼음 속성 피해를 가하고, 자신이 가하는 피해가 소폭 증가한다. 피해 증가 효과는 중첩 가능하다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -17057,8 +17057,8 @@ var _monsterskill = {
     },
     "100402705": {
         "Key": "Skill05",
-        "Name": "Besiege",
-        "Desc": "Gepard Locks On a single target, causing all friendly units to immediately launch attacks on the target.",
+        "Name": "포위",
+        "Desc": "게파드는 지정된 단일 아군을 고정해 모든 적이 해당 목표를 집중 공격하게 한다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -17079,37 +17079,37 @@ var _monsterskill = {
     },
     "100402708": {
         "Key": "Skill08",
-        "Name": "Tit for Tat",
-        "Desc": "Goes into the Counter state for 1 turn. If attacked by a target while in this state, immediately use \"Smite of Frost\" on the attacker. This effect can only be triggered 1 time.",
+        "Name": "이에는 이",
+        "Desc": "반격 상태에 진입한다. 지속 시간: 1턴. 해당 상태에서는 아군에게 공격을 받은 후, 즉시 해당 목표에게 [서리 징벌]을 발동한다. 해당 효과는 최대 1회 발동한다",
         "P": "1 2",
         "SP": 0,
         "Elem": "Ice"
     },
     "100402709": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summon Silvermane Soldiers or Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 근위병]과 [실버메인 포격병]을 소환한다",
         "P": "1",
         "SP": 0
     },
     "100402710": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Cannoneers.",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 포격병]을 소환한다",
         "P": "2",
         "SP": 0
     },
     "100402711": {
         "Key": "SkillP01",
-        "Name": "Support",
-        "Desc": "When the phase starts, immediately summons Silvermane Lieutenant (Complete).",
+        "Name": "지원",
+        "Desc": "단계 시작 시 즉시 [실버메인 사관(완벽)]을 소환한다",
         "P": "",
         "SP": 0
     },
     "200402401": {
         "Key": "Skill01",
-        "Name": "Rapturous Wind",
-        "Desc": "Deals Ice DMG to a single target. Yanqing and all Flying Swords gain 1 stack of Chilling Light and slightly increase DMG dealt.",
+        "Name": "쾌재풍",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주고 연경과 모든 비검이 [서늘한 빛]을 1스택 획득하며, 가하는 피해가 소폭 증가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17120,8 +17120,8 @@ var _monsterskill = {
     },
     "200402402": {
         "Key": "Skill02",
-        "Name": "Swallow Return",
-        "Desc": "Summons 4 Flying Swords and gains the Sword Formation effect to increase this unit's SPD, and applies Formation Core to the Flying Swords. During this unit's third phase, additionally grant Ordeal to a certain number of Flying Swords.",
+        "Name": "돌아온 제비",
+        "Desc": "[비검]을 4개 소환한다. [검진] 효과를 획득해 자신의 속도를 올리고, [비검]으로 [진안]을 획득한다. 3단계 시 일정 수량의 [비검]이 추가로 [연마]를 획득한다",
         "P": "2",
         "SP": 10.0,
         "S": [
@@ -17131,8 +17131,8 @@ var _monsterskill = {
     },
     "200402403": {
         "Key": "Skill03",
-        "Name": "Ironthorn",
-        "Desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+        "Name": "삼척수",
+        "Desc": "지정된 단일 아군에게 얼음 속성 피해를 주며 피격된 목표는 높은 확률로 빙결 상태에 빠진다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Ice",
@@ -17145,8 +17145,8 @@ var _monsterskill = {
     },
     "200402404": {
         "Key": "Skill04",
-        "Name": "Ballad of Formation Breaker",
-        "Desc": "Deals Ice DMG to a single target and units adjacent to the target.",
+        "Name": "파진가(破陣歌)",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17157,15 +17157,15 @@ var _monsterskill = {
     },
     "200402405": {
         "Key": "Skill05",
-        "Name": "Qi Advance",
-        "Desc": "Enters the Charge state. Casts Cascading Laceration on all targets in the next action.",
+        "Name": "검기 임박",
+        "Desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [은하 폭포]를 발동한다",
         "P": "1 2",
         "SP": 10.0
     },
     "200402406": {
         "Key": "Skill06",
-        "Name": "Cascading Laceration",
-        "Desc": "Deals massive Ice DMG to all targets.",
+        "Name": "은하 폭포",
+        "Desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17176,15 +17176,15 @@ var _monsterskill = {
     },
     "200402407": {
         "Key": "Skill07",
-        "Name": "Qi Converge",
-        "Desc": "Locks on to a single target. After 2 turns, uses Aethereal Dreamflux on the target.",
+        "Name": "검기 응집",
+        "Desc": "단일 아군을 고정하고 2턴 후 [흐르는 구름, 범람하는 은하]를 발동한다",
         "P": "",
         "SP": 0
     },
     "200402408": {
         "Key": "Skill08",
-        "Name": "Aethereal Dreamflux",
-        "Desc": "Continuously deals Ice DMG to a target. After using this ability, additionally deals DMG for a number of times equal to the number of Flying Swords on the field. After using this ability, remove all Flying Swords on the field.",
+        "Name": "흐르는 구름, 범람하는 은하",
+        "Desc": "지정된 단일 아군에게 연속으로 얼음 속성 피해를 가한다. 해당 스킬 발동 시 추가로 필드 위 [비검]의 수만큼 피해를 가한다. 스킬 발동 후 필드 위의 모든 [비검]이 제거된다",
         "P": "",
         "SP": 15.0,
         "Elem": "Ice",
@@ -17210,8 +17210,8 @@ var _monsterskill = {
     },
     "300401106": {
         "Key": "Skill06",
-        "Name": "Dance for Synchrony",
-        "Desc": "There is a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> on the selected target. There is a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+        "Name": "하나의 음률을 위해 바치는 춤KR0W",
+        "Desc": "높은 확률로 모든 아군을 [<u>만취한 연회</u>] 또는 [<u>연회의 죄</u>] 상태에 빠트리고, 높은 확률로 모든 아군을 [<u>이몽</u>] 상태에 빠트리며, 모든 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "2 3",
         "SP": 0,
         "Threat": true,
@@ -17226,8 +17226,8 @@ var _monsterskill = {
     },
     "803401110": {
         "Key": "PassiveSkill03",
-        "Name": "Eyes Twice Closed For Trickery",
-        "Desc": "The initial odds for the gamble is 1, up to a maximum of 8. Every time an ally wins the gamble, they receive a number of the Fenge's Gift effect stacks equal to the odds. Every time an ally loses the gamble, they receive a number of the Fenge's Curse effect stacks equal to the odds.",
+        "Name": "두 번째 눈속임용 사기 수법KR0W",
+        "Desc": "게임의 초기 배율은 1이며, 최대치는 8이다. 게임에서 승리할 때마다 아군은 배율 스택의 [핀고의 선물] 효과를 획득한다. 게임에서 패배할 때마다 아군은 배율 스택의 [핀고의 저주] 효과를 획득한다",
         "P": "2",
         "SP": 0,
         "EE": [
@@ -17237,9 +17237,9 @@ var _monsterskill = {
     },
     "302402301": {
         "Key": "Skill01",
-        "Name": "BHF: Fiery Advance",
-        "Desc": "Deals minor Fire DMG to a single target.",
-        "P": "1 2 3",
+        "Name": "BHF-굉염 추진",
+        "Desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "S": [
@@ -17247,9 +17247,20 @@ var _monsterskill = {
         ]
     },
     "302402302": {
+        "Key": "Skill08",
+        "Name": "BHF-천공의 불길",
+        "Desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+        "P": "2 3",
+        "SP": 10.0,
+        "Elem": "Fire",
+        "S": [
+            2.0
+        ]
+    },
+    "302402303": {
         "Key": "Skill02",
-        "Name": "BHF: Heavenly Fire",
-        "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "Name": "BBHF-초토화 작전",
+        "Desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Fire",
@@ -17260,10 +17271,10 @@ var _monsterskill = {
             1.6
         ]
     },
-    "302402303": {
+    "302402304": {
         "Key": "Skill03",
-        "Name": "BBHF: Scorched Earth",
-        "Desc": "Deals minor Fire DMG to all targets.",
+        "Name": "DHGDR-2차 연소",
+        "Desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Fire",
@@ -17271,10 +17282,10 @@ var _monsterskill = {
             1.8
         ]
     },
-    "302402304": {
+    "302402305": {
         "Key": "Skill04",
-        "Name": "DHGDR: Secondary Combustion",
-        "Desc": "Consumes HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful in this state, but all attacks consume HP.",
+        "Name": "DHGDR-초신성 과부하",
+        "Desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
         "P": "1 2 3",
         "SP": 0,
         "Threat": true,
@@ -17287,10 +17298,10 @@ var _monsterskill = {
             5.0
         ]
     },
-    "302402305": {
+    "302402306": {
         "Key": "Skill05",
-        "Name": "DHGDR: Supernova Overload",
-        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "Name": "SGE-용암 코어",
+        "Desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 다른 캐릭터의 치유를 받을 때 HP 회복량이 대폭 감소한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Fire",
@@ -17302,10 +17313,10 @@ var _monsterskill = {
             0.8
         ]
     },
-    "302402306": {
+    "302402307": {
         "Key": "PassiveSkill01",
-        "Name": "SGE: Molten Core",
-        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Name": "SGE-용암 엔진",
+        "Desc": "샘은 [2차 연소] 상태에서 [용암 에너지]를 보유한다. 피격 시 해당 공격이 전투 스킬 포인트를 소모했을 경우 대응하는 수량의 [용암 에너지]가 차감된다. [용암 에너지]가 전부 차감되거나 약점이 격파되면 [2차 연소]가 해제된다. [2차 연소]가 해제되면 샘이 받는 피해가 증가하고 아군은 모든 전투 스킬 포인트를 회복한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17316,10 +17327,10 @@ var _monsterskill = {
             0.9
         ]
     },
-    "302402307": {
+    "302402308": {
         "Key": "Skill06",
-        "Name": "SGE: Molten Engine",
-        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "Name": "DHGDR-흩날리는 성화",
+        "Desc": "단일 아군에게 화염 속성 피해를 가한다. 스킬 발동 시 [용암 에너지] 스택 수가 높을수록 피해가 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17327,10 +17338,10 @@ var _monsterskill = {
             1.3
         ]
     },
-    "302402308": {
+    "302402309": {
         "Key": "Skill07",
-        "Name": "DHGDR: Fire and Cinders",
-        "Desc": "Deals Fire DMG to a single target. When using the ability, the more Molten Energy stacks there are, the higher the damage dealt.",
+        "Name": "SEG-집열 업그레이드",
+        "Desc": "샘이 [2차 연소] 효과로 인해 공격 시 HP를 손실할 때마다 가하는 피해가 증가한다",
         "P": "2 3",
         "SP": 0,
         "Threat": true,
@@ -17339,38 +17350,27 @@ var _monsterskill = {
             0.4
         ]
     },
-    "302402309": {
+    "302402310": {
         "Key": "PassiveSkill02",
-        "Name": "SEG: Heat Trap Upgrade",
-        "Desc": "Whenever Sam loses HP due to the \"Secondary Combustion\" effect while attacking, increases the DMG they deal.",
+        "Name": "SEG-열기압 역장",
+        "Desc": "아군 캐릭터가 연소 전투 스킬 포인트를 사용하거나 [연소] 피해를 받으면 아군을 [<u>분신</u>] 상태에 빠트린다. 샘이 [2차 연소]를 해제하면 [분신] 효과가 해제된다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
             0.03
         ]
     },
-    "302402310": {
-        "Key": "PassiveSkill03",
-        "Name": "SEG: Thermobaric Field",
-        "Desc": "When a friendly unit uses Combusted Skill Points or receives Burn DMG, inflicts Immolation on the friendly unit. When Sam dispels the Secondary Combustion, the Immolation effect is removed.",
-        "P": "3",
-        "SP": 0,
-        "S": [
-            0.05,
-            0.5
-        ]
-    },
     "300202002": {
         "Key": "PassiveSkill02",
-        "Name": "Dreamjolt Prizepool",
-        "Desc": "When receiving a killing blow from the designated attack type, triggers different effects based on the attack type. When simultaneously receiving attacks of multiple types, the effects will be triggered in the following order of priority: Lost the 50/50!, Hit the Guarantee!, and Jackpot!",
+        "Name": "나쁜꿈 추첨풀",
+        "Desc": "지정된 공격 유형의 치명적인 공격을 받을 시, 공격 유형에 따라 다른 효과가 발동된다. 동시에 여러 공격 유형의 공격을 받으면 [픽업 실패!], [천장!], [나왔다!]의 우선 순위대로 효과가 발동된다",
         "P": "1",
         "SP": 0
     },
     "101401301": {
         "Key": "Skill01",
-        "Name": "Banishing Punch",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "제거의 주먹",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -17380,8 +17380,8 @@ var _monsterskill = {
     },
     "101401302": {
         "Key": "Skill02",
-        "Name": "Burning Beam",
-        "Desc": "Deals Physical DMG to a single target and delays their action.",
+        "Name": "연소 레이저",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -17392,8 +17392,8 @@ var _monsterskill = {
     },
     "101401303": {
         "Key": "Skill03",
-        "Name": "Oppressive Embrace",
-        "Desc": "Restrains a single target, preventing them from taking action or being targeted. The Restraint is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
+        "Name": "거대한 손 틈",
+        "Desc": "지정된 단일 아군이 [구속] 상태에 빠진다. [구속] 상태에서는 행동할 수 없으며 목표로 지정될 수 없다. 보조 기계팔 유닛의 약점이 격파되면 아군의 [구속] 상태는 즉시 해제된다",
         "P": "",
         "SP": 10.0,
         "Elem": "Phys",
@@ -17403,8 +17403,8 @@ var _monsterskill = {
     },
     "101401304": {
         "Key": "Skill04",
-        "Name": "Oversaturated Bombardment",
-        "Desc": "Deals massive Physical DMG to all targets, with a high chance to reduce their DEF. This debuff can stack.",
+        "Name": "과포화 폭격",
+        "Desc": "모든 아군에게 대량의 물리 피해를 주며 높은 확률로 피격된 아군은 방어력이 감소한다. 해당 디버프 상태는 중첩 가능하다",
         "P": "2",
         "SP": 2.0,
         "Elem": "Phys",
@@ -17417,8 +17417,8 @@ var _monsterskill = {
     },
     "101401305": {
         "Key": "Skill05",
-        "Name": "Controlled Blasting",
-        "Desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+        "Name": "제어장 폭발",
+        "Desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
         "P": "",
         "SP": 25.0,
         "Elem": "Phys",
@@ -17428,8 +17428,8 @@ var _monsterskill = {
     },
     "101401306": {
         "Key": "Skill06",
-        "Name": "Overload Warning",
-        "Desc": "Auxiliary Robot Arm Unit enters Overload Countdown, causing the next action to cast Controlled Blasting.",
+        "Name": "과부하 경고",
+        "Desc": "보조 기계팔 유닛은 [과부하 시간제한] 상태에 진입하며 해당 상태 진입 후 다음번 행동 시 [제어장 폭발]을 발동한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -17438,8 +17438,8 @@ var _monsterskill = {
     },
     "101401307": {
         "Key": "Skill07",
-        "Name": "Boost Deployment",
-        "Desc": "Summons Auxiliary Robot Arm Unit.",
+        "Name": "효과적 배치",
+        "Desc": "[보조 기계팔 유닛]을 소환한다",
         "P": "",
         "SP": 0
     },
@@ -17478,8 +17478,8 @@ var _monsterskill = {
     },
     "101401312": {
         "Key": "Skill09",
-        "Name": "Power Amplification",
-        "Desc": "Slightly increases the DMG dealt by all friendly units. This DMG boosting effect is stackable.",
+        "Name": "출력 증폭",
+        "Desc": "모든 적이 가하는 피해를 소폭 증가시키며, 피해 증가 효과는 중첩 가능하다",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -17488,22 +17488,22 @@ var _monsterskill = {
     },
     "101401313": {
         "Key": "Skill10",
-        "Name": "Emergency Support",
-        "Desc": "Summons Automaton Beetle and Automaton Hound at random.",
+        "Name": "응급 지원",
+        "Desc": "랜덤으로 [자동 기갑병•비틀], [자동 기갑병•워하운드]를 소환한다",
         "P": "1",
         "SP": 0
     },
     "101401314": {
         "Key": "Skill11",
-        "Name": "Tactical Support",
-        "Desc": "Summons Automaton Direwolf.",
+        "Name": "전술 지원",
+        "Desc": "[자동 기갑병•다이어울프]를 소환한다",
         "P": "2",
         "SP": 0
     },
     "803401112": {
         "Key": "PassiveSkill01",
-        "Name": "Deep in Debt",
-        "Desc": "Aventurine of Stratagems' DMG increases every time the gamble is initiated.",
+        "Name": "빚이 산더미KR0W",
+        "Desc": "게임이 1회 열릴 때마다 기이한 사금의 피해가 증가한다KR0W",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17514,8 +17514,8 @@ var _monsterskill = {
     },
     "803401111": {
         "Key": "PassiveSkill04",
-        "Name": "Eyes Thrice Closed for Schemes",
-        "Desc": "The initial odds for the gamble is 1, up to a maximum of 16. Every time an ally wins the gamble, all allies receive a number of the Fenge's Gift effect stacks equal to the odds. Every time an ally loses the gamble, all allies receive a number of the Fenge's Curse effect stacks equal to the odds.",
+        "Name": "세 번째 눈속임용 모략KR0W",
+        "Desc": "게임의 초기 배율은 1이며, 최대치는 16이다. 게임에서 승리할 때마다 모든 아군은 배율 스택의 [핀고의 선물] 효과를 획득한다. 게임에서 패배할 때마다 아군은 배율 스택의 [핀고의 저주] 효과를 획득한다",
         "P": "3",
         "SP": 0,
         "EE": [
@@ -17525,8 +17525,8 @@ var _monsterskill = {
     },
     "301402401": {
         "Key": "Skill01",
-        "Name": "Funereal Kiss",
-        "Desc": "Deals Physical DMG to a single target.",
+        "Name": "장례의 입맞춤KR0W",
+        "Desc": "지정된 단일 아군에게 물리 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 15.0,
         "Elem": "Phys",
@@ -17536,8 +17536,8 @@ var _monsterskill = {
     },
     "301402402": {
         "Key": "Skill02",
-        "Name": "Sunken Rain",
-        "Desc": "Deals Physical DMG to all targets.",
+        "Name": "죽음의 검은 비KR0W",
+        "Desc": "모든 아군에게 물리 속성 피해를 가한다KR0W",
         "P": "1 2",
         "SP": 10.0,
         "Elem": "Phys",
@@ -17547,8 +17547,8 @@ var _monsterskill = {
     },
     "301402403": {
         "Key": "Skill03",
-        "Name": "Biting Obituary",
-        "Desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+        "Name": "날카로운 추도사KR0W",
+        "Desc": "자신이 가하는 피해 대폭 증가하며, 1턴 동안 지속된다. 약점 격파 상태에 빠지면 해제된다KR0W",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -17558,16 +17558,16 @@ var _monsterskill = {
     },
     "301402404": {
         "Key": "Skill04",
-        "Name": "Fading Radiance",
-        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "Name": "빛의 소멸KR0W",
+        "Desc": "[일몰] 상태에 진입한다. 아군이 일반 공격, 전투 스킬, 필살기를 발동할 때마다 1스택 중첩되고 [일몰]이 3스택 중첩되면 바로 직전 행동한 아군에 [소실된 황혼의 색채]가 즉시 발동한다. [소실된 황혼의 색채]를 1회 발동했거나 약점 격파된 후 해당 상태는 해제된다KR0W",
         "P": "1",
         "SP": 0,
         "Threat": true
     },
     "301402405": {
         "Key": "Skill05",
-        "Name": "Losing Eventide Light",
-        "Desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+        "Name": "소실된 황혼의 색채KR0W",
+        "Desc": "직전에 일반 공격, 전투 스킬, 필살기를 발동한 아군 1명에게 즉시 치명적인 공격을 발동하여 [꿈의 죽음] 상태에 빠트린다KR0W",
         "P": "1",
         "SP": 0,
         "Threat": true,
@@ -17580,16 +17580,16 @@ var _monsterskill = {
     },
     "301402406": {
         "Key": "Skill06",
-        "Name": "Go Into That Good Night",
-        "Desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+        "Name": "어두운 밤 속으로KR0W",
+        "Desc": "[드리워지는 밤의 장막] 상태에 진입하고 모든 아군의 에너지를 회복한다. 상태가 지속되는 동안 가장 먼저 행동한 아군 캐릭터 2명을 고정하며, 다음번 행동 시 [물이 물에 사라지듯]을 사용한다KR0W",
         "P": "2",
         "SP": 0,
         "Threat": true
     },
     "301402407": {
         "Key": "Skill07",
-        "Name": "Watery Dissolution",
-        "Desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+        "Name": "물이 물에 사라지듯KR0W",
+        "Desc": "고정된 모든 아군에게 치명적인 공격을 즉시 발동하여 [꿈의 죽음] 상태에 빠트린다. 고정된 목표가 없을 시 랜덤 아군 2명에게 치명적인 공격을 발동하고 [꿈의 죽음] 상태에 빠트린다KR0W",
         "P": "2",
         "SP": 0,
         "Threat": true
@@ -17606,8 +17606,8 @@ var _monsterskill = {
     },
     "301402409": {
         "Key": "PassiveSkill02",
-        "Name": "Sad True Lover Never Find My Grave",
-        "Desc": "Whenever a character gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all characters get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+        "Name": "슬픈 참사랑이 추모할 수 없는 곳KR0W",
+        "Desc": "아군이 [꿈의 죽음] 상태에 빠질 때마다 상응하는 [영면의 묘비] 1개를 소환한다. 모든 아군이 [꿈의 죽음] 상태에 빠지거나 전투 불능 상태일 경우 전투에 실패한다KR0W",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -17616,9 +17616,9 @@ var _monsterskill = {
     },
     "202402101": {
         "Key": "SkillP01",
-        "Name": "Soulsplit",
-        "Desc": "Cannot be selected or attacked directly. Loses some HP when other enemies on the field are eliminated.",
-        "P": "1",
+        "Name": "영력",
+        "Desc": "자신은 선택되거나 피격될 수 없으며 필드 위 적이 처치될 때 HP를 잃는다",
+        "P": "1 2 3",
         "SP": 0,
         "S": [
             0.1
@@ -17626,9 +17626,9 @@ var _monsterskill = {
     },
     "202402102": {
         "Key": "Skill01",
-        "Name": "Rapid Gambit",
-        "Desc": "Causes all friendly units to immediately take action and become Enhanced.",
-        "P": "1",
+        "Name": "빠른 한 수",
+        "Desc": "모든 적이 즉시 행동하고 강화를 획득한다",
+        "P": "1 2 3",
         "SP": 0,
         "S": [
             0.15,
@@ -17637,29 +17637,29 @@ var _monsterskill = {
     },
     "202402103": {
         "Key": "Skill02",
-        "Name": "Hesitation",
-        "Desc": "Tries to use an ability, but nothing happens.",
-        "P": "1",
+        "Name": "우왕좌왕",
+        "Desc": "스킬을 발동하려 하지만 아무 일도 일어나지 않는다",
+        "P": "1 2 3",
         "SP": 0
     },
     "803203201": {
         "Key": "Skill01",
-        "Name": "Fickle Fortune",
-        "Desc": "HP cannot be reduced to lower than 1. When this unit is attacked by a target that has entered the Gamble, the target will receive a random number between 1 and 6. When HP is reduced to 1, gains Winds of Fortune. While in possession of Winds of Fortune, this unit is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends.",
+        "Name": "예측 불가한 운명",
+        "Desc": "HP 최저치: 1. 게임에 진입한 목표의 공격을 받을 시 목표에게 1~6 중 랜덤 포인트를 준다. HP가 1로 감소하면 [최적의 타이밍] 효과를 획득한다. [최적의 타이밍] 효과 보유 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
         "P": "1",
         "SP": 0,
         "EE": [
             280340111
         ],
         "S": [
-            0.5,
+            1.5,
             15.0
         ]
     },
     "803203103": {
         "Key": "Skill05",
-        "Name": "Eternal Secret",
-        "Desc": "When attacked by a target that has entered the Gamble, doubles the odds of the Gamble.",
+        "Name": "영원히 들키는 일이 없도록",
+        "Desc": "게임에 진입한 목표에게 피격될 시 게임의 배당률이 배가 된다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -17671,15 +17671,15 @@ var _monsterskill = {
     },
     "803203202": {
         "Key": "PassiveSkill01",
-        "Name": "Defeat Penalty",
-        "Desc": "Self-destructs, dealing Imaginary DMG to Aventurine of Stratagems.",
+        "Name": "벌칙",
+        "Desc": "자신을 폭발시키고 모략의 사금에게 허수 속성 피해를 가한다",
         "P": "1",
         "SP": 0
     },
     "100206001": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17689,8 +17689,8 @@ var _monsterskill = {
     },
     "100206101": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17700,8 +17700,8 @@ var _monsterskill = {
     },
     "100206201": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17711,8 +17711,8 @@ var _monsterskill = {
     },
     "100206301": {
         "Key": "Skill01",
-        "Name": "Everwinter Reverberance",
-        "Desc": "Deals minor Ice DMG to all targets.",
+        "Name": "영원한 겨울의 여운",
+        "Desc": "모든 아군에게 소량의 얼음 속성 피해를 가한다",
         "P": "1",
         "SP": 10.0,
         "Elem": "Ice",
@@ -17722,8 +17722,8 @@ var _monsterskill = {
     },
     "202401501": {
         "Key": "Skill01",
-        "Name": "Pedicel: Wintry Wind",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 소슬바람",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -17732,8 +17732,8 @@ var _monsterskill = {
     },
     "202401502": {
         "Key": "Skill02",
-        "Name": "Pedicel: Marple Leaf",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+        "Name": "꽃자루 • 담황색 잎",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -17742,8 +17742,8 @@ var _monsterskill = {
     },
     "202401503": {
         "Key": "Skill03",
-        "Name": "Pedicel: Glorious Blooms",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+        "Name": "꽃자루 • 무성한 꽃",
+        "Desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -17752,8 +17752,8 @@ var _monsterskill = {
     },
     "202401504": {
         "Key": "Skill04",
-        "Name": "Pedicel: Lavish Fruits",
-        "Desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+        "Name": "꽃자루 • 탐스러운 과실",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -17762,8 +17762,8 @@ var _monsterskill = {
     },
     "202401505": {
         "Key": "Skill05",
-        "Name": "Wavering Bleat",
-        "Desc": "Deals Lightning DMG to a single target.",
+        "Name": "울부짖음",
+        "Desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Elec",
@@ -17773,8 +17773,8 @@ var _monsterskill = {
     },
     "202401506": {
         "Key": "Skill06",
-        "Name": "Caress of Wind",
-        "Desc": "Deals Wind DMG to all targets.",
+        "Name": "부드러운 바람",
+        "Desc": "모든 아군에게 바람 속성 피해를 가한다",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Wind",
@@ -17784,8 +17784,8 @@ var _monsterskill = {
     },
     "202401507": {
         "Key": "Skill07",
-        "Name": "Hardy Leaf Sheath",
-        "Desc": "Increases DEF. Toughness cannot be reduced.",
+        "Name": "교란",
+        "Desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -17795,8 +17795,8 @@ var _monsterskill = {
     },
     "202401508": {
         "Key": "Skill08",
-        "Name": "Flamboyant Gore",
-        "Desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals massive Lightning DMG to all targets. Deals more damage for every Ambrosial Arbor Branch on the field. After the ability is used, removes all Twigs of Lavish Fruits on the field.",
+        "Name": "반룡촉",
+        "Desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
         "P": "3",
         "SP": 20.0,
         "Elem": "Elec",
@@ -17808,8 +17808,8 @@ var _monsterskill = {
     },
     "202401509": {
         "Key": "Skill09",
-        "Name": "Everlife",
-        "Desc": "Immediately restores HP and gains 1 stack of Synwood Renewal.",
+        "Name": "영생",
+        "Desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
         "P": "",
         "SP": 0,
         "S": [
@@ -17819,8 +17819,8 @@ var _monsterskill = {
     },
     "202401510": {
         "Key": "Skill10",
-        "Name": "Pedicel: Ivy Allure",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 덩굴 유인",
+        "Desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -17830,8 +17830,8 @@ var _monsterskill = {
     },
     "202401511": {
         "Key": "Skill11",
-        "Name": "Pedicel: Willow Sprig",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf.\"",
+        "Name": "꽃자루 • 버드나무 가지",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
         "P": "1",
         "SP": 0,
         "S": [
@@ -17841,8 +17841,8 @@ var _monsterskill = {
     },
     "202401512": {
         "Key": "Skill12",
-        "Name": "Pedicel: Hazel Lush",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" 1 Ambrosial Arbor Branch \"Twig of Wintry Wind,\" and 1 Ambrosial Arbor Branch \"Twig of Glorious Blooms.\"",
+        "Name": "꽃자루 • 무성한 초목",
+        "Desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
         "P": "2",
         "SP": 0,
         "S": [
@@ -17854,8 +17854,8 @@ var _monsterskill = {
     },
     "202401513": {
         "Key": "Skill13",
-        "Name": "Pedicel: Entwined Vines",
-        "Desc": "Summons 2 Ambrosial Arbor Branch \"Twig of Lavish Fruits,\" 1 Ambrosial Arbor Branch \"Twig of Marple Leaf,\" and 1 Ambrosial Arbor Branch \"Twig of Wintry Wind.\"",
+        "Name": "꽃자루 • 뒤엉킨 덩굴",
+        "Desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
         "P": "3",
         "SP": 0,
         "S": [
@@ -17867,8 +17867,8 @@ var _monsterskill = {
     },
     "202401514": {
         "Key": "Skill14",
-        "Name": "Vigor Overflow",
-        "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases slightly.",
+        "Name": "생기 충만",
+        "Desc": "풍요 현록이 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17914,6 +17914,20 @@ var _monsterskill = {
             20.0,
             4.0,
             0.1
+        ]
+    },
+    "302402311": {
+        "Key": "PassiveSkill03",
+        "Name": "",
+        "Desc": "",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            230240231
+        ],
+        "S": [
+            0.05,
+            0.5
         ]
     },
     "104201": {
@@ -18020,44 +18034,48 @@ var _monsterskill = {
 }
 
 var _ee = {
+    "230240231": {
+        "N": "분신",
+        "D": "회복 가능한 HP 최대치가 감소한다. 연소 전투 스킬 포인트 또는 [연소]로 가하는 HP 변화 수치는 [분신]으로 전환되고 회복 가능한 HP 최대치가 감소한다."
+    },
     "23003051": {
-        "N": "Carousal of Wantonness",
-        "D": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
+        "N": "만취한 연회",
+        "D": "일정 턴 동안 턴이 시작될 때마다 바람 속성 피해를 받는다. 해당 효과는 중첩 가능하다"
     },
     "23003052": {
-        "N": "Carousal of Revelry",
-        "D": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked."
+        "N": "연회의 죄",
+        "D": "일정 턴 동안 턴이 시작될 때마다 번개 속성 피해를 받는다. 해당 효과는 중첩 가능하다"
     },
     "70000302": {
-        "N": "Follow-Up Usage",
-        "D": "After using a single-target ability, the unit will re-select the target and use the ability again."
+        "N": "추가 발동KR0W",
+        "D": "단일 스킬 발동 후 목표를 다시 선택해서 해당 스킬을 다시 사용한다KR0W"
     },
     "280340111": {
-        "N": "Winds of Fortune",
-        "D": "When this unit is attacked by a target that has entered the Gamble, it is guaranteed to receive the number 6 and use Defeat Penalty when the Gamble ends."
+        "N": "최적의 타이밍",
+        "D": "게임에 진입한 목표에게 피격될 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다"
     },
     "280340112": {
-        "N": "Fenge's Gift",
-        "D": "Each stack increases DMG received."
+        "N": "펜고의 선물",
+        "D": "스택마다 받는 피해가 증가한다"
     },
     "280340113": {
-        "N": "Fenge's Curse",
-        "D": "Each stack increases DMG received."
+        "N": "펜고의 저주",
+        "D": "스택마다 받는 피해가 증가한다"
     },
     "70000304": {
-        "N": "Transfer",
-        "D": "Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
+        "N": "전이KR0W",
+        "D": "약점 속성을 목표에게 이전한다. 약점 속성은 목표가 처치되면 돌아오고 강인성을 추가로 감소시킨다"
     },
     "23025011": {
-        "N": "Alien Dream",
-        "D": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
+        "N": "이몽",
+        "D": "일정 턴 동안 행동할 수 없으며, 턴이 시작될 때마다 소량의 HP를 회복한다. 피격 시 받는 피해가 대폭 증가하고, 피격되면 [이몽] 상태가 해제된다"
     },
     "70000303": {
-        "N": "Combat Demeanor",
-        "D": "The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+        "N": "전투 상태KR0W",
+        "D": "고결한 실버 기사는 전투에 따라 자신의 상태를 변화시킨다: <br>[기사의 분노]: [창끝]의 조각을 소환하여 받는 모든 피해가 감소하고 4개 조각이 필드에 있으면 강인성 보호 상태에 진입한다.<br>[황금 봉환]: [방패]의 조각을 소환하여 자신이 가하는 모든 피해가 증가한다.<br>[장미의 공훈]: [수훈]의 조각을 소환하여 조각이 존재할 때는 자신은 선택되지 않는다KR0W"
     },
     "23025014": {
-        "N": "Walk in the Light",
-        "D": "A Shield that absorbs DMG taken by all allies. Before the Shield is depleted or its effect expires, enemy targets' attacks won't reduce the Shielded allies' HP."
+        "N": "빛 가운데 행하면",
+        "D": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 혹은 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다"
     }
 }

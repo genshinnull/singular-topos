@@ -246,8 +246,8 @@ var _loadingdesc = [
     {
         "_id": 10186,
         "Ver": 2.3,
-        "Name": "Radiant Feldspar",
-        "Desc": "A luxury airship crafted by The Family, touring the ocean of memoria, once temporarily halted for some reason."
+        "Name": "빛나는 펠드스파호KR0W",
+        "Desc": "가족이 만든 호화로운 비행정, 기억 물질의 바다를 순회하다가 어떤 이유에선지 한동안 휴항했다KR0W"
     },
     {
         "_id": 10151,

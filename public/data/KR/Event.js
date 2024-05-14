@@ -4,9 +4,9 @@ var _event = [
     {
         "_id": 140007,
         "Icon": "BtnBoxingClubResonance.png",
-        "Name": "Boulder Town Super League",
+        "Name": "磐岩镇超级联赛",
         "Desc": "",
-        "Story": "◆ Introduction ◆<br>The Fight Club is opening up for all sorts of boxing matches — Get in touch with Dr. Dig for more details.<br><br>◆ Gameplay Rules ◆<br>The Trailblazer can participate in different tournaments to obtain the corresponding rewards in the Score Ranking Tournament.<br>After selecting a tournament, the Trailblazer will fight randomly selected opponents and gain different buffs after defeating them.<br>After random selection begins, your team lineup will be locked, and characters in the team cannot be swapped.<br>At the start of every battle, all characters' HP and Energy will be reset.<br>When the Trailblazer increases their Equilibrium Level, enemy strength will increase with it.<br>In each match of the tournament, the minimum number of cycles is 1.<br>In the Martial Exhibition, Trailblazers can participate in different events to win corresponding rewards.<br>Upon selecting an event to participate in, Trailblazers will obtain the core martialism of the current school. After defeating the opponent, they can choose one of the two types of enhanced martialism for the current school.<br>After the battle begins, the team lineup will be locked, and Trailblazers cannot switch out characters. At the start of each battle, all characters' HP and Energy will be reset.<br>When Trailblazers increase their Equilibrium Level, the enemy's strength will also increase accordingly.<br>If the number of challenge cycles is no more than 5, a perfect knockout rating will be achieved.<br>Upon completing all challenges, players will receive a mysterious prize from Dr. Dig.<br>The minimum number of cycles for each battle in the tournament is 1.",
+        "Story": "◆ 简介 ◆<br>现在搏击俱乐部正开放各类搏击赛事供拳手挑战——向掘掘博士咨询以了解详情。<br><br>◆ 玩法规则 ◆<br>在「积分排名赛」中，开拓者可以通过挑战不同赛事以赢取对应赛事奖励。<br>选择参加赛事后，开拓者将会以抽选的方式确定对手阵容，将其击败后可获得不同增益。<br>抽选开始后，角色阵容将锁定，开拓者无法切换上阵角色。<br>每次战斗开始时，将重置所有角色的生命值及能量值。<br>当开拓者提升「均衡等级」时，敌方强度将同步提升。<br>赛事中每场战斗的轮次最小为1。◆<br>在「斗技表演赛」中，开拓者可以通过挑战不同赛事以赢取对应赛事奖励。<br>选择参加赛事后，开拓者会获得当前流派的核心斗技，击败对手后可以在当前流派的两个增强斗技中选择一个获得。<br>战斗开始后，角色阵容将锁定，开拓者无法切换上阵角色。<br>每次战斗开始时，将重置所有角色的生命值及能量值。<br>当开拓者提升「均衡等级」时，敌方强度将同步提升。<br>如果挑战轮次数不大于5轮次，将会获得完美击倒的评价。<br>完成所有挑战后会得到掘掘博士给予的「神秘奖品」。<br>赛事中每场战斗的轮次最小为1。",
         "Reward": [
             1,
             213,
@@ -19,27 +19,27 @@ var _event = [
     {
         "_id": 80007,
         "Icon": "BtnMainStory210.png",
-        "Name": "The Devil in Velvet",
-        "Desc": "You witnessed the truth that Aventurine spoke of — the truth that could overturn Penacony. And now, you wonder what kind of show will play next...",
-        "Story": "Trailblaze Mission Available",
+        "Name": "天鹅绒里的恶魔",
+        "Desc": "你见证了砂金口中那足以颠覆匹诺康尼的事实，而接下来，又会有怎样的戏剧上演呢……",
+        "Story": "开拓任务开启",
         "Reward": [],
         "Ver": "2.2"
     },
     {
         "_id": 80005,
         "Icon": "BtnMainStory160.png",
-        "Name": "Crown of the<br>Mundane and Divine",
-        "Desc": "The mundanity and the genius, humanity and divinity. Sensed during a golden epoch, the struggles across life's years are nothing more than absurd instants...",
-        "Story": "Trailblaze Continuance Available",
+        "Name": "庸与神的冠冕",
+        "Desc": "庸与天才，人性与神。于黄金年代察觉，一生斗争皆为荒谬的瞬间…",
+        "Story": "开拓续闻开启",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 80004,
         "Icon": "BtnSubStory140.png",
-        "Name": "Clouds Leave No Trace",
-        "Desc": "A letter was delivered to the Express, proposing a reunion of old acquaintances, but the intention was indeterminable...",
-        "Story": "Companion Mission Available",
+        "Name": "云无留迹",
+        "Desc": "一封信被送上列车，邀故友重逢，但来意却未可知…",
+        "Story": "同行任务开启",
         "Reward": [
             1,
             22,
@@ -54,36 +54,36 @@ var _event = [
     {
         "_id": 80003,
         "Icon": "BtnMainStory140.png",
-        "Name": "Future Market",
-        "Desc": "On the eve of the Solwarm Festival, a messenger from the Interastral Peace Corporation arrived at Belobog...",
-        "Story": "Trailblaze Continuance Available",
+        "Name": "未来市场",
+        "Desc": "煦日节前夕，一位星际和平公司的使者来到了贝洛伯格…",
+        "Story": "开拓续闻开启",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 80002,
         "Icon": "BtnMainStory130.png",
-        "Name": "Obsequies Performed, A Long Road Ahead",
-        "Desc": "With the banishment of Phantylia, the Xianzhou's crisis has found its respite, but a few stories have yet to find their endings...",
-        "Story": "Trailblaze Mission Available",
+        "Name": "安灵布奠，天清路远",
+        "Desc": "逐退幻胧，仙舟的危机暂时过去，但有些事情尚未结束…",
+        "Story": "开拓任务开启",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 80001,
         "Icon": "BtnQuestPrincipalLineBanner.png",
-        "Name": "Even Immortality Ends",
-        "Desc": "As the Ambrosial Arbor is rejuvenated, the sinister plots on the Luofu are about to emerge to the surface...",
-        "Story": "Trailblaze Mission Available",
+        "Name": "仙骸有终",
+        "Desc": "随着建木重生，罗浮之上的阴谋即将浮出水面…",
+        "Story": "开拓任务开启",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 60011,
         "Icon": "BtnRogueTourntBannerSmall1.png",
-        "Name": "Divergent Universe: The Human Comedy",
-        "Desc": "With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.",
-        "Story": "◆ Introduction ◆<br>With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.<br><br>◆ Gameplay Goal ◆<br>● Clear Ordinary Extrapolation and Cyclical Extrapolation to obtain Synchronicity Points and raise the Synchronicity Level, after which rewards can be earned.<br><br>◆ Gameplay Rewards ◆<br>● Collect Blessings, Equations, Occurrences, Curios and Weighted Curios in the Divergent Universe to earn collection rewards.<br>● Clear the various Ordinary Extrapolation difficulties to earn challenge rewards.<br>● First-time clearances of Weekly Extrapolation each week yield bonus rewards.<br>● Complete specific Stable Computing Array objectives to earn the corresponding rewards.<br><br>◆ Ordinary Extrapolation ◆<br>● Clear Ordinary Extrapolation to unlock new difficulties. Clear new difficulties for the first time to earn bonus rewards.<br>● After clearing Difficulty 5, a Threshold Protocol system will be added to it.<br>● After enabling the Threshold Protocol, Ordinary Extrapolation difficulties will be greatly increased. Trailblazers can select and challenge a Protocol level suited to their own circumstances.<br>● Stages must be cleared in Ordinary Extrapolation to unlock more advanced Threshold Protocols.<br>● Bonus rewards can be earned for each Threshold Protocol level when it is cleared for the first time.<br><br>◆ Cyclical Extrapolation ◆<br>● Special gameplay content is updated in Cyclical Extrapolation every week. First-time clearances every week yield bonus rewards.<br>● Clear Weekly Extrapolation to earn bonus Synchronicity Points, of which there is a weekly limit. When that limit is reached, clearing Weekly Extrapolation still yields Synchronicity Points.<br>● In Cyclical Extrapolation, players can choose their unlocked difficulties and Threshold Protocols in Ordinary Extrapolation.<br>● Cyclical Extrapolation will be updated every Monday at 04:00 (Server time).<br><br>◆ Arithmetic Mapping ◆<br>● In the Divergent Universe,  character levels, Light Cone levels, Traces and Relics will be enhanced with the right conditions. These enhancements are only effective in the Divergent Universe.<br>● When a character level is below the character's max level for the current Equilibrium Level, it will be increased to the character's max level for that Equilibrium Level.<br>● When a character's unlocked Traces are inactive, or if their Trace Level is lower than the current Equilibrium Level requirement, their Traces will be activated or their Trace Level will be increased to match the suitable level for the current Equilibrium Level.<br>● When a character's equipped Relics' total enhancement level is lower than the current Equilibrium Level requirement, their Relics will be replaced with temporary Relics that meet the current Equilibrium Level.<br><br>◆ Synchronicity Level Reward Extension ◆<br>●The Divergent Universe's Synchronicity Level will be regularly extended to provide new rewards.<br>● If the player's Synchronicity Level reaches max level before the Synchronicity Level is extended, they will not be able to obtain Synchronicity Points in the Divergent Universe.<br><br>◆ Simulated Universe Points ◆<br>● Clearing Cyclical Extrapolation and Ordinary Extrapolation will yield Simulated Universe Points.",
+        "Name": "差分宇宙•人间喜剧",
+        "Desc": "以螺丝星的技术为载体，螺丝咕姆为模拟宇宙制作了完全独立的项目分支。他不仅更新了全新的祝福、奇物和随机事件，配置了全新的测试场地，「方程」和「加权奇物」，甚至还有意想不到的奇遇。",
+        "Story": "◆ 简 介◆<br>以螺丝星的技术为载体，螺丝咕姆为模拟宇宙制作了完全独立的项目分支。他不仅更新了全新的祝福、奇物和随机事件，配置了全新的测试场地，「方程」和「加权奇物」，甚至还有意想不到的奇遇。<br><br>◆ 玩法目标 ◆<br>● 通关「常规演算」与「周期演算」获取拟合值来提升拟合等级，提升拟合等级可获得奖励。<br><br>◆ 玩法奖励 ◆<br>● 收集「差分宇宙」的祝福、方程、事件、奇物、加权奇物可获得收集奖励。<br>● 首次在「常规演算」中通关各个难度，可获得挑战奖励。<br>● 每周首次通关「周常演算」可获得额外奖励。<br>● 通过完成指定「稳态数组」的目标，可获得对应奖励。<br><br>◆ 常规演算 ◆<br>● 通关「常规演算」可以解锁新的难度，首次通关新的难度可以获得额外奖励。<br>● 通关第五难度后，会在第五难度的基础上增加「阈值协议」系统。<br>● 启用「阈值协议」后，「常规演算」的难度将会大幅提升。开拓者可以根据自身情况选择合适的协议等级进行挑战。<br>● 只有在「常规演算」中通关才能解锁更高级的「阈值协议」。<br>● 每个等级的「阈值协议」在首次通关后都可以获得额外奖励。<br><br>◆ 周期演算 ◆<br>● 「周期演算」中每周都会更新特殊的玩法内容，每周首次通关都能获得额外奖励。<br>● 通关「周常演算」可以获得额外的拟合值奖励，每周有一定上限。达到上限后通关「周常演算」仍然可以获得拟合值。<br>● 「周期演算」中可以选择在「常规演算」中解锁的难度与阈值协议。<br>● 「周期演算」会在每周一04:00（服务器时间）更新。<br><br>◆ 数值映射 ◆<br>● 在「差分宇宙」中，角色的等级，光锥等级，行迹与遗器会在满足条件的情况下得到强化。该强化仅在「差分宇宙」中生效。<br>● 当角色等级低于当前均衡等级的角色等级上限时，会被提升至当前均衡等级的角色等级上限。<br>● 当角色已解锁的行迹未激活，或行迹等级低于当前均衡等级要求时，会被激活行迹或提升至当前均衡等级适配的行迹等级。<br>● 当角色装备的遗器总强化等级低于当前均衡等级要求时，遗器会被替换为适配当前均衡等级的临时遗器。<br><br>◆ 拟合等级奖励扩展 ◆<br>●「差分宇宙」的拟合等级会定期进行扩展并提供新的奖励。<br>● 在拟合等级扩展前若拟合等级达到上限，将无法在「差分宇宙」中获取拟合值。<br><br>◆ 模拟宇宙积分 ◆<br>● 通关「周期演算」与「常规演算」同样可以获得模拟宇宙积分。",
         "Reward": [
             1,
             236,
@@ -124,9 +124,9 @@ var _event = [
     {
         "_id": 60008,
         "Icon": "BtnRogueM9.png",
-        "Name": "Simulated Universe: World 9",
-        "Desc": "In the Immersion Device of Simulated Universe: World 9, Trailblazers can exchange for Planar Ornaments \"Izumo Gensei and Takama Divine Realm\" and \"Sigonia, the Unclaimed Desolation\"",
-        "Story": "◆ Gameplay Rules ◆<br>I, Herta, hereby explain the rules of the Simulated Universe.<br>● As you fight your way through the Simulated Universe, you may encounter powerful Blessings from different Paths, random Occurrences, or special Curios.<br>● In the Simulated Universe game mode, you can experience randomly-generated maze combinations, enhanced Elite Enemies, and boss enemies.<br><br>◆ Gameplay Rewards ◆<br>● There are currently multiple worlds in the Simulated Universe. New worlds will be gradually unlocked as you progress through the Simulated Universe and Trailblaze Missions, providing new stages, content, and rewards.<br>● Clearing every world in the Simulated Universe for the first time will grant rewards, including the 4-star character Herta (Erudition: Ice), Stellar Jades, and Star Rail Passes.<br>● Complete the Simulated Universe to receive points and get rewards by accumulating points. The Point Rewards will be reset every Monday at 04:00 (server time).<br>● Unlock Blessings and Curios in the Simulated Universe Index to receive Stellar Jades.<br>● Defeating an enemy in Simulated Universe's \"Domain — Elite\" or \"Domain — Boss\" will earn extra drops.<br>● Complete the Simulated Universe to receive Ability Points. These are used in the Ability Tree to activate powerful abilities and aid in your exploration of the Simulated Universe.<br>● Starting from Simulated Universe — World 3, Planar Ornament exchange will be available after you defeat Elite or Boss enemies.",
+        "Name": "模拟宇宙•第九世界",
+        "Desc": "可在「模拟宇宙•第九世界」沉浸装置中，换取位面饰品「出云显世与高天神国」和「无主荒星茨冈尼亚」",
+        "Story": "◆玩法规则◆<br>我，黑塔，在此对「模拟宇宙」的规则进行说明。<br>● 在「模拟宇宙」战斗过程中，可以获得不同命途带来的强力祝福、遇到随机事件与特殊奇物。<br>● 在「模拟宇宙」玩法过程中，可以体验到随机出现的迷宫组合，强化后的精英敌人与首领敌人。<br><br>◆ 玩法奖励 ◆<br>● 「模拟宇宙」现有多个世界，新的世界内容将会随模拟宇宙进度与开拓任务进程逐渐解锁，伴随着新的关卡、内容与奖励的更新。<br>● 首次通关「模拟宇宙」各个世界可获得4星角色「黑塔（智识•冰）」、星琼和星轨通票等奖励。<br>● 完成「模拟宇宙」可获得积分，累计积分可兑换奖励，积分奖励每周一04:00（服务器时间）刷新。<br>● 在「模拟宇宙」图鉴中解锁祝福和奇物可获得星琼。<br>● 在「模拟宇宙」的「区域-精英」或「区域-首领」击败敌人可获得额外掉落<br>● 完成「模拟宇宙」可获得技能点，在技能树中激活强力效果，助力「模拟宇宙」玩法内的探索。<br>● 从「模拟宇宙•第三世界」开始，击败精英或首领后，将解锁「位面饰品」奖励兑换。",
         "Reward": [
             1,
             503,
@@ -139,9 +139,9 @@ var _event = [
     {
         "_id": 60007,
         "Icon": "BtnQuestRogueNous.png",
-        "Name": "Simulated Universe: Gold and Gears",
+        "Name": "模拟宇宙：黄金与机械",
         "Desc": "",
-        "Story": "◆ Summary ◆<br>Herta, Ruan Mei, Screwllum, and Stephen have joined forces to bring about the Simulated Universe's second major update! They're not only bringing in brand-new Blessings, Curios, and random Occurrences, but also introducing all-new Adventure Missions. <br><br>◆ Gameplay Goal ◆<br>Gather all Trailblaze Secrets in Simulated Universe: Gold and Gears to learn more about the IPC and ultimately unlock all Aeon Secrets.<br><br>◆ Gameplay Content ◆<br>● Custom Dice: The updated version now allows for free assembly and customization of its dice faces. Collect dice faces with various abilities and strategically combine these varied Custom Dice to get more Blessings and Curios.<br>● Resonance Extrapolation: In the boss fight in the deepest level of the Third Plane, the overflowing Path energy from Erudition will interfere with the Simulated Universe system and extrapolate Path Resonances for different Paths, thereby presenting new challenges for the team.<br>● Moreover, Simulated Universe: Gold and Gears has updated Blessings, Curios, random Occurrences, and brand-new Path Resonances.<br><br>◆ Gameplay Rewards ◆<br>● Collect \"Simulated Universe: Gold and Gears\" Secrets to earn collection rewards.<br>● Complete \"Tests\" and \"Conundrums\" to earn challenge rewards.<br>● Clear each difficulty for the first time to earn the first-time clearance rewards.<br><br>◆ Attention ◆<br>● Simulated Universe: Gold and Gears has 5 difficulties in total, with the fifth one being the most difficult and challenging. Trailblazers can challenge these difficulties based on their preferences.<br>● Collect all the Secrets in Gold and Gears and complete the Adventure Mission \"Gold and Gears: Finale\" to unlock the brand-new Path of Erudition inside the Simulated Universe.",
+        "Story": "◆ 简介 ◆<br>黑塔、阮•梅、螺丝咕姆和斯蒂芬，联手推出了模拟宇宙的第二次大更新！他们不仅更新了全新的祝福、奇物与随机事件，甚至还有全新的冒险事件。<br><br>◆ 玩法目标 ◆<br>在「模拟宇宙：黄金与机械」玩法中，需要收集「开拓秘闻」，了解星际和平公司的故事，最终解锁全部星神秘闻。<br><br>◆ 玩法内容 ◆<br>● 「自定义骰」：改版后的「自定义骰」支持自由组装和定制其骰面。收集功能各异的骰面，合理搭配不同能力的「自定义骰」可以获得更多的祝福和奇物。<br>● 「回响推演」：在第三位面最深处的首领战斗中，流溢而出的「智识」命途之力将干扰「模拟宇宙」系统，并推演出不同命途的命途回响，为我方攻克提出新的挑战。<br>● 此外，本次「模拟宇宙：黄金与机械」更新了祝福、奇物及随机事件，同时更新了全新的命途回响。<br><br>◆ 玩法奖励 ◆<br>● 收集「模拟宇宙：黄金与机械」的秘闻，可获得收集奖励。<br>● 完成「测试」与「难题」，可获得挑战奖励。<br>● 首次通过各个难度，可获得首通奖励。<br><br>◆ 注意事项 ◆<br>● 「模拟宇宙：黄金与机械」共拥有5个难度，其中第五难度关卡具有较高难度与挑战性，开拓者可根据自身情况选择合适的难度进行挑战。<br>● 收集「黄金与机械」全部秘闻并完成冒险任务「黄金与机械：终局」后，将解锁模拟宇宙内全新「智识」命途。",
         "Reward": [
             1,
             236,
@@ -158,9 +158,9 @@ var _event = [
     {
         "_id": 60006,
         "Icon": "BtnRogueReward.png",
-        "Name": "Planar Infinity",
-        "Desc": "This time, Herta and three other members of the Genius Society made some, uh, crazy tweaks to the Simulated Universe, but unexpectedly, they messed up a bit — all the codes got scrambled, and the universe started expanding infinitely!<br>Now it's up to you to fix this insane universe!",
-        "Story": "",
+        "Name": "无尽位面",
+        "Desc": "这一次，黑塔与另外三位天才俱乐部会员对模拟宇宙做了些，呃，小小的疯狂改造，没想到各自捅了点篓子——代码发生错乱，宇宙开始无尽膨胀了！<br>现在只能靠你去解决这个疯狂的宇宙了！",
+        "Story": "test_◆ 简介 ◆<br> 黑塔、阮•梅、螺丝咕姆和斯蒂芬，分别对模拟宇宙进行了疯狂的改造。<br><br>◆ 活动规则 ◆<br>● 活动开启后，每日将会解锁新的位面，共计5个位面。<br>● 每个位面，均有不同的位面规则，帮助开拓者获取更多祝福、奇物、宇宙碎片，提升开拓者实力。<br>● 每个位面均由常规位面、疯狂位面组成，通关常规位面后，可进入疯狂位面。<br>● 疯狂位面为多层连续战斗，设有6轮次倒计时，随层数提升，敌人不断增加，根据挑战层数获得疯狂点数。通关时如有剩余轮次可获得额外疯狂点数。<br>● 通关常规位面后使用的角色、祝福、奇物、宇宙碎片等数据将会自动存档，可反复挑战疯狂位面，获取更高疯狂点数。<br>● 当开拓者提升「均衡等级」时，活动中敌人和试用角色等级将同步提升。<br><br>◆ 活动奖励 ◆<br>活动期间在各个位面中通关常规位面、挑战疯狂位面并获得指定疯狂点数时可在「限时奖励」中领取位面奖励。<br>● 全部位面累计获得最高疯狂点数达到指定目标后，可领取累计奖励。<br><br>◆ 注意事项◆<br>● 位面内遇见祝福、奇物、事件，不会解锁模拟宇宙图鉴。",
         "Reward": [
             1,
             241,
@@ -176,9 +176,9 @@ var _event = [
     {
         "_id": 60003,
         "Icon": "BtnRogueDlcQuestBannerSmall1.png",
-        "Name": "Simulated Universe:<br>Swarm Disaster",
+        "Name": "模拟宇宙：寰宇蝗灾",
         "Desc": "",
-        "Story": "◆ Introduction ◆<br>● Herta, Ruan Mei, Screwllum, and Stephen have joined forces to bring about the Simulated Universe's first major update!<br>They're not only bringing in brand-new Blessings, Curios, and random Occurrences, but also the new Audience Journey map and the mysterious Audience Dice and Communing Device!<br><br>◆ Gameplay Goal ◆<br>In Simulated Universe: Swarm Disaster game mode, Trailblazers need to conduct Trail of Pathstrider challenges, raise Communing Trail points, and ultimately unlock all main story chapters.<br><br>◆ Gameplay Content ◆<br>● Audience Journey: Travel and plot your route across a \"map\" formed of various domains to arrive at your destination.<br>● Audience Dice: Use the Communing Device to toss out Audience Dice. Each Path's Audience Die offers varied effects. Using these effects optimally will allow you to gain more Blessings and Curios.<br>● Communing Trail: Increasing your Communing Trail points can let you unlock various special buffs (Note: The buffs are only active in Simulated Universe: Swarm Disaster).<br>● Swarm: True Sting — In the depths of the third plane, you can challenge the new boss Swarm: True Sting.<br>● Additionally, Simulated Universe: Swarm Disaster has been updated with a huge number of new Blessings, Curios, and random Occurrences, while also welcoming brand-new Path Resonances.<br><br>◆ Gameplay Rewards ◆<br>● Collect all the Swarm Disaster chapters to earn chapter collection rewards.<br>● Complete Trail of Pathstrider to get the corresponding rewards.<br>● Clearing each difficulty for the first time will earn you first-time completion rewards.<br><br>◆ Attention ◆<br>● Simulated Universe: Swarm Disaster has 5 difficulties in total, with Difficulty V offering high-level obstacles and challenges. Trailblazers can challenge these difficulties based on their preferences.<br>● Collect all chapters of Swarm Disaster and complete the Adventure Mission Swarm Disaster: The End to unlock the all-new Path of Propagation in Simulated Universe.",
+        "Story": "◆ 简介 ◆<br>● 黑塔、阮•梅、螺丝咕姆和斯蒂芬，联手推出了模拟宇宙的第一次大更新！<br>他们不仅更新了全新的祝福、奇物与随机事件，甚至还有全新的「觐见之旅」地图，神秘的「觐见之骰」与「觐见装置」！<br><br> ◆ 玩法目标 ◆<br>● 在「模拟宇宙：寰宇蝗灾」玩法中，需要进行「行者之道」挑战，提升「觐见行迹」点数，最终解锁全部主线章节。<br><br>◆ 玩法内容 ◆<br>● 「觐见之旅」：在由各类型区域组成的「地图」上移动，规划路径，最终抵达终点。<br>● 「觐见之骰」：使用「觐见装置」，可以投出「觐见之骰」。各个命途的「觐见之骰」效果各异，合理利用「觐见之骰」的骰面效果，可以获得更多的祝福和奇物。<br>● 「觐见行迹」：「觐见行迹」点数提升后可以获得各种特殊增益效果（注意：增益效果仅在「模拟宇宙：寰宇蝗灾」中生效）。<br>● 「虫群•真蛰虫」：在第三位面最深处，可挑战全新首领「虫群•真蛰虫」。<br>● 此外，本次「模拟宇宙•寰宇蝗灾」更新了大量的全新祝福、奇物及随机事件，同时更新了全新的命途回响。<br><br>◆ 玩法奖励 ◆<br>● 收集「寰宇蝗灾」的章节，可获得章节收集奖励。<br>● 完成「行者之道」，可获得对应奖励。<br>● 首次通关各个难度，可获得首通奖励。<br><br>◆ 注意事项◆<br>● 「模拟宇宙•寰宇蝗灾」共拥有5个难度，其中难度V关卡具有较高难度与挑战性，开拓者可根据自身情况选择合适的难度进行挑战。<br>● 收集「寰宇蝗灾」全部章节并完成冒险任务「寰宇蝗灾：终局」后，将解锁模拟宇宙内全新「繁育」命途。",
         "Reward": [
             1,
             236,
@@ -195,9 +195,9 @@ var _event = [
     {
         "_id": 60001,
         "Icon": "BtnRogueReward.png",
-        "Name": "Simulated Universe",
-        "Desc": "Pass each Simulated Universe world for the first time and unlock new Blessings and Curios in the Index to earn Stellar Jade rewards",
-        "Story": "◆ Gameplay Rules ◆<br>I, Herta, hereby explain the rules of the Simulated Universe.<br>● As you fight your way through the Simulated Universe, you may encounter powerful Blessings from different Paths, random Occurrences, or special Curios.<br>● In the Simulated Universe game mode, you can experience randomly-generated maze combinations, enhanced Elite Enemies, and boss enemies.<br><br>◆ Gameplay Rewards ◆<br>● There are currently multiple worlds in the Simulated Universe. New worlds will be gradually unlocked as you progress through the Simulated Universe and Trailblaze Missions, providing new stages, content, and rewards.<br>● Clearing every world in the Simulated Universe for the first time will grant rewards, including the 4-star character Herta (Erudition: Ice), Stellar Jades, and Star Rail Passes.<br>● Complete the Simulated Universe to receive points and get rewards by accumulating points. The Point Rewards will be reset every Monday at 04:00 (server time).<br>● Unlock Blessings and Curios in the Simulated Universe Index to receive Stellar Jades.<br>● Defeating an enemy in Simulated Universe's \"Domain — Elite\" or \"Domain — Boss\" will earn extra drops.<br>● Complete the Simulated Universe to receive Ability Points. These are used in the Ability Tree to activate powerful abilities and aid in your exploration of the Simulated Universe.<br>● Starting from Simulated Universe — World 3, Planar Ornament exchange will be available after you defeat Elite or Boss enemies.",
+        "Name": "模拟宇宙",
+        "Desc": "首次通关「模拟宇宙」各个世界，以及在图鉴中解锁新的祝福与奇物，均可获得星琼奖励",
+        "Story": "◆玩法规则◆<br>我，黑塔，在此对「模拟宇宙」的规则进行说明。<br>● 在「模拟宇宙」战斗过程中，可以获得不同命途带来的强力祝福、遇到随机事件与特殊奇物。<br>● 在「模拟宇宙」玩法过程中，可以体验到随机出现的迷宫组合，强化后的精英敌人与首领敌人。<br><br>◆ 玩法奖励 ◆<br>● 「模拟宇宙」现有多个世界，新的世界内容将会随模拟宇宙进度与开拓任务进程逐渐解锁，伴随着新的关卡、内容与奖励的更新。<br>● 首次通关「模拟宇宙」各个世界可获得4星角色「黑塔（智识•冰）」、星琼和星轨通票等奖励。<br>● 完成「模拟宇宙」可获得积分，累计积分可兑换奖励，积分奖励每周一04:00（服务器时间）刷新。<br>● 在「模拟宇宙」图鉴中解锁祝福和奇物可获得星琼。<br>● 在「模拟宇宙」的「区域-精英」或「区域-首领」击败敌人可获得额外掉落<br>● 完成「模拟宇宙」可获得技能点，在技能树中激活强力效果，助力「模拟宇宙」玩法内的探索。<br>● 从「模拟宇宙•第三世界」开始，击败精英或首领后，将解锁「位面饰品」奖励兑换。",
         "Reward": [
             101,
             24004,
@@ -212,9 +212,9 @@ var _event = [
     {
         "_id": 50016,
         "Icon": "BtnQuestStarChallenge.png",
-        "Name": "Stellar Shimmer",
-        "Desc": "Researcher Grumpy from the space station, along with her new partner, is working on a mysterious test. She earnestly invites you to come and lend a hand...",
-        "Story": "◆ Introduction ◆<br>Researcher Grumpy from the space station is hosting a mysterious test. This time she has found you with her partner, hoping you can lend a hand...<br><br>◆ Event Rules ◆<br>● After the event begins, a new challenge stage will open daily, totaling 8 stages.<br>● Each challenge stage has 2 difficulty levels: Dwarf Star and Supergiant Star. Completing the Dwarf Star challenge unlocks the Supergiant Star difficulty.<br>● Each challenge stage features a set stage mechanism that provides buff effects to characters.<br>● In the Supergiant Star difficulty, defeating all 6 waves of enemies before the end of the Cycle will earn a Perfect Win rating.<br>● As Trailblazers increase their Equilibrium Level, enemy strength will increase accordingly.<br>● Trailblazers can choose trial characters to participate in the challenge.<br>● Energy regenerated by allies when defeating enemy targets is 50% in the Stellar Shimmer event compared to regular battles.<br><br>◆ Event Rewards ◆<br>● During the event period, rewards can be claimed via Limited-Time Rewards upon achieving specific Objectives within the stages.",
+        "Name": "星芒烁变",
+        "Desc": "空间站的科员布凯辛带着她的新伙伴在捣鼓一项神秘测试，她恳请你前来搭把手……",
+        "Story": "◆ 简介 ◆<br>空间站的科员布凯辛在主持一项神秘测试，这一次她带上她的搭档找到了你，希望你能施以援手……<br><br>◆ 活动规则 ◆<br>● 活动开启后，每日将会开启新的挑战关，共计8关。<br>● 每一个挑战关拥有两种难度：「矮星」「超巨星」，完成「矮星」挑战后，解锁「超巨星」难度。<br>● 每一个挑战关拥有一个固定关卡机制，为角色提供增益效果。<br>● 在「超巨星」难度中，轮次结束前击败全部6波次敌人，将会获得「完美击破」的评价。<br>● 当开拓者提升「均衡等级」时，敌方强度将同步提升。<br>● 开拓者可以选择试用角色参与挑战。<br>● 我方角色击败敌方目标时恢复的能量，在「星芒烁变」活动中，为常规战斗的50%。<br><br>◆ 活动奖励 ◆<br>● 活动期间，在关卡内达成指定挑战目标后，可以在「限时奖励」中领取奖励。",
         "Reward": [
             1,
             241,
@@ -239,9 +239,9 @@ var _event = [
     {
         "_id": 50014,
         "Icon": "BtnQuestMatchThree.png",
-        "Name": "Origami Bird Clash",
-        "Desc": "Looky here! An invitation to beta test Origami Bird Clash? The sender is The Family, so it shouldn't be a scam, right...?",
-        "Story": "◆ Introduction ◆<br>Origami Bird Clash is a collectible arcade battle game developed by The Family, featuring a simple Match-Three gameplay to bring you the purest enjoyment. We cordially invite you to participate in a playtesting session for this ongoing project.<br><br>◆ Event Rules ◆<br>● In the Origami Bird Clash event, Trailblazers need to locate arcade machines distributed by the developers in various locations of Penacony and return to the arena at Radiant Feldspar to engage in Match-Three battles with other participants.<br>● During battles, Trailblazers must feed their Origami Birds by matching fruits to increase their combat power, aiming for victory in the ultimate clash.<br>● Throughout the elimination process, feeding the Origami Birds their preferred fruits or strategically using special mechanisms on the field can boost your progress.<br>● After completing the basic Arcade Challenges, Multiplayer Mode will be unlocked. Trailblazers can compete in multiplayer battles against other Trailblazers from different worlds to determine the strongest in the clash.<br><br>● Additionally, the Open Challenge will be available, allowing Trailblazers to engage in more thrilling duels with their companions.<br><br>◆ Permanent Rewards ◆<br>● Rewards are obtained upon successfully clearing a challenge stage for the first time.<br><br>◆ Limited-Time Rewards ◆<br>● During the limited-time event, specific battle objectives can be completed to earn corresponding rewards.<br><br>◆ Event Note ◆<br>● After the conclusion of the Origami Bird Clash limited-time event, Trailblazers will no longer be able to obtain the event's limited-time rewards or engage in multiplayer battles with Trailblazers from other worlds. However, Trailblazers can still visit the Origami Bird Arcade at Radiant Feldspar to experience the game and obtain permanent rewards.",
+        "Name": "折纸小鸟对对碰",
+        "Desc": "瞧瞧这是什么——「折纸小鸟对对碰」游戏测试邀请函？既然发件人是家族，就应该不会是诈骗吧……",
+        "Story": "◆ 简介 ◆<br>「折纸小鸟对对碰」是一款由家族研发的集换式街机对战游戏，旨在以简单的「三消」玩法，带给您最纯粹的乐趣。我们在此诚邀您对这款正在开发中的项目，进行一场流程测试。<br><br>◆ 活动规则 ◆<br>● 在「折纸小鸟对对碰」活动中，开拓者需要在「匹诺康尼」各地寻找制作组投放的街机，并回到位于晖长石号的比赛场地，与其他选手进行三消玩法对战。<br>● 在对战中，开拓者需要通过消除水果喂食自己的折纸小鸟，提升其战斗力，让小鸟在最终的对对碰中获得胜利。<br>● 消除的过程中，喂食小鸟偏好的水果，或适当利用场地上的特殊机制，都能为您的消除进程提供助力。<br>● 在完成基础的街机挑战后，将开启多人对战模式。开拓者可以与来自其他世界的开拓者进行多人对战，决出对对碰最强者。<br><br>● 在此基础上，还将开启「自由挑战」，开拓者可与伙伴们展开更激烈的对决。<br><br>◆ 常驻奖励 ◆<br>● 首次成功挑战关卡，即可获取奖励。<br><br>◆ 限时奖励 ◆<br>● 限时活动期间，通过完成指定的对战目标，可获取对应奖励。<br><br>◆ 活动提示 ◆<br>● 「折纸小鸟对对碰」限时活动结束后，开拓者将无法获取活动期间的限时奖励，也无法与来自其他世界的开拓者进行多人对战。但仍可前往场景「晖长石号」的「折纸小鸟街机」体验游戏并获取常驻奖励。",
         "Reward": [
             236,
             241,
@@ -270,9 +270,9 @@ var _event = [
     {
         "_id": 50013,
         "Icon": "SpriteOutput/UI/Quest/ExpeditionAboutBoothill/ImgExpeditionAboutBoothillBanner.png",
-        "Name": "All About Boothill...",
-        "Desc": "Geed, a Department of Implement Arts researcher, was looking everywhere for you in the space station and had something to ask. She revealed confidential information having to do with a certain rowdy \"interstellar cowboy\"...",
-        "Story": "◆ Introduction ◆<br>● The researchers at the space station have brought in several assignments from the IPC and handed them over to you. It seems that all of this is related to a certain rambunctious \"interstellar cowboy\"...<br><br>◆ Event Rules ◆<br>● When the event begins, 24 assignments will be released. Up to 4 assignments can be accepted at a time.<br>● Each assignment requires at least two characters to complete. Assignments will be given ratings in the following descending order: S, A, or B. Using recommended Paths or higher-level characters can increase the assignment's rating and earn bonus rewards.<br>● Event Assignments do not count toward the limit for the Regular Assignments, nor do they occupy characters from Regular Assignments. You can assign 1 Support Character provided by your friends to each Event Assignment.<br><br>◆ Event Rewards ◆<br>● During the event, Trailblazers can obtain rewards by assigning characters to complete the Event Assignments.",
+        "Name": "关于波提欧的一切…",
+        "Desc": "应物科的科员捷德在空间站里到处找你似有所求，她将机密之事告知与你，这背后的一切竟要从某位闹腾的「星际牛仔」说起……",
+        "Story": "◆ 简介 ◆<br>● 空间站的科员从公司内部拉来了几项委托并交付给你，这一切似乎都和某个某位闹腾的「星际牛仔」有关……<br><br>◆ 活动规则 ◆<br>● 活动开启时将发布24个委托，最多同时承接4个委托。<br>● 每次至少需要委派两名角色来完成任务。委派时将获得委派评价，从高到低分为S、A、B三等。使用推荐命途或高等级角色可提高委派评价，并获得额外奖励。<br>● 活动委托不占用常规委托数量上限和常规委托角色，每个活动委托可以委派1名好友支援角色。<br><br>◆ 活动奖励 ◆<br>● 活动期间，开拓者委派角色完成活动委托可获得奖励。",
         "Reward": [
             1,
             213,
@@ -290,9 +290,9 @@ var _event = [
     {
         "_id": 50012,
         "Icon": "BtnClockPark.png",
-        "Name": "<i>Clockie: Dreamjoy Memoir</i>",
-        "Desc": "Clock Studios, the production company behind the \"Clockie\" animation series, is facing a crisis. But the film's director is nowhere to be found...",
-        "Story": "◆ Introduction ◆<br>Due to the disappearance of the Watchmaker, Clock Studios is facing a production crisis. Quickly help them complete the editing work of the Clockie blockbuster <i>Dreamjoy Memoir</i>!<br><br>◆ Event Rules ◆<br>● Complete the Adventure Mission \"Stopped Clock\" to start editing the film <i>Dreamjoy Memoir</i>.<br>● Pushing the editing progress will help earn sponsorship. Upon reaching 100%, you can hold a premiere event to revive the theme park. The sponsorship obtained after a successful screening will be used to repair the damaged screens in the theme park.<br>● As the film editing progresses, the crew will also get opportunities to shoot \"Commercials.\" Complete Commercial Missions to earn rewards.<br>● Push the editing progress of <i>Dreamjoy Memoir</i> to unlock more Commercials.<br><br>◆ Film Editing ◆<br>● The crux of film editing lies in the ability to use Time Dice wisely. Allocating Time Dice to different tropes will result in more shots in the corresponding tropes and different audience reactions, thus bringing changes to the thrilling, comedic, and dramatic emotions of the film. These three Audience Emotions are crucial to the success of the film.<br>● Before completion, the film will undergo an internal screening, and different films have varying screening criteria. Only when specific requirements are met can the film be deemed passable during the internal screening.<br>● Any film that fails to meet the criteria during the internal screening stage will be deemed an editing failure. Additionally, if any of the three Audience Emotions for the film reaches 0, the film's content will be deemed problematic, which also counts as an editing failure.<br><br>◆ Extra Story ◆<br>● During the film's editing process, successful completion of the film editing will earn you the film reel of supporting characters' extra stories. Successfully shooting story snippets that contain previews for extra stories will unlock the corresponding extra stories' film and help animators throughout the cinema complete the stories of the supporting characters!<br><br>◆ Regular Rewards ◆<br>● During editing, there are also opportunities to try different plot developments, which may result in completely different endings from the original storyline. Complete different endings to earn corresponding rewards in Clockie Paycheck.",
+        "Name": "《钟表小子：美梦往事》",
+        "Desc": "摄制《钟表小子》动画的克劳克影业陷入了危机，此时影片的导演却不见踪影……",
+        "Story": "◆ 简介 ◆<br>因为「钟表匠」的失踪，克劳克影业陷入了停产危机，快帮助他们完成钟表小子大电影《美梦往事》的剪辑工作吧！<br><br>◆ 活动规则 ◆<br>● 完成冒险任务「停转的时钟」即可开始剪辑《美梦往事》的影片。<br>● 影片剪辑过程中，《美梦往事》的剪辑进度将有助于影城得到资金支持，达到100%后就可以举办复兴影城的公映活动。完成试映后得到的资金支持将用于修复影城中被破坏的屏幕。<br>● 随着剪辑进度不断提升，剧组还会得到拍摄「广告片」的机会，完成广告片任务后可以得到奖励。<br>● 随着《美梦往事》的剪辑进度增加，将解锁更多的「广告片」。<br><br>◆ 影片剪辑 ◆<br>● 影片剪辑的核心在于能够合理运用时间骰子，将时间骰子分配进不同的桥段后，对应桥段的镜头数量会随之增加，同时也会得到不同的观众反馈，使影片的惊险、欢笑、感动情绪发生变化，这三种观众情绪会作为影片成败的关键。<br>● 影片在完成前会先进行内部试映，不同影片有不同的试映标准，只有到达特定的要求才能在内部试映中合格。<br>● 在试映阶段未能达标的影片，将被判定为剪辑失败。与此同时，如果影片的三种观众情绪有一个变为0时，就代表影片的内容出现了问题，也会判定为剪辑失败。<br><br>◆ 外传故事 ◆<br>● 在影片的剪辑过程中，成功完成影片剪辑会获得配角们的外传胶卷，成功拍摄含有外传预告的情节片段可以解锁相应的外传影片，帮助影城各处的动画师们完成配角们的故事吧！<br><br>◆ 常驻奖励 ◆<br>● 在剪辑过程中，也有机会尝试不同的情节走向，可能会得到与原有剧情完全不同的结局。每剪辑完成一个不同的结局都可以在钟表片酬中获得对应奖励。",
         "Reward": [
             236,
             241,
@@ -323,9 +323,9 @@ var _event = [
     {
         "_id": 50011,
         "Icon": "BtnEvolveBuild.png",
-        "Name": "The Legend of<br>Galactic Baseballer",
-        "Desc": "Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!",
-        "Story": "◆ Introduction ◆<br>Giovanni has invited you to test a game based on you. Defeat enemies from across the universe, synthesize the most powerful weapons in the cosmos, and ascend to the pinnacle of being the \"Galactic Baseballer\"!<br><br>◆ Event Rules ◆<br>● This event is made up of six stages in total with three difficulties. Each stage is made up of three combat phases.<br>● Trailblazers need to defeat a specified number of enemies during the three combat phases within a limited number of cycles to complete the challenge.<br>● Once the event starts, a specific score must be achieved in the prerequisite stage to unlock subsequent stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power accordingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br>● When defeating enemies in \"The Legend of Galactic Baseballer\", the amount of Energy characters regenerate is only 50% of what they normally would in regular battles.<br><br>◆ Gameplay Overview ◆<br>● Defeat enemies in the stage to gain experience and increase your Team Level.<br>● Each stage has a different Team Bonus effect. When the Team Level increases, allies will obtain level-based Stage Buff according to the current stage's Team Bonus effect.<br>● When your Team Level increases, you can choose a random \"Weapon\" or \"Accessory.\" When you get a Weapon or Accessory that you already possess, you can increase their level to obtain stronger effects.<br>● Weapons can autonomously take action or be triggered by allies to deal DMG to enemies. Meanwhile, Accessories can provide various buffs for Weapons and allies.<br>● Every Weapon has a specific resonant Accessory. When you have a max level Weapon and its resonant Accessory, you can ascend them to a powerful Legendary Weapon when leveling later.<br>● Enemies in the stages will grow stronger with each wave and phase. Trailblazers can defeat these increasingly powerful enemies by strategically combining Weapons and Accessories and increasing weapon levels to obtain Legendary weapons.<br><br>◆ Stage Gameplay ◆<br>● In each stage, there are multiple waves of enemies spanning three phases. Each phase concludes with either an elite or boss enemy challenge.<br>● Each wave features a specific number of enemies, which will continuously respawn until all enemies in that wave are defeated.<br>● In each wave of battle, there is a countdown of finite Cycles. When the countdown reaches zero, any remaining enemies will disappear, and you won't be able to earn points or experience from them anymore.<br>● In the elite wave of each phase, there are specific clearance objectives that require defeating a designated number of elite enemies before you can progress to the next phase of combat.<br>● Defeat more enemies and deal higher damage to the final boss to earn a higher score. If there are any Cycles remaining when you clear the stage, you can earn extra points.<br>● After the completion of each phase of battle, your current Team Level, acquired Weapons, Accessories, and other data will be automatically saved. You can use the saved data to resume your challenge at the current stage after exiting for a break.<br><br>◆ Cosmic Voyage ◆<br>● From the first stage (Volcanic Planet) to the fifth stage (Blissdream Planet), each stage has a designated initial weapon. In the final stage (Eternal Black Hole), you can choose your own initial weapon.<br>● Starting from the fourth stage (Miniature Planet), Trailblazers can choose different Adventure Strategies at the start of each phase within the stage, bringing you more Stage Buffs.<br>● In the final stage (Eternal Black Hole), after the completion of three regular phases, there is an additional challenge phase where Trailblazers can challenge a formidable foe to earn higher points.<br><br>◆ Raccoon Tokens ◆<br>● Defeat enemies in the stages to earn Raccoon Tokens.<br>● Cosmic Treasures will be dropped by the stages' elite waves and provide random amounts of Weapons/Accessories and Raccoon Tokens.<br>● After completing each level's challenges, you can spend Raccoon Tokens at the Cosmic Store to enhance your stats, strengthen your weapons, and purchase various gameplay features.<br><br>◆ Event Rewards ◆<br>● During the event, reach a designated amount of points within the stages to redeem stage rewards in the Journey Rewards section.<br>● Complete stage challenges to earn Cosmic Reputation, which increases your Reputation Rank and allows you to claim corresponding rewards.",
+        "Name": "银河球棒侠传说",
+        "Desc": "乔瓦尼邀请你来测试一款以你为原型制作的游戏。战胜宇宙各处的敌人，合成最强武器，登上「银河球棒侠」之巅吧！",
+        "Story": "◆ 简介 ◆<br>乔瓦尼邀请你来测试一款以你为原型制作的游戏。战胜宇宙各处的敌人，合成最强武器，登上「银河球棒侠」之巅吧！<br><br>◆ 活动规则 ◆<br>● 本次活动由三个难度的共六个战斗关卡组成，每个关卡分为三个战斗阶段。<br>● 开拓者需要在有限轮次内，击败三个战斗阶段的指定数量敌人，完成关卡挑战。<br>● 活动开启后，前置关卡达到指定积分才可解锁后续关卡。<br>● 当开拓者提升「均衡等级」时，敌方强度将同步提升。<br>● 开拓者可以选择试用角色参与挑战。<br>●我方角色消灭敌方目标时恢复的能量，在「银河球棒侠传说」活动中，为常规战斗的50%。<br><br>◆ 玩法概述 ◆<br>● 在关卡中消灭敌人可以获取经验，提升「队伍等级」。<br>● 每个关卡具有不同的「队伍加成」效果， 「队伍等级」提升时，我方角色将根据当前关卡的「队伍加成」效果，获得对应等级倍率的关卡增益。<br>● 「队伍等级」提升时，可以选择一件随机的「武器」或「配饰」，已有的「武器」或「配饰」在重复获取时，将提升其等级，获得更强的效果。<br>● 「武器」能够自主行动或被我方角色触发，以对敌人造成伤害，而「配饰」为「武器」和我方角色提供各种增益效果。<br>●每个「武器」存在特定的共鸣「配饰」。获得满级「武器」以及其共鸣「配饰」后，可在后续升级时进阶为强力的「传说武器」。<br>● 在关卡中，敌人会随着波次刷新和阶段进程逐渐变强，开拓者可以通过合理搭配「武器」及「配饰」，提升武器等级获得「传说武器」来击败越来越强的敌人。<br><br>◆ 关卡玩法 ◆<br>● 每个关卡中，存在三个阶段的若干波次敌人挑战。每个阶段将以精英挑战或首领挑战作为阶段结束的标志。<br>● 每个波次的战斗中，存在指定数量的敌人，敌人会不断刷新直到该波次的全部敌人被击败。<br>● 每个波次的战斗中，存在有限的轮次倒计时，在倒计时结束时，未被消灭的敌人将会消失，无法再获取其积分和经验。<br>● 每个阶段的精英波次战斗中，存在着通关目标要求，需要击杀指定数量的精英敌人，才可进入到下一阶段的战斗。<br>● 在战斗中消灭更多数量的敌人，以及对最终首领造成更多伤害，可获得更高积分。通关时如有剩余轮次，还可额外获得积分。<br>● 在每个阶段的战斗结束后，当前的队伍等级、获得的武器、配饰等数据将自动存档，暂离后可使用存档继续挑战当前关卡。<br><br>◆ 探索银河 ◆<br>● 第一关「火山星球」至第五关「甜梦星球」中，每个关卡将指定不同的初始武器，最终关「永恒黑洞」则可以自行选择初始武器。<br>● 第四关「微缩星球」起，开拓者可在关卡内每个阶段开始时进行冒险策略选择，获得更多的关卡增益。<br>● 最终关「永恒黑洞」在完成常规的三个阶段后，将开启附加挑战阶段，开拓者可在该阶段挑战一名强力敌人，以获得更高积分。<br><br>◆ 浣熊硬币 ◆<br>● 关卡内消灭敌人可获得「浣熊硬币」。<br>●「银河宝藏」在关卡内通过精英波次后掉落，提供随机数量的「武器」/「配饰」和「浣熊硬币」。<br>●在结束各关卡的挑战后，可在「银河商店」中消耗浣熊硬币，进行属性提升、武器强化和购买各类玩法功能。<br><br>◆ 活动奖励 ◆<br>● 活动期间，在关卡内获得指定积分，可在「旅途奖励」中领取关卡奖励。<br>● 挑战关卡获取「银河声望」，可提升「声望等级」，并领取对应奖励。",
         "Reward": [
             236,
             241,
@@ -362,9 +362,9 @@ var _event = [
     {
         "_id": 50010,
         "Icon": "BtnQuestFeverTime.png",
-        "Name": "Tides of War",
-        "Desc": "A researcher from the Maintenance Department unexpectedly made a fighting game inside the Memory Bubble. He invites you to come and play...",
-        "Story": "◆ Introduction ◆<br>A researcher from the Maintenance Department is apparently your \"fanboy.\" He used Memory Bubbles to recreate his favorite childhood game. He specifically asked someone to invite you to play it, even preparing a \"Support Function\" for you. This really is too kind to refuse...<br><br>◆ Event Rules ◆<br>● In this event, 6 combat stages will be unlocked one by one.<br>● In combat, you must defeat 3 waves of Boss Enemies within 6 Cycles. Non-boss enemies will also constantly appear.<br>● A higher rating can be achieved if there are Cycles remaining when a stage is cleared.<br>● When an ally defeats an enemy, the Energy regenerated is only 50% of what would be generated in regular combat.<br>● Trailblazers can select trial characters to take part in the challenge.<br>When the Trailblazer increases their Equilibrium Level, enemies will correspondingly increase in strength.<br><br>◆ Gameplay Overview ◆<br>● Each stage has its own Grit Mechanics. Trigger it to quickly accumulate and increase Grit Value, elevate your Grit Phase, and obtain more buffs.<br>● After entering \"Grit Phase 4: Power Awoken\", you will obtain powerful Stage Buffs to defeat enemies!<br><br>◆ Grit Value ◆<br>● Grit Value is accumulated each time Grit Mechanics are triggered during battle.<br>● Characters can accumulate a small amount of Grit Value each time they take action.<br>● Once your Grit Value reaches the target value, you can elevate your Grit Phase.<br>● The amount of Grit Value required to elevate your Grit Phase in each stage is different. You can check it in the stage.<br><br>◆ Grit Phase ◆<br>● There are 4 Grit Phases. Every time you reach the next phase, you can activate an additional Support Function to obtain more Stage Buffs.<br>● Enter \"Grit Phase 4: Power Awoken\" to gain powerful buffs. The Support Function active in this phase is the core buff for this stage and is added by default and cannot be selected.<br>● For each stage, the Support Functions in Grit Phase 2 and Grit Phase 3 need to be selected before entering battle.<br>● \"Grit Phase 4: Power Awoken\" will end within a certain amount of action value. And when it ends, combat will return to Grit Phase 3.<br>● During \"Grit Phase 4: Power Awoken\", each attack against an enemy accumulates Waken Attacks. Based on the number of Waken Attacks accumulated, a certain amount of Grit Value will be returned when you return to Grit Phase 3, helping you to quickly re-enter \"Grit Phase 4: Power Awoken\".<br><br>◆ Event Rewards ◆<br>● During the event, elevate Grit Phase to the target level in the stage and defeat the stage boss to claim stage rewards from \"Limited-Time Rewards.\"<br>● Challenge all stages and defeat the first wave's boss enemy in all stages to claim the offering.",
+        "Name": "战意狂潮",
+        "Desc": "维修科的某位科员竟在忆泡之中定制出一个战斗游戏，他邀请你前来游玩……",
+        "Story": "◆ 简介 ◆<br>维修科的某位科员是你的「迷弟」，他利用忆泡复现出了自己童年时最爱的游戏。他特地托人邀请你前去游玩，还为你贴心地准备好了「辅助功能」，实在是盛情难却……<br><br>◆ 活动规则 ◆<br>● 本次活动中，6个战斗关卡将逐天解锁。<br>● 战斗内需要在6个轮次内，击败3个波次的首领，非首领敌人将不断刷新。<br>● 通关时如有剩余轮次可获得更高评级。<br>● 我方角色消灭敌方目标时恢复的能量，为常规战斗的50%。<br>● 开拓者可以选择试用角色参与挑战。<br>● 当开拓者提升「均衡等级」时，敌方强度将同步提升。<br><br>◆玩法概述◆<br>● 每个关卡具有一种「战意机制」，触发后可快速积累「战意值」，提升「战意阶段」，获取更多增益。<br>● 进入「战意阶段4：力量觉醒」后，获得强大的关卡增益击败敌人！<br><br>◆ 战意值 ◆<br>● 战斗中每次触发「战意机制」，可积累大量「战意值」。<br>● 每次角色行动，可积累少量「战意值」。<br>● 「战意值」达到目标后，可提升「战意阶段」。<br>●  每个关卡提升「战意阶段」需要积累的「战意值」不同，可在关卡内查阅。<br><br>◆ 战意阶段 ◆<br>● 「战意阶段」共分为4个阶段，每达到1个阶段可额外激活1个「辅助功能」，获得更多的关卡增益。<br>●  进入「战意阶段4：力量觉醒」可获得强大增益。该阶段生效的「辅助功能」为本关的核心增益，默认添加无法选择。<br>●  每个关卡「战意阶段2」、「战意阶段3」生效的「辅助功能」需要在进入战斗前选择添加。<br>●  「战意阶段4：力量觉醒」将在一定行动值内结束，结束后将返回「战意阶段3」。<br>● 「战意阶段4：力量觉醒」期间每次攻击敌人可积累「觉醒攻击」，根据积累的「觉醒攻击」次数，将在阶段结束返回「战意阶段3」时，返还一定的「战意值」，可更快重新进入「战意阶段4：力量觉醒」。<br><br>◆ 活动奖励 ◆<br>● 活动期间，在关卡内将「战意阶段」提升至指定阶段、击败关卡首领，可在「限时奖励」中领取关卡奖励。<br>● 挑战全部关卡并击败全部关卡第1波次首领，可领取谢礼。",
         "Reward": [
             241,
             1,
@@ -393,9 +393,9 @@ var _event = [
     {
         "_id": 50009,
         "Icon": "BtnQuestDrinkMaker.png",
-        "Name": "Vignettes in a Cup",
-        "Desc": "The manager of the Dreamjolt Hostelry is away and has entrusted you to take over the role of the drinksmith. However, the patrons of the lounge are not ordinary customers...",
-        "Story": "◆ Introduction ◆<br>The manager of the Dreamjolt Hostelry is away and has entrusted you to take over the role of the drinksmith. However, the patrons of the lounge are not ordinary customers...<br><br>◆ Event Rules ◆<br>● In the Vignettes in a Cup event, the Trailblazer will play the role of the drinksmith, conversing with members of the Dreamjolt Troupe and crafting drinks that meet their needs to gain their trust and address their emotional troubles.<br><br>◆ Permanent Rewards ◆<br>● After serving customers, you will receive Tips. If you meet their needs, you will receive extra Tips.<br>● Tips can be exchanged for rewards in the Revenue Statistics.<br><br>◆ Limited-time Rewards ◆<br>● During the limited-time event, completing specified missions will earn you corresponding rewards.<br><br>◆ Event Reminders ◆<br>After the Vignettes in a Cup limited-time event ends, Trailblazers will no longer be able to obtain the limited-time rewards, but they can still visit the Drink Lounge in the Dreamjolt Hostelry map to experience and obtain permanent rewards.",
+        "Name": "杯中逸事",
+        "Desc": "「惊梦酒吧」的管理者有事外出，委托你接替调饮师的工作。但没想到，光顾酒吧的并非普通客人……",
+        "Story": "◆ 简介 ◆<br>「惊梦酒吧」的管理者有事外出，委托你接替调饮师的工作。但没想到，光顾酒吧的并非普通客人……<br><br>◆ 活动规则 ◆<br>● 在「杯中逸事」活动中，开拓者将扮演调饮师，与「惊梦剧团」的成员交谈，调制出符合它们需求的饮品，获取信任，进而解决它们的情绪困扰。<br><br>◆ 常驻奖励 ◆<br>●接待顾客后，都会获得「顾客小费」。如果满足了它们的需求，拿到的「顾客小费」会更多。<br>● 「顾客小费」可以在「营收统计」中兑换奖励。<br><br>◆ 限时奖励 ◆<br>● 限时活动期间，通过完成指定任务目标，可获取对应奖励。<br><br>◆ 活动提示 ◆<br>「杯中逸事」限时活动结束后，开拓者将无法获取活动期间的限时奖励，但仍可前往场景「惊梦酒吧」的「调饮吧台」中体验并获取常驻奖励。",
         "Reward": [
             236,
             241,
@@ -412,9 +412,9 @@ var _event = [
     {
         "_id": 50008,
         "Icon": "BtnQuestMonopoly.png",
-        "Name": "Cosmodyssey",
-        "Desc": "The Astral Express received a package from a Nameless. Pom-Pom is waiting for you to return to the Express to open it together and see what's inside...",
-        "Story": "◆ Introduction ◆<br>The Astral Express received a package from a Nameless. Pom-Pom is waiting for you to return to the Express to open it together and see what's inside...<br><br>◆ Event Goal ◆<br>● Trailblazers need to continuously acquire \"Trailblaze Funds\" to unlock server-wide rewards and personal rewards.<br>● During the event, continuously contribute Trailblaze Funds to accumulate Individual Contribution and unlock corresponding rewards.<br>● Individual Contribution will also boost Cosmic Contribution Progress. When Cosmic Contribution Progress reaches specific milestones, you will unlock milestone rewards.<br><br>◆ Event Rules ◆<br>● Login daily to earn dice. Rolling dice allows players to advance on the map and earn Trailblaze Funds through various gameplay modes. When the dice are depleted, Trailblazers can contribute the accumulated Trailblaze Funds.<br>● Once the Cosmic Contribution Progress reaches 100%, there will be no limit on the number of dice players can use.<br><br>◆ Trailblaze Affinity Test ◆<br>● Trailblazers can experience the test gameplay during the event.<br>● By completing a certain number of test questions, Trailblazers will unlock a test report and receive corresponding rewards.<br><br>◆ Event Tips ◆<br>● If no contribution is made on a given day, the Trailblaze Funds will be automatically contributed the next time you enter the event.",
+        "Name": "星间旅行",
+        "Desc": "星穹列车收到了来自无名客的包裹，帕姆等你回列车一起拆开看看……",
+        "Story": "◆ 简介 ◆<br>星穹列车收到了来自无名客的包裹，帕姆等你回列车一起拆开看看……<br><br>◆ 活动目标 ◆<br>● 开拓者需要不断获取「开拓券」，用于解锁全服奖励和个人奖励。<br>● 活动期间持续贡献「开拓券」，可积累【个人贡献】并解锁对应奖励。<br>● 个人贡献也将促进【全银河贡献进度】提升，当【全银河贡献进度】提升至特定节点时，将解锁节点奖励。<br><br>◆ 活动规则 ◆<br>● 每日登录即可获取骰子。投掷骰子可在地图中前进，并在多种玩法中获取「开拓券」。当骰子用尽时，开拓者可将累积的「开拓券」进行贡献。<br>● 【全银河贡献进度】到达100%后，将不限制玩家的可使用骰子数量。<br><br>◆ 开拓倾向测试 ◆<br>● 开拓者可在活动中体验到测试玩法。<br>● 完成一定数量的测试题，将解锁测试报告，并获取对应奖励。<br><br>◆ 活动提示 ◆<br>● 若当日未进行贡献，则会在下一次进入活动时自动贡献「开拓券」。",
         "Reward": [
             236,
             241,
@@ -435,9 +435,9 @@ var _event = [
     {
         "_id": 50007,
         "Icon": "BtnQuestMiniGame.png",
-        "Name": "Hanu's Prison Break",
-        "Desc": "Dr. Edward has created a new dream bubble with a unique theme, receiving rave reviews from customers who have experienced it. What makes it so exciting? Talk to Dr. Edward and try it yourself.",
-        "Story": "◆ Introduction ◆<br>Dr. Edward has created a new dream bubble with a unique theme, receiving rave reviews from customers who have experienced it. What makes it so exciting? Talk to Dr. Edward and try it yourself.<br><br>◆ Event Rules ◆<br>● After the event starts, the \"Bubble Pinball\" stage in the Shallow Dreamscape will unlock. Completing the dream bubble stage unlocks the next one.<br>● Once you have completed the dream bubbles in the Shallow Dreamscape, new dream bubble chapters in the Deep Dreamscape will unlock.<br>● Among them, Bubble Pinball contain 5 stages, Dream Ticker contains 5 stages, Hanu's Adventure contains 2 stages, and Dreamwalker contains 2 stages.<br><br>◆ Event Rewards ◆<br>● If you achieve the specified event objective during the limited-time event, you're entitled to claim 1 character reward in the \"Character Selection\" section.<br>● If you achieve the specified event objective during the limited-time event, you're entitled to claim event rewards in the \"Limited-Time Rewards\" section.<br>● After this event ends, Trailblazers will no longer be able to claim limited-time event rewards. However, they can still visit Dr. Edward to experience the event content and claim regular rewards.<br><br>",
+        "Name": "哈努兄弟越狱记",
+        "Desc": "爱德华医生新上架了一枚题材特殊的梦泡，体验过的客人全都好评如潮。究竟是什么内容如此劲爆？只有亲自试过才知道。事不宜迟，马上去找爱德华医生问问吧。",
+        "Story": "◆ 简介 ◆<br>爱德华医生新上架了一枚题材特殊的梦泡，体验过的客人全都好评如潮。究竟是什么内容如此劲爆？只有亲自试过才知道。事不宜迟，马上去找爱德华医生问问吧。<br><br>◆ 活动规则◆<br>● 活动开启后，「浅层梦境」中的「气泡弹珠」关卡会开启；完成该梦泡关卡后解锁下一个梦泡，以此类推。<br>● 完成「浅层梦境」的梦泡后，解锁「深层梦境」的对应梦泡章节。<br>● 其中「气泡弹珠」包含5个关卡，「梦境迷钟」包含5个关卡，「小小哈努行动」包含2个关卡，「梦客漫步」包含2个关卡。<br><br>◆ 活动奖励◆<br>● 限时活动期间达成指定活动目标，便可在「自选角色」中领取角色奖励。<br>● 限时活动期间达成指定活动目标，便可在「限时奖励」中领取活动奖励。<br>● 活动时间结束后，开拓者将无法获取限时活动奖励。但仍可前往「爱德华医生」处体验活动内容，并获取常驻奖励。<br><br>",
         "Reward": [
             236,
             241,
@@ -454,9 +454,9 @@ var _event = [
     {
         "_id": 50006,
         "Icon": "BtnQuesHeliobus.png",
-        "Name": "A Foxian Tale of the Haunted",
-        "Desc": "With the Creation Furnace having burst apart, the heliobi sealed within have gone loose. The Ten-Lords Commission is commanded to eradicate these demons, and you are about to experience an otherworldly tale with the judges.",
-        "Story": "◆ Introduction ◆<br>With the Creation Furnace having burst apart, the heliobi sealed within have gone loose. The Ten-Lords Commission is commanded to eradicate these demons, and you are about to experience an otherworldly tale with the judges.<br><br>◆ Participation Requirements ◆<br>● After the Trailblazer has completed \"Sojourners' Ghastly Reverie,\" the event will become available. The Trailblazer can undertake investigative assignments in the \"Ghostly Grove\" and participate in stage challenges in the \"Exorcismal Chronicle.\"<br>● After the limited-time event \"A Foxian Tale of the Haunted\" concludes, Trailblazers will no longer be able to obtain the time-limited rewards from the event. However, you can still play through the storylines of \"A Foxian Tale of the Haunted\" and visit Fyxestroll Garden in the Xianzhou Luofu to partake in the Ghostly Grove and Exorcismal Chronicle, and claim regular rewards.<br><br>◆ Ghostly Grove ◆<br>● Trailblazers jointly manage the \"LilGuiGuinevere\" influencer account with the Ghost-Hunting Squad in Ghostly Grove, increasing the account's popularity level through gaining fans.<br>● In Ghostly Grove, Trailblazers can take on investigative missions. Upon completing these missions, they can edit and publish \"Ghost-Hunting Squad\" posts to attract comments from netizens, gain fans, and receive gratuity points.<br>● Accumulating fans enhances the account's popularity phase in Ghostly Grove. Advancing to new popularity phases unlocks new Foxian Tale of the Haunted Trailblaze Continuance stories, the completion of which will unlock more investigative missions.<br>● In addition to accepting investigative missions, Trailblazers can also reply to comments from netizens on Ghostly Grove and earn gratuity points.<br><br>◆ Exorcismal Chronicle ◆<br>● Completing the Trailblaze Continuance \"A Foxian Tale of the Haunted\" will unlock various Suppression Towers in Fyxestroll Garden, along with their associated challenges in the Exorcismal Chronicle. Each Suppression Tower consists of stages with four difficulty levels.<br>● Clearing stages in the Exorcismal Chronicle yields gratuity points. By cumulative completion of challenges in these stages, you can obtain rewards in Exorcism Rewards.<br>● After completing \"Foxian Dream,\" the \"Begone, Evil\" becomes accessible in the Exorcismal Chronicle. This includes four \"Warring Expedition\" stages, each of which will only unlock after completing all difficulty levels of Exorcismal Chronicle stages in the Suppression Tower.<br>● All challenges in the Exorcismal Chronicle require the use of Exorcismics obtained in \"A Foxian Tale of the Haunted.\"<br><br>◆ Regular Rewards ◆<br>● Completing investigative missions in Ghostly Grove and stages in the Exorcismal Chronicle will earn gratuity points.<br>● Submit gratuity points in the \"Subscription Plan\" system to elevate your subscription level and claim subscription rewards.<br><br>◆ Limited-Time Rewards ◆<br>● During the Limited-Time Event, complete Sojourners' Ghastly Reverie to receive a reward Light Cone, and elevate your popularity in Ghostly Grove to receive Light Cone Superimposition material rewards.<br>● During the Limited-Time Event, you can claim rewards from Limited-Time Rewards by completing investigation missions in Ghostly Grove, completing challenges in Exorcismal Chronicle, and the gameplays in Fyxestroll Garden map.",
+        "Name": "狐斋志异",
+        "Desc": "造化洪炉破碎，误放走了其中的妖物「岁阳」。十王司受命祓除妖魔。而你将与判官携手经历一场奇遇。",
+        "Story": "◆ 简介 ◆<br>造化洪炉破碎，误放走了其中的妖物「岁阳」。十王司受命祓除妖魔。而你将与判官携手经历一场奇遇。<br><br>◆ 参与条件 ◆<br>● 开拓者在完成开拓续闻「游园惊梦」后，即可参与活动。可以在「罗浮杂俎」中进行调查委托以及在「降妖辑录」中进行关卡挑战。<br>●「 狐斋志异」限时活动结束后，开拓者将无法获取活动期间的限时奖励。但仍可体验「狐斋志异」开拓续闻剧情以及前往仙舟罗浮的「绥园」中体验「罗浮杂俎」和「降妖辑录」并获取常驻奖励。<br><br>◆ 罗浮杂俎 ◆<br>● 开拓者在「 罗浮杂俎」中与捉鬼小队共同管理「小桂子Guinevere」博主账号，获得粉丝提升账号人气等级。<br>● 开拓者在「 罗浮杂俎」中可以接取调查委托，完成调查委托后可以编辑并发布「捉鬼小队」帖子来吸引网友评论并收获大量粉丝和打赏积分。<br>● 累计获得粉丝可以提升账号在「 罗浮杂俎」的人气阶段。进入新的人气阶段后会解锁新的「狐斋志异」开拓续闻剧情，完成剧情可以解锁更多调查委托。<br>● 除了接取调查委托外，开拓者也可以在「 罗浮杂俎」上回复网友评论，也可以收获打赏积分。<br><br>◆ 降妖辑录 ◆ <br>● 完成「狐斋志异」开拓续闻解锁「 绥园」各处镇妖塔并开放其中的降妖辑录挑战，每处镇妖塔中包含4个难度的关卡。<br>● 通关「降妖辑录」中关卡可以获得打赏积分，累计完成关卡中的挑战可以在降妖奖励中领取奖励。<br>● 完成开拓续闻「 狐梦」后解锁「斩邪除恶」，其中包含4个历战探游关卡，分别需要完成镇妖塔中所有难度降妖辑录关卡后可以解锁。<br>● 降妖辑录中所有挑战均需要选择在「狐斋志异」中获得的驱邪术进行挑战。<br><br>◆ 常驻奖励 ◆<br>● 通过在「罗浮杂俎」完成调查委托和在「降妖辑录」中完成关卡可以获得打赏积分。<br>● 在「订阅计划」系统中，通过提交打赏积分提升订阅等级，可以领取订阅奖励。<br><br>◆ 限时奖励 ◆<br>● 限时活动期间，完成「游园惊梦」可以获得光锥奖励，提升「罗浮杂俎」中人气等级可以获得叠影材料奖励。<br>● 限时活动期间，完成「罗浮杂俎」中调查委托、「降妖辑录」中关卡挑战、「绥园」地图中的玩法，可在「限时奖励」中领取奖励。",
         "Reward": [
             236,
             241,
@@ -476,9 +476,9 @@ var _event = [
     {
         "_id": 50005,
         "Icon": "BtnQuestAetherDivide.png",
-        "Name": "Aetherium Wars",
-        "Desc": "The popular game, Aetherium Wars, is currently holding the \"Interastral Tournament Festival,\" where players are all set to show their strength...",
-        "Story": "◆ Introduction ◆<br> Developed by the Interastral Peace Corporation, \"Aetherium Wars\" is a trading card battle game that uses \"Aether Coins\" as its medium, and has taken the universe by storm since its release. In this game, any organism's data can be transformed into \"Aether Spirits\" for players to \"collect, battle, train, and upgrade.\" Currently, the IPC has decided to organize an \"Interastral Tournament Festival\" in Belobog, where Aetherium Wars players from all over the universe will compete for the title of \"Champion.\"<br><br>◆ Event Rules ◆<br>● The event will adopt special battle rules, and the Trailblazers will have to fight opponents using Aether Spirits.<br>● The goal of the event is to win the title of Champion in the Interastral Tournament Festival. Trailblazers will need to pass the trials of each of the four \"Victory Zones\" one by one and defeat the \"championship contender\" to earn \"Mastery Marks.\" Collecting four Mastery Marks will qualify you to enter the tournament.<br>● In the event's Challenge Mode, \"Hyperlink Match,\" Trailblazers can face off against other players in the universe in an Aether Spirit match, and see who from your past journeys you will come across.<br>● During the challenge, you can meet various players and Aether Spirits, and strengthen your Aether Spirit team by collecting, battling, training, and upgrading them.<br><br>◆ Rewards ◆<br>● In the Aetherium Wars event, you can increase your \"Victory Rating\" by challenging Victory Zones and Hyperlink Matches, and you can receive rating rewards after reaching different Victory Ratings.<br>● Achieve the set event goals during the limited-time event to claim the event rewards from \"Limited-Time Rewards.\"<br><br>◆ Event Tips ◆<br>● After the Aetherium Wars event has concluded, Trailblazers will not be able to claim the limited-time event rewards. However, you can still visit the Old Weapon Testing Ground in Belobog to experience the event's contents.",
+        "Name": "以太战线",
+        "Desc": "风靡宇宙的游戏《以太战线》正在举办「星际决胜庆典」，玩家们都准备在此展现自己的实力……",
+        "Story": "◆ 简介 ◆<br>由星际和平公司研发的《以太战线》是一款以「以太硬币」为载体的集换式卡牌对战游戏，一经面世便风靡宇宙。在这款游戏中，任何生物数据都可以化作「以太灵」，供玩家们进行「收集，对决，养成，升级」。现今公司决定在贝洛伯格举办一场「星际决胜庆典」，宇宙各地的《以太战线》玩家们都将踊跃参与，角逐「冠军首席」称号。<br><br>◆ 活动规则 ◆<br>● 活动采取特殊战斗规则，开拓者需要通过「以太灵」进行对战。<br>● 活动目标是在「星际决胜庆典」的「锦标赛」中获得「冠军首席」称号。开拓者需要逐一通过四座「决胜乐园」的考验，战胜「冠军候补」来获取「资格徽章」。收集四枚资格徽章便可获得「锦标赛」的入场资格。<br>● 在活动的挑战模式「超链接对决」中，开拓者能与宇宙中的其他玩家进行「以太灵」对决，看看都能遇到哪些过去旅途中结识的伙伴吧。<br>● 在活动挑战过程中，开拓者可以见到各式各样的玩家与「以太灵」，通过「收集，对决，养成，升级」来强化自己的「以太灵」队伍吧。<br><br>◆ 活动奖励 ◆<br>● 「以太战线」活动中，通过挑战「决胜乐园」与「超链接对决」可提升「决胜者评级」，达到不同的「决胜者评级」后即可领取评级奖励。<br>●  限时活动期间达成指定活动目标，便可在「限时奖励」中领取活动奖励。<br><br>◆ 活动提示 ◆<br>● 「以太战线」的活动时间结束后，开拓者将无法获取限时活动奖励。但仍可前往贝洛伯格的「旧武器试验场」中体验活动内容。",
         "Reward": [
             236,
             241,
@@ -498,9 +498,9 @@ var _event = [
     {
         "_id": 50004,
         "Icon": "BtnTresureDungeon.png",
-        "Name": "Underground Treasure Hunt",
+        "Name": "地城探宝",
         "Desc": "",
-        "Story": "◆ Introduction ◆<br>In Belobog, the ancient ruins from before the Eternal Freeze are once again seeing the light of day. Rare treasures and ancient relics are buried in the depths, waiting to be uncovered by adventurers...<br><br>◆ Event Rules ◆<br>● After the event starts, a new ruin will be unlocked every day, with a total of 5 ruins.<br>● During the event, treasure hunters can explore various areas of the ruins by consuming stamina. There are items, supplies, and even dangerous enemies lurking in the ruins, waiting to be found by treasure hunters.<br>● Planning your route and stamina use carefully, being resourceful with items unearthed in the ruins, and preparing to deal with a variety of enemies will make for a smoother treasure hunting expedition.<br>● Trailblazers can use trial characters in this event.<br>● The HP and Energy of all characters will be recorded at the end of each battle.<br>● Raising the Equilibrium Level will also raise the enemy and trial character levels in the event.<br><br>◆ Event Rewards ◆<br>Explore the ruins during the event and claim Treasure Hunt Rewards after reaching a certain level of exploration progress.",
+        "Story": "◆ 简介 ◆<br>在贝洛伯格，寒潮前的古代遗迹重见天日，珍奇异宝与古代遗物埋藏在深处，等待敢于冒险的寻宝者前去探索…<br><br>◆ 活动规则 ◆<br>● 活动开启后，每日将会解锁新的遗迹，共计5个遗迹。<br>● 活动中，寻宝者可以通过消耗耐力值探索遗迹各个区域。区域中潜藏着道具、补给物资…还有危险的敌人，等待寻宝者前来探索。<br>● 合理地规划行动路线、分配耐力值，利用遗迹中发掘出来的道具，应对不同类型的敌人，将使寻宝任务更加顺利。<br>● 开拓者可以选择试用角色参与活动。<br>● 每次战斗结束后，将记录所有角色的生命值及能量。<br>● 当开拓者提升「均衡等级」时，活动中敌方和试用角色等级将同步提升。<br><br>◆ 活动奖励 ◆<br>活动期间探索遗迹，达到特定探索进度时可在「探宝奖励」中领取任务奖励。",
         "Reward": [
             236,
             241,
@@ -517,9 +517,9 @@ var _event = [
     {
         "_id": 50003,
         "Icon": "BtnQuesAlley.png",
-        "Name": "Aurum Alley's Hustle and Bustle",
-        "Desc": "The decaying Aurum Alley has now found a chance for revitalization — It can either be funded and rebuilt by the IPC, or be led back to prosperity by the local merchant guild. And now, you are in a position to influence its decision...",
-        "Story": "◆ Introduction ◆<br>The declining Aurum Alley has now found a chance for revitalization — It can either be funded and rebuilt by the Interastral Peace Corporation, or be led back to prosperity by the local merchant guild. And now, you are in a position to influence its decision...<br><br>◆ Event Note ◆<br>● After the event starts, a new series of Adventure Missions, \"Back in Business,\" will become available. Complete Back in Business (I) to begin Aurum Alley Operations. There are a total of 4 phases.<br>● After the limited-time event, Aurum Alley's Hustle and Bustle, is over, Trailblazers will be unable to claim the event's limited-time rewards. However, Trailblazers can still access Aurum Alley's Hustle and Bustle to obtain Regular Rewards.<br>● During Aurum Alley Operations, earn \"Merchant Guild's funds\" to help the merchant guild solve the crisis. After achieving the Merchant Guild's funding goal of each phase and delivering it to the merchant guild, the subsequent mission storyline will be triggered and the landscape of Aurum Alley will change.<br>● During the operations period, you can also complete \"Merchant Events\" to establish collaborative relationships with stores. After which, you can advance the operations process and alter the store's landscape. Some stores, after establishing collaborations, will provide goods that can be sold.<br>● After advancing Aurum Alley's Operations Phase, more Merchant Events will be unlocked. <br><br>◆ Inventory Arrangement ◆<br>● During Aurum Alley's operations period, you can earn Merchant Guild's funds via Inventory Arrangement.<br>● After completing Merchant Events, you can add new orders and goods for Inventory Arrangement.<br>● After achieving Aurum Alley's Phase Goal, you will unlock the \"Custom Order\" of each store as a gameplay challenge.<br>● After advancing Aurum Alley's Operations Phase, a larger-capacity freight starskiff will become available, allowing for larger shipping revenue.<br><br>◆ Logistics Planning ◆<br>● During Aurum Alley Operations, you can plan routes in \"Logistics Planning\" and obtain corresponding rewards by achieving certain logistic score.<br>● After completing Merchant Events, you can unlock the corresponding stores in Logistics Planning and plan the logistics route from the store to the dock.<br>● After achieving Aurum Alley's Phase Goal, there will be \"Streetside Events.\" Complete them to obtain rewards and unlock the route advantages in Logistics Planning.<br>● After advancing Aurum Alley's Operations Phase, the Low-Level, Mid-Level, and High-Level logistics lanes will be opened in order to accommodate more stores.<br><br>◆ Regular Rewards ◆<br>● Obtain Prosperity Certificates through Logistics Planning, Merchant Events, Street Events, and Custom Orders.<br>● Exchange Prosperity Certificates for rewards via Guild Benefits.<br><br>◆ Limited-Time Rewards ◆<br>● During the limited-time activity period, if you complete gameplays such as Inventory Arrangement and Logistics Planning, you can claim Logistics Planning Rewards from the Limited-Time Rewards.<br>● During the limited-time activity period, if you complete events such as Merchant Events and Streetside Events, you can claim Revitalization Progress Rewards from the Limited-Time Rewards.",
+        "Name": "金人旧巷市廛喧",
+        "Desc": "日渐衰颓的金人巷商区迎来了它焕发第二春的契机：或由公司注资再造，或由当地商会振衰起敝。而你将身处其间，左右人们的选择……",
+        "Story": "◆ 简介 ◆<br>日渐衰颓的金人巷商区迎来了它焕发第二春的契机：或由公司注资再造，或由当地商会振衰起敝。而你将身处其间，左右人们的选择……<br><br>◆ 活动提示 ◆<br>● 活动开启后，每日将会开启新的系列冒险任务「金戺重喧」，完成「金戺重喧•其一」即可开始金人巷经营，共计4个阶段。<br>● 「金人旧巷市廛喧」限时活动结束后，开拓者将无法获取活动期间的限时奖励。但仍可前往仙舟「罗浮」长乐天的「金人旧巷市廛喧」中体验并获取常驻奖励。<br><br>◆ 金人巷经营 ◆<br>● 金人巷经营期间，赚取「商会储值金」以帮助商会解决危机，达成每个阶段的储值金目标并交付给商会后，将触发后续任务剧情并改变金人巷的生态。<br>● 经营期间还可通过完成「商铺事件」建立和商铺的合作关系，随后可推动经营进程并改变商铺的生态。部分已达成合作的商铺将提供可售卖的货物。<br>● 提升金人巷经营的阶段后，将解锁更多的「商铺事件」。<br><br>◆ 码放货物 ◆<br>● 金人巷经营期间，可以通过「码放货物」赚取「商会储值金」。<br>● 完成「商铺事件」，可以为「码放货物」增加新运单及货物。<br>● 达成金人巷的阶段目标后，将解锁各个商铺的「客制运单」作为挑战玩法。<br>● 提升金人巷经营的阶段后，将开放更大容量的货运星槎，并获得更高运单收益。<br><br>◆ 物流规划 ◆<br>● 金人巷经营期间，可以在「物流规划」中规划航线，通过达成一定的物流评分，获取对应奖励。<br>● 完成「商铺事件」后可在物流规划中解锁指定商铺，并规划商铺至码头的物流航线。<br>● 在达成金人巷的阶段目标后，将出现「街巷事件」，完成后可获取奖励并解锁「物流规划」中的路线优势。<br>● 提升金人巷经营的阶段后，将依次开放低层、中层、高层物流航道，以容纳更多商铺。<br><br>◆ 常驻奖励 ◆<br>● 通过「物流规划」「商铺事件」「街巷事件」「客制运单」可获取商业活力证明。<br>● 在「商会福利」系统中，通过提交商业活力证明，可以兑换奖励。<br><br>◆ 限时奖励 ◆<br>● 限时活动期间，进行「码放货物」「物流规划」等玩法，可在「限时奖励」中领取调度规划奖励。<br>● 限时活动期间，完成「商铺事件」「街巷事件」等事件，可在「限时奖励」中领取复兴进度奖励。",
         "Reward": [
             236,
             241,
@@ -536,9 +536,9 @@ var _event = [
     {
         "_id": 50002,
         "Icon": "BtnQuestMuseum.png",
-        "Name": "Everwinter City Museum<br>Ledger of Curiosities",
+        "Name": "冬城博物珍奇簿",
         "Desc": "",
-        "Story": "◆ Summary ◆<br>The Belobog History and Culture Museum has been fully renovated, and the Trailblazer will serve as the acting curator to lead the management and development of the museum, aiming to restore its popularity.<br><br>◆ Museum Management ◆<br>● Once this gameplay is unlocked, the \"Opportunity Makes the Thief\" Adventure Mission series will become available. Completing \"Opportunity Makes the Thief Part 1\" will allow Trailblazers to start managing the museum.<br>● There are five phases of museum management, and RevitaScore can be obtained through management. After achieving the cumulative objectives of each phase, Trailblazers can upgrade to the next phase and unlock new exhibition areas.<br>● During the day of operation, RevitaScore can be obtained by spending development fund to upgrade exhibition areas or by hiring assistants.<br><br>◆ Collection of Exhibits and Assistants ◆<br>● During museum management, Trailblazers will receive additional operational objectives or encounter random events. These objectives and events will provide clues to lost exhibits, which can be stored in the museum's collection.<br>● Guest assistants can be recruited by completing the \"Opportunity Makes the Thief\" Adventure Mission series or the guide recruitment mission series in random events.<br><br>◆ Event Rewards ◆<br>● Completion of each management phase will result in a management phase reward.<br>● Trailblazers can receive collection rewards in the Ledger of Curiosities after collecting new exhibits or after guest assistants are recruited.<br>● During the limited-time event, Trailblazers can receive rewards in the Limited-Time Rewards section by achieving operational and collection objectives.<br><br>◆ Event Reminder ◆<br>After the Everwinter City Museum Ledger of Curiosities limited-time event ends, Trailblazers will no longer be able to receive limited-time rewards from the event. However, it'll still be possible to visit the Belobog Administrative District's History and Culture Museum to experience the event.",
+        "Story": "◆ 简介 ◆<br>贝洛伯格历史文化博物馆已经修葺完毕，开拓者将作为代理馆长主导经营和发展，只为让展馆的人气重回鼎盛。<br><br>◆ 博物馆经营 ◆<br>● 玩法解锁时，将开启「漫藏诲盗」系列冒险任务，完成「漫藏诲盗•其一」即可开始博物馆经营。<br>● 博物馆经营共有5个阶段，可通过经营获取「振兴值」，完成每个阶段的累计目标后即可提升阶段，并解锁新的展区。<br>● 经营日开启时，可通过花费发展资金升级展区，或雇佣助理的形式来提升「振兴值」的获取。<br><br>◆ 展品与助理收集 ◆<br>● 在博物馆经营的过程中，开拓者将获得额外经营目标，或遇到偶发事件。经营目标及事件均提供失落展品的线索，完成后可将展品储存至博物馆珍藏。<br>● 特邀助理可通过完成「漫藏诲盗」系列冒险任务、或偶发事件中的导览员募集系列任务获取。<br><br>◆ 活动奖励 ◆<br>● 完成各个经营阶段时，将获取经营阶段奖励。<br>● 收集到新展品、或是特邀助理入职后，可在「珍奇簿」中领取收集奖励。<br>● 限时活动期间，达成经营与收集目标可在「限时奖励」中领取奖励。<br><br>◆ 活动提示 ◆<br>「冬城博物珍奇簿」限时活动结束后，开拓者将无法获取限时活动奖励。但仍可前往贝洛伯格行政区「历史文化博物馆」中体验。",
         "Reward": [
             1,
             236,
@@ -553,7 +553,7 @@ var _event = [
     {
         "_id": 50001,
         "Icon": "BtnQuestGraffiti.png",
-        "Name": "Starhunt Game",
+        "Name": "猎星游戏",
         "Desc": "",
         "Story": "",
         "Reward": [
@@ -570,9 +570,9 @@ var _event = [
     {
         "_id": 50000,
         "Icon": "BtnFistClubQuestMission.png",
-        "Name": "Boulder Town Super League",
+        "Name": "磐岩镇超级联赛",
         "Desc": "",
-        "Story": "◆ Introduction ◆<br>Boulder Town Super League has kicked off in the Fight Club — Get in touch with Dr. Dig for more details.<br><br>◆ Event Rules ◆<br>The Trailblazer can participate in different tournaments to obtain the corresponding rewards in the Boulder Town Super League.<br>After selecting a tournament, the Trailblazer will fight randomly selected opponents and gain different buffs after defeating them.<br>After random selection begins, your team lineup will be locked, and characters in the team cannot be swapped.<br>At the start of every battle, all characters' HP and Energy will be reset.<br>When the Trailblazer increases their Equilibrium Level, enemy strength in the event will increase with it.<br><br>◆ Event Rewards ◆<br>Complete the Time-Limited Challenge during the event to obtain extra rewards. <br><br>◆ Event Note ◆<br>After the Boulder Town Super League limited-time event ends, Trailblazers can no longer claim the limited-time event rewards. But it will still be possible to go to the Fight Club and take part in tournaments.",
+        "Story": "◆ 简介 ◆<br>「磐岩镇超级联赛」现已在搏击俱乐部正式开赛——向掘掘博士咨询以了解详情。<br><br>◆ 活动规则 ◆<br>在「磐岩镇超级联赛」中，开拓者可以通过挑战不同赛事以赢取对应赛事奖励。<br>选择参加赛事后，开拓者将会以随机抽选的方式确定对手阵容，将其击败后可获得不同增益。<br>抽选开始后，角色阵容将锁定，开拓者无法切换上阵角色。<br>每次战斗开始时，将重置所有角色的生命值及能量值。<br>当开拓者提升「均衡等级」时，活动中敌方强度将同步提升。<br><br>◆ 活动奖励 ◆<br>在活动期间内完成「限时挑战」，还可获取限时额外奖励。<br><br>◆ 活动提示 ◆<br>「磐岩镇超级联赛」限时活动结束后，开拓者将无法获取限时活动奖励。但仍可前往「搏击俱乐部」进行挑战。",
         "Reward": [
             1,
             241,
@@ -586,9 +586,9 @@ var _event = [
     {
         "_id": 40005,
         "Icon": "BtnQuestTelevision.png",
-        "Name": "Dreamjolt TV",
-        "Desc": "The signal of the Penacony TV Station has been hijacked by an unknown party, resulting in the airing of peculiar programs. Intrigued by what these rogue programs are, you decide to uncover the truth behind it all...",
-        "Story": "◆ Overview ◆<br>Some screens in Penacony suddenly started to air strange programs. Uma, a presenter from the TV station, wants to chat about this incident with you. Who knows what kind of secretive stories are hidden behind it...<br><br>◆ Event Rules ◆<br>● There are 5 TV screens with their signals hijacked in this event. Trailblazers need to find the corresponding TV screens on different maps and defeat the mastermind after entering battle.<br>● The 5 combat stages will be unlocked daily, and the fifth stage will only be unlocked after you have scored in the first four stages.<br>● When Trailblazers increase their Equilibrium Level, the enemies will increase in power correspondingly.<br>● Trailblazers can select trial characters to participate in the challenge.<br><br>◆ The Big Four TV channels ◆<br>● There are four major TV channels in Penacony TV Station (corresponding to stages 1–4). Each stage features a key enemy that possesses a Mutation Mechanic.<br>● Targeting the enemy's Mutation Mechanic is an efficient way to defeat the enemy. Triggering Mutation Mechanic in combat can raise your Stage Buff rank.<br>● Stage Buff rank means cumulative buffs that can be gained within stages. Accumulating a higher Stage Buff rank will increase characters' combat prowess.<br>● Stages 1–4 are composed of 2 phases, Buff Buildup and Final Showdown.<br>● In the Buff Buildup phase, there is a countdown of 4 Cycles where the enemies will continuously refresh. In this phase, you need to exploit key enemies' Mutation Mechanic to raise the Stage Buff rank as much as possible.<br>● In the Final Showdown phase, the Stage Buff rank can no longer be increased. Defeat as many waves of enemies as possible within 6 Cycles to receive a higher score. If you have leftover Cycles when you pass the stage, you will receive extra scores.<br><br>◆ Live Studio ◆<br>● Live Studio is stage 5, the final boss fight. You can inherit the highest Stage Buff rank you've historically obtained in each of the previous stages (1–4).<br>● Before you enter the stage, select any 2 accumulated Stage Buff from stages 1–4 and use them for the final boss fight.<br>● Defeat as many waves of enemies as possible within 6 Cycles to receive a higher score. If you have leftover Cycles when you pass the stage, you will receive extra scores.<br><br>◆ Event Rewards ◆<br>● During the event, you can claim stage rewards from Limited-Time rewards by raising Stage Buff to specific ranks in the stage and by obtaining specific stage scores.<br>● Challenge all stages and obtain specific scores to receive the Dreamjolt Prize.",
+        "Name": "惊梦电视台",
+        "Desc": "匹诺康尼电视台的信号遭到了不明人士的劫持，开始播放古怪的节目。你很好奇这都是些什么节目，决心调查这背后的真相……",
+        "Story": "◆ 简介 ◆<br>匹诺康尼的某些屏幕突然开始播放一些奇怪的节目。电视台的主持人乌玛想找你聊聊内情，不知道这背后究竟隐藏着怎样的隐秘故事……<br><br>◆ 活动规则 ◆<br>● 本次活动中，共有5处信号被劫持的电视屏幕。需要开拓者在不同的场景中找到对应的电视屏幕，进入战斗后击败幕后黑手。<br>● 5个战斗关卡将逐天解锁，第5关需要在前4个关卡获得积分后才可开启。<br>● 当开拓者提升「均衡等级」时，敌方强度将同步提升。<br>● 开拓者可以选择试用角色参与挑战。<br><br>◆ 四大节目台 ◆<br>● 匹诺康尼电视台共有四大节目台 （对应关卡1-关卡4），每个关卡具有一种关键敌人，该敌人在关卡中拥有「异变机制」。<br>● 针对敌人的「异变机制」进行挑战，是高效击败敌人的方法。在战斗中触发「异变机制」后，可提升「关卡增益」档位。<br>●「关卡增益」档位，是关卡中可累积提升的增益效果。累积更高的「关卡增益」档位将会提升角色的战斗能力。<br>● 关卡1-4均由「增益积累」「终极挑战」2个阶段构成。<br>● 「增益积累」阶段，设有4轮次倒计时，敌人不断刷新，该阶段内需要利用关键敌人的「异变机制」尽可能多地提升「关卡增益」档位。<br>● 「终极挑战」阶段，「关卡增益」档位无法继续提升。在6轮次内，击败更多波次敌人可获得更高积分，通关时如有剩余轮次可获取额外积分。<br><br>◆ 演播厅现场 ◆<br>● 演播厅现场为关卡5，系最终首领挑战，可继承关卡1-4中每关的历史最高「关卡增益」档位。<br>● 可在进入关卡前，选择关卡1-4中任意2个已累积的「关卡增益」，用于最终首领挑战。<br>●在6轮次内，击败更多波次敌人可获得更高积分，通关时如有剩余轮次可获取额外积分。<br><br>◆ 活动奖励 ◆<br>● 活动期间，通过在关卡内将「关卡增益」提升至指定档位、获取指定关卡积分，可在「限时奖励」中领取关卡奖励。<br>● 挑战全部关卡获得指定积分，可领取电视台谢礼。",
         "Reward": [
             241,
             1,
@@ -603,9 +603,9 @@ var _event = [
     {
         "_id": 40004,
         "Icon": "BtnQuestActivityStrongChallenge.png",
-        "Name": "Virtual Scentventure",
-        "Desc": "The Department of Ecology's \"Unknown Lifeform Smell-Induced Perceptions and Hallucinations\" special test has begun. You have been specially invited as a qualified tester...",
-        "Story": "◆ Summary ◆<br>The Department of Ecology is spinning far too many plates: On the eve of the geniuses arriving, they started dedicated testing for the \"Unknown Lifeform Smell-Induced Perceptions and Hallucinations\" project, during which special scent plug-ins can be activated to trigger a change in perception, causing illusions to be seen. You have been commissioned to assist in this test. Please assist the Department of Ecology in gathering critical data by boldly facing down and defeating these illusions.<br><br>◆ Event Note ◆<br>● Once the event begins, Virtual Scentventure (Normal Mode) is unlocked first. Clear all stages in Normal Mode and talk to Cloudbot to unlock Despair Mode stages.<br>● Trailblazers cannot claim limited-time awards after limited-time events are finished. <br><br>◆ Virtual Scentventure ◆<br>● Illusions simulated from scent stimulation are different from normal boss enemies. Please familiar yourself with their special traits prior to entering combat. <br>● Unlock the next challenge by reaching a certain score.<br>● Normal Mode enemies scale with difficulty based on your Equilibrium Level. Despair Mode enemy levels are fixed.<br>● Use different scent plug-ins during the event to gain different ability bonuses in combat.",
+        "Name": "虚境味探",
+        "Desc": "界种科的「未知生命体嗅觉诱导的感知与幻觉」专项测试现已开启，你已获得特邀测试资格……",
+        "Story": "◆ 简介 ◆<br>界种科上下忙得团团转：在天才到访之际，他们开启了「未知生命体嗅觉诱导的感知与幻觉」专项测试。在这个测试中，激活特定的气味插件会引发测试者的感知变化，导致他们见到各种幻象。你受人所托前来协助测试，请在测试中勇敢面对并战胜这些幻象，协助界种科收集关键数据。<br><br>◆ 活动提示 ◆<br>● 活动开启后，会先开启「虚境味探」中的「普通模式」部分，通关「普通模式」所有关卡后，与云端机器人对话即可开启「绝望模式」关卡。<br>● 限时活动结束后，开拓者将无法获取活动期间的限时奖励。<br><br>◆ 虚境味探◆<br>● 通过气味刺激模拟出来的幻象会与常规首领敌人存在一定区别，在战斗开始时请充分阅读幻象的特性描述。<br>● 上一关达到一定分数后方可开启下一关的挑战。<br>● 普通模式中的敌人会随均衡等级的变化而提升难度，绝望模式中的敌人等级则是固定难度。<br>● 活动过程中，可以选择配置不同的气味插件，以获得战斗中的能力加成。",
         "Reward": [
             241,
             1,
@@ -620,9 +620,9 @@ var _event = [
     {
         "_id": 40003,
         "Icon": "BtnBoxingClubResonance.png",
-        "Name": "Boulder Town Martial Exhibition",
-        "Desc": "Take part in the Martial Exhibition and feel the charm of ancient Belobogian martial arts.",
-        "Story": "◆ Introduction ◆<br>Boulder Town Martial Exhibition has kicked off in the Fight Club — Get in touch with Dr. Dig for more details.<br><br>◆ Gameplay Rules ◆<br>In the Martial Exhibition, Trailblazers can participate in different events to win corresponding rewards.<br>Upon selecting an event to participate in, Trailblazers will obtain the core martialism of the current school. After defeating the opponent, they can choose one of the two types of enhanced martialism for the current school.<br>After the battle begins, the team lineup will be locked, and Trailblazers cannot switch out characters. At the start of each battle, all characters' HP and Energy will be reset.<br>When Trailblazers increase their Equilibrium Level, the enemy's strength will also increase accordingly.<br>If the number of challenge cycles is no more than 5, a perfect knockout rating will be achieved.<br>Upon completing all challenges, players will receive a mysterious prize from Dr. Dig.<br>The minimum number of cycles for each battle in the tournament is 1.",
+        "Name": "磐岩镇斗技表演赛",
+        "Desc": "参加斗技表演赛，感受贝洛伯格古武术的无尽魅力。",
+        "Story": "◆ 简介 ◆<br>「磐岩镇斗技表演赛」现已在搏击俱乐部正式开赛——向掘掘博士咨询以了解详情。<br><br>◆ 玩法规则 ◆<br>在「斗技表演赛」中，开拓者可以通过挑战不同赛事以赢取对应赛事奖励。<br>选择参加赛事后，开拓者会获得当前流派的核心斗技，击败对手后可以在当前流派的两个增强斗技中选择一个获得。<br>战斗开始后，角色阵容将锁定，开拓者无法切换上阵角色。<br>每次战斗开始时，将重置所有角色的生命值及能量值。<br>当开拓者提升「均衡等级」时，敌方强度将同步提升。<br>如果挑战轮次数不大于5轮次，将会获得完美击倒的评价。<br>完成所有挑战后会得到掘掘博士给予的「神秘奖品」。<br>赛事中每场战斗的轮次最小为1。",
         "Reward": [
             241,
             1,
@@ -639,9 +639,9 @@ var _event = [
     {
         "_id": 40002,
         "Icon": "BtnFantasticStory.png",
-        "Name": "Tales of the Fantastic",
-        "Desc": "The crisis on the Luofu has subsided, and stories of the feats of the Nameless can be heard on every street corner of the Luofu. The storyteller, Mr. Xiyan of Starskiff Haven, seems to be interested in your adventure and wants to retell it in story form...",
-        "Story": "◆ Introduction ◆<br>Many on the Xianzhou are already speaking of the feats of the Nameless. The Xianzhou's storyteller also hopes the Trailblazer can help him to retell the stories of their trailblazing adventure.<br><br>◆ Event Rules ◆<br>● After the event starts, a new Hero's Journey will be unlocked every day, for a total of 3 Hero's Journeys. Upon completion of each Journey, some \"Legends Past and Present\" combat challenge will be unlocked.<br>● During the event, once Trailblazers complete a Hero's Journey, they will receive a Protagonist Model and gradually improve the abilities within it. These abilities can help to form a more riveting experience in Legends Past and Present.<br>● The Protagonist Model can provide various Plot Armor combinations that can be freely adjusted, and their effects will be active in Legends Past and Present.<br>● Good combinations of Plot Armor in the Protagonist Model will result in higher combat scores.<br>● Trailblazers can use trial characters in Legends Past and Present.<br>● During combat, enemies will continuously appear for a limited number of Cycles. Points will be awarded for dealing damage to and defeating enemies. At the end of each battle, the highest score will be updated based on the results of the current challenge.<br>● Raising the Equilibrium Level will also raise the enemy and trial character levels in the event.<br><br>◆ Event Rewards ◆<br>During the event, Trailblazers can claim challenge rewards from the Rewards List after reaching certain scores in Legends Past and Present. When at least 10,000 points have been scored for each Legends Past and Present, a new section of the Readable <i>Legend of the Trailblazer</i> will be unlocked that corresponds to this particular Legend Past and Present. The main characters in the Readable will change depending on the characters used by the Trailblazer in combat. After unlocking all sections of the Readable, Trailblazers can obtain the limited item \"Legend of the Trailblazer,\" which can be viewed at any time from the Mission Item panel in your Inventory. This limited item can only be obtained from this event.",
+        "Name": "评书奇谭",
+        "Desc": "罗浮的危机暂时平息，无名客的功绩广为流传。星槎海那位说书的西衍先生似乎对你们的冒险很感兴趣，还打算改编成一折评书……",
+        "Story": "◆ 简介 ◆<br>在仙舟，无名客的威名已经广为流传。说书先生也想写一写无名客的故事，于是向开拓者寻求帮助。<br><br>◆ 活动规则 ◆<br>● 活动开启后，每日将会解锁新的英雄之旅，共计3回。在每1回完成后也会解锁一些今古传奇。<br>● 活动中，开拓者完成英雄之旅后，将会获得主角模板并逐渐充实其中的能力。使用这些能力可以在今古传奇中如虎添翼。<br>● 主角模板可以提供多种主角光环组合，可以进行自由装配，其中的效果会在今古传奇中生效。<br>● 合理地进行主角模板的主角光环搭配将在战斗中获得更高的分数。<br>● 开拓者可以选择试用角色参与今古传奇。<br>● 战斗过程中，敌人会在有限的轮次中不断出现，造成伤害与击败敌人均可以获得分数。每次战斗结束后，将根据本次挑战情况更新最高得分。<br>● 当开拓者提升「均衡等级」时，活动中敌人和试用角色等级将同步提升。<br><br>◆ 活动奖励 ◆<br>活动期间在今古传奇中达到特定分数时可在「奖励列表」中领取挑战奖励。每个今古传奇至少获得10000分时，还可以解锁这个今古传奇对应的《开拓豪侠传》中的文段，根据使用角色的不同，文段中的主要角色也会发生变化。解锁所有文段后可以领取限定物品「开拓豪侠传」，在背包中的任务道具栏可以重复查看故事，限定物品仅在本次活动中可以获得。",
         "Reward": [
             241,
             1,
@@ -657,9 +657,9 @@ var _event = [
     {
         "_id": 40001,
         "Icon": "BtnQuestStarBattle.png",
-        "Name": "Stellar Flare",
+        "Name": "星芒战幕",
         "Desc": "",
-        "Story": "◆ Introduction ◆<br>A researcher from the space station found a combat simulation program of unknown origins called Stellar Flare. Running it can take the user into a simulated battleground, where you can practice warfare against different opponents.<br>There are special combat rules within the simulation. Familiarize yourself with them and build strategies for a smooth victory.<br><br>◆ Event Rules ◆<br>After the event starts, a new challenge stage will be unlocked each day, for a total of 8 stages.<br>Each stage has 3 difficulties: Dwarf Star, Giant Star, and Supergiant Star, with ascending enemy strength and different gameplay. The Trailblazer can challenge the Giant Star difficulty straight away, and the Supergiant Star difficulty will be unlocked after completing the Giant Star difficulty.<br>The levels of enemies and any trial characters will be determined by the Trailblazer's current Equilibrium Level upon initiating the event for the first time. These levels will not be changed if your Equilibrium Level increases during the event.<br><br>◆ Event Rewards ◆<br>Complete a stage to claim its prize from the event screen. Completing higher difficulties will automatically grant rewards for the lower difficulties.<br>The Trailblazer can obtain Challenge Rewards after eliminating enemies in the third wave and sixth wave respectively in the Supergiant Star difficulty.",
+        "Story": "◆ 简介 ◆<br>某个空间站的科员不知从何处找到了名为「星芒战幕」的作战模拟程序。它可以将用户带入虚拟的作战场景里，与不同的对手进行作战演练。<br>在模拟程序中，战斗被赋予了特殊的规则——熟读规则、制定战略，爽快利落地战胜敌人吧。<br><br>◆ 活动规则 ◆<br>自活动开启后，每日将会开启新的挑战关，共计8关。<br>每一个挑战关拥有3种难度：「矮星」「巨星」「超巨星」，依据难度不同，战斗中敌方强度和游戏模式将不同。开拓者可以直接挑战「巨星」难度，完成「巨星」难度后，可以解锁「超巨星」难度挑战。<br>首次进入活动时，开拓者的「均衡等级」将决定活动中的敌方及试用角色的等级。若开拓者在活动期间提升「均衡等级」，敌方及试用角色等级不变。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取奖励。达成高难度挑战后，可直接领取低难度挑战奖励。<br>开拓者在挑战「超巨星」难度时，可以分别在消灭第3波与第6波敌人后领取挑战奖励。",
         "Reward": [
             1,
             241,
@@ -674,9 +674,9 @@ var _event = [
     {
         "_id": 30010,
         "Icon": "BtnQuestPenaconyActivityTimeLimit.png",
-        "Name": "<i>Dreamchaser Bulletin</i>",
-        "Desc": "On your way to Penacony, you receive a tabloid in your inbox. It may be worth examining to see if there is any noteworthy news.",
-        "Story": "◆ Introduction ◆<br>On your way to Penacony, you receive a tabloid in your inbox. It may be worth examining to see if there is any noteworthy news.<br><br>◆ Event Rules ◆<br>During the event, Trailblazers will have access to all news pieces on the page.<br>Trailblazers will receive rewards by completing the required news pieces in Penacony.<br><br>◆ Event Rewards ◆<br>Rewards for each news piece can only be obtained once.",
+        "Name": "《逐梦客时讯》",
+        "Desc": "前往匹诺康尼的途中，一份花边小报被塞进你的收件箱。姑且瞧瞧吧，万一有什么值得关注的新闻呢。",
+        "Story": "◆ 简介 ◆<br>前往匹诺康尼的途中，一份花边小报被塞进你的收件箱。姑且瞧瞧吧，万一有什么值得关注的新闻呢。<br><br>◆ 活动规则 ◆<br>活动开放期间，开拓者可在页面中查看所有时讯内容；<br>在匹诺康尼完成指定时讯后，即可于相应页面中领取奖励。<br><br>◆ 活动奖励 ◆<br>活动开放期间，每条时讯完成后，其奖励仅可领取一次。",
         "Reward": [
             1,
             201,
@@ -690,9 +690,9 @@ var _event = [
     {
         "_id": 30009,
         "Icon": "BtnQuestPenaconyGift.png",
-        "Name": "Penacony Food Fest",
-        "Desc": "\"Twelve Hours Commercial District is joining forces to host the annual celebration!\" Participate in the event at the Clock Diner to get delicacies and share Penacony specialties with your friends from other star systems!",
-        "Story": "◆ Introduction ◆<br>The Commercial District in Penacony is hosting its annual food festival. By submitting specific ingredients, you can obtain Dreamy Cuisine dishes and share them with your friends outside of Penacony!<br><br>◆ Event Rules ◆<br>◆ During the event, Jay will release 1 Dreamy Cuisine dish and its required ingredients each day, totaling seven different dishes.<br>Trailblazers can collect and submit the ingredients to receive the daily cuisine dish and rewards.<br><br>◆ Event Rewards ◆<br>◆ After Trailblazers submit the required ingredients, the diner will mail out the corresponding Dreamy Cuisine dish, and Trailblazers will receive a reply from a corresponding friend.<br>◆ As the event progresses, Trailblazers will also receive a celebration gift for the Crew on the final day, along with a special letter from their friends!",
+        "Name": "匹诺康尼美食庆典",
+        "Desc": "「十二时刻联合举办，年度感恩大酬宾！」前往钟表餐厅参与活动即可换取美食，向星际各处好友赠送匹诺康尼特产！",
+        "Story": "◆ 简介 ◆<br>◆ 匹诺康尼商业区正在开展「年度美食庆典」：只要提交指定材料，就可以获得实体化梦境美食，并向匹诺康尼外的伙伴赠送梦境特产餐品！<br><br>◆ 活动规则 ◆<br>◆ 活动开启后，杰伊将每日公开新的1种「梦境美食」及完成美食所需的「餐品食材」，美食共计7种。<br>◆ 开拓者收集当日美食所需的「餐品食材」并提交后，可获得今日美食与奖励。<br><br>◆ 活动奖励 ◆<br>◆ 当开拓者提交「餐品食材」后，餐厅将会寄出对应的「梦境美食」，届时开拓者将会收到相应好友的回信。<br>◆ 随着美食庆典的进行，开拓者还将在最后一日获得寄给列车组伙伴的庆典好礼，并收获来自伙伴的特别回信！",
         "Reward": [
             1,
             213,
@@ -710,9 +710,9 @@ var _event = [
     {
         "_id": 30008,
         "Icon": "BtnQuestSpaceZoo.png",
-        "Name": "Critter Pick",
-        "Desc": "Ruan Mei's creations aboard the space station actually developed their own civilization! Asta and Screwllum task you with finding out everything about it...",
-        "Story": "◆ Introduction ◆<br>In an unexpected turn of events, Ruan Mei's creations in the seclusion zone have spontaneously developed their own social civilization! Intrigued by this phenomenon, Asta has entrusted you with the task of investigating the nurturing principles. She and Screwllum have even prepared a \"Lifeform Oven\" and a \"Helper Robot\" for you...<br><br>◆ Event Rules ◆<br>● During the Critter Pick event, Trailblazers can nurture their own desired creations via combination and pairing.<br>● Mutations may occur during the nurturing process, leading to new creation traits or even rare creations.<br>● Basic creation traits can be obtained from completing the Adventure Mission \"Critter Pick\" and exploring the Seclusion Zone.<br><br>◆ Regular Rewards ◆<br>● You can raise your Research Level via a variety of means, such as obtaining new creation traits and nurturing rare creations.<br>● Raising your Research Level earns you the corresponding rewards.<br><br>◆ Limited-Time Rewards ◆<br>● During the limited-time event, you can fulfill nurturing targets and earn the corresponding rewards.<br><br>◆ Event Notes ◆<br>Once the limited-time event \"Critter Pick\" has concluded, Trailblazers can no longer obtain the limited-time rewards. However, they can still participate in this feature through the Lifeform Oven in the seclusion zone and obtain regular rewards at any time.",
+        "Name": "异宠拾遗",
+        "Desc": "空间站的「阮•梅」造物竟然产生了自己的社会文明！艾丝妲与螺丝咕姆委托你去一探究竟……",
+        "Story": "◆ 简介 ◆<br>禁闭舱段中「阮•梅」造物居然自发产生了自己的社会文明！艾丝妲对此很感兴趣，她委托你前去调查它们的培育原理。她与螺丝咕姆甚至为你准备了「生命烘焙箱」与「保姆机器人」……<br><br>◆ 活动规则 ◆<br>● 在「异宠拾遗」活动中，开拓者可以通过组合搭配，培育自己心仪的「阮•梅」造物。<br>● 在培育过程中，有概率发生突变，获得新的造物特征或「稀有造物」。<br>● 完成冒险任务「异宠拾遗」和在「禁闭舱段」中自由探索，皆可获得基础的造物特征。<br><br>◆ 常驻奖励 ◆<br>● 通过获得新的造物特征、培育「稀有造物」等方式，可提升研究等级。<br>● 通过提升研究等级，可获取对应奖励。<br><br>◆ 限时奖励 ◆<br>● 限时活动期间，通过完成指定培育目标，可获取对应奖励。<br><br>◆ 活动提示 ◆<br>「异宠拾遗」限时活动结束后，开拓者将无法获取活动期间的限时奖励。但仍可前往场景「禁闭舱段」的「生命烘焙箱」中体验并获取常驻奖励。",
         "Reward": [
             241,
             1,
@@ -728,9 +728,9 @@ var _event = [
     {
         "_id": 30007,
         "Icon": "BtnQuestMedicineAssignment.png",
-        "Name": "Space Station Task Force",
-        "Desc": "The space station's post-disaster recovery work can only be entrusted to the special commissioner!",
-        "Story": "◆ Summary ◆<br>The post-disaster recovery work of the space station can only be entrusted to the task force!<br><br>◆ Event Details ◆<br>During the event, Trailblazers can obtain rewards by assigning characters to complete the event assignments. For the first 6 days of the event, 4 assignments will be unlocked every day. A total of 24 assignments will be given.<br><br>◆ Event Rewards ◆<br>Assign characters to complete event assignments to obtain rewards. Using recommended Paths or high-level characters can improve assignment evaluation and result in additional rewards.",
+        "Name": "空间站特派",
+        "Desc": "空间站的灾后复兴工作，只能拜托特派员了！",
+        "Story": "◆ 简介 ◆<br>空间站的灾后复兴工作，只能拜托特派员了！<br><br>◆ 活动规则 ◆<br>活动期间，开拓者委派角色完成活动委托可获得奖励。活动前6天每天将解锁4个委托，合计发布24个委托。<br><br>◆ 活动奖励 ◆<br>委派角色完成活动委托即可获得奖励，使用推荐命途或高等级角色可提高委托评价以获得额外奖励。",
         "Reward": [
             1,
             213,
@@ -742,9 +742,9 @@ var _event = [
     {
         "_id": 30006,
         "Icon": "BtnQuestGuessTheSilhouetteTask.png",
-        "Name": "Stellar Shadowseeker",
-        "Desc": "In your trailblazing expedition, the peculiar and interesting things you encountered were captured by March 7th, but it seems there are some issues with these photos...",
-        "Story": "◆ Introduction ◆<br>During the trailblazing expedition, the peculiar sights and interesting events you encountered were captured by March 7th. However, there seems to be some issues with these photos...<br><br>◆ Event Rules ◆<br>During the event, there will be 2 photos covered by dark shadows that need to be re-taken by the Trailblazer each day. The Trailblazer can locate the photo subjects based on the shape of the shadow in the photo. Successfully taking the photo will allow you to claim the corresponding reward.<br><br>◆ Event Rewards ◆<br>Assist March 7th in taking photos to earn rewards.",
+        "Name": "星旅寻影",
+        "Desc": "在开拓之旅中，你们遭遇的奇景与趣事都被三月七拍摄了下来，但这些照片似乎出现了一些问题……",
+        "Story": "◆ 简介 ◆<br>在开拓之旅中，你们遭遇的奇景与趣事都被三月七拍摄了下来，但这些照片似乎出现了一些问题……<br><br>◆ 活动规则 ◆<br>活动期间，每日将有2张被黑影覆盖的照片需要开拓者重新拍摄。开拓者可根据照片上黑影的形状寻找拍摄目标，成功拍摄后即可领取对应奖励。<br><br>◆ 活动奖励 ◆<br>帮助三月七拍摄照片，即可获取奖励。",
         "Reward": [
             1,
             241,
@@ -758,9 +758,9 @@ var _event = [
     {
         "_id": 30005,
         "Icon": "BtnPocketMonster.png",
-        "Name": "Lab Assistants In Position",
-        "Desc": "There are 3 key aspects for experimental reports on the Herta Space Station: Be rigorous in experiments, be vigilant in reports, and be timely with submissions.",
-        "Story": "◆ Introduction ◆<br>Wen Shiling, a Department of Implement Arts Researcher from the Herta Space Station, is currently compiling the research reports needed for this quarter. However, the Antimatter Legion's invasion created lots of extra work for her, and she was unable to collect the material required for her research in a timely manner. Therefore, she would like to hire a research assistant.<br><br>◆ Event Rules ◆<br>Wen Shiling will announce one new \"research topic\" and its required \"experimental components\" every day during the event, for a total of seven topics.<br>By collecting and submitting today's required experimental components, the Trailblazer can obtain the day's research findings and rewards.<br><br>◆ Event Rewards ◆<br>The Trailblazer will also receive All Good Potions when they submit experimental components. As research progresses, Wen Shiling will gradually develop a better understanding of the principles behind producing the All Good Potion. She will give the All Good Potion recipe as a reward at the end of the final experiment.",
+        "Name": "实验助手请就位",
+        "Desc": "空间站「黑塔」实验报告三要「点」：实验严谨点、报告用心点、提交准时点。",
+        "Story": "◆ 简介 ◆<br>黑塔空间站的应物科科员温世玲正在汇总本季度需要的研究报告，但是由于反物质军团的入侵，导致她额外多了很多工作，没有办法及时收集研究所需要的材料，因此特聘实验助手一名。<br><br>◆ 活动规则 ◆<br>活动开启后，温世玲将每日公开新的1道「研究课题」及完成课题所需的「实验素材」，课题共计7道。<br>开拓者收集当日课题所需的「实验素材」并提交后，可获得今日研究成果与奖励。<br><br>◆ 活动奖励 ◆<br>当开拓者提交「实验素材」时，将额外获得「你好剂」。随着实验的深入，温世玲也将逐步掌握「你好剂」的制作机理。在最终实验完成时，温世玲将把「你好剂」的配方作为奖励赠送。",
         "Reward": [
             1,
             406017,
@@ -773,9 +773,9 @@ var _event = [
     {
         "_id": 30004,
         "Icon": "BtnQuestTreasureTrotter.png",
-        "Name": "Where Are You, Mystery Trotter?",
-        "Desc": "Where is the Mystery Trotter? Why not consult Regin's homemade sensor at the Goethe Hotel!",
-        "Story": "◆ Introduction ◆<br>Where is the Mystery Trotter? Why not consult Regin's homemade sensor at the Goethe Hotel!<br><br>◆ Event Rules ◆<br>During the event, the Trailblazer can help Regin conduct sensor experiments to look for Trotters. There are 7 clues for Trotters.<br><br>◆ Event Rewards ◆<br>The Trailblazer will receive rewards after completing the daily Search Missions, and receive extra rewards after completing all Search Missions.",
+        "Name": "神奇扑满在哪里",
+        "Desc": "神奇扑满在哪里？不如去歌德宾馆，问问神奇的雷金自制感应仪！",
+        "Story": "◆ 简介 ◆<br>神奇扑满在哪里？不如去歌德宾馆，问问神奇的雷金自制感应仪！<br><br>◆ 活动规则 ◆<br>活动开启后，开拓者每日可帮助「雷金」进行感应仪实验寻找扑满的踪迹，扑满的踪迹共7处。<br><br>◆ 活动奖励 ◆<br>开拓者完成每日寻找任务可获得奖励。完成全部寻找任务后，开拓者可获得额外奖励。",
         "Reward": [
             1,
             2,
@@ -790,9 +790,9 @@ var _event = [
     {
         "_id": 30002,
         "Icon": "BtnAntiVirus.png",
-        "Name": "Cosmic Warfare",
-        "Desc": "Someone left a mysterious gift at the Herta Space Station, and the person who opened it is now in trouble...",
-        "Story": "◆ Introduction ◆<br>Scout out targets, attack them, and try to defeat them. Trailblazers can scout 3 times a day, refreshed daily at 4:00 AM server time.<br>Trailblazers will be awarded Stars of Honor based on their performance during attacks. More Stars of Honor gained means more rewards can be claimed.<br><br>◆ Participation Requirements ◆<br>Trailblaze Level must be 22 or higher.<br><br>◆ Attacks & United Attacks ◆<br>At least one Pixel Warhead is consumed to launch one attack. Consumed Pixel Warheads will be refreshed daily.<br>Trailblazers can also launch United Attacks by sharing targets they scouted with Friends and other Trailblazers to obtain assistance.<br>Assisting other players will grant extra Stars of Honor.<br><br>◆ Battle ◆<br>After launching an attack, Trailblazers will fight 7 Cycles with the target, and the battle will automatically finish at the end of Cycle 7.<br>Damage dealt to the target per battle are accumulated until the target is completely defeated.<br>Trailblazers can choose to consume 3 Pixel Warheads to increase the damage towards the target in one battle.<br><br>◆ Stars of Honor ◆<br>Scout out targets, participate in attacks, and defeat targets before they escape to gain Stars of Honor. The Trailblazer who discovered the target will receive extra Stars of Honor.<br>The more damage one deals to the target and the more dangerous the target is, the more Stars of Honor will be granted.<br>Completing daily Cosmic Warfare missions also grants Stars of Honor.<br>Claim battle rewards once sufficient Stars of Honor have been obtained.<br><br>◆ Combat History ◆<br>Trailblazers can review Combat History for each attack to re-live the process taken to defeat the enemy.<br>For United Attacks, the battle process for other Trailblazers can also be reviewed.",
+        "Name": "太空大战争",
+        "Desc": "有人在空间站「黑塔」留下了一份神秘的礼物，而第一个拆开它的人此刻已身陷麻烦……",
+        "Story": "◆简介◆<br>通过侦察发现目标，发起进攻并尝试击退敌人。开拓者每日可进行3次侦察，侦察次数会在4：00刷新。<br>根据进攻中的表现，开拓者将被授予荣誉之星。获得的荣誉之星越多，能够领取的奖励也越多。<br><br>◆参与条件◆<br>开拓者的开拓等级需≥22级。<br><br>◆进攻&联合进攻◆<br>发起进攻需要消耗至少一枚像素弹头。消耗的弹头会在次日回复。<br>开拓者也可以选择发起联合进攻，将自己侦察到的目标共享给好友或其他开拓者，从而获得协助。<br>协助其他玩家，则可以获得额外的荣誉之星。<br><br>◆作战◆<br>发起进攻后，开拓者将与目标展开总共7个轮次的战斗。当轮次耗尽，则战斗自动结束。<br>每次作战中对目标造成的伤害值会累积，直至目标被完全击退。<br>开拓者也可以选择消耗3枚像素弹头，在一次作战中提高对目标造成的伤害。<br><br>◆荣誉之星◆<br>侦察目标，参与作战，并在目标逃逸前将其击败，就可以获得荣誉之星，目标的发现者还能获得额外的荣誉之星。<br>在作战中造成的伤害越高，目标的危险等级越高，最终获得的荣誉之星也越多。<br>此外，通过每日完成太空大战争•任务，也能获得荣誉之星。<br>获得了足够的荣誉之星后，可以领取作战奖励。<br><br>◆作战记录◆<br>开拓者可以查看每次进攻的作战记录，回顾击败敌人的过程。<br>如果是联合进攻，还能看到其他开拓者的作战过程。",
         "Reward": [
             1,
             241,
@@ -815,63 +815,63 @@ var _event = [
     {
         "_id": 20036,
         "Icon": "BtnQuestRoleTrial21.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team setup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "2.3"
     },
     {
         "_id": 20033,
         "Icon": "BtnQuestRoleTrial19.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team setup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "2.2"
     },
     {
         "_id": 20030,
         "Icon": "BtnQuestRoleTrial17.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team setup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "2.1"
     },
     {
         "_id": 20027,
         "Icon": "BtnQuestRoleTrial15.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team setup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "2.1"
     },
     {
         "_id": 20024,
         "Icon": "BtnQuestRoleTrial13.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20021,
         "Icon": "BtnQuestRoleTrial11.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20018,
         "Icon": "BtnQuestRoleTrial10.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
@@ -887,81 +887,81 @@ var _event = [
     {
         "_id": 20012,
         "Icon": "BtnQuestRoleTrial8.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20011,
         "Icon": "BtnQuestRoleTrial7.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20009,
         "Icon": "BtnQuestRoleTrial6.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20008,
         "Icon": "BtnQuestRoleTrial5.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20006,
         "Icon": "BtnQuestRoleTrial4.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20005,
         "Icon": "BtnQuestRoleTrial3.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20002,
         "Icon": "BtnQuestRoleTrial2.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "◆ Event Details ◆<br>During the character trial event \"Aptitude Showcase,\" Trailblazers can use set teams that include trial characters to repeatedly experience specific stages.<br>Team Lineup, character levels, and the equipped Light Cones and Relics cannot be changed while experiencing the event stage.<br><br>◆ Event Rewards ◆<br>Rewards for the trial stage can be obtained from the event screen after completing the stage. Each trial stage reward may only be claimed once during the event.",
+        "Story": "◆ 活动规则 ◆<br>角色试用活动「锋芒崭露」开启期间，开拓者可使用包含所选试用角色的固定队伍，无限次体验指定关卡。<br>体验活动关卡时，将无法调整编队中角色、角色等级及角色装备的光锥、遗器。<br><br>◆ 活动奖励 ◆<br>达成关卡挑战后，将可以在活动界面领取试用关卡奖励。各试用关卡奖励在活动期间仅可领取一次。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 20001,
         "Icon": "BtnQuestRoleTrial.png",
-        "Name": "Aptitude Showcase",
+        "Name": "锋芒崭露",
         "Desc": "",
-        "Story": "When logging into the game during the event period, Trailblazers can obtain rewards from the Travel Log: Star Rail Special Pass ×10",
+        "Story": "活动期间登录游戏，开拓者即可在「旅情事记」中领取奖励：星轨专票*10。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10062,
         "Icon": "BtnChallengeBossReward_1214.png",
-        "Name": "Nether Puppet",
-        "Desc": "Complete the mission \"Grim Film of Finality\" and clear Apocalyptic Shadow Difficulty 02 in any phase to obtain the character Xueyi, 300 Stellar Jades and 1 Self-Modeling Resin.",
-        "Story": "◆ Event Rules ◆<br>● Clear specific stages to earn event rewards.<br><br>◆ Participation Requirement ◆<br>● Unlocked after completing the Adventure Mission \"Grim Film of Finality.\"<br><br>◆ Event Rewards ◆<br>● Clear Apocalyptic Shadow Difficulty 02 in any phase to obtain the 4-star character Xueyi (Destruction: Quantum), 300 Stellar Jades and 1 Self-Modeling Resin.",
+        "Name": "幽府偃偶",
+        "Desc": "完成任务「终末鼻烟胶卷」，并通关任意一期「末日幻影」难度02后获取角色「雪衣」、300星琼以及1个自塑尘脂奖励。",
+        "Story": "◆ 活动规则 ◆<br>● 通关指定关卡可获取活动奖励。<br><br>◆ 参与条件 ◆<br>● 完成冒险任务「终末鼻烟胶卷」开启。<br><br>◆ 活动奖励 ◆<br>● 通关任意一期「末日幻影」难度02可获取4星角色「雪衣（毁灭•量子）」、300星琼以及1个自塑尘脂奖励。",
         "Reward": [
             1,
             236
@@ -977,9 +977,9 @@ var _event = [
     {
         "_id": 10061,
         "Icon": "BtnAbyssAlternation.png",
-        "Name": "Treasures Lightward: High Difficulty",
+        "Name": "逐光捡金·高难挑战",
         "Desc": "",
-        "Story": "◆ Rules ◆<br>● Treasures Lightward is a new series of permanent game modes with higher difficulty that refreshes periodically, including the Forgotten Hall: Memory of Chaos, Pure Fiction, and Apocalyptic Shadow.<br>● After completing The Last Vestiges of Towering Citadel: Memory Stage 15, Forgotten Hall: Memory of Chaos will be unlocked.<br>● After completing the Adventure Mission \"Youci's Clever Decor,\" Pure Fiction will be unlocked.<br>● After completing the Adventure Mission \"Grim Film of Finality,\" Apocalyptic Shadow will be unlocked.<br>● Treasures Lightward will periodically refresh the stage contents and rewards.<br><br>◆ Refresh Rules ◆<br>● Treasures Lightward will update alternatively every two weeks in the following order: Apocalyptic Shadow, Pure Fiction, then Forgotten Hall: Memory of Chaos. Updates occur at 04:00 on Mondays (server time).<br>● After the Treasures Lightward game refreshes, the updated mode will remain open for 6 weeks.",
+        "Story": "◆ 玩法规则 ◆<br>● 逐光捡金为游戏内周期性更新的一系列常驻高难挑战玩法，包含「忘却之庭•混沌回忆」，「虚构叙事」和「末日幻影」。<br>● 完成永屹之城遗秘•「回忆其十五」后，将解锁「忘却之庭•混沌回忆」。<br>● 完成冒险任务「游辞巧饰」后，将解锁「虚构叙事」。<br>● 完成冒险任务「终末鼻烟胶卷」后，将解锁「末日幻影」。<br>● 逐光捡金会周期性更新关卡内容与奖励。<br><br>◆ 更新规则 ◆<br>● 逐光捡金将会按照「末日幻影」，「虚构叙事」，「忘却之庭•混沌回忆」的顺序每两周交替更新，更新时间为当周周一04:00（服务器时间）。<br>● 每期逐光捡金玩法更新后，持续开放六周。",
         "Reward": [
             1,
             262,
@@ -1000,198 +1000,198 @@ var _event = [
     {
         "_id": 10057,
         "Icon": "BtnSevenDayVersion0230.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "2.3"
     },
     {
         "_id": 10056,
         "Icon": "BtnSevenDayVersion0220.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "2.2"
     },
     {
         "_id": 10047,
         "Icon": "BtnSevenDayVersion0200.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "2.0"
     },
     {
         "_id": 10043,
         "Icon": "BtnQuestRetrunRecall.png",
-        "Name": "Come With Me, Take the Journey",
-        "Desc": "Dear Trailblazer, your companions aboard the Express are waiting for you to take the journey by their side and re-embark on your cosmic adventure! Earn up to 480 Stellar Jades!",
-        "Story": "◆ Event Details ◆<br>● During the event, Trailblazers can obtain rewards such as Stellar Jades by inviting returning Trailblazers.<br>● Active Trailblazers can share their unique invitation codes with other eligible Trailblazers to encourage their return. By doing so, Trailblazers can earn Stellar Jade and event draw chances.<br>● After logging back into the game, returning Trailblazers can also share their invitation codes to invite other eligible Trailblazers to rejoin the game and participate in the web event.<br>※ There may be a brief delay in updating the status of returning Trailblazers. If so, please wait for 2 minutes and refresh the webpage to check your status again.<br><br>◆ Returning Trailblazer ◆<br>Trailblazers who are eligible for the Starlit Homecoming event are considered returning Trailblazers, and the eligibility requirements are as follows:<br>● Be at Trailblaze Level 10 or higher.<br>Complete the Trailblaze Mission \"Jarilo-VI — Long Wait for the Blade's Edge\"<br>● Has not logged into the game for at least 14 days in a row<br>● The last participation in the Starlit Homecoming was at least 40 days ago.<br>※ A returning Trailblazer's status shall last for the duration of the Starlit Homecoming event.",
+        "Name": "重返群星之旅",
+        "Desc": "亲爱的开拓者，列车的伙伴们都等着你哦，一同踏上旅途，重新出发银河大冒险吧！最高可获480星琼！",
+        "Story": "◆ 活动介绍 ◆<br>● 活动期间开拓者可通过邀请回归开拓者来获得星琼奖励等好礼。<br>● 活跃开拓者可分享个人专属邀请码，邀请其他满足条件的开拓者回归，获得星琼奖励与抽奖机会。<br>● 回归开拓者登录游戏后，也可分享个人专属邀请码，邀请其他满足条件的开拓者回归，参与网页活动。<br>※回归开拓者的状态更新存在延迟，开拓者可以等待2分钟后刷新网页查看。<br><br>◆ 回归开拓者 ◆<br>可参与活动「循星归程」的开拓者将被视为「回归开拓者」， 「循星归程」参与条件如下：<br>● 开拓等级≥10级；<br>完成开拓任务「雅利洛-VI」-「她等待刀尖已经太久」；<br>● 连续未登录游戏天数≥14天；<br>● 距离上一次参与活动「循星归程」≥40天。<br>※回归开拓者状态持续时间，与活动「循星归程」开启时间保持一致。",
         "Reward": [],
         "Ver": "2.0"
     },
     {
         "_id": 10041,
         "Icon": "BtnChallengeStoryReward_1110.png",
-        "Name": "Camping in the Snow",
-        "Desc": "Complete the mission \"Youci's Clever Decor\" and clear Pure Fiction stage 2 during any phase to unlock the character Lynx",
-        "Story": "◆ Event Rules ◆<br>Clear specific stages to obtain event rewards.<br><br>◆ Event Requirement ◆<br>Unlocked after reaching Equilibrium Level 3 and completing the mission \"Youci's Clever Decor.\"<br><br>◆ Event Rewards ◆<br>Clear stage 2 for any phase of Pure Fiction to obtain the 4-star character Lynx (Abundance: Quantum).",
+        "Name": "雪原露营",
+        "Desc": "完成任务「游辞巧饰」，并通关任意一期「虚构叙事」第2关后获取角色「玲可」",
+        "Story": "◆ 活动规则 ◆<br>通关指定关卡可获取活动奖励。<br><br>◆ 参与条件 ◆<br>均衡等级≥3级后完成任务「游辞巧饰」开启。<br><br>◆ 活动奖励 ◆<br>通关任意一期「虚构叙事」第2关可获取4星角色「玲可（丰饶•量子）」。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10040,
         "Icon": "BtnSevenDayVersion0160.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10039,
         "Icon": "BtnSevenDayVersion0131.png",
-        "Name": "Gift of Radiance",
+        "Name": "巡光之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10035,
         "Icon": "BtnSevenDayVersion0150.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10032,
         "Icon": "BtnSevenDayVersion0140.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10028,
         "Icon": "BtnSevenDayVersion0130.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10025,
         "Icon": "BtnAbyssReward_1207.png",
-        "Name": "To Retire Upon the Perch",
-        "Desc": "Complete Trailblaze Mission \"A Dragon Gallant, Its Ocean Distant\" and clear Forgotten Hall: Memory of Xianzhou Stage 1 to obtain the character Yukong",
-        "Story": "◆ Event Rules ◆<br>Clear specific stages to obtain event rewards.<br><br>◆ Participation Requirement ◆<br>Complete the Trailblaze Mission in \"Xianzhou Luofu - A Dragon Gallant, Its Ocean Distant\" to unlock new memories in the Forgotten Hall, \"The Voyage of Navis Astriger.\"<br><br>◆ Event Rewards ◆<br>Clear \"Forgotten Hall: Memory of Xianzhou Stage 1\" to obtain the 4-star character Yukong (Harmony: Imaginary).",
+        "Name": "登栖敛翼",
+        "Desc": "完成开拓任务「有龙矫矫，其渊渺渺」，并通关「忘却之庭•仙舟回忆其一」后获取角色「驭空」",
+        "Story": "◆ 活动规则 ◆<br>通关指定关卡可获取活动奖励。<br><br>◆ 参与条件 ◆<br>完成开拓任务「仙舟『罗浮』」-「有龙矫矫，其渊渺渺」后，「忘却之庭」中将开启新回忆「天艟求仙迷航录」。<br><br>◆ 活动奖励 ◆<br>通关「忘却之庭•仙舟回忆其一」后获取4星角色「驭空（同谐•虚数）」。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10024,
         "Icon": "BtnFarmMultipleDrop2Set.png",
-        "Name": "Planar Fissure",
-        "Desc": "During the event, successfully challenge Simulated Universe to earn double Planar Ornaments rewards.",
-        "Story": "◆ Event Rules ◆<br>During the event, Trailblazers can receive double Planar Ornament rewards via the immersion device by challenging Simulated Universe.<br>The number of daily double reward opportunities is limited and can be viewed on the Planar Fissure event page.<br>Double reward count resets daily at 04:00 (server time). Be sure to use these up in a timely manner, Trailblazers.<br>◆ Event Rewards ◆<br>By challenging Simulated Universe and obtaining Planar Ornaments, Trailblazers will automatically consume an event opportunity to receive double rewards.",
+        "Name": "位面分裂",
+        "Desc": "活动期间，成功挑战「模拟宇宙」，可获得位面饰品双倍奖励。",
+        "Story": "◆ 活动规则 ◆<br>活动期间，挑战「模拟宇宙」时，可从沉浸装置中获得双倍的位面饰品奖励。<br>每日双倍奖励的次数有限，可用的剩余次数和次数上限以「位面分裂」活动界面中的显示为准。<br>双倍奖励次数将于每日04:00（服务器时间）重置，请开拓者及时挑战。<br>◆ 活动奖励 ◆<br>挑战「模拟宇宙」获得位面饰品时，将会自动消耗活动次数获得双倍奖励。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10023,
         "Icon": "BtnSevenDayRewardPanelVersion0120.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10021,
         "Icon": "BtnFarmMultipleDrop.png",
-        "Name": "Realm of the Strange",
-        "Desc": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
-        "Story": "◆ Event Rules ◆<br>During the event, Trailblazers can receive double rewards by challenging and completing Caverns of Corrosion.<br>You will get an additional reward on top of default drops after consuming an event double reward opportunity and Trailblaze Power.<br>The number of daily double reward opportunities is limited. The limits and attempts used so far can be viewed on the Realm of the Strange event page.<br>Double reward count resets daily at 04:00 (server time). Be sure to challenge them in a timely manner, Trailblazers.<br><br>◆ Event Rewards ◆<br>By completing Caverns of Corrosion and obtaining rewards, Trailblazers will automatically consume one remaining chance to receive the double rewards.",
+        "Name": "异器盈界",
+        "Desc": "活动期间，成功挑战「侵蚀隧洞」，可获得双倍奖励。",
+        "Story": "◆ 活动规则 ◆<br>活动期间，挑战并通关「侵蚀隧洞」时，可获得双倍奖励。<br>消耗活动双倍奖励次数与开拓力后，将在原有奖励之外额外获得一次奖励。<br>每日双倍奖励的次数有限，可用的剩余次数和次数上限以「异器盈界」活动界面中的显示为准。<br>双倍奖励次数将于每日04:00（服务器时间）重置，请开拓者及时挑战。<br><br>◆ 活动奖励 ◆<br>挑战并通关「侵蚀隧洞」获得奖励时，将会自动消耗活动次数获得双倍奖励。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10020,
         "Icon": "BtnDoubleCocoon.png",
-        "Name": "Garden of Plenty",
-        "Desc": "During the event, challenge Calyx (Golden) and Calyx (Crimson) successfully to receive double rewards.",
-        "Story": "◆ Event Rules ◆<br>During the event period, players can receive double rewards by challenging and completing Calyx (Golden) and Calyx (Crimson).<br>You will get an additional reward on top of default drops after consuming an event double reward opportunity and Trailblaze Power.<br>The number of daily double reward opportunities is limited. The limits and attempts used so far can be viewed on the Garden of Plenty event page.<br>Double reward count resets daily at 04:00 (server time). Please be sure to challenge them in a timely manner. <br>If the double reward from both the Starlit Homecoming and Garden of Plenty events are active simultaneously, the Garden of Plenty event count will be prioritized for consumption when claiming rewards that fit the conditions for both events.<br><br>◆ Event Rewards ◆<br>By completing Calyx (Golden) and Calyx (Crimson) and obtaining EXP Materials, credits, and Trace Materials, players will automatically consume an attempt to receive double rewards.",
+        "Name": "花藏繁生",
+        "Desc": "活动期间，成功挑战「拟造花萼（金）」「拟造花萼（赤）」可获得双倍奖励。",
+        "Story": "◆ 活动规则 ◆<br>活动期间，挑战并通关「拟造花萼（金）」和「拟造花萼（赤）」时，可获得双倍奖励。<br>消耗活动双倍奖励次数与开拓力后，将在原有奖励之外额外获得一次奖励。<br>每日双倍奖励的次数有限，可用的剩余次数和次数上限以「花藏繁生」活动界面中的显示为准。<br>双倍奖励次数将于每日04:00（服务器时间）重置，请开拓者及时挑战。<br>如果「循星归程」与「花藏繁生」活动的双倍奖励同时生效时，获取符合条件且适用的多倍奖励，优先消耗「花藏繁生」活动次数。<br><br>◆ 活动奖励 ◆<br>挑战并通关「拟造花萼（金）」和「拟造花萼（赤）」获得经验材料、信用点以及行迹材料时，将会自动消耗活动次数获得双倍奖励。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10019,
         "Icon": "BtnQuesPlayerReturn.png",
-        "Name": "Starlit Homecoming",
+        "Name": "循星归程",
         "Desc": "",
-        "Story": "◆ Rules ◆<br>During the event, returning Trailblazers can receive \"A Gift for Returners\" for one time only. Participate in and complete the 7-Day Check-In and the Path of Return events to receive their corresponding rewards. Challenging and passing stages in Calyxes, Caverns of Corrosion, and others during the event will also provide double material drops from Double Rewards.<br><br>◆ 7-Day Check-In Rewards ◆<br>During the event, log into the game every day to receive rewards. The rewards are renewed every day at 04:00 server time. Daily log-in rewards can only be received once per day. A maximum of 7 days of rewards are provided.<br><br>◆ Path of Return Rewards ◆<br>During the event, complete specific missions to receive mission rewards and \"The Returning Trails.\" Accumulate sufficient \"The Returning Trails\" to receive rewards at specific milestones. Extra rewards at each milestone can only be claimed once.<br><br>◆ Double Rewards Extra Drops ◆<br>During the return period, Trailblazers will receive double drops for completing Calyx, Cavern of Corrosion, and Planar Ornament challenges. After the double drops challenges are expended, gain an additional reward atop the original rewards already earned.<br>※ Should other double-reward events like Garden of Plenty occur at the same time as Starlit Homecoming, the daily double drop for Garden of Plenty and other events will be consumed first when obtaining rewards.<br><br>◆ Return Survey ◆<br>Complete the survey to earn rewards. The rewards will be sent via mail. The survey can only be filled in once. If you have already submitted the survey, you cannot fill in or modify it again.",
+        "Story": "◆ 规则说明 ◆<br>活动期间，回归的开拓者可以领取1次「星回赐礼」奖励。参与并完成「七日签到」和「回归进程」活动可以获得对应的奖励。活动期间挑战并通关拟造花萼，侵蚀隧洞等关卡，还可以享受「礼遇成双」带来的双倍奖励。<br><br>◆ 「七日签到」累计登录奖励 ◆<br>活动期间，每日登录即可领取奖励，奖励将于每日04:00（服务器时间）更新。每日登录奖励仅可领取1次，最多可以领取7天奖励。<br><br>◆ 「回归进程」回归任务奖励 ◆<br>在活动期间，完成指定任务可获得任务奖励和归程轨迹。当归程轨迹达到指定数量，可领取对应档位的奖励，每档额外奖励仅可领取1次。<br><br>◆ 「礼遇成双」额外双倍奖励 ◆<br>开拓者在回归期间共会获得拟造花萼，侵蚀隧洞，位面饰品双倍奖励的机会。消耗双倍奖励次数与开拓力后，将在原有奖励之外额外获得一次奖励。<br>※若「循星归程」活动期间，存在「花藏繁生」等双倍掉落活动同时开启，获取奖励时，将优先消耗「花藏繁生」等活动的双倍奖励次数。<br><br>◆ 「回归问卷」 ◆<br>填写调查问卷可获得奖励，奖励将通过邮件进行发放。问卷仅可填写1次，若您已提交问卷，则不可重复填写或修改。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10018,
         "Icon": "BtnSevenDayVervionDH.png",
-        "Name": "Gift of Odyssey",
+        "Name": "巡星之礼",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10017,
         "Icon": "BtnImgSingleTask.png",
-        "Name": "Turquoise's Reverie",
+        "Name": "清龙入梦",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Clear specific stages to obtain event rewards.<br><br>◆ Event Requirement ◆<br>Unlocked after reaching Trailblaze Level 21 and completing the mission \"Fleeting Lights.\"<br><br>◆ Event Rewards ◆<br>Clear the Forgotten Hall Memory Stage 3 to obtain the 4-star character Qingque (Erudition: Quantum).",
+        "Story": "◆ 活动规则 ◆<br>通关指定关卡可获取活动奖励。<br><br>◆ 参与条件 ◆<br>开拓等级≥21级后完成任务「流光忆彩」开启。<br><br>◆ 活动奖励 ◆<br>通关「忘却之庭•回忆其三」可获取4星角色「青雀（智识•量子）」。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10016,
         "Icon": "BtnQuestNewbieMission.png",
-        "Name": "Starkissed Synchrony",
+        "Name": "星轺旅进",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can obtain rewards by completing certain missions during the event.<br><br>◆ Event Rewards ◆<br>Complete certain missions or fulfill certain conditions to obtain event rewards. The rewards will be distributed automatically. Trailblazers can also obtain Trailblaze Level Rewards from Pom-Pom after increasing their Trailblaze Level.",
+        "Story": "◆ 活动规则 ◆<br>活动期间，开拓者可通过完成特定任务获取奖励。<br><br>◆ 活动奖励 ◆<br>完成特定任务或达成条件后，可获得活动奖励，奖励将自动发放。提升开拓等级后，开拓者还可在「帕姆」处领取开拓等级奖励。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10015,
         "Icon": "BtnQuestExploitMission.png",
-        "Name": "Trailblazing Will",
+        "Name": "拓宇行疆之志",
         "Desc": "",
-        "Story": "◆Event Rules◆<br>Reach corresponding Trailblaze Levels during the event to claim rewards.<br><br>◆Event Rewards◆<br>Total available rewards: Star Rail Pass ×40 and Stellar Jade ×1600.",
+        "Story": "◆ 活动规则 ◆<br>活动期间，开拓者达到对应开拓等级，即可领取奖励。<br><br>◆ 活动奖励 ◆<br>开拓者合计可领取奖励为 星轨通票*40、星琼*1600。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10014,
         "Icon": "BtnSevenDayReward2.png",
-        "Name": "A World Beyond",
+        "Name": "邀游天外",
         "Desc": "",
-        "Story": "◆ Event Rules ◆<br>Trailblazers can receive daily rewards in the Travel Log after logging in to the game each day.<br><br>◆ Event Rewards ◆<br>The rewards will be unlocked in sequential order according to the Trailblazer's accrued login days. Daily rewards will be refreshed at 04:00 AM (server time) every day.",
+        "Story": "◆ 活动规则 ◆<br>开拓者每日登录游戏后，可在「旅情事记」中领取当日奖励。<br><br>◆ 活动奖励 ◆<br>奖励将根据开拓者累计登录天数依次解锁，当日奖励将在04:00（服务器时间）刷新。",
         "Reward": [],
         "Ver": "1.x"
     },
     {
         "_id": 10012,
         "Icon": "ButtonChallengeQuest.png",
-        "Name": "Fight Club",
+        "Name": "搏击俱乐部",
         "Desc": "",
-        "Story": "*Beta content. Not indicative of final quality<br><br><color=#f29e38ff>◆Event Details◆</color><br>Event Rewards: Tracks of Destiny and Stellar Jade<br><br><color=#f29e38ff>◆Event Rules◆</color><br>1. This event contains seven stages, with one new stage becoming available every day during the event. Each challenge stage will provide Trailblazers with several trial characters, which can be freely added to your team.<br>2. The ratings for each stage will be divided into several levels according to your scores.<br>3. Each challenge stage has multiple stage bonus conditions. In addition to completing the stages, Trailblazers should try to complete as many of these conditions as possible to gain more challenge points. Stages can be challenged multiple times during the event.<br>4. The challenge points of all stages represent your total score, and Trailblazers can claim rewards on the event page based on this score.",
+        "Story": "*测试期内容，不代表最终效果<br><br> <color=#f29e38ff>◆活动说明◆</color><br>  活动奖励：「命运的足迹」、「星琼」 <br> <br><color=#f29e38ff>◆活动规则◆</color><br> 1、本次活动共开放七个关卡，活动期间逐日开启。每个挑战关卡都会为开拓者提供多名试用角色，可自行选择编入队伍中。<br> 2、每一关的评价会根据达成的评分高低分为多个等级。<br> 3、每个挑战关卡都设有多个「关卡条件」。完成关卡挑战的同时，开拓者需要尽可能多的达成「关卡条件」，以获得更高的关卡「挑战积分」。活动期间，同一关卡可多次重复挑战。<br> 4、活动期间，所有关卡的「挑战积分」会合计成「挑战总分」，根据「挑战总分」的达成情况，开拓者可在活动页面领取对应的活动奖励。",
         "Reward": [],
         "Ver": "1.x"
     }
@@ -1201,9 +1201,9 @@ var _item = {
     "401024": {
         "_id": 401024,
         "Rarity": 2,
-        "Name": "Hundred-Layer Sundae (Zero Calories)",
-        "Desc": "Upon use, the Max HP of all allies increases by 10% plus 210 Max HP for the next battle.",
-        "Story": "It is unlikely that any food would affect one's weight or health in the Dreamscape. Nevertheless, this dessert's form is truly stunning, and the merchant has even specifically labeled \"zero calories\" behind the item.<br><br><i>\"Body anxiety can transcend time and space.\"</i>",
+        "Name": "百层圣代（零卡）",
+        "Desc": "使用后我方全体在下次战斗中生命上限提高10%，并额外提高210点生命上限。",
+        "Story": "现实地说，梦境中的一切食物都不可能对食客的健康和体重产生威胁——但这份甜品的造型实在过于惊人，商家还是特地将「零卡」二字标注在了商品名的后面。<br><br><i>「身材焦虑可以跨越时间与空间。」</i>",
         "Icon": "401024.png",
         "Pic": "401024.png",
         "Src": [
@@ -1215,9 +1215,9 @@ var _item = {
     "1": {
         "_id": 1,
         "Rarity": 5,
-        "Name": "Stellar Jade",
+        "Name": "星琼",
         "Desc": "",
-        "Story": "A fleeting gleam arrowing across the night sky. Catch it before it's gone. Maybe it can be used to barter?<br><br><i>\"Some say that the lights are wishes of sentient beings. While insignificant and elusive, they did light up the pocket of sky around them, right?\"</i>",
+        "Story": "如同流星般划过夜空的珍贵光芒，在它熄灭前抓住它，然后换些什么吧？<br><br><i>「听说那是智慧生命的愿望化成了流光。尽管在时间的洪流中转瞬熄灭，但它也照亮了片刻黑暗，对吧？」</i>",
         "Icon": "900001.png",
         "Pic": "900001.png",
         "Link": 1
@@ -1225,9 +1225,9 @@ var _item = {
     "2": {
         "_id": 2,
         "Rarity": 3,
-        "Name": "Credit",
-        "Desc": "This currency, used by the Interastral Peace Corporation to settle accounts with its customers, is now widely accepted as the hard currency for space travel.",
-        "Story": "<i>\"People run around fighting and trading for numbers in a terminal, but the truly precious cannot be bought.\"</i>",
+        "Name": "信用点",
+        "Desc": "星际和平公司与客户结算时使用的货币，如今已成为太空旅行的硬通货。",
+        "Story": "<i>「人们奔波、争斗、贸易，为的不过是个终端里显示的数字。但真正珍贵之物，公司的数字是买不到的。」</i>",
         "Icon": "2.png",
         "Pic": "2.png",
         "Src": [
@@ -1243,9 +1243,9 @@ var _item = {
     "401026": {
         "_id": 401026,
         "Rarity": 2,
-        "Name": "\"Sour Dreams\" Soft Candy",
-        "Desc": "Upon use, immediately heals a single ally by 24% of their Max HP plus 300 extra Max HP.",
-        "Story": "A highly affordable snack that holds the same status as fried rice in reality. It is enjoyed by both the poor and the wealthy for its intensely sour flavor.<br><br><i>\"Caution: Its excessive acidity may awake you from your dream.\"</i>",
+        "Name": "「酸梦」牌软糖",
+        "Desc": "使用后立即为我方指定单体回复等同于自身生命上限24%的生命值，并额外回复300点生命值。",
+        "Story": "便宜易得的零食，地位等同于现实中的炒饭——贫穷且饥饿的人会吃，富有且饱足的人也会吃。其夸张的酸味总是令人欲罢不能。 <br><br><i>「注意：过高的酸度可能让您从梦中醒来。」</i>",
         "Icon": "401026.png",
         "Pic": "401026.png",
         "Src": [
@@ -1257,9 +1257,9 @@ var _item = {
     "401025": {
         "_id": 401025,
         "Rarity": 2,
-        "Name": "Classic SoulGlad",
-        "Desc": "Upon use, increases all allies' ATK by 10% plus an additional 120 ATK increase for the next battle.",
-        "Story": "When it comes to SoulGlad, the term \"classic\" represents the best. Despite attempts to modify the formula three times, the company was compelled to return to the original recipe due to complaints from dissatisfied customers.<br><br><i>\"Our double-blind tests show that over 70% of customers failed to discern the difference between the new formula and the original one.\"</i>",
+        "Name": "经典苏乐达",
+        "Desc": "使用后我方全体在下次战斗中攻击力提高10%，并额外提高120点攻击力。",
+        "Story": "对苏乐达来说，经典就意味着最好。苏乐达公司曾三次试图更改配方，三次都被愤怒的顾客喷回了原样。<br><br><i>「根据双盲测试结果，超过七成的顾客都分不出新配方跟原版的区别。」</i>",
         "Icon": "401025.png",
         "Pic": "401025.png",
         "Src": [
@@ -1271,9 +1271,9 @@ var _item = {
     "401027": {
         "_id": 401027,
         "Rarity": 2,
-        "Name": "\"Dreamlight\" Mixed Sweets",
-        "Desc": "Upon use, all allies may consume or restore Energy or HP at the beginning of each turn for the next battle.",
-        "Story": "A specialty candy of Penacony, each piece concealing a unique filling. Some compare it to life, as you will never know its taste until you try it yourself.<br><br><i>\"This one is spicy!\"</i>",
+        "Name": "「彩梦」什锦糖果",
+        "Desc": "使用后我方全体在下次战斗中，回合开始时，有概率消耗或恢复能量，消耗或回复生命值。",
+        "Story": "匹诺康尼特产糖果，每颗都有独一无二的夹心。有人说它就像生活，亲自品尝前绝对猜不出是什么味道。<br><br><i>「这颗是辣的！」</i>",
         "Icon": "401027.png",
         "Pic": "401027.png",
         "Src": [
@@ -1285,18 +1285,18 @@ var _item = {
     "406017": {
         "_id": 406017,
         "Rarity": 3,
-        "Name": "Recipe: All Good Potion",
-        "Desc": "A simple equation. When entered into the Omni-Synthesizer, it will unlock a new recipe.",
-        "Story": "A recipe that Wen Shiling created by accident. Small amounts of experimental data shows this can consistently produce All Good Potions. This recipe is yet to be used in large-scale production.<br><br><i>\"This recipe is only to be used by Shiling and her friends. If anyone else were to use it, I am not accountable for the product's effects!\"</i>",
+        "Name": "配方：你好剂",
+        "Desc": "一行简洁的等式，输入合成机中可以解锁新的配方。",
+        "Story": "温世玲阴差阳错获得的配方。经少量实验数据证明可相对稳定产出你好剂，目前暂未投入大规模生产使用。<br><br><i>「本配方仅供世玲以及世玲好友使用，若发现违规使用者，世玲对产出液剂效果概不负责！」</i>",
         "Icon": "406017.png",
         "Pic": "406017.png"
     },
     "262": {
         "_id": 262,
         "Rarity": 5,
-        "Name": "Jade Feather",
-        "Desc": "Used to exchange for rewards at the Jokes Come True shop.",
-        "Story": "In 2104 AE, Fomenko — a Candelagraphos scribe — obtained a mute parrot. She took great care of it, but it still only lived less than a decade. To commemorate her mute friend, Fomenko made quills out of the ten outermost feathers of the parrot's wings. One of these was for herself, while the other nine were stored in a vault.<br>She used her quills to annotate for an entire Amber Era, preserving vast swathes of ancient documents on the verge of being lost. At her funeral, her peers and students burst into tears because \"a lamp that illuminated our cosmic past had been snuffed out.\"<br>It wasn't until people went over Fomenko's legacy that they finally realized that the scribe had been writing nothing but lies with her quills.<br><br><i>\"Since the beginning of human history, the birds have been observing all the glory, folly, and glorious and foolish things humans have accomplished. The birds know. The birds take part. The birds remain silent.\"</i>",
+        "Name": "璧羽",
+        "Desc": "可在商店「戏言成真」处兑换奖励",
+        "Story": "琥珀2104纪，烛墨学派抄写员福缅科获得了一只沉默的鹦鹉。她对那只鹦鹉呵护备至，但它依然只活了不到十年。为了纪念这位沉默的伙伴，福缅科将鹦鹉翅膀最外侧的十根羽毛制成了羽毛笔，一支自己使用，九支存入金库。<br>她用这只羽毛笔进行了整整一个琥珀纪的抄写，保存了大量濒临失传的古代文献。在她的葬礼上，她的同僚和学生泣不成声，因为「一盏照亮银河过去的灯火熄灭了」。<br>直到人们清点福缅科的遗产时才终于发现，书写者用这些羽毛笔写不出半句真话。<br><br><i>「群鸟从人类历史起源之初，就旁观着人类所做的一切伟大、愚蠢或伟大且愚蠢的事情。群鸟知道，群鸟参与，群鸟不说。」</i>",
         "Icon": "262.png",
         "Pic": "262.png",
         "Src": [
@@ -1308,9 +1308,9 @@ var _item = {
     "261": {
         "_id": 261,
         "Rarity": 4,
-        "Name": "Lucent Afterglow",
-        "Desc": "Used to exchange for rewards at the Light Cone Manifest shop.",
-        "Story": "An afterimage of bygone days, invaluable to the Garden of Recollection.<br><br><i>The Garden of Recollection has its own rules: Exchange time for time and memory for memory. The Garden of Recollection can even bring back to you a lost, irrevocable past for the right cost...</i>",
+        "Name": "流光余晖",
+        "Desc": "可在商店「光锥呈现」处兑换奖励",
+        "Story": "已逝时光的滞留后像，对流光忆庭来说非常珍贵。<br><br><i>「忆庭有自己的法则。以时间换时间，以记忆换记忆。若所支付代价足够，忆庭会将无可追挽的旧日光阴带到你的面前……」</i>",
         "Icon": "261.png",
         "Pic": "261.png",
         "Src": [
@@ -1326,9 +1326,9 @@ var _item = {
     "300041": {
         "_id": 300041,
         "Rarity": 3,
-        "Name": "Supplies Material Box (Standard)",
-        "Desc": "The assistance provided by Herta to the Astral Express. Upon use, you can select one item to obtain from the following materials:<br>· Lifeless Blade<br>· Arrow of the Demon Slayer<br>· Key of Knowledge<br>· Oath of Steel<br>· Obsidian of Desolation<br>· Ancestral Hymn<br>· Sprout of Life",
-        "Story": "Materials provided to the Express in accordance with the mutual aid contract.<br><br><i>\"Since it's mutual aid, save your thanks.\"</i>",
+        "Name": "后勤材料箱 • 标准型",
+        "Desc": "黑塔为列车提供的援助，使用后可从以下材料中自选一件获取：<br>· 无生残刃<br>· 屠魔之矢<br>· 启迪之钥<br>· 寒铁的誓言<br>· 虚空黑曜<br>· 家族颂歌<br>· 生命之芽",
+        "Story": "根据互助协议内容提供给列车的材料。<br><br><i>「既然是互助，那就不用客气啦。」</i>",
         "Icon": "300041.png",
         "Pic": "300041.png",
         "Link": 1
@@ -1336,9 +1336,9 @@ var _item = {
     "309002": {
         "_id": 309002,
         "Rarity": 4,
-        "Name": "Fateful Crossings: Hanu's Prison Break",
-        "Desc": "A beautiful envelope containing a customized ticket. When used, you can choose one of the following 4-star characters:<br>Guinaifen, Sampo, Asta, or Yukong.",
-        "Story": "\"Meet new companions in your journeys.\"",
+        "Name": "旅程之遇：「哈努兄弟越狱记」",
+        "Desc": "漂亮的信封，内含一张定制车票。使用后可从下列4星角色中任选一个：<br>【桂乃芬】【桑博】【艾丝妲】【驭空】",
+        "Story": "「于旅程中，邂逅新的伙伴吧。」",
         "Icon": "309001.png",
         "Pic": "309001.png",
         "Link": 1
@@ -1346,9 +1346,9 @@ var _item = {
     "309003": {
         "_id": 309003,
         "Rarity": 4,
-        "Name": "Fateful Crossings: Vignettes in a Cup",
-        "Desc": "A beautiful envelope containing a customized ticket. When used, you can choose one of the following 4-star characters:<br>Gallagher, Misha, Xueyi, Hanya, Guinaifen, Luka, Lynx, or Yukong.",
-        "Story": "\"Meet new companions in your journeys.\"",
+        "Name": "旅程之遇：「杯中逸事」",
+        "Desc": "漂亮的信封，内含一张定制车票。使用后可从下列4星角色中任选一个：<br>【加拉赫】【米沙】【雪衣】【寒鸦】【桂乃芬】【卢卡】【玲可】【驭空】",
+        "Story": "「于旅程中，邂逅新的伙伴吧。」",
         "Icon": "309001.png",
         "Pic": "309001.png",
         "Link": 1
@@ -1356,9 +1356,9 @@ var _item = {
     "309004": {
         "_id": 309004,
         "Rarity": 4,
-        "Name": "Fateful Crossings: Origami Bird Clash",
-        "Desc": "A beautiful envelope containing a customized ticket. When used, you can choose one of the following 4-star characters:<br>Gallagher, Hanya, Luka, and Arlan",
-        "Story": "\"Meet new companions in your journeys.\"",
+        "Name": "旅程之遇：「折纸小鸟对对碰」",
+        "Desc": "漂亮的信封，内含一张定制车票。使用后可从下列4星角色中任选一个：<br>【加拉赫】【寒鸦】【卢卡】【阿兰】",
+        "Story": "「于旅程中，邂逅新的伙伴吧。」",
         "Icon": "309001.png",
         "Pic": "309001.png",
         "Link": 1
@@ -1366,9 +1366,9 @@ var _item = {
     "309001": {
         "_id": 309001,
         "Rarity": 4,
-        "Name": "Fateful Crossings: Aetherium Wars",
-        "Desc": "A beautiful envelope containing a customized ticket. When used, you can choose one of the following 4-star characters:<br>Serval, Hook, Pela, Luka",
-        "Story": "\"Meet new companions in your journeys.\"",
+        "Name": "旅程之遇：「以太战线」",
+        "Desc": "漂亮的信封，内含一张定制车票。使用后可从下列4星角色中任选一个：<br>【希露瓦】【佩拉】【虎克】【卢卡】",
+        "Story": "「于旅程中，邂逅新的伙伴吧。」",
         "Icon": "309001.png",
         "Pic": "309001.png",
         "Link": 1
@@ -1376,9 +1376,9 @@ var _item = {
     "110222": {
         "_id": 110222,
         "Rarity": 3,
-        "Name": "Starfire Essence",
-        "Desc": "A mature heliobus that ran away after the Flaming Catastrophe War. Used to level up Traces moderately for <color=#f29e38ff>Nihility</color> characters.",
-        "Story": "A mean and nasty heliobus that appears like a full flame.<br>The size of a heliobus's flame when it materializes indicates its strength. This torch-like heliobus has just tasted consciousness and is eager to devour its host's emotions and desires.<br><br><i>\"Absorb their emotions and sway their wills...\"</i>",
+        "Name": "星火之精",
+        "Desc": "「火劫大战」后流窜的炽盛岁阳。可中幅提升<color=#f29e38ff>虚无</color>角色的命途行迹。",
+        "Story": "刁钻促搯、一簇团焰形状的岁阳火苗。<br>显形时「火焰」大小，可以辨别岁阳个体强弱。这团炬火岁阳初尝心智，贪图吃掉宿主的七情六欲。<br><br><i>「汲取喜悲，左右意志…」</i>",
         "Icon": "110222.png",
         "Pic": "110222.png",
         "Src": [
@@ -1393,9 +1393,9 @@ var _item = {
     "271": {
         "_id": 271,
         "Rarity": 5,
-        "Name": "Superimposer (Custom-made)",
-        "Desc": "A special gadget made by Herta. It can Superimpose special Light Cones obtained from the Simulated Universe.",
-        "Story": "A special gadget made by Herta. Its principles are not stated.<br><br><i>\"Be grateful, {NICKNAME}. I've prepared everything for you.\"</i>",
+        "Name": "叠影器（特制）",
+        "Desc": "黑塔特制的设备，可以叠影从「模拟宇宙」中获得的特殊光锥。",
+        "Story": "黑塔制造的特殊装置，原理在此不表。<br><br><i>「感恩吧，{NICKNAME}，我都替你考虑好了。」</i>",
         "Icon": "271.png",
         "Pic": "271.png",
         "Link": 1
@@ -1403,9 +1403,9 @@ var _item = {
     "110101": {
         "_id": 110101,
         "Rarity": 4,
-        "Name": "Tears of Dreams",
-        "Desc": "Sealed thoughts and feelings. Can substitute Path Materials when they are insufficient. The substitution ratio of Tears of Dreams varies depending on the materials' rarity.",
-        "Story": "The unresolved resentment, the unsolved puzzle, the places never reached, the achievements never attained... All the regrets that make the human soul bend its knees are sealed into these tears condensed by time. <br><br><i>\"Believe me, everything is possible in dreams...\"</i>",
+        "Name": "梦之珠泪",
+        "Desc": "被封存的思绪。可在命途材料不足时替代使用。不同稀有度材料所需的梦之珠泪替代比例不同。",
+        "Story": "未能雪洗的怨恨，无法解开的谜题，不曾抵达的风景，难以企及的伟业…所有让心灵臣服的遗憾，封存进光阴凝成的泪珠。<br><br><i>「相信我，梦中什么都有…」</i>",
         "Icon": "110101.png",
         "Pic": "110101.png",
         "Src": [
@@ -1416,9 +1416,9 @@ var _item = {
     "22": {
         "_id": 22,
         "Rarity": 3,
-        "Name": "Trailblaze EXP",
-        "Desc": "A measure of your Trailblaze Progress. Accumulate Trailblaze EXP to increase Trailblaze Level.",
-        "Story": "<i>\"I came, I saw, I trailblazed.\"</i>",
+        "Name": "里程",
+        "Desc": "前进的纪录，开拓的度量。累计里程后可以提升开拓等级。",
+        "Story": "<i>「我来，我见，我开拓。」</i>",
         "Icon": "22.png",
         "Pic": "22.png",
         "Src": [
@@ -1430,9 +1430,9 @@ var _item = {
     "140310": {
         "_id": 140310,
         "Rarity": 4,
-        "Name": "Legend of the Trailblazer",
+        "Name": "开拓豪侠传",
         "Desc": "",
-        "Story": "Storytellers spin up tales all the time about heroes and heroines and legions and knights. Yet this tale goes beyond a storyteller's imagination — it draws inspiration from your extraordinary adventures.<br><br><i>To find out what happens next, please tune in next time.</i>",
+        "Story": "说书人两嘴一张，便能生造出英雄豪杰与千军万马。但这个故事可不仅出自说书人的虚构，更出自你精彩的冒险。<br><br><i>「欲知后事如何，请听下回分解。」</i>",
         "Icon": "140303.png",
         "Pic": "140303.png",
         "Link": 1
@@ -1440,9 +1440,9 @@ var _item = {
     "110232": {
         "_id": 110232,
         "Rarity": 3,
-        "Name": "Celestial Section",
-        "Desc": "Melodious section fallen from the heavens. Used to level up Traces moderately for <color=#f29e38ff>Harmony</color> characters.",
-        "Story": "A musical section scattered from order. Falling silently from the edge of the heavens, it blends into the cacophony, like grains of sand scattered in the desert.<br><br><i>\"No one notices it until it ignites a spark of inspiration...\"</i>",
+        "Name": "空际小节",
+        "Desc": "自天穹上飘落的乐句小节。可中幅提升<color=#f29e38ff>同谐</color>角色的命途行迹。",
+        "Story": "由秩序之中散落的一段音律。从天边悄悄坠落，掉进嘈杂之中，就像一抔黄沙散落在荒漠中。<br><br><i>「无人能注意它，直到它被灵感捕获……」</i>",
         "Icon": "110232.png",
         "Pic": "110232.png",
         "Src": [
@@ -1457,8 +1457,8 @@ var _item = {
     "405020": {
         "_id": 405020,
         "Rarity": 2,
-        "Name": "Recipe: Delicious Bean Cake",
-        "Desc": "A simple equation. When entered into the Synthesizer, it will unlock a new recipe.",
+        "Name": "配方：可口的豆沙饼",
+        "Desc": "一行简洁的等式，输入合成机中可以解锁新的配方。",
         "Story": "",
         "Icon": "404001.png",
         "Pic": "404001.png"
@@ -1466,9 +1466,9 @@ var _item = {
     "110112": {
         "_id": 110112,
         "Rarity": 3,
-        "Name": "Lifeless Blade",
-        "Desc": "Weapon remnants left behind by members of the Antimatter Legion. Used to level up Traces moderately for <color=#f29e38ff>Destruction</color> characters.",
-        "Story": "This brand represents their rank and accomplishments in the name of Destruction.<br>The master of this weapon carries a strong hatred for all sentient beings. They relish in the lament of intelligent beings as sweet melodies and topple civilizations with millennia of history in the blink of an eye.<br><br><i>\"The bearer of this brand is tasked with stopping breath among the living.\"</i>",
+        "Name": "无生残刃",
+        "Desc": "反物质军团成员遗落的武器残锷。可中幅提升<color=#f29e38ff>毁灭</color>角色的命途行迹。",
+        "Story": "此烙印代表其位阶和「毁灭」的功业。<br>这柄武器的主人憎恨着所有会思考的生灵，他们聆听智慧生物的哀鸣犹如悦耳曲声，他们令数千年的文明高塔于一夕坍塌。<br><br><i>「持此印者，受命使呼吸远离众生。」</i>",
         "Icon": "110112.png",
         "Pic": "110112.png",
         "Src": [
@@ -1483,9 +1483,9 @@ var _item = {
     "202016": {
         "_id": 202016,
         "Rarity": 4,
-        "Name": "One-Year Anniversary Commemoration",
-        "Desc": "Avatar obtainable by completing the \"Cosmodyssey\" event.",
-        "Story": "Pom-Pom holding a one-year-anniversary commemorative gold medal.<br><br><i>\"Ta-da! This commemorative medal is for you! Here's to the future expeditions we'll be experiencing together!\"</i>",
+        "Name": "一周年纪念",
+        "Desc": "完成「星间旅行」活动后获得的奖励头像。",
+        "Story": "拿着一周年黄金纪念奖章的帕姆。<br><br><i>「锵——纪念奖章送给你！未来的旅途，我们也要一起开拓下去帕！」</i>",
         "Icon": "avatarhead/IconHead_202016.png",
         "Pic": "avatarhead/IconHead_202016.png",
         "Link": 1
@@ -1493,9 +1493,9 @@ var _item = {
     "202018": {
         "_id": 202018,
         "Rarity": 4,
-        "Name": "\"Hi, Come for a Test\"",
-        "Desc": "An avatar obtained from Divergent Universe: The Human Comedy",
-        "Story": "A cartoon Herta in the Simulated Universe.<br><br><i>\"Big update, big update! I'm waiting for you in the Simulated Universe, come test it out quickly.\"</i>",
+        "Name": "「嗨，来测」",
+        "Desc": "「差分宇宙：人间喜剧」获得的头像。",
+        "Story": "模拟宇宙中的卡通黑塔。<br><br><i>「大更新大更新，我在模拟宇宙等你，速速来测。」</i>",
         "Icon": "avatarhead/IconHead_202018.png",
         "Pic": "avatarhead/IconHead_202018.png",
         "Link": 1
@@ -1503,9 +1503,9 @@ var _item = {
     "110113": {
         "_id": 110113,
         "Rarity": 4,
-        "Name": "Worldbreaker Blade",
-        "Desc": "Broken weapon left behind by members of the Antimatter Legion. Used to level up Traces significantly for <color=#f29e38ff>Destruction</color> characters.",
-        "Story": "This weapon represents its owner's rank and accomplishments in the name of Destruction.<br>The owner of this weapon makes their appearance at the end of a war to fan the embers to consume the world. Regardless of the glories of the past or the blessing of its deities, this planet is destined to return to the ashes it came from, and to wither away in the depths of the starry sky.<br><br><i>The bearer of this brand is tasked with purifying the world.</i>",
+        "Name": "净世残刃",
+        "Desc": "反物质军团成员遗落的残损武器。可大幅提升<color=#f29e38ff>毁灭</color>角色的命途行迹。",
+        "Story": "这柄武器代表着主人在军团中的位阶和「毁灭」的功业。<br>这柄武器的主人负责在战争尾声时登场，点燃劫火焚烧世界。无论受何方神明眷顾，无论曾拥有何等辉煌的基业，这颗星球终将如同熄灭的炭烬，在星空深处黯淡死去。<br><br><i>「持此印者，受命净空世界。」</i>",
         "Icon": "110113.png",
         "Pic": "110113.png",
         "Src": [
@@ -1519,9 +1519,9 @@ var _item = {
     "110122": {
         "_id": 110122,
         "Rarity": 3,
-        "Name": "Arrow of the Demon Slayer",
-        "Desc": "An arrowhead forged with Stellaris Essence by the craftsmen of Xianzhou. Used to level up Traces moderately for <color=#f29e38ff>Hunt</color> characters.",
-        "Story": "An arrow narrower than a finger's width. It can be loaded into an electromagnetic crossbow or a thermal seeking bow as ammunition. Its power is enough to penetrate the tough shells of abominations with just one strike.<br><br><i>\"The celestial banished arrives from afar, great distances journeyed 'twixt oceans of stars. Like rain falls a cloudburst of arrows below, in a helmet reflected the bright lunar glow.\"</i>",
+        "Name": "屠魔之矢",
+        "Desc": "仙舟匠人以星辰天瑛精心铸造的箭头。可中幅提升<color=#f29e38ff>巡猎</color>角色的命途行迹。",
+        "Story": "阔不盈一指的锋镝，装入电磁弩或是热寻弓作为飞矢弹药，其力道足以一击贯穿孽物们坚如金石的躯壳。<br><br><i>「天上谪仙来，乘槎渡星海。飞矢坠疾雨，明盔映月白。」</i>",
         "Icon": "110122.png",
         "Pic": "110122.png",
         "Src": [
@@ -1536,9 +1536,9 @@ var _item = {
     "110123": {
         "_id": 110123,
         "Rarity": 4,
-        "Name": "Arrow of the Starchaser",
-        "Desc": "A shard of the Sky-Shattering Lux Arrow shot by the Reignbow Arbiter. Used to level up Traces significantly for <color=#f29e38ff>Hunt</color> characters.",
-        "Story": "The remains of a divine construct that ordinary humans can rarely behold. What kind of force can shatter stars that are light-years away? Humanity can only imagine the power of the Lux Arrow from the ashes it left behind.<br>Only the Furnace Master, chief of the Xianzhou artisans, has the rights to reforge the shards for those who are worthy.<br><br><i>\"The death of a star shall shine bright for ages to come.\"</i>",
+        "Name": "逐星之矢",
+        "Desc": "帝弓司命射出的倾天光矢的碎片。可大幅提升<color=#f29e38ff>巡猎</color>角色的命途行迹。",
+        "Story": "无缘不可目睹的神迹残余。超逸光年，击破天星，人们只能从光矢留下的余烬中追想其力量。<br>也只有仙舟的工匠首领百冶才有资格将碎片重铸，赠予功业盖世的大英雄。<br><br><i>「星裂天倾，光昭万古。」</i>",
         "Icon": "110123.png",
         "Pic": "110123.png",
         "Src": [
@@ -1552,16 +1552,16 @@ var _item = {
     "1206": {
         "_id": 1206,
         "Rarity": 4,
-        "Name": "Sushang",
+        "Name": "素裳",
         "Desc": "",
-        "Story": "Born on the Xianzhou Yaoqing, sent to the Cloud Knights of the Luofu for military training.<br>She wields her family sword, a gift from her mother, and longs for the future she will go on to write.",
+        "Story": "出生于仙舟「曜青」，前往「罗浮」云骑军接受历练的新兵。<br>身佩母亲赠予的家传剑器，憧憬着自己即将书写的未来。",
         "Icon": "SpriteOutput/AvatarIcon/1206.png",
         "Pic": "SpriteOutput/AvatarIcon/1206.png"
     },
     "83134": {
         "_id": 83134,
         "Rarity": 5,
-        "Name": "Sigonia, the Unclaimed Desolation",
+        "Name": "无主荒星茨冈尼亚",
         "Desc": "",
         "Story": "",
         "Icon": "71030.png",
@@ -1574,54 +1574,54 @@ var _item = {
     "24000": {
         "_id": 24000,
         "Rarity": 5,
-        "Name": "On the Fall of an Aeon",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Destruction</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "It began with a flash of light.<br>One by one, THEY fell as the threat of expiration loomed over THEM.<br>THEY had to stop self-replicating and rushed to embrace each other,<br>trying to offer the right to reproduce in exchange for a possibility of survival.<br>THEY held hands in a show of unprecedented unity.<br>...But the Paths met an abrupt end,<br>and THEY were headed to a true death.",
+        "Name": "记一位星神的陨落",
+        "Desc": "<color=#f29e38ff>毁灭</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "从一道光开始。<br>祂们坠落，陨灭的威胁居高临下。<br>祂们不得不停止自我复制，争先恐后拥抱彼此，<br>试图用繁殖的权利为代价，换取生存的可能。<br>祂们携手，从未如此团结<br>——但命途戛然而止，<br>祂们趋向真正的死亡。",
         "Icon": "lightconeicons/24000.png",
         "Pic": "LightCone/24000.png"
     },
     "24001": {
         "_id": 24001,
         "Rarity": 5,
-        "Name": "Cruising in the Stellar Sea",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>The Hunt</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "Coursing 'tween the sea of stars,<br>THEY cruise with the speed of a rainbow's chromatic flash.<br>A journey of hunting undying abominations,<br>collecting cures and miracles,<br>and seeking deliverance.<br>Akin to a vow unbroken, THEIR voyage will be,<br>ad infinitum.",
+        "Name": "星海巡航",
+        "Desc": "<color=#f29e38ff>巡猎</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "来往于星海之间，<br>祂的速度有如虹霓闪光的一瞬。<br>围追不死孽物，<br>揽寻幻宝解药，<br>寻求解脱之途。<br>祂的航程将犹如永不被打破的誓言般，<br>永无尽头。",
         "Icon": "lightconeicons/24001.png",
         "Pic": "LightCone/24001.png"
     },
     "24002": {
         "_id": 24002,
         "Rarity": 5,
-        "Name": "Texture of Memories",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Preservation</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "The universe was like a badland filled with rubbish.<br>There were the occasional treasure that lies undiscovered.<br>THEY looked through the cracks of the past, choosing seeds of memory.<br>...If a new life was to be born, its seed has to be dead.<br>Precious stones of pink, blue, and white were brought forth,<br>twinkling gently in THEIR seed plot,<br>even though the universe held onto its enigmatic silence.",
+        "Name": "记忆的质料",
+        "Desc": "<color=#f29e38ff>存护</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "宇宙像一片堆满垃圾的生荒地。<br>偶有琳琅，无人捡拾。<br>祂翻阅往日的罅隙，拣选记忆的种子<br>——新的生命要是萌芽，它的种子须是死的。<br>粉色、蓝色、白色的宝石被带了来，<br>在祂的苗圃中轻盈闪烁，<br>但宇宙依旧寂静如谜。",
         "Icon": "lightconeicons/24002.png",
         "Pic": "LightCone/24002.png"
     },
     "24003": {
         "_id": 24003,
         "Rarity": 5,
-        "Name": "Solitary Healing",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Nihility</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "Things molded by the hands of secrecy are shapeless and incorporeal.<br>In the totality of emptiness, there yet exists a sudden dreaming.<br>Those that court destruction will reap ruinous fruit, while those that clamor to live will survive.<br>That which is extinguished may yet spark, and that which has dried may yet be filled anew.<br>In compassion for the salvation of chaos, the elixir nurtures the shadows.<br>With back faced to the darkness between the stars, the encapsulation of this vessel can only be done in vain.<br><br><i>\"Paradoxical these knowings are, in them shine the fullness of our pride.\"</i>",
+        "Name": "孤独的疗愈",
+        "Desc": "<color=#f29e38ff>虚无</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "诡秘天成，无相无形。<br>万有皆虚，倏忽一梦。<br>自灭者灭，欲生者生。<br>将熄还熠，将涸而盈。<br>悲悯混沌之救济，灵药滋长虚影。<br>背向星辰之暗面，徒然封装于瓶。<br><br><i>「如此悖论，而我等以为荣。」</i>",
         "Icon": "lightconeicons/24003.png",
         "Pic": "LightCone/24003.png"
     },
     "24004": {
         "_id": 24004,
         "Rarity": 5,
-        "Name": "Eternal Calculus",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Erudition</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "Eternally suspended in the void,<br>Streams of shimmering data flood into THEIR mind.<br>Turning all things past and future into symbols,<br>THEY deduce the end from the beginning.<br>Knowledge, answers, truths...<br>In the mist of information, a brilliant light arises,<br>And everything becomes clear to THEM.",
+        "Name": "不息的演算",
+        "Desc": "<color=#f29e38ff>智识</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "永恒地悬停于虚空之中，<br>闪耀的数据如洪流般涌入祂的脑海。<br>将过去未来的万物化作符号，<br>祂于初始之刻推演终末之时。<br>知识，答案，真相……<br>信息的迷雾中升腾起璀璨的光，<br>于是一切对祂都已澄明。",
         "Icon": "lightconeicons/24004.png",
         "Pic": "LightCone/24004.png"
     },
     "110406": {
         "_id": 110406,
         "Rarity": 4,
-        "Name": "Void Cast Iron",
-        "Desc": "Horseshoe of a Voidranger: Trampler. Can be used for the Ascension of Quantum characters.",
-        "Story": "Rare horseshoe obtained when a Trampler of the Antimatter Legion is defeated. When no one is observing, it pops in and out of existence.<br><br><i>\"The name of the experiment? It's just called \"Horseshoe of the Trampler\"... \"</i>",
+        "Name": "虚幻铸铁",
+        "Desc": "虚卒•践踏者的蹄铁，量子属性角色的晋升素材。",
+        "Story": "反物质军团麾下的践踏者在毁灭后有极低概率留下这种蹄铁。没有观测者时，它会在有/无两种状态间波动。<br><br><i>「这个实验的名字？就叫践踏者的蹄铁……」</i>",
         "Icon": "110406.png",
         "Pic": "110406.png",
         "Src": [
@@ -1634,7 +1634,7 @@ var _item = {
     "83144": {
         "_id": 83144,
         "Rarity": 5,
-        "Name": "Izumo Gensei and Takama Divine Realm",
+        "Name": "出云显世与高天神国",
         "Desc": "",
         "Story": "",
         "Icon": "71031.png",
@@ -1647,9 +1647,9 @@ var _item = {
     "110153": {
         "_id": 110153,
         "Rarity": 4,
-        "Name": "Obsidian of Obsession",
-        "Desc": "A sizable piece of dark matter captured from the void. Used to level up Traces significantly for <color=#f29e38ff>Nihility</color> characters.",
-        "Story": "The weak-minded and soft-willed will spend their eternity in chaos from just a simple glance into the prism.<br><br><i>\"         \"</i>",
+        "Name": "沉沦黑曜",
+        "Desc": "一整块自虚空中捕获的黑质。可大幅提升<color=#f29e38ff>虚无</color>角色的命途行迹。",
+        "Story": "意志薄弱之人只是向其棱面送去一瞥，便会在混沌中永世沉沦。<br><br><i>「         」</i>",
         "Icon": "110153.png",
         "Pic": "110153.png",
         "Src": [
@@ -1663,9 +1663,9 @@ var _item = {
     "110152": {
         "_id": 110152,
         "Rarity": 3,
-        "Name": "Obsidian of Desolation",
-        "Desc": "A chunk of dark matter captured from the void. Used to level up Traces moderately for <color=#f29e38ff>Nihility</color> characters.",
-        "Story": "No reflections can be seen on the surface of the black prism. Not only does it suck in all the light, it seems to also absorb the wielder's emotions, leaving only a faint feeling of emptiness.<br><br><i>\"...\"</i>",
+        "Name": "虚空黑曜",
+        "Desc": "一块自虚空中捕获的黑质。可中幅提升<color=#f29e38ff>虚无</color>角色的命途行迹。",
+        "Story": "漆黑的棱面上甚至反射不出任何倒影。它不仅吸收着光，似乎还夺走了持有者的情绪起伏，只留下淡淡的空洞感。<br><br><i>「……」</i>",
         "Icon": "110152.png",
         "Pic": "110152.png",
         "Src": [
@@ -1680,9 +1680,9 @@ var _item = {
     "140363": {
         "_id": 140363,
         "Rarity": 3,
-        "Name": "Fragmented Record of Belobog Ancient Martial Arts",
+        "Name": "贝洛伯格古武术残卷",
         "Desc": "",
-        "Story": "A ruined booklet. The pages are yellowish and fragile, and the notes written are extremely blurred. It is said that some of its text records some long-lost ancient Belobogian martial arts techniques.<br><br>\"I am almost certain that this booklet was made to look old by being fed to Funeral Worms before soaked in Moo-Moo urine... But the contents written upon its pages might very well be real, as certain contemporary texts can attest. Ah... Don't cry yet, let's get the appraisal fee settled first, thank you.\" — Balaway \"Miner's Lamp\"",
+        "Story": "一本残破的小册子。纸张又黄又脆，笔记模糊不堪。据说其中记载了一些贝洛伯格古武术失传已久的招式。<br><br>「我敢百分百肯定这东西是让葬礼虫啃过以后，再放到哞哞牛尿里做旧的…但上面写的内容很可能是真的，有一些同时代的平行文本可以证明。啊…你先别哭，先把鉴定费结一下，谢谢。」——「矿灯」巴列维",
         "Icon": "140363.png",
         "Pic": "140363.png",
         "Link": 1
@@ -1690,9 +1690,9 @@ var _item = {
     "221003": {
         "_id": 221003,
         "Rarity": 4,
-        "Name": "...",
-        "Desc": "After obtaining Phone Wallpapers, they can be changed in the Phone function",
-        "Story": "<i>\"The previous host tasted so bitter, I couldn't bring myself to enjoy them...\"</i><br><i>\"I like bitter! Shall I trade my sweet one with you next time?\"</i>",
+        "Name": "…",
+        "Desc": "手机壁纸，获得后可在手机功能中进行更换",
+        "Story": "<i>「上个宿主尝起来太苦了…实在无法下口…」</i><br><i>「我就喜欢吃苦！下回用甜的跟你换换？」</i>",
         "Icon": "221003.png",
         "Pic": "221003.png",
         "Src": [
@@ -1702,9 +1702,9 @@ var _item = {
     "221005": {
         "_id": 221005,
         "Rarity": 4,
-        "Name": "Cosmodyssey",
-        "Desc": "After obtaining Phone wallpapers, they can be changed in the Phone function",
-        "Story": "<i>\"The 'Trailblaze' will not end.\"</i><br><i>\"Let's head toward the shimmering stars together!\"</i>",
+        "Name": "星间旅行",
+        "Desc": "手机壁纸，获得后可在手机功能中进行更换",
+        "Story": "<i>「『开拓』不会停止。」</i><br><i>「一起向着闪耀的群星进发吧！」</i>",
         "Icon": "221005.png",
         "Pic": "221005.png",
         "Src": [
@@ -1714,9 +1714,9 @@ var _item = {
     "221006": {
         "_id": 221006,
         "Rarity": 4,
-        "Name": "Task in Progress",
-        "Desc": "After obtaining Phone wallpapers, they can be changed in the Phone function.",
-        "Story": "<i>\"Hi everyone, sorry I'm late, but that's not important. The weekly report for the Simulated Universe's new version is here. Lets hotfix any issues, and if there are no issues, we can adjourn.\"</i><br><i>\"The data for Path grouping seems to have some deviation... However, the performance of the new research samples is acceptable.\"</i><br><i>\"Conclusion: The research samples are showing signs of developing self-awareness, which poses significant risks. I think we should make some adjustments.\"</i>",
+        "Name": "课题进行时",
+        "Desc": "手机壁纸，获得后可在手机功能中进行更换",
+        "Story": "<i>「嗨两位，我来晚了，但不重要。模拟宇宙新版本的周报来了，有问题就线上修复，没问题就散会。」</i><br><i>「命途编组数据似乎有所偏差…不过新的研究样本表现还算不错」</i><br><i>「结论：研究样本正在产生自我意识，风险较大，建议调整。」</i>",
         "Icon": "221006.png",
         "Pic": "221006.png",
         "Src": [
@@ -1726,9 +1726,9 @@ var _item = {
     "221001": {
         "_id": 221001,
         "Rarity": 4,
-        "Name": "Ingenium Dreams",
-        "Desc": "After obtaining Phone wallpapers, they can be changed in the Phone function",
-        "Story": "<i>\"Where in Aurum Alley should we eat at today?\"</i><br><i>\"The wait for dine-in at Aurum Alley is too long. Let's just order a delivery from the cycranes!\"</i>",
+        "Name": "机巧梦宵长",
+        "Desc": "手机壁纸，获得后可在手机功能中进行更换",
+        "Story": "<i>「今天打算上金人巷哪家小店吃点儿？」</i><br><i>「堂食排队太久，咱干脆等机巧鸟送外卖吧！」</i>",
         "Icon": "221001.png",
         "Pic": "221001.png",
         "Src": [
@@ -1738,9 +1738,9 @@ var _item = {
     "201": {
         "_id": 201,
         "Rarity": 4,
-        "Name": "Fuel",
-        "Desc": "Item used to replenish Trailblaze Power. Provides 60 Trailblaze Power.",
-        "Story": "Fuel canisters filled up with the dreams and courage of the Nameless.<br><br><i>\"Idealism? I prefer to call it the observer effect and human self-actualization.\"</i>",
+        "Name": "燃料",
+        "Desc": "补充开拓力的物品，可以回复60点开拓力。",
+        "Story": "由无名客的梦与勇气填充的燃料罐。<br><br><i>「唯心主义？我更喜欢称之为观测者效应和人类的自我实现。」</i>",
         "Icon": "201.png",
         "Pic": "201.png",
         "Src": [
@@ -1751,9 +1751,9 @@ var _item = {
     "213": {
         "_id": 213,
         "Rarity": 4,
-        "Name": "Traveler's Guide",
-        "Desc": "Experience material for characters. Provides 20,000 Character EXP.",
-        "Story": "Required reading for world exploration. Press the \"Read\" button to tune in to an attractive voice in a language you understand, telling you about the legendary encounters of renowned adventurers across different worlds as well as the precious wisdom and knowledge that they have gathered.<br><br><i>\"All-new series of the Traveler's Guide, </i>The Chef's Manual to Galactic Cuisine<i>, is now available for purchase.\"</i><br><i>\"For submissions, please connect to synesthesia beacon ERD-23θ to contact an Intelligentsia Guild representative. Method of payment can be arranged to your convenience.\"</i>",
+        "Name": "漫游指南",
+        "Desc": "角色的经验材料，可以获得20000点角色经验。",
+        "Story": "跨越诸界必备的冒险丛书。按下阅读键，充满磁性的声音将以你能听懂的语言讲述知名冒险家们在不同世界间的传奇经历，以及他们在各个星球上获得的珍贵智慧。<br><br><i>「漫游指南全新书系《星际美食烹饪导览》开售在即，敬请支持。」</i><br><i>「投稿请接入博识学会联觉信标23θ联络员，稿酬可以以您接受的任何形式支付。」</i>",
         "Icon": "213.png",
         "Pic": "213.png",
         "Src": [
@@ -1767,9 +1767,9 @@ var _item = {
     "110172": {
         "_id": 110172,
         "Rarity": 3,
-        "Name": "Sprout of Life",
-        "Desc": "A young sprout emerging from the Seed of Abundance. Used to level up Traces moderately for <color=#f29e38ff>Abundance</color> characters.",
-        "Story": "Radiating warmth, life and growth flourish around the place where it sinks its roots. Barren wastelands turn into luscious grass fields, withered plants rejuvenate and blossom, and springs burst through the ground to moisten the land.<br>As you get closer to it, your muscles and bones twitch and propagate with an unbearable itch.<br><br><i>\"Life is unfailing where the soul abounds.\"</i>",
+        "Name": "生命之芽",
+        "Desc": "自丰饶之种中冒尖的嫩芽。可中幅提升<color=#f29e38ff>丰饶</color>角色的命途行迹。",
+        "Story": "散发着阵阵暖意，其扎根处周遭的环境繁密茂盛。荒圮的废土化为沃壤，枯死的植被再度抽长生花，清泉裂土而出汩汩奔流。<br>靠近它，你的筋骨仿佛自有生命，开始蠕动增生，奇痒难耐。<br><br><i>「凡胎育化，生生不竭。」</i>",
         "Icon": "110172.png",
         "Pic": "110172.png",
         "Src": [
@@ -1784,9 +1784,9 @@ var _item = {
     "110173": {
         "_id": 110173,
         "Rarity": 4,
-        "Name": "Flower of Eternity",
-        "Desc": "A gorgeous flower blooming from the Sprout of Life. Used to level up Traces significantly for <color=#f29e38ff>Abundance</color> characters.",
-        "Story": "The stamen contains the concentrated power of the Path of Abundance, ensuring the flower's ever-lasting vitality. No fire, ice, or any harshness can hinder the growth of this magnificent life form.<br>Given time, its leaves shall feed upon starlight. Its roots shall burrow into the flesh of every being of this world, all-connected, never-perishing. Its fruits shall fulfill the promise of immortality.<br><br><i>\"There be giant ships, eclipsing mountains, drifting over the void. Upon them grows the undying tree. Its consumption grants immortality.\"</i>",
+        "Name": "永恒之花",
+        "Desc": "由生命之芽结出的美丽花朵。可大幅提升<color=#f29e38ff>丰饶</color>角色的命途行迹。",
+        "Story": "花蕊中凝结了丰饶之力，永远不会凋零。无论将之置于火焰、冰霜或是诸般恶境中，也不能稍抑其生长的势头。<br>假以时日，其枝叶将以星光为食；其根系将以众生血肉为壤，连结一体，不死不灭；其果实将是兑现永生的承诺。<br><br><i>「有庞然舟舸，势逾山岳，凌虚浮行。上有不死树，食之乃寿。」</i>",
         "Icon": "110173.png",
         "Pic": "110173.png",
         "Src": [
@@ -1800,9 +1800,9 @@ var _item = {
     "222": {
         "_id": 222,
         "Rarity": 3,
-        "Name": "Condensed Aether",
-        "Desc": "Enhancement material for Light Cones, provides 2000 Light Cone EXP.",
-        "Story": "A can of Aether refined through special techniques.<br><br><i>\"Handle with care, do not drop or place pressure upon it. If damages and leaks occur, please refer to chapter II of the </i>Leak Disaster Response Manual<i> for emergency response.\"</i>",
+        "Name": "凝缩以太",
+        "Desc": "光锥的强化材料，可以获得2000点光锥经验。",
+        "Story": "一罐经由特殊技术精炼而成的以太。<br><br><i>「小心轻放，勿压勿摔。破损泄漏后请参照《流溢灾难应对手册》第二章内容进行灾后处置。」</i>",
         "Icon": "222.png",
         "Pic": "222.png",
         "Src": [
@@ -1816,9 +1816,9 @@ var _item = {
     "223": {
         "_id": 223,
         "Rarity": 4,
-        "Name": "Refined Aether",
-        "Desc": "Enhancement material for Light Cones, provides 6000 Light Cone EXP.",
-        "Story": "A canister of aether that has been extracted and distilled using special procedures.<br><br><i>\"The Garden looks forward to recreating a past glory, but it is a 'past glory' selected by them. Do you understand?\"</i>",
+        "Name": "提纯以太",
+        "Desc": "光锥的强化材料，可以获得6000点光锥经验。",
+        "Story": "一罐经由特殊技术精炼而成的以太。<br><br><i>「忆庭盼望重现往日的辉煌，但那是由他们所选择的『往日辉煌』，明白吗？」</i>",
         "Icon": "223.png",
         "Pic": "223.png",
         "Src": [
@@ -1832,9 +1832,9 @@ var _item = {
     "220001": {
         "_id": 220001,
         "Rarity": 4,
-        "Name": "...",
-        "Desc": "...",
-        "Story": "...",
+        "Name": "…",
+        "Desc": "…",
+        "Story": "…",
         "Icon": "chatbubble/220001.png",
         "Pic": "chatbubble/220001.png",
         "Src": [
@@ -1845,8 +1845,8 @@ var _item = {
         "_id": 220002,
         "Rarity": 4,
         "Name": "{TEXTJOIN#54}",
-        "Desc": "Chat Box for Message and Chat. Once obtained, they can be used in the Message or Chat functions",
-        "Story": "\"Will {TEXTJOIN#54} dream of the Trailblazer?\"<br>\"...I don't know.\"<br>\"But I know we will be the best travel buddies even in dreams.\"",
+        "Desc": "短信和聊天对话框，获得后可在短信及聊天中进行更换",
+        "Story": "「{TEXTJOIN#54}会梦到开拓者吗？」<br>「——我不知道。」<br>「但我知道就算在梦里，我们也会是最棒的旅伴。」",
         "Icon": "chatbubble/220002.png",
         "Pic": "chatbubble/220002.png",
         "Src": [
@@ -1856,9 +1856,9 @@ var _item = {
     "220003": {
         "_id": 220003,
         "Rarity": 4,
-        "Name": "Celestial Incubator",
-        "Desc": "Chat Box for Message and Chat. Once obtained, they can be used in the Message or Chat functions",
-        "Story": "The common thread between the birth of simulated celestial bodies and the creation of delicate pastries lies in their shared focus on nurturing \"life.\"",
+        "Name": "星体培养皿",
+        "Desc": "短信和聊天对话框，获得后可在短信及聊天中进行更换",
+        "Story": "模拟星体的诞生和点心造物的共同之处，大概在于它们都是关乎「生命」的培育。",
         "Icon": "chatbubble/220003.png",
         "Pic": "chatbubble/220003.png",
         "Src": [
@@ -1868,9 +1868,9 @@ var _item = {
     "220004": {
         "_id": 220004,
         "Rarity": 4,
-        "Name": "Monster Tavern",
-        "Desc": "Chat Box for Message and Chat. Once obtained, they can be used in the Message or Chat functions",
-        "Story": "\"Wanna have a drink? You can even mix in your own ingredients!\"<br>\"Yes! Yes! Yes! I want a triple-sweet non-alcoholic mega-sized beverage! Mix in anything you want!\"",
+        "Name": "怪物酒馆",
+        "Desc": "短信和聊天对话框，获得后可在短信及聊天中进行更换",
+        "Story": "「喝一杯吗？支持自行搭配调饮原料哦~」<br>「喝喝喝！我要超大杯三倍甜无酒精的饮品！原料随意！」",
         "Icon": "chatbubble/220004.png",
         "Pic": "chatbubble/220004.png",
         "Src": [
@@ -1880,9 +1880,9 @@ var _item = {
     "101": {
         "_id": 101,
         "Rarity": 5,
-        "Name": "Star Rail Pass",
+        "Name": "星轨通票",
         "Desc": "",
-        "Story": "Astral Express Universal Pass. Travel as far as the Star Rail stretches.<br><br><i>\"Map worlds, meet people, make memories.\"</i>",
+        "Story": "星穹列车的通行车票。顺着星轨一路前行，在通航的世界间游历。<br><br><i>「随心所欲地去任何想去的地方，见想见的人，留下想要的回忆。」</i>",
         "Icon": "101.png",
         "Pic": "101.png",
         "Link": 1
@@ -1890,9 +1890,9 @@ var _item = {
     "110182": {
         "_id": 110182,
         "Rarity": 3,
-        "Name": "Lupitoxin Sawteeth",
-        "Desc": "Blood-sucking sharp fangs left behind during the borisin conquests. Used to level up Traces moderately for <color=#f29e38ff>Destruction</color> characters.",
-        "Story": "Borisin consider their teeth as a warrior's blade and weapon.<br>A maddening impulse flows through the Borison blood. Fueled by Lupitoxin, they rend their enemies with their sawteeth and suck their blood, and are undefeated.<br><br><i>\"O, Brood Lord, grant us steel skin and bones.\"</i>",
+        "Name": "狼毒锯牙",
+        "Desc": "步离人征战时遗留的吮血尖牙。可中幅提升<color=#f29e38ff>毁灭</color>角色的命途行迹。",
+        "Story": "步离人将锐牙视作征战者的砥锋白刃。<br>步离人血脉中流淌着疯狂的冲动，在狼毒催化下，他们啮噬吮血，无往不利。<br><br><i>「巢父大人，赐予我等铜筋铁骨。」</i>",
         "Icon": "110182.png",
         "Pic": "110182.png",
         "Src": [
@@ -1907,9 +1907,9 @@ var _item = {
     "220005": {
         "_id": 220005,
         "Rarity": 4,
-        "Name": "Cinematic Dreamchase",
-        "Desc": "Chat Box for Message and Chat. Once obtained, they can be used in the Message or Chat functions",
-        "Story": "\"Your depiction of Hamster Ball Knight's animation character is absolutely delightful!\"<br>\"Welcome to the Dreamjoy Memoir animation crew!\"",
+        "Name": "影城逐梦记",
+        "Desc": "短信和聊天对话框，获得后可在短信及聊天中进行更换",
+        "Story": "「您制作的仓鼠球骑士动画形象简直深得我心！」<br>「欢迎加入『美梦往事』动画剧组！」",
         "Icon": "chatbubble/220005.png",
         "Pic": "chatbubble/220005.png",
         "Src": [
@@ -1919,9 +1919,9 @@ var _item = {
     "232": {
         "_id": 232,
         "Rarity": 3,
-        "Name": "Lost Gold Fragment",
-        "Desc": "Enhancement material for Relics. Provides 500 Relic EXP.",
-        "Story": "Carefully collected Fragmentum dust with irregular shapes. Under the right conditions, they can express specific forms of relics.<br><br><i>When the stars return to the right position... Ha! Just kidding.</i>",
+        "Name": "遗失碎金",
+        "Desc": "遗器的强化材料，可以获得500点遗器经验。",
+        "Story": "被精心收集的裂界尘埃，有着不规整的外形。条件正确即可表达成特定的遗器形态。<br><br><i>「若群星回归正确的位置……哈，开个玩笑。」</i>",
         "Icon": "232.png",
         "Pic": "232.png",
         "Src": [
@@ -1934,9 +1934,9 @@ var _item = {
     "233": {
         "_id": 233,
         "Rarity": 4,
-        "Name": "Lost Crystal",
-        "Desc": "Enhancement material for Relics. Provides 1000 Relic EXP.",
-        "Story": "A Fragmentum dust crystal that had densified after being reduced to its original form.<br><br><i>\"This must not be placed together with the ores offered to the Amber Lord. This is a creation of the Stellaron and goes against the will of Preservation.\"</i>",
+        "Name": "遗失晶块",
+        "Desc": "遗器的强化材料，可以获得1000点遗器经验。",
+        "Story": "被还原后致密化的裂界尘埃结晶。<br><br><i>「不可将它与献给琥珀王的矿石混在一处。这是星核造物，它与存护的意志相悖。」</i>",
         "Icon": "233.png",
         "Pic": "233.png",
         "Src": [
@@ -1947,18 +1947,18 @@ var _item = {
     "250601": {
         "_id": 250601,
         "Rarity": 4,
-        "Name": "Road of the Mundanite",
-        "Desc": "In the Divergent Universe, the starting Cosmic Fragments amount increases by 20.",
-        "Story": "\"The seeker lost in the mist glimpsed the trail of the truth. And thus, he had come to the mortal realm.\"<br><br><align=\"right\">—Adrian Spencer Smith, <i>Fables About the Stars</i></align>",
+        "Name": "庸者的前路",
+        "Desc": "差分宇宙中，初始获得的宇宙碎片数量提高20。",
+        "Story": "「迷失的求索者，在雾中窥见了真理的足迹，于是，他就到人间去了。」<br><br><align=\"right\">——阿德里安•斯宾塞-史密斯，《有关星空的寓言集》</align>",
         "Icon": "SpriteOutput/Rogue/Tourn/Collection/ItemIcon/IconRogueTournCollection_TournMedal.png",
         "Pic": "SpriteOutput/Rogue/Tourn/Collection/ItemFigures/IconRogueTournCollection_TournMedal.png"
     },
     "235": {
         "_id": 235,
         "Rarity": 5,
-        "Name": "Relic Remains",
-        "Desc": "Material salvaged from Relics.",
-        "Story": "Broken parts of a relic that are one step away from decomposing into the Lightdust floating in the Fragmentum.<br><br><i>\"Don't take them for mere scraps. I can restore them to their original state.\"</i>",
+        "Name": "遗器残骸",
+        "Desc": "遗器分解所获得的产物。",
+        "Story": "遗器破裂的部件，只差一步就要重新降解成光尘飞散在裂界里了。<br><br><i>「不要小看这些破烂，我能让它们复原如初。」</i>",
         "Icon": "235.png",
         "Pic": "235.png",
         "Src": [
@@ -1969,9 +1969,9 @@ var _item = {
     "236": {
         "_id": 236,
         "Rarity": 5,
-        "Name": "Self-Modeling Resin",
-        "Desc": "Rare material used to custom-make Relics. It can model itself according to expectations.",
-        "Story": "This unknown resin is as smooth to the touch as finely-grained dust. It seems to be from the Fragmentum, and has been shaped into the form of a wish by an invisible hand.<br><br><i>\"Based on the Guild's research, the Self-Modeling Resin may be the basis of the Fragmentum's capacity to replicate entities...\"</i>",
+        "Name": "自塑尘脂",
+        "Desc": "用于定制遗器的珍稀材料，能够响应期愿自我塑造。",
+        "Story": "不知名的树脂如纤尘般细腻，似乎是来自裂界之中，被无形之手塑造成愿望的形状。<br><br><i>「根据学会的研究来看，自塑尘脂极有可能是裂界复制的基础……」</i>",
         "Icon": "236.png",
         "Pic": "236.png",
         "Src": [
@@ -1982,18 +1982,18 @@ var _item = {
     "250602": {
         "_id": 250602,
         "Rarity": 4,
-        "Name": "Herta: Collector's Edition",
-        "Desc": "In the Divergent Universe's Store Domain, 1 more purchasable Curio will be added to the Curio Store.",
-        "Story": "Even if it is just a representation of the great Madam Herta, its every movement exudes wisdom.",
+        "Name": "黑塔•典藏版",
+        "Desc": "差分宇宙的【商店】区域中，奇物商店会增加1个可购买的奇物。",
+        "Story": "伟大的黑塔女士，即使是她的化身，一举一动间仍不乏智慧的色彩。",
         "Icon": "SpriteOutput/Rogue/Tourn/Collection/ItemIcon/IconRogueTournCollection_HertaPigeon.png",
         "Pic": "SpriteOutput/Rogue/Tourn/Collection/ItemFigures/IconRogueTournCollection_HertaPigeon.png"
     },
     "110192": {
         "_id": 110192,
         "Rarity": 3,
-        "Name": "Destined Expiration",
-        "Desc": "Embedded in the deceased's brow, piercing through the crevice of matter, this bullet forever resides where its bullet hole should be. Used to level up Traces moderately for <color=#f29e38ff>The Hunt</color> characters.",
-        "Story": "It traversed the winding paths amidst legions of soldiers, pierced through the weakest point of the stoutest helmets, and finally came to rest at the center of the skull of the invincible tyrant, emitting a whisper-like sigh. Its arrival came like a fatal coincidence. Its arrival was akin to an endpoint that all were fated to meet.<br><br><i>\"Sometimes, the bullet hole precedes the trajectory.\"</i>",
+        "Name": "命定死因",
+        "Desc": "嵌入死者眉心，穿透物体罅隙，这颗子弹永远在它弹孔该在的地方。可中幅提升<color=#f29e38ff>巡猎</color>角色的命途行迹。",
+        "Story": "它行经万军人丛间曲折的缝隙，穿透坚盔上最脆弱的一点，最终驻足在不可一世暴君的颅骨中心，发出一声好似低语的叹息。它出现在那儿，如同致命的巧合。它出现在那儿，如同每个人都要抵达终点。<br><br><i>「有时候，弹孔先于弹道存在。」</i>",
         "Icon": "110192.png",
         "Pic": "110192.png",
         "Src": [
@@ -2008,9 +2008,9 @@ var _item = {
     "241": {
         "_id": 241,
         "Rarity": 5,
-        "Name": "Tracks of Destiny",
-        "Desc": "Advanced level-up material for Traces.",
-        "Story": "Your victory is secured by countless failures, and the small steps you have taken led you to the turning point of fate.",
+        "Name": "命运的足迹",
+        "Desc": "行迹升级的高阶素材。",
+        "Story": "一次又一次的败北成就了你的胜利，一步又一步的前进让你抵达了命运的拐点。",
         "Icon": "241.png",
         "Pic": "241.png",
         "Src": [
@@ -2025,44 +2025,44 @@ var _item = {
     "22002": {
         "_id": 22002,
         "Rarity": 4,
-        "Name": "For Tomorrow's Journey",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Harmony</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "The hands of the compass keep turning until they point to the moment of dreams.<br>The Asdana system, overflowing with memoria, glows with a soft light outside the train's windows. The frontier prison within is currently engulfed in the fires of war.<br><br><i>\"Hey guys, what do you suppose the world within the dream would look like?? I must meticulously map it out!\"</i><br>The girl, packing away her surveying tools, gazes at the new world within reach, filled with anticipation.<br><i>\"That place is a mess. Don't you run off once we get there. I won't have you two getting kidnapped again...\"</i><br>The man in cowboy attire grumbles as he cleans his weapon, then walks over to the sofa with a drink, shaking his head in resignation.<br><i>\"The Land of the Dreams promises infinite possibilities. We'll surely make our mark... Hey, conductor, if we fall in love with that place and never return, would you miss us?\"</i><br>The Nameless dressed like a gentleman winks at Pom-Pom, smiling.<br><i>\"'You can't joke at the conductor's expense like this!' Is that what you want to say, conductor?\" </i>The girl's mischievous grin spreads across her face.<br><i>\"You guys are! So! Mean!\"</i><br>Bubbles drift up and down in the glass as the Express fills up with joyful laughter.<br>...<br>The youthful silhouettes of these Nameless get gradually swallowed by memoria.<br><i>\"Have a... safe... trip...please...\"</i><br>When the conductor turns their head, the Express is already empty.<br>The conductor stand frozen, this scene hauntingly familiar, as if lived through countless times before.",
+        "Name": "为了明日的旅途",
+        "Desc": "<color=#f29e38ff>同谐</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "罗盘的指针不断旋转，最后指向了梦的时刻。<br>车窗外，忆质充盈的阿斯德纳星系泛着迷蒙的光彩，坐落其间的边陲监狱战火绵延。<br><br><i>「你们说，梦中的世界会是什么样的？我一定要仔仔细细地画下完整的地图！」 </i><br>少女收起测绘仪器，满怀憧憬地看着触手可及的新世界。<br><i>「那里乱得很，你们两个到了之后别乱跑。再像上次那样被别人绑架，我……」 </i><br>牛仔打扮的男人擦拭完武器，端着一杯饮料走到沙发处，无奈地摇了摇头。 <br><i>「梦想之地，有无限可能，我们一定会干出一番事业…列车长，要是我们爱上这地方不回来了，你会想我们吗？」 </i><br>绅士打扮的无名客朝帕姆眨了眨眼，微笑道。 <br><i>「不可以随便开列车长的玩笑帕！列车长，你是不是想说这句？」 </i>少女露出狡黠的笑容。<br><i>「可恶！你们！」 </i><br>气泡在饮料里浮浮沉沉，车厢里充满了欢声笑语。 <br>……<br><br>无名客年轻的背影逐渐被忆质吞没。<br><i>「一路平安…帕……」</i><br>回头的时候，车厢变得空落落的。<br>它愣住了…这样的场景，它似乎已经经历过无数次了。",
         "Icon": "lightconeicons/22002.png",
         "Pic": "LightCone/22002.png"
     },
     "22001": {
         "_id": 22001,
         "Rarity": 4,
-        "Name": "Hey, Over Here",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Abundance</color>. The Light Cone ability is only effective for characters of this Path.",
-        "Story": "Three girls stroll in the darkness, and the surroundings seem to gain a hint of eeriness.<br>\"Huohuo, hurry up, or we won't wait for you!\"<br>She steps forward confidently with her phone clutched in her hand, seemingly unaffected by the paranormal ambiance.<br>\"I—I'm over here!\"<br>The girl standing ahead responds timidly.<br>\"Huh? So you were in the front all along, then who is following Shangshang and me...\"<br><br>The perfect end for this scene would definitely be a girlish scream.",
+        "Name": "嘿，我在这儿",
+        "Desc": "<color=#f29e38ff>丰饶</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "三位少女行走于黑夜之中，周遭的景物在此刻增加了几分鬼魅的气息。<br>「藿藿你动作快点，不然我们不等你啦！」<br>她举着手机往前大步迈进，似乎并未被灵异的氛围所影响。<br>「我…我在这里！」<br>站在前方的少女怯生生地回应着。<br>「诶？原来你在前面啊，那我和裳裳背后的是……」<br><br>此情此景最圆满的句号，一定就是少女的尖叫。",
         "Icon": "lightconeicons/22001.png",
         "Pic": "LightCone/22001.png"
     },
     "22000": {
         "_id": 22000,
         "Rarity": 4,
-        "Name": "Before the Tutorial Mission Starts",
-        "Desc": "Light Cone for the Path of <color=#f29e38ff>Nihility</color>. Light Cone ability is only effective for characters of this Path.",
-        "Story": "<i>How much longer until the action starts?<br>You have the nerve to ask a question like that... is something wrong with the new recruit?<br>No.<br>Elio didn't choose her because she was good at field work, but she has to at least survive this rookie assignment.<br>She's cruising.<br>Then I'm relieved. It seems that Bladie has proved to be a reliable operative as well.<br>...</i>",
+        "Name": "新手任务开始前",
+        "Desc": "<color=#f29e38ff>虚无</color>命途专属的光锥，光锥技能仅对该命途生效。",
+        "Story": "<i>「还有多久开始行动？」<br>「你居然会问我这个…是新人出什么事了？」<br>「没有。」<br>「虽然艾利欧招揽她是因为别的原因，但她至少得活得过新手任务。」<br>「她很轻松。」<br>「那我放心了。看来阿刃也已经是非常靠谱的前辈了。」<br>「……」</i>",
         "Icon": "lightconeicons/22000.png",
         "Pic": "LightCone/22000.png"
     },
     "1013": {
         "_id": 1013,
         "Rarity": 4,
-        "Name": "Herta",
+        "Name": "黑塔",
         "Desc": "",
-        "Story": "Member 83 of the Genius Society. The real master of the space station.<br>An incredibly intelligent yet unsympathetic scientist.",
+        "Story": "「天才俱乐部」#83号会员，空间站的真正主人。<br>智慧过人却毫无同理心的大科学家。",
         "Icon": "SpriteOutput/AvatarIcon/1013.png",
         "Pic": "SpriteOutput/AvatarIcon/1013.png"
     },
     "503": {
         "_id": 503,
         "Rarity": 5,
-        "Name": "Herta Bond",
-        "Desc": "A reward from the Simulated Universe. Can be used to buy items from Herta's Store.",
+        "Name": "黑塔债券",
+        "Desc": "「模拟宇宙」奖励，可在黑塔的商店中用它购买物品。",
         "Story": "",
         "Icon": "503.png",
         "Pic": "503.png",
@@ -2074,9 +2074,9 @@ var _item = {
     "402017": {
         "_id": 402017,
         "Rarity": 3,
-        "Name": "All Good Potion",
-        "Desc": "Upon use, immediately regenerates 50% of Max Energy for a single ally.",
-        "Story": "A surprise side product obtained during the Department of Implement Arts' experiments. Research has proven it to be harmless to humans. Most researchers indicate they \"feel all good\" after using this liquid, therefore giving this item the non-official name of \"All Good Potion.\"<br><br><i>\"Note: Caution! Side effects from this liquid remains unknown!\"</i>",
+        "Name": "你好剂",
+        "Desc": "使用后立即为我方指定单体恢复等同于自身能量上限50%能量。",
+        "Story": "在应物科的课题实验中意外获得的副产物，经过研究证明对人体无害。大多数科员在使用该液体后均表示「感觉良好」，故获得非正式命名——「你好剂」。<br><br><i>「注：该液剂使用后副作用未知，谨慎使用！」</i>",
         "Icon": "402017.png",
         "Pic": "402017.png",
         "Src": [
@@ -2087,9 +2087,9 @@ var _item = {
     "110202": {
         "_id": 110202,
         "Rarity": 3,
-        "Name": "Dynamic Outlining",
-        "Desc": "A Clockie outline drawing that clearly depicts the silhouette of a dream upon paper. Used to level up Traces moderately for <color=#f29e38ff>Erudition</color> characters.",
-        "Story": "The Clockie drawing looks more refined after the unnecessary strokes are removed. The animators' wisdom is evident in every frame of Clockie's dance.<br><br><i>\"Tick-tock, tick-tock! Keep up, my friend!\"</i>",
+        "Name": "动态线稿",
+        "Desc": "钟表小子的角色线稿，梦想的轮廓已跃然纸上。可中幅提升<color=#f29e38ff>智识</color>角色的命途行迹。",
+        "Story": "「钟表小子」擦除冗余的笔触，变得干净利落。动画师将智慧藏在钟表小子逐帧的舞步之中，清晰可见。<br><br><i>「滴答，滴答！快跟上，快跟上，我的朋友！」</i>",
         "Icon": "110202.png",
         "Pic": "110202.png",
         "Src": [
@@ -2104,9 +2104,9 @@ var _item = {
     "401021": {
         "_id": 401021,
         "Rarity": 2,
-        "Name": "Clockie Pizza (Single Slice)",
-        "Desc": "Upon use, increases all allies' DMG by 24% and reduces their SPD by 5% for the next battle.",
-        "Story": "A pizza shaped like a clock, originally designed for sharing at parties, but is now also available in single slices for those who don't have many friends.<br><br><i>\"What is the meaning of its unique shape? Some see it as a tribute to a mysterious wealthy individual, while others see it as a reminder to cherish each passing moment.\"</i>",
+        "Name": "钟表披萨（单片）",
+        "Desc": "使用后我方全体在下次战斗中造成的伤害提高24%，速度降低5%。",
+        "Story": "形似钟表的披萨。本是专门用于分享的聚会食品，却也为没有同伴的孤独者推出了单片装。<br><br><i>「这种食物独特的形制是何含义？有人说是为了纪念某位神秘的富翁，有人则说是为了提醒大家珍惜当下。」</i>",
         "Icon": "401021.png",
         "Pic": "401021.png",
         "Src": [
@@ -2118,9 +2118,9 @@ var _item = {
     "401022": {
         "_id": 401022,
         "Rarity": 2,
-        "Name": "Sliced Cake Stargazer",
-        "Desc": "Upon use, the target ally immediately regenerates 30% of their Energy.",
-        "Story": "One of the most renowned snacks in Penacony. Outsiders often recall its distinctive shape but hesitate to taste its flavor.<br><br><i>\"These fish heads gazing up the stars are trying to urge us to explore...\"</i><br><i>\"If you don't want to eat it, just say it.\"</i>",
+        "Name": "切片蛋糕「仰望星空」",
+        "Desc": "使用后立即为我方指定单体恢复30%能量。",
+        "Story": "匹诺康尼颇负盛名的小吃之一。外人往往只能记住它独特的造型，而没有胆量去品尝它的味道。<br><br><i>「鱼仰望星空，时刻督促我们去探索...」</i><br><i>「不想吃就直说。」</i>",
         "Icon": "401022.png",
         "Pic": "401022.png",
         "Src": [
@@ -2132,9 +2132,9 @@ var _item = {
     "401023": {
         "_id": 401023,
         "Rarity": 2,
-        "Name": "Mr. Herring's Lemon Tart",
-        "Desc": "Increase DEF of all allies by 25% in the next battle.",
-        "Story": "A sweet and tangy dessert made of lemon juice and red caviar.<br>The original recipe included a herring, which emitted a pungent odor disliked by the public. The negative feedback resulted in the current version containing only red caviar.<br><br><i>\"They never said it was a canned herring!\"</i>",
+        "Name": "「鲱鱼先生」柠檬挞",
+        "Desc": "使用后我方全体在下次战斗中防御力提高25%。",
+        "Story": "由柠檬汁和红鱼子制成的甜品，酸甜可口。<br>该产品在历史上曾确实夹有一条鲱鱼——其气味广受大众唾弃，被骂成了如今只有鱼子的版本。<br><br><i>「他们可没说这是罐头里的鲱鱼！」</i>",
         "Icon": "401023.png",
         "Pic": "401023.png",
         "Src": [
@@ -2147,148 +2147,148 @@ var _item = {
 
 var _tut = {
     "8147": {
-        "Name": "Gameplay Rules",
+        "Name": "玩法规则",
         "Tuts": [
             {
-                "Desc": "The stage contains action value timers. The corresponding action values will be deducted after allies and enemies take action.",
+                "Desc": "关卡中设有行动值计时器，在我方与敌方行动后，会扣除对应行动值。",
                 "Img": "TutorialPage_814701.png"
             },
             {
-                "Desc": "Stage finalization and score data are affected by 2 factors: The boss' @remaining HP percentage# and @remaining action value# after defeating the boss. If the boss is undefeated, only its @remaining HP percentage# is calculated.",
+                "Desc": "关卡结算的积分数据受两个因素影响：首领@剩余生命值百分比#，成功击败首领后的@剩余行动值#。如果未击败首领，只计算其@剩余生命值百分比#。",
                 "Img": "TutorialPage_814702.png"
             },
             {
-                "Desc": "The final score will be calculated based on the @total points scored# in the Node 1 and Node 2 battles.",
+                "Desc": "最终以节点一和节点二的战斗@积分总和#进行结算。",
                 "Img": "TutorialPage_814703.png"
             }
         ]
     },
     "8148": {
-        "Name": "Apocalyptic Shadow",
+        "Name": "末日幻影",
         "Tuts": [
             {
-                "Desc": "Apocalyptic Shadow is a series of @highly difficult challenge stages# that are @refreshed regularly#.",
+                "Desc": "末日幻影为@周期性更新#的一系列@高难度挑战关卡#。",
                 "Img": "TutorialPage_814801.png"
             },
             {
-                "Desc": "In Apocalyptic Shadow, Trailblazers must face materializations of the Finality and defeat @bosses# they have faced before.",
+                "Desc": "在「末日幻影」中，开拓者需要直视「终末」的投影，战胜曾经面对的@首领强敌#。",
                 "Img": "TutorialPage_814802.png"
             },
             {
-                "Desc": "These formidable foe materializations will have @slight differences# between them and regular Enemy Bosses. Trailblazers can check out the details by reading about the enemies' traits when the battle begins.",
+                "Desc": "这些强敌的投影，会与常规的首领敌人@存在一定差异#，开拓者可在战斗开始时阅读其特性了解详情。",
                 "Img": "TutorialPage_814803.png"
             }
         ]
     },
     "8149": {
-        "Name": "Quick Unlock",
+        "Name": "快速解锁",
         "Tuts": [
             {
-                "Desc": "@The highest Apocalyptic Shadow difficulty that you passed with 3-stars# will be recorded. Whenever a new period starts, the recorded difficulty and all prior difficulties will be immediately unlocked according to your past performance. No more than the @first 3 difficulties# can be immediately unlocked in this way.",
+                "Desc": "「末日幻影」的@最高3星通关#难度会被记录。后续任何一期开启后，会根据记录快速解锁对应的难度以及其全部前置难度。最多可快速解锁@前3个难度#。",
                 "Img": "TutorialPage_814901.png"
             },
             {
-                "Desc": "After performing quick unlock, you can directly challenge the highest difficulty that you passed with 3-stars. Once you have passed that difficulty with 3-stars, @all the previous difficulties will be immediately cleared with a 3-star rating, and all rewards from those difficulties will be delivered#.",
+                "Desc": "快速解锁后，可直接挑战记录中的最高3星通关难度，3星通关后，@视同3星通关全部前置难度，并获得前置难度的全部奖励#。",
                 "Img": "TutorialPage_814902.png"
             }
         ]
     },
     "8158": {
-        "Name": "Steadfast Safeguard",
+        "Name": "坚防守备",
         "Tuts": [
             {
-                "Desc": "When the Boss Mirage's @Weakness is not broken#, @greatly reduces# its DMG taken.",
+                "Desc": "首领幻影在@弱点被击破前#，受到的伤害@大幅降低#。",
                 "Img": "TutorialPage_815801.png"
             },
             {
-                "Desc": "After its @Weakness is broken#, additionally delays action and @greatly increases# its DMG taken.",
+                "Desc": "@弱点被击破后#，行动额外延后，受到的伤害@大幅提高#。",
                 "Img": "TutorialPage_815802.png"
             },
             {
-                "Desc": "Quickly @break# the Boss Mirage's Weakness to greatly increase the DMG dealt to it. This is the key to @earning higher challenge points#.",
+                "Desc": "尽快@击破#首领幻影的弱点，从而大幅提高对首领幻影的伤害，这是获得@更高挑战积分#的关键。",
                 "Img": "TutorialPage_815803.png"
             }
         ]
     },
     "9306": {
-        "Name": "Divergent Universe: Arithmetic Mapping",
+        "Name": "差分宇宙•数值映射",
         "Tuts": [
             {
-                "Desc": "Only in Divergent Universe: The Human Comedy will @character levels, Light Cone levels, Traces, and Relics# be enhanced when requirements are met.",
+                "Desc": "仅在「差分宇宙•人间喜剧」中，@角色的等级，光锥等级，行迹与遗器#会在满足条件的情况下得到强化。",
                 "Img": "TutorialPage_930601.png"
             },
             {
-                "Desc": "A character's level will be @raised to the highest level allowed in the player's current Equilibrium Level # if the character level is lower than that level.",
+                "Desc": "当角色等级低于当前均衡等级的角色等级上限时，会被@提升至当前均衡等级的角色等级上限#。",
                 "Img": "TutorialPage_930602.png"
             },
             {
-                "Desc": "A Light Cone's level will be @raised to the highest level allowed in the player's current Equilibrium Level# if the Light Cone's level is lower than that level and is equipped on a character. If a character is not equipped with Light Cones, a @temporary Light Cone adjusted to the current Equilibrium Level# will be automatically equipped.",
+                "Desc": "当角色携带光锥等级低于当前均衡等级的光锥等级上限时，会被@提升至当前均衡等级的光锥等级上限#。若角色未携带光锥，会自动携带@适配当前均衡等级的临时光锥#。",
                 "Img": "TutorialPage_930603.png"
             },
             {
-                "Desc": "When a character's unlocked Trace has not been activated, or the Trace level is lower than that required in the current Equilibrium Level, it will be @activated or raised to the Trace level adjusted to the current Equilibrium Level#.",
+                "Desc": "当角色已解锁的行迹未激活，或行迹等级低于当前均衡等级要求时，会被@激活行迹或提升至当前均衡等级适配的行迹等级#。",
                 "Img": "TutorialPage_930604.png"
             },
             {
-                "Desc": "When a character's equipped Relic level's total enhancement level is lower than that required in the current Equilibrium Level, the Relics will be @replaced with temporary Relics that have been adjusted to the current Equilibrium Level#.",
+                "Desc": "当角色装备的遗器总强化等级低于当前均衡等级要求时，遗器会被@替换为适配当前均衡等级的临时遗器#。",
                 "Img": "TutorialPage_930605.png"
             }
         ]
     },
     "9307": {
-        "Name": "Divergent Universe: Weighted Curio",
+        "Name": "差分宇宙•加权奇物",
         "Tuts": [
             {
-                "Desc": "Weighted Curios can @change a character's functional role#. Try reforming your team after getting one.",
+                "Desc": "加权奇物可以@改变角色的功能定位#，拿到后不妨试着重新编排队伍。",
                 "Img": "TutorialPage_930701.png"
             }
         ]
     },
     "9308": {
-        "Name": "Divergent Universe: Workbench of Creation",
+        "Name": "差分宇宙•造物调试台",
         "Tuts": [
             {
-                "Desc": "Each of Ruan Mei's creations in Workbench of Creation has a corresponding creation function.",
+                "Desc": "造物调试台中的每个阮梅造物对应一个造物功能。",
                 "Img": "TutorialPage_930808.png"
             },
             {
-                "Desc": "Includes Blessing Enhancement, Blessing Overwrite, Equation Overwrite, Curio Synthesis, Weighted Curio Overwrite and other functions.",
+                "Desc": "包含了祝福强化，祝福覆写，方程覆写，奇物合成，加权奇物覆写多种功能。",
                 "Img": "TutorialPage_930801.png"
             },
             {
-                "Desc": "In the same Workbench of Creation, you can use the functions of all of Ruan Mei's creations on the workbench.",
+                "Desc": "在同一造物调试台中，可以使用处于该调试台上的所有阮梅造物的功能。",
                 "Img": "TutorialPage_930809.png"
             }
         ]
     },
     "9309": {
-        "Name": "Divergent Universe: Periodic Calculus",
+        "Name": "差分宇宙•周期演算",
         "Tuts": [
             {
-                "Desc": "@Special gameplay content# will be updated weekly in Cyclical Extrapolations. First-time clearances every week will yield bonus rewards.",
+                "Desc": "周期演算中每周都会更新@特殊的玩法内容#，每周首次通关能获得额外奖励。",
                 "Img": "TutorialPage_930901.png"
             },
             {
-                "Desc": "Play Cyclical Extrapolations to earn @bonus Synchronicity Points rewards#. Weekly rewards are capped.",
+                "Desc": "游玩周期演算可以获得@额外的拟合值奖励#，每周有一定上限。",
                 "Img": "TutorialPage_930902.png"
             }
         ]
     },
     "9310": {
-        "Name": "Divergent Universe: Planar Ornament Extraction",
+        "Name": "差分宇宙•位面饰品提取",
         "Tuts": [
             {
-                "Desc": "You can directly select the boss enemy to challenge and Earn corresponding Planar Ornaments upon victory.",
+                "Desc": "可以直接选择首领进行挑战，战斗胜利后后可获得对应的位面饰品。",
                 "Img": "TutorialPage_931001.png"
             },
             {
-                "Desc": "Structural Content from when you cleared Divergent Universe can be saved for quick challenges using the same Structure Content in the future.",
+                "Desc": "通关差分宇宙时的构筑内容可以保存下来，以相同的构筑内容进行快速挑战。",
                 "Img": "TutorialPage_931002.png"
             }
         ]
     },
     "9311": {
-        "Name": "Divergent Universe: Trait",
+        "Name": "差分宇宙•特性",
         "Tuts": [
             {
                 "Desc": "",
@@ -2297,443 +2297,443 @@ var _tut = {
         ]
     },
     "9312": {
-        "Name": "Divergent Universe: Excessive Conversion",
+        "Name": "差分宇宙•过量转化",
         "Tuts": [
             {
-                "Desc": "In Divergent Universe, after defeating the Boss Enemy, enter the @Excessive Conversion# challenge.",
+                "Desc": "在「差分宇宙」中，成功击败首领敌人后将进入@「过量转化」#挑战。",
                 "Img": "TutorialPage_931201.png"
             },
             {
-                "Desc": "During Excessive Conversion, @reduce the enemy's HP# to obtain @Conversion Data#.",
+                "Desc": "在「过量转化」挑战中，@削减敌方生命值#可以获得@转化数据#。",
                 "Img": "TutorialPage_931202.png"
             },
             {
-                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete,the better the rewards.",
+                "Desc": "达成挑战目标可获取@战利品宝箱#。达成目标越多，奖励越丰厚。",
                 "Img": "TutorialPage_931203.png"
             },
             {
-                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, you will still be considered as winning the battle, but you will not receive any rewards.",
+                "Desc": "在过量挑战中被敌方击败，依然视为战斗胜利，但无法获得奖励。",
                 "Img": "TutorialPage_931204.png"
             }
         ]
     },
     "9313": {
-        "Name": "Divergent Universe: Collections",
+        "Name": "差分宇宙•藏品",
         "Tuts": [
             {
-                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and lay out @collections#.",
+                "Desc": "晖长石号上存在数个藏品展示区域，可以用于预览和布设@藏品#。",
                 "Img": "TutorialPage_931101.png"
             },
             {
-                "Desc": "Receive @collections# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#.",
+                "Desc": "在@「差分宇宙」#、@「模拟宇宙·寰宇蝗灾」#和@「模拟宇宙·黄金与机械」#中完成特定挑战后，可获得@藏品#。",
                 "Img": "TutorialPage_931101.png"
             },
             {
-                "Desc": "Collections placed in the collection display areas can provide @buffs# for challenges in Divergent Universe.",
+                "Desc": "布设在藏品展示区域上的藏品，能为「差分宇宙」中的挑战提供@增益#。",
                 "Img": "TutorialPage_931101.png"
             }
         ]
     },
     "9314": {
-        "Name": "Divergent Universe: Artworks",
+        "Name": "差分宇宙•画作",
         "Tuts": [
             {
-                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and lay out @artworks#.",
+                "Desc": "晖长石号上存在数个画作展示区域，可以用于预览和布设@画作#。",
                 "Img": "TutorialPage_931101.png"
             },
             {
-                "Desc": "Receive @artworks# after completing special challenges in @Divergent Universe#, @Simulated Universe: Swarm Disaster#, and @Simulated Universe: Gold and Gears#.",
+                "Desc": "在@「差分宇宙」#、@「模拟宇宙·寰宇蝗灾」#和@「模拟宇宙·黄金与机械」#中完成特定挑战后，可获得@画作#。",
                 "Img": "TutorialPage_931101.png"
             }
         ]
     },
     "9315": {
-        "Name": "Divergent Universe: Overwriting Equations",
+        "Name": "差分宇宙•方程覆写",
         "Tuts": [
             {
-                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Equations.",
+                "Desc": "造物调试台的功能之一，消耗宇宙碎片置换已有方程。",
                 "Img": "TutorialPage_931501.png"
             },
             {
-                "Desc": "Each overwrite will select 1 of 3 random Equations and overwrite the selected Equation.",
+                "Desc": "每次覆写将从3个随机方程中选取1个，覆写选中的方程。",
                 "Img": "TutorialPage_931502.png"
             },
             {
-                "Desc": "The number of Cosmic Fragments required to overwrite an Equation increases with the number of overwrites. There is a limit to the number of Equations that can be overwritten for each Workbench of Creation.",
+                "Desc": "覆写方程所需的宇宙碎片数量随覆写次数上升。每个造物调试台的方程覆写次数存在上限。",
                 "Img": "TutorialPage_931503.png"
             }
         ]
     },
     "9316": {
-        "Name": "Divergent Universe: Overwriting Blessings",
+        "Name": "差分宇宙•祝福覆写",
         "Tuts": [
             {
-                "Desc": "One of the functions of the Workbench of Creation: Expends Cosmic Fragments to swap current Blessings.",
+                "Desc": "造物调试台的功能之一，消耗宇宙碎片置换已有的祝福。",
                 "Img": "TutorialPage_931601.png"
             },
             {
-                "Desc": "Each overwrite will select 1 of 3 random Blessings and overwrite the selected Blessing.",
+                "Desc": "每次覆写将从3个随机祝福中选取1个，覆写选中的祝福。",
                 "Img": "TutorialPage_931602.png"
             },
             {
-                "Desc": "Cosmic Fragments required to overwrite Blessings increase with overwriting attempts.",
+                "Desc": "覆写祝福所需的宇宙碎片数量随覆写次数上升。",
                 "Img": "TutorialPage_931603.png"
             }
         ]
     },
     "9317": {
-        "Name": "Divergent Universe: Enhancing Blessings",
+        "Name": "差分宇宙•祝福强化",
         "Tuts": [
             {
-                "Desc": "One of the functions of the Workbench of Creation. Expend the Workbench of Creation's Energy to enhance Blessings.",
+                "Desc": "造物调试台的功能之一，消耗造物调试台的热量强化祝福。",
                 "Img": "TutorialPage_931701.png"
             },
             {
-                "Desc": "Each Workbench of Creation has a certain amount of initial Energy, which can be expended to enhance Blessings.",
+                "Desc": "每个造物调试台，初始具有一定数量的热量。可消耗热量进行祝福强化。",
                 "Img": "TutorialPage_931702.png"
             },
             {
-                "Desc": "The higher the Blessing grade, the more Energy required to enhance it.",
+                "Desc": "祝福的品质越高，强化所需的热量越多。",
                 "Img": "TutorialPage_931703.png"
             }
         ]
     },
     "9318": {
-        "Name": "Divergent Universe: Synthesizing Curios",
+        "Name": "差分宇宙•奇物合成",
         "Tuts": [
             {
-                "Desc": "One of the functions of the Workbench of Creation: Synthesizes 2 Curios of the same quality.",
+                "Desc": "造物调试台的功能之一，使用2个相同品质的奇物进行合成。",
                 "Img": "TutorialPage_931801.png"
             },
             {
-                "Desc": "Every synthesis will randomly select 1 out of 3 random Curios of higher quality. Obtain up to 3-star Curios.",
+                "Desc": "每次合成将从3个随机更高品质的随机奇物中选取1个获得。最高获得3星奇物。",
                 "Img": "TutorialPage_931802.png"
             },
             {
-                "Desc": "Negative Curios cannot be used for Curio synthesis. There is a limit to the number of Curios that can be synthesized on each Workbench of Creation.",
+                "Desc": "无法使用负面奇物进行奇物合成。每个造物调试台的奇物合成次数存在上限。",
                 "Img": "TutorialPage_931803.png"
             }
         ]
     },
     "9319": {
-        "Name": "Divergent Universe: Overwriting Weighted Curios",
+        "Name": "差分宇宙•加权奇物覆写",
         "Tuts": [
             {
-                "Desc": "One of the functions of the Workbench of Creation: Replaces existing Weighted Curios.",
+                "Desc": "造物调试台的功能之一，能置换已有加权奇物。",
                 "Img": "TutorialPage_931901.png"
             },
             {
-                "Desc": "Each overwrite will select 1 of 3 random Weighted Curios and overwrite the selected Weighted Curio.",
+                "Desc": "每次覆写将从3个随机加权奇物中选取1个，覆写选中的加权奇物。",
                 "Img": "TutorialPage_931902.png"
             },
             {
-                "Desc": "Overwriting Weighted Curios does not expend Cosmic Fragments. There is a limit to the number of Weighted Curios that can be overwritten for each Workbench of Creation.",
+                "Desc": "覆写加权奇物不消耗宇宙碎片。每个造物调试台的加权奇物覆写次数存在上限。",
                 "Img": "TutorialPage_931903.png"
             }
         ]
     },
     "9320": {
-        "Name": "Divergent Universe: Trait",
+        "Name": "差分宇宙•特性",
         "Tuts": [
             {
-                "Desc": "In Divergent Universe, activate @Inspiration Circuits# to unlock @Path Traits#.",
+                "Desc": "「差分宇宙」中，通过激活@灵感回路#可解锁@命途特性#。",
                 "Img": "TutorialPage_932001.png"
             },
             {
-                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait",
+                "Desc": "获得任意含有@「关键词」#的@祝福#或@方程#即可激活对应特性。",
                 "Img": "TutorialPage_932002.png"
             },
             {
-                "Desc": "Every @Path# has 1 corresponding @Trait#. Check the Trait effects and activation conditions in the menu.",
+                "Desc": "每个@命途#具有1个对应@特性#，特性的效果和激活情况可在菜单栏中查看。",
                 "Img": "TutorialPage_932003.png"
             }
         ]
     },
     "8110": {
-        "Name": "Cosmodyssey",
+        "Name": "银河强手棋",
         "Tuts": [
             {
-                "Desc": "In Cosmodyssey, you need to @roll dice# to advance on the map. Trailblazers can obtain @Trailblaze Funds# through a variety of game modes.",
+                "Desc": "在「银河强手棋」中，需要@投掷骰子#在地图中前进。开拓者可在多种玩法中获取@开拓券#。",
                 "Img": "TutorialPage_811001.png"
             },
             {
-                "Desc": "Trailblazers can contribute their @Trailblaze Funds# to Pom-Pom. The more @funds# they contribute, the more @personal rewards# they unlock.<br>Contributions from all Trailblazers will gradually unlock Cosmic Contribution rewards.",
+                "Desc": "开拓者可将自己的@开拓券#贡献给帕姆，贡献的@开拓券#越多，解锁的@个人奖励#越多。<br>全体开拓者的贡献，将逐步解锁全银河贡献奖励。",
                 "Img": "TutorialPage_811003.png"
             }
         ]
     },
     "8100": {
-        "Name": "Tides of War: Gameplay Details",
+        "Name": "战意狂潮•玩法说明",
         "Tuts": [
             {
-                "Desc": "Accumulating @Grit Value# during battle can elevate your @Grit Phase#.<br>When entering @\"Grit Phase 4: Power Awoken\"#, you can obtain powerful stage buffs and significantly improve your combat effectiveness.",
+                "Desc": "在战斗中积累@「战意值」#，可提升@「战意阶段」#。<br>进入@「战意阶段4：力量觉醒」阶段时#，可获取强大的关卡增益，显著提升作战效率。",
                 "Img": "TutorialPage_810001.png"
             },
             {
-                "Desc": "There are a total of @4# Grit Phases. With each higher phase you reach, you can additionally unlock 1 @Support Function# and obtain powerful stage buffs.<br>Before entering combat, you can choose to add different Support Functions for each stage.",
+                "Desc": "「战意阶段」共有@4#个阶段。每提升至更高阶段，便可额外激活1项@「辅助功能」#，获取强大的关卡增益。<br>在进入战斗前，每个关卡均可选择添加不同的「辅助功能」。",
                 "Img": "TutorialPage_810002.png"
             },
             {
-                "Desc": "Every time a character @takes action# in combat, Grit Value will be accumulated.<br>Every stage will have unique @Grit Mechanics#, and triggering them will greatly increase Grit Value, thus allowing you to quickly elevate your Grit Phase.",
+                "Desc": "在战斗中，角色的每次@行动#都会积累「战意值」。<br>每个关卡均设有独特的@「战意机制」#，触发「战意机制」可大幅增加「战意值」，迅速提升「战意阶段」。",
                 "Img": "TutorialPage_810003.png"
             }
         ]
     },
     "8101": {
-        "Name": "Overflowing Wounds: Gameplay Details",
+        "Name": "溢伤串流•玩法说明",
         "Tuts": [
             {
-                "Desc": "Select a non-boss enemy with @low HP# and use @single-target DMG# ability on it.<br>After defeating the enemy, deals single-target DMG with @huge multipliers# to the @boss# based on the @Overflow DMG# dealt to the defeated unit.",
+                "Desc": "选择非首领敌人中@生命值较低#的敌人，对其使用@单体输出#技能。<br>消灭敌人后，将根据本次攻击造成的@溢出伤害#，对敌方@首领#造成@高额倍率#的单体伤害。",
                 "Img": "TutorialPage_810101.png"
             },
             {
-                "Desc": "During \"Grit Phase 4: Power Awoken\", non-boss enemies will have their HP drastically reduced after entering battle.<br>Attention: The boss's HP for this current stage is extremely high. You can use the @Overflow DMG# dealt when defeating @non-boss enemies# to deal high amounts of DMG to the boss.",
+                "Desc": "在「战意阶段4：力量觉醒」期间，非首领敌人在进入战斗后，生命值将大幅降低。<br>注意：本关敌方首领生命值极高，可利用消灭@非首领敌人#造成的@溢出伤害#，对敌方首领造成高额伤害。",
                 "Img": "TutorialPage_810102.png"
             }
         ]
     },
     "8102": {
-        "Name": "Overflowing Wounds: Gameplay Details",
+        "Name": "溢伤串流•玩法说明",
         "Tuts": [
             {
-                "Desc": "Use @AoE# abilities to attack enemies.<br>After defeating a non-boss enemy, deals DMG with huge multipliers to the @boss# based on the @Overflow DMG# dealt in this attack.",
+                "Desc": "使用@群体输出#技能攻击敌人。<br>在消灭非首领敌人后，将根据本次攻击造成的@溢出伤害#，对敌方@首领#造成高额倍率伤害。",
                 "Img": "TutorialPage_810201.png"
             },
             {
-                "Desc": "During \"Grit Phase 4: Power Awoken\", non-boss enemies will have their HP drastically reduced after entering battle.<br>Attention: The boss's HP for this current stage is extremely high. You can use the @Overflow DMG# dealt when defeating @non-boss enemies# to deal high amounts of DMG to the boss.",
+                "Desc": "在「战意阶段4：力量觉醒」期间，非首领敌人在进入战斗后，生命值将大幅降低。<br>注意：本关敌方首领生命值极高，可利用消灭@非首领敌人#造成的@溢出伤害#，对敌方首领造成高额伤害。",
                 "Img": "TutorialPage_810202.png"
             }
         ]
     },
     "8103": {
-        "Name": "Perpetual Exploit: Gameplay Details",
+        "Name": "无尽行动•玩法说明",
         "Tuts": [
             {
-                "Desc": "Do your best to make the @same character# perform consecutive actions.<br>You will accumulate a large amount of Grit Value after the same character performs @consecutive actions#",
+                "Desc": "请尽可能多地让我方@相同角色#连续行动。<br>相同角色在@连续行动#后，可积累大量「战意值」。",
                 "Img": "TutorialPage_810301.png"
             },
             {
-                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @100%#.<br>You can use Ultimates to make the same character act consecutively.",
+                "Desc": "角色在施放@终结技#后，行动提前@100%#。<br>可利用终结技使相同角色连续行动。",
                 "Img": "TutorialPage_810301.png"
             }
         ]
     },
     "8104": {
-        "Name": "Perpetual Exploit: Gameplay Details",
+        "Name": "无尽行动•玩法说明",
         "Tuts": [
             {
-                "Desc": "After any ally performs @consecutive actions#, a large amount of Grit Value can be obtained.<br>Defeating enemies or @stopping enemy actions# are all viable means to have allies continue to take action.",
+                "Desc": "任意我方目标在@连续行动#后，可积累大量「战意值」。<br>消灭敌人或@阻止敌方行动#，均可维持我方角色行动。",
                 "Img": "TutorialPage_810401.png"
             },
             {
-                "Desc": "After characters cast their @Ultimates#, their actions are Advanced Forward by @100%#.<br>You can use Ultimates to make the same character act consecutively.",
+                "Desc": "角色在施放@终结技#后，行动提前@100%#。<br>可利用终结技使相同角色连续行动。",
                 "Img": "TutorialPage_810401.png"
             }
         ]
     },
     "8105": {
-        "Name": "Trotter Effect: Gameplay Details",
+        "Name": "扑满效应•玩法说明",
         "Tuts": [
             {
-                "Desc": "Defeat the @Trotters# in this stage to obtain a large amount of Grit Value.<br>You need to defeat the Trotter before it escapes.",
+                "Desc": "在本关内消灭@扑满#，可积累大量「战意值」。<br>需要在扑满逃跑前尽快消灭扑满。",
                 "Img": "TutorialPage_810501.png"
             },
             {
-                "Desc": "Every @Trotter# defeated will inflict all enemies with the @Vulnerability debuff#.<br>Make good use of the debuffs applied by defeating Trotters to quickly take down the boss during \"Grit Phase 4: Power Awoken\".",
+                "Desc": "每消灭一只@扑满#，该扑满将为敌方全体附加@负面状态：易伤#。<br>在「战意阶段4：力量觉醒」期间，利用消灭扑满后获取的负面增益，尽快击杀首领。",
                 "Img": "TutorialPage_810502.png"
             }
         ]
     },
     "8106": {
-        "Name": "Trotter Effect: Gameplay Details",
+        "Name": "扑满效应•玩法说明",
         "Tuts": [
             {
-                "Desc": "Defeat the @Trotters# in this stage to obtain a large amount of Grit Value.<br>You need to defeat the Trotter before it escapes.",
+                "Desc": "在本关内消灭@扑满#，可积累大量「战意值」。<br>需要在扑满逃跑前尽快消灭扑满。",
                 "Img": "TutorialPage_810501.png"
             },
             {
-                "Desc": "Every @Trotter# defeated will inflict all enemies with random @DoTs#.<br>Make good use of the DoTs applied by defeating Trotters to quickly take down the boss during \"Grit Phase 4: Power Awoken\".",
+                "Desc": "每消灭一只@扑满#，该扑满将为敌方全体附加随机@持续伤害#。<br>在「战意阶段4：力量觉醒」期间，利用消灭扑满后为敌方附加的持续伤害，尽快消灭首领。",
                 "Img": "TutorialPage_810502.png"
             }
         ]
     },
     "8107": {
-        "Name": "Perilous Threshold: Gameplay Details",
+        "Name": "生死边缘•玩法说明",
         "Tuts": [
             {
-                "Desc": "Grit Value accumulates when allies' HP @increases# or @decreases#.",
+                "Desc": "当我方角色的生命值@提升#或@降低#时，将积累「战意值」。",
                 "Img": "TutorialPage_810701.png"
             },
             {
-                "Desc": "During \"Grit Phase 4: Power Awoken\", every @1500# of HP increase or decrease grants 1 stack of buffs, up to 99 stacks.",
+                "Desc": "在「战意阶段4：力量觉醒」期间，生命值每提升或降低@1500#点，可获得1层增益，上限为99层。",
                 "Img": "TutorialPage_810702.png"
             }
         ]
     },
     "8108": {
-        "Name": "Weakness Assault: Gameplay Details",
+        "Name": "弱点突袭•玩法说明",
         "Tuts": [
             {
-                "Desc": "Break the enemy's @Weakness# or attack @Weakness Broken# enemies to accumulate Grit Value.",
+                "Desc": "击破敌人的@弱点#或攻击处于@弱点击破#状态的敌人，均可积累「战意值」。",
                 "Img": "TutorialPage_810801.png"
             },
             {
-                "Desc": "Weakness Breaking @non-boss enemies# can remove the boss's @Weakness Protection#.<br>During \"Grit Phase 4: Power Awoken\", the enemy Boss will not have Weakness Protection. Attacking enemies in the @Weakness Broken state# will provide immense buffs.",
+                "Desc": "击破@非首领敌人#的弱点，可解除敌方首领的@弱点保护#。<br>在「战意阶段4：力量觉醒」期间，敌方首领无弱点保护，攻击处于@弱点击破状态#的敌人将获得大幅增益。",
                 "Img": "TutorialPage_810802.png"
             }
         ]
     },
     "8109": {
-        "Name": "Weakness Assault: Gameplay Details",
+        "Name": "弱点突袭•玩法说明",
         "Tuts": [
             {
-                "Desc": "Break the enemy's @Weakness# or attack @Weakness Broken# enemies to accumulate Grit Value.",
+                "Desc": "击破敌人的@弱点#或攻击处于@弱点击破#状态的敌人，均可积累「战意值」。",
                 "Img": "TutorialPage_810801.png"
             },
             {
-                "Desc": "Breaking an enemy's Weakness can inflict @Toughness reduction# on all enemies.<br>During \"Grit Phase 4: Power Awoken\", the enemy Boss will not have Weakness Protection. Attacking enemies in the @Weakness Broken state# will provide immense buffs.",
+                "Desc": "击破敌人弱点，可对敌方全体造成@韧性削减#。<br>在「战意阶段4：力量觉醒」中，敌方首领无弱点保护，攻击处于@弱点击破状态#的敌人将获得大幅增益。",
                 "Img": "TutorialPage_810902.png"
             }
         ]
     },
     "8111": {
-        "Name": "Supreme Leader: Gameplay Details",
+        "Name": "独尊一魁•玩法说明",
         "Tuts": [
             {
-                "Desc": "When @the ally positioned first# in the Team Lineup uses their @Ultimate#, accumulates Grit Value.",
+                "Desc": "我方编队中的@第一位角色#释放@终结技#时，可积累「战意值」。",
                 "Img": "TutorialPage_811101.png"
             },
             {
-                "Desc": "After @the ally positioned second# in the Team Lineup uses their Ultimate, @regenerates Energy# for the ally positioned first, and increases their next attack's DMG.",
+                "Desc": "我方编队中@第二位角色#释放终结技后为第一位角色@充能#，并使其下次攻击伤害提高。",
                 "Img": "TutorialPage_811102.png"
             }
         ]
     },
     "8112": {
-        "Name": "Supreme Leader: Gameplay Details",
+        "Name": "独尊一魁•玩法说明",
         "Tuts": [
             {
-                "Desc": "When @the ally positioned first# in the Team Lineup uses their @Ultimate#, accumulates Grit Value.",
+                "Desc": "我方编队中的@第一位角色#释放@终结技#时，可积累「战意值」。",
                 "Img": "TutorialPage_811101.png"
             },
             {
-                "Desc": "The ally positioned first in the Team Lineup @gains Energy# when @other allies# use their Ultimates, and there is a chance that the ally positioned first will have their next attack's DMG increased.",
+                "Desc": "我方编队中第一位角色会在@其他角色#释放终结技时获得@充能#，并有概率使自身下次攻击伤害提高。",
                 "Img": "TutorialPage_811202.png"
             }
         ]
     },
     "8140": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "Defeat as many enemies as possible to raise your team's level within the allotted Cycles.<br>After your Team Level goes up, you'll be able to choose one of the randomly drawn weapons or Accessories.",
+                "Desc": "在有限轮次内击败尽可能多的敌人，努力提升队伍等级。<br>队伍等级提升后，可以从随机出现的武器或配饰中进行一次选择。",
                 "Img": "TutorialPage_814001.png"
             },
             {
-                "Desc": "Remember to prioritize weapon upgrades and find the corresponding resonant accessory.<br>After obtaining a Lv. 8 weapon and its corresponding resonant accessory, you can then select to ascend it to an impressive Legendary Weapon.",
+                "Desc": "记得要优先给武器升级，并寻找到对应的共鸣配饰。<br>获得8级武器以及对应的共鸣配饰后，就可以在后续升级时进阶为厉害的传说武器。",
                 "Img": "TutorialPage_814002.png"
             },
             {
-                "Desc": "Having accessories with the corresponding stats or trait boosts will enhance a weapon's effectiveness.",
+                "Desc": "拥有对应属性或特性加成的配饰，可以强化武器的效果。",
                 "Img": "TutorialPage_814003.png"
             },
             {
-                "Desc": "Make reasonable Weapon-Accessory combinations to obtain stronger combo effects.",
+                "Desc": "合理搭配不同的武器组合以及配饰，可以获得更强力的组合效果。",
                 "Img": "TutorialPage_814004.png"
             }
         ]
     },
     "8141": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "This Stage's Initial Weapon: @Everyone For Me#<br>\"Everyone For Me\" attacks based on a fixed SPD, launching Flame Rounds at random enemies.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Desc": "本关初始武器：@人人为我#<br>【人人为我】以固定速度施放攻击，对随机敌人发射【火焰弹】。<br>优先提升初始@武器等级#，获得其@共鸣配饰#，进阶@传说武器#！",
                 "Img": "TutorialPage_814101.png"
             },
             {
-                "Desc": "Recommended Weapon Combo:<br>Summon-Type: Everyone For Me, Scoundrel's Kindness, Icy Fire Extinguisher, and Storm Gale Hammer<br>Related Accessory: Me For Everyone (Increases SPD of Summon Weapons) and Icefire Talisman (Increases Fire and Ice DMG)",
+                "Desc": "武器组合推荐<br>召唤特性：人人为我、卑劣者的善心、寒霜灭火器、疾风巨锤<br>相关配饰：我为人人（召唤武器速度提升）、冰火令符（冰火属性伤害提升）",
                 "Img": "TutorialPage_814102.png"
             }
         ]
     },
     "8142": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "This Stage's Initial Weapon: @Thunderbolt Thorns#<br>Applies Thunderbolt Thorns to an enemy target. When the target's turn starts, unleashes Thundershock that deals @DoT#. When the target gets defeated, transfers it to another enemy target.<br>Prioritize the upgrade of initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Desc": "本关初始武器：@雷电荆棘#<br>对一个敌方目标施加【雷电荆棘】，在目标回合开始时发射造成@持续伤害#的雷击，并在目标死亡时转移给另一个敌方目标。<br>优先提升初始@武器等级#，获得其@共鸣配饰#，进阶@传说武器#！",
                 "Img": "TutorialPage_814201.png"
             },
             {
-                "Desc": "Recommended Weapon Combo:<br>Wind and Lightning-Type: Thunderbolt Thorns, Storm Gale Hammer, and Ranger's Longbow<br>Triggered by Defeating Enemy Targets: Storm Gale Hammer and Sweet Slumber<br>Related Accessory: Lightning Storm Shackles (Increases Wind and Lightning DMG)",
+                "Desc": "武器组合推荐<br>风雷属性：雷电荆棘、疾风巨锤、游侠长弓<br>消灭敌方目标后触发：疾风巨锤、甜美的沉眠<br>相关配饰：飓霆拷链（风雷属性伤害提升）",
                 "Img": "TutorialPage_814202.png"
             }
         ]
     },
     "8143": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "This Stage's Initial Weapon: @Sweet Slumber#<br>When an ally or weapon defeats an enemy target, Sweet Slumber triggers AoE detonation, dealing Quantum DMG to adjacent enemy targets.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Desc": "本关初始武器：@甜美的沉眠#<br>我方角色或武器消灭敌方目标时，【甜美的沉眠】发生范围爆炸，对其相邻敌方目标造成量子属性伤害。<br>优先提升初始@武器等级#，获得其@共鸣配饰#，进阶@传说武器#！",
                 "Img": "TutorialPage_814301.png"
             },
             {
-                "Desc": "Recommended Weapon Combo:<br>Upon defeating enemy targets with single-target attacks, triggers the following: Sweet Slumber, Storm Gale Hammer, Rainbow Bat<br>Quantum, Imaginary, and Physical-Type: Sweet Slumber, Lucky Roulette",
+                "Desc": "武器组合推荐<br>单体攻击消灭敌方目标后触发：甜美的沉眠、疾风巨锤、彩虹球棒<br>量子、虚数、物理属性：甜美的沉眠、幸运轮盘",
                 "Img": "TutorialPage_814302.png"
             }
         ]
     },
     "8144": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "This Stage's Initial Weapon: @Frosty Flying Sword#<br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Desc": "本关初始武器：@寒冰飞剑#<br>我方连续行动超过3次时，【寒冰飞剑】在敌方行动前对随机敌方目标施放多把飞剑，飞剑数量根据连续行动次数提高。<br>优先提升初始@武器等级#，获得其@共鸣配饰#，进阶@传说武器#！",
                 "Img": "TutorialPage_814501.png"
             },
             {
-                "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, Scoundrel's Kindness, and Icy Fire Extinguisher",
+                "Desc": "武器组合推荐<br>行动时触发：纯美的祝祷、游侠长弓、彩虹球棒、筑城之志<br>冰火属性：人人为我、卑劣者的善心、寒霜灭火器",
                 "Img": "TutorialPage_814502.png"
             }
         ]
     },
     "8145": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "This Stage's Initial Weapon: @Frosty Flying Sword#<br>When allies act over 3 times consecutively, Frosty Flying Sword will launch multiple flying swords at random enemy targets. The number of swords increases with more consecutive actions taken.<br>Prioritize the upgrade of the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Desc": "本关初始武器：@寒冰飞剑#<br>我方连续行动超过3次时，【寒冰飞剑】在敌方行动前对随机敌方目标施放多把飞剑，飞剑数量根据连续行动次数提高。<br>优先提升初始@武器等级#，获得其@共鸣配饰#，进阶@传说武器#！",
                 "Img": "TutorialPage_814501.png"
             },
             {
-                "Desc": "Recommended Weapon Combo:<br>Action Triggered Weapon: Prayers of Beauty, Ranger's Longbow, Rainbow Bat, and Will of Architects<br>Frost and Fire-Type: Everyone For Me, Scoundrel's Kindness, and Icy Fire Extinguisher",
+                "Desc": "武器组合推荐<br>行动时触发：纯美的祝祷、游侠长弓、彩虹球棒、筑城之志<br>冰火属性：人人为我、卑劣者的善心、寒霜灭火器",
                 "Img": "TutorialPage_814502.png"
             }
         ]
     },
     "8146": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "This Stage's Initial Weapon: @Nihility's Warning#<br>There is a chance of inflicting Chagrined when an ally hits an enemy. Enemies will also succumb to Chagrined when they become afflicted by other debuffs. When Chagrined reaches a certain number of stacks, Nihility's Warning will unleash Quantum Dagger at the target and clear the Chagrined stacks.<br>Prioritize upgrading the initial @weapon level# and obtain their @resonant accessories# to ascend your weapon to a @legendary weapon#!",
+                "Desc": "本关初始武器：@虚无的预警#<br>我方角色击中敌人时有概率使其陷入【挫败】。敌人陷入其他负面状态时也会陷入【挫败】状态。【挫败】达到一定层数时，【虚无的预警】对其施放【量子飞刃】并清空【挫败】层数。<br>优先提升初始@武器等级#，获得其@共鸣配饰#，进阶@传说武器#！",
                 "Img": "TutorialPage_814601.png"
             },
             {
-                "Desc": "Recommended Weapon Combo:<br>Debuff State: Nihility's Warning and Icy Fire Extinguisher<br>Triggered By Ultimate: Prayers of Beauty and Ranger's Longbow",
+                "Desc": "武器组合推荐<br>负面状态：虚无的预警、寒霜灭火器<br>施放终结技时触发：纯美的祝祷、游侠长弓",
                 "Img": "TutorialPage_814602.png"
             }
         ]
     },
     "8122": {
-        "Name": "Film Editing Gameplay Details",
+        "Name": "影片剪辑玩法说明",
         "Tuts": [
             {
-                "Desc": "Every chapter needs to pass Internal Screening before they are released, and different films have different @Emotion Targets#",
+                "Desc": "每个章节上映前都要通过内部试映，不同的影片有不同的@情绪目标#",
                 "Img": "TutorialPage_812201.png"
             },
             {
-                "Desc": "Place @Time Dice# in the Story Snippets to @affect the film's emotion#",
+                "Desc": "将@时间骰子#放入情节片段可以@影响影片情绪#",
                 "Img": "TutorialPage_812202.png"
             },
             {
-                "Desc": "Different colored Story Snippets will cause different Audience Emotions to change, resulting in varied effects",
+                "Desc": "不同颜色的情节片段会使不同的观众情绪发生变化，产生不同的效果",
                 "Img": "TutorialPage_812203.png"
             }
         ]
@@ -2742,11 +2742,11 @@ var _tut = {
         "Name": "",
         "Tuts": [
             {
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Desc": "「折纸小鸟对对碰」是一款@三消对战游戏#，您需要在@规定步数内#进行消除，提升小鸟的@战斗力#。",
                 "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Desc": "回合结束时，系统将根据@战斗力差值#结算伤害。<br>若对方@血量归零#，您将获得胜利。",
                 "Img": "TutorialPage_813602.png"
             },
             {
@@ -2754,11 +2754,11 @@ var _tut = {
                 "Img": "TutorialPage_813603.png"
             },
             {
-                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Desc": "使@三颗以上同色水果#相连，则可生成相应@炸弹#。",
                 "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Desc": "消除@特定水果#可为小鸟充能，@能量充满#后，小鸟将释放强力战技辅助消除。",
                 "Img": "TutorialPage_813605.png"
             }
         ]
@@ -2809,177 +2809,177 @@ var _tut = {
         ]
     },
     "8136": {
-        "Name": "Origami Bird Clash",
+        "Name": "折纸小鸟对对碰",
         "Tuts": [
             {
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Desc": "「折纸小鸟对对碰」是一款@三消对战游戏#，您需要在@规定步数内#进行消除，提升小鸟的@战斗力#。",
                 "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Desc": "回合结束时，系统将根据@战斗力差值#结算伤害。<br>若对方@血量归零#，您将获得胜利。",
                 "Img": "TutorialPage_813602.png"
             }
         ]
     },
     "8137": {
-        "Name": "Origami Bird Clash",
+        "Name": "折纸小鸟对对碰",
         "Tuts": [
             {
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Desc": "「折纸小鸟对对碰」是一款@三消对战游戏#，您需要在@规定步数内#进行消除，提升小鸟的@战斗力#。",
                 "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Desc": "回合结束时，系统将根据@战斗力差值#结算伤害。<br>若对方@血量归零#，您将获得胜利。",
                 "Img": "TutorialPage_813602.png"
             },
             {
-                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Desc": "使@三颗以上同色水果#相连，则可生成相应@炸弹#。",
                 "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Desc": "消除@特定水果#可为小鸟充能，@能量充满#后，小鸟将释放强力战技辅助消除。",
                 "Img": "TutorialPage_813605.png"
             }
         ]
     },
     "8138": {
-        "Name": "Multiplayer Mayhem Mode",
+        "Name": "联机乱斗模式",
         "Tuts": [
             {
-                "Desc": "In Multiplayer Mayhem mode, every match has @6# players participating. Players will @draw a remaining opponent# from each round to battle.",
+                "Desc": "联机乱斗模式中，每场共有@6名#玩家参与对局。玩家每回合将@从剩余对手中抽取一名#进行对战。",
                 "Img": "TutorialPage_813801.png"
             },
             {
-                "Desc": "Please clear within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!",
+                "Desc": "请在规定的@时间#与@步数#内进行消除，增强小鸟战斗力，尽量存活下来吧！",
                 "Img": "TutorialPage_813802.png"
             },
             {
-                "Desc": "At the start of each turn, all players' squares will have the @same field effect#.",
+                "Desc": "每个回合开始时，所有玩家的棋盘上会出现@相同场地效果#。",
                 "Img": "TutorialPage_813804.png"
             },
             {
-                "Desc": "When the player's HP is at 0, they will enter the @Near-Death# state. Taking @DMG again# will result in @defeat#.",
+                "Desc": "当玩家血量为0时，将进入@濒死#状态，再次@受到伤害#则会被@淘汰#。",
                 "Img": "TutorialPage_813803.png"
             }
         ]
     },
     "8139": {
-        "Name": "Origami Bird Clash",
+        "Name": "折纸小鸟对对碰",
         "Tuts": [
             {
-                "Desc": "Origami Bird Clash is a @Match Three battling game# where you have to match and clear fruits @within a certain number of moves# and increase the Origami Bird's @Combat Power#.",
+                "Desc": "「折纸小鸟对对碰」是一款@三消对战游戏#，您需要在@规定步数内#进行消除，提升小鸟的@战斗力#。",
                 "Img": "TutorialPage_813601.png"
             },
             {
-                "Desc": "At the end of the turn, the system will calculate damage based on the @Combat Power difference#.<br>If the opponent's @HP is reduced to 0#, you win.",
+                "Desc": "回合结束时，系统将根据@战斗力差值#结算伤害。<br>若对方@血量归零#，您将获得胜利。",
                 "Img": "TutorialPage_813602.png"
             },
             {
-                "Desc": "Match @3 or more fruits of the same color# to generate a corresponding @bomb#.",
+                "Desc": "使@三颗以上同色水果#相连，则可生成相应@炸弹#。",
                 "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Desc": "消除@特定水果#可为小鸟充能，@能量充满#后，小鸟将释放强力战技辅助消除。",
                 "Img": "TutorialPage_813605.png"
             }
         ]
     },
     "8150": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "When @breaking# an enemy's Weakness, @action is Advanced Forward by# 100% and 1 Skill Point is recovered.",
+                "Desc": "@击破#敌人弱点时，@行动提前#100%并恢复1个战技点。",
                 "Img": "TutorialPage_815001.png"
             },
             {
-                "Desc": "Tip: @Sequentially break# enemy Weaknesses for a chance to @take consecutive actions#.",
+                "Desc": "提示：@依次击破#敌人弱点，可获得@多次连续行动#机会。",
                 "Img": "TutorialPage_815002.png"
             }
         ]
     },
     "8151": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "All enemies in each wave @have Shared HP#.",
+                "Desc": "每个波次的所有敌人@共享生命值#。",
                 "Img": "TutorialPage_815101.png"
             },
             {
-                "Desc": "When enemies are @debuffed# or acting, they will receive 1 stack of @Ultimate Vulnerability#.<br>Focus your attacks on the enemy that has the @most Vulnerability stacks# to deal more DMG to all enemies.",
+                "Desc": "敌人在陷入@负面状态#时或行动时，均会获得1层@终结技易伤#。<br>集中攻击@易伤层数最高#的敌人，可对全体敌人造成更高伤害。",
                 "Img": "TutorialPage_815102.png"
             }
         ]
     },
     "8152": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "When the @Bundle# on the action bar takes action, @breaks# all enemy Weaknesses and greatly increases ally @ATK# until the effect ends.<br>When the @Bundle#'s effect is active, @go all out and# attack the enemy to deal more DMG!",
+                "Desc": "当行动条上的@【礼盒】#行动时，@击破#全部敌人弱点并大幅提高我方@攻击力#，持续至效果结束。<br>@【礼盒】#效果持续期间，@全力输出#攻击敌人，造成更高伤害！",
                 "Img": "TutorialPage_815202.png"
             },
             {
-                "Desc": "Every ally character's action will cause the @Bundle's action to Advance Forward# to receive the Bundle's buff more quickly.",
+                "Desc": "我方角色的每次行动均会使@【礼盒】的行动提前#，加速获得【礼盒】增益。",
                 "Img": "TutorialPage_815502.png"
             }
         ]
     },
     "8153": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "Enemy ATK is greatly increased. Their attacks deal @killing blows# to allies.",
+                "Desc": "敌人攻击力大幅提高，在攻击时将对我方造成@致命攻击#。",
                 "Img": "TutorialPage_815301.png"
             },
             {
-                "Desc": "When ally characters receive killing blows, they @will not# be downed, but regain 100% HP and 50% Energy.",
+                "Desc": "我方角色受到致命攻击时，@不会陷入#无法战斗状态，并恢复100%生命值和50%能量。",
                 "Img": "TutorialPage_815302.png"
             }
         ]
     },
     "8154": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "Initial Toughness of enemies is 50% of their Max Toughness.",
+                "Desc": "敌人初始的韧性值为其韧性上限的50%。",
                 "Img": "TutorialPage_815401.png"
             },
             {
-                "Desc": "When enemies take @Break DMG#, they are inflicted with 1 stack of @Vulnerability#.<br>Focus attacks on enemies with the most Vulnerability stacks to deal more @Break DMG#.",
+                "Desc": "敌人受到@击破伤害#时，获得1层@易伤#。<br>集中攻击易伤层数高的敌人，可造成更高@击破伤害#。",
                 "Img": "TutorialPage_815402.png"
             }
         ]
     },
     "8155": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "After an ally@character# @uses# 3 @Ultimates#, they will @use their Ultimate# once more.",
+                "Desc": "我方@单个角色#在@累积施放#3次@终结技#后，立即再次@激活终结技#。",
                 "Img": "TutorialPage_815501.png"
             }
         ]
     },
     "8156": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "After an ally character uses an @Ultimate# or @launches a follow-up attack#, corresponding @Starlight# stacks will be gained according to the number of targets hit, increasing @the team's DMG dealt#.",
+                "Desc": "我方角色在施放@终结技#或@追加攻击#后，将根据命中的目标数量获得相应的@【星光】#层数，从而提升@全体增伤#效果。",
                 "Img": "TutorialPage_815601.png"
             },
             {
-                "Desc": "For every 10 @Starlight# stacks gained, additionally increasing the @set amount of DMG# dealt to enemies. Damage increases with more @Starlight# stacks.",
+                "Desc": "每累积10层@【星光】#，将额外对敌人造成@固定伤害#，伤害量随@【星光】#层数增加而提高。",
                 "Img": "TutorialPage_815602.png"
             }
         ]
     },
     "8157": {
-        "Name": "Tutorial",
+        "Name": "玩法教学",
         "Tuts": [
             {
-                "Desc": "After ally characters attack enemies with their @Ultimates#, enemy @actions will be Advanced Forward# by 100%, and they will deal less DMG and be inflicted with various @DoT# effects.",
+                "Desc": "我方角色在施放@终结技#攻击敌人后，将使敌人的@行动提前#100%且攻击力降低，并为其附加多种@持续伤害#效果。",
                 "Img": "TutorialPage_815701.png"
             },
             {
-                "Desc": "After an enemy takes action, ally characters can @instantly use Ultimates# to attack the enemy. The enemy then @takes action again immediately# and receives a @DoT# effect.",
+                "Desc": "在敌人行动后，我方角色@立即施放终结技#攻击敌人，敌人将@立即再次行动#并受到@持续伤害#效果。",
                 "Img": "TutorialPage_815702.png"
             }
         ]

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120301": {
         "Pre": {
-            "Name": "Thorns of the Abyss",
+            "Name": "흑연의 가시",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @<b>#1[p]</b># of Luocha's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정한 단일 적에게 나찰 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120302": {
         "Pre": {
-            "Name": "Prayer of Abyss Flower",
+            "Name": "백화의 기원",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Restore",
-            "Desc": "After using his Skill, Luocha immediately restores the target ally's HP equal to @<b>#1[p]</b># of Luocha's ATK plus @<b>#2[f]</b>#. Meanwhile, Luocha gains 1 stack of Abyss Flower.<br>When any ally's HP percentage drops to <b>#3[p]</b> or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after <b>#4[f]</b> turn(s).",
+            "Type": "전투 스킬",
+            "Tag": "회복",
+            "Desc": "전투 스킬 발동 후 지정한 단일 아군의 HP를 즉시 나찰 공격력의 @<b>#1[p]</b>#+@<b>#2[f]</b>#만큼 회복시키고, 나찰은 [백화의 순간]을 1스택 획득한다.<br>임의의 단일 아군의 현재 HP 백분율이 <b>#3[p]</b> 이하가 되면, 나찰은 즉시 해당 아군에게 전투 스킬과 동일한 효과를 1회 발동한다. 해당 효과 발동 시 전투 스킬 포인트를 소모하지 않고, <b>#4[f]</b>턴 후 다시 발동할 수 있다",
             "Params": [
                 [
                     0.4,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "120303": {
         "Pre": {
-            "Name": "Death Wish",
+            "Name": "망자의 숙원",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "AoE",
-            "Desc": "Removes <b>#2[f]</b> <u>buff(s)</u> from all enemies and deals all enemies Imaginary DMG equal to @<b>#1[p]</b># of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.<br><br>@<b>Buff</b>#<br>Can buff combat ability for a period of time, which can be dispelled unless otherwise specified.",
+            "Type": "필살기",
+            "Tag": "범위 공격",
+            "Desc": "모든 적의 <u>버프 효과</u>를 <b>#2[f]</b>개 해제하고, 모든 적에게 나찰 공격력의 @<b>#1[p]</b>#만큼 허수 속성 피해를 준다. 동시에 나찰은 [백화의 순간]을 1스택 획득한다<br><br>@<b>버프 효과</b>#<br>전투에 버프 효과가 있는 모든 지속 상태. 특별 안내가 없다면 해제 가능하다",
             "Params": [
                 [
                     1.2,
@@ -241,11 +241,11 @@ var _avatarskill_ = {
     },
     "120304": {
         "Pre": {
-            "Name": "Cycle of Life",
+            "Name": "생명의 윤회",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When Abyss Flower reaches <b>#1[f]</b> stacks, Luocha consumes all stacks of Abyss Flower to deploy a Field against the enemy.<br>When any enemy in the Field is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to @<b>#2[p]</b># of Luocha's ATK plus @<b>#4[f]</b>#.<br>The Field's effect lasts for <b>#3[f]</b> turns. When Luocha is <u>knocked down</u>, the Field will be dispelled.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
+            "Type": "특성",
+            "Tag": "회복",
+            "Desc": "[백화의 순간]이 <b>#1[f]</b>스택이 되면 나찰은 모든 [백화의 순간]을 소모해 결계를 펼친다.<br>결계에 있는 임의의 적이 피격되면 공격을 발동한 아군은 즉시 나찰 공격력 @<b>#2[p]</b>#+@<b>#4[f]</b>#만큼의 HP를 회복한다.<br>결계 효과 지속 시간: <b>#3[f]</b>턴. 나찰이 <u>전투 불능 상태</u>에 빠지면 결계도 해제된다<br><br>@<b>전투 불능 상태</b>#<br>아군의 현재 HP가 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 있으면 목표는 전투를 계속할 수 없다",
             "Params": [
                 [
                     2.0,
@@ -350,11 +350,11 @@ var _avatarskill_ = {
     },
     "120306": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -371,11 +371,11 @@ var _avatarskill_ = {
     },
     "120307": {
         "Pre": {
-            "Name": "Mercy of a Fool",
+            "Name": "우인의 연민",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Restore",
-            "Desc": "After the Technique is used, the Talent will be immediately triggered at the start of the next battle.",
+            "Type": "비술",
+            "Tag": "회복",
+            "Desc": "비술 발동 후 다음 전투 시작 시 특성을 바로 발동한다",
             "Params": [
                 []
             ],
@@ -401,18 +401,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Cleansing Revival",
-                "Desc": "When the Skill's effect is triggered, removes <b><color style='color:#f29e38'>1.0</color></b> debuff(s) from a target ally.",
+                "Name": "침지 소생",
+                "Desc": "전투 스킬 효과 발동 시 지정한 단일 아군의 디버프 효과를 <b><color style='color:#f29e38'>1.0</color></b>개 해제한다",
                 "Icon": "SkillIcon_1203_SkillTree1"
             },
             "Tree2": {
-                "Name": "Sanctified",
-                "Desc": "When any enemy in the Field is attacked by an ally, all allies (except the attacker) restore HP equal to <b><color style='color:#f29e38'>7.0%</color></b> of Luocha's ATK plus <b><color style='color:#f29e38'>93.0</color></b>.",
+                "Name": "쇄신의 몸",
+                "Desc": "결계 안에 있는 임의의 적이 아군에게 피격되면 공격자가 아닌 아군도 나찰 공격력의 <b><color style='color:#f29e38'>7.0%</color></b>+<b><color style='color:#f29e38'>93.0</color></b>만큼 HP를 회복한다",
                 "Icon": "SkillIcon_1203_SkillTree2"
             },
             "Tree3": {
-                "Name": "Through the Valley",
-                "Desc": "The chance to resist Crowd Control debuffs increases by <b><color style='color:#f29e38'>70.0%</color></b>.",
+                "Name": "유곡을 걷다",
+                "Desc": "제어류 디버프 상태 저항 확률이 <b><color style='color:#f29e38'>70.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1203_SkillTree3"
             }
         }
@@ -423,48 +423,48 @@ var _avatarrank_ = {
     "120301": {
         "Pre": {
             "Rank": 1,
-            "Name": "Ablution of the Quick",
-            "Desc": "While the Field is active, ATK of all allies increases by <b><color style='color:#f29e38'>20.0%</color></b>.",
+            "Name": "생자 정화",
+            "Desc": "결계 효과 발동 시 모든 아군의 공격력이 <b><color style='color:#f29e38'>20.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1203_Rank1"
         }
     },
     "120302": {
         "Pre": {
             "Rank": 2,
-            "Name": "Bestowal From the Pure",
-            "Desc": "When his Skill is triggered, if the target ally's HP is lower than <b><color style='color:#f29e38'>50%</color></b>, Luocha's Outgoing Healing increases by <b><color style='color:#f29e38'>30.0%</color></b>. If the target ally's HP is at <b><color style='color:#f29e38'>50%</color></b> or higher, the ally receives a Shield that can absorb DMG equal to <b><color style='color:#f29e38'>18.0%</color></b> of Luocha's ATK plus <b><color style='color:#f29e38'>240.0</color></b>, lasting for <b><color style='color:#f29e38'>2.0</color></b> turns.",
+            "Name": "정토의 선물",
+            "Desc": "전투 스킬 효과 발동 시 지정한 아군의 현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b> 미만일 경우 나찰이 제공하는 치유량이 <b><color style='color:#f29e38'>30.0%</color></b> 증가하고, 현재 HP 백분율이 <b><color style='color:#f29e38'>50%</color></b> 이상일 경우, 나찰 공격력의 <b><color style='color:#f29e38'>18.0%</color></b>+<b><color style='color:#f29e38'>240.0</color></b>만큼 피해를 막아낼 수 있는 실드를 제공한다. 실드 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1203_Rank2"
         }
     },
     "120303": {
         "Pre": {
             "Rank": 3,
-            "Name": "Surveyal by the Fool",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "우인의 모색",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1203_BP"
         }
     },
     "120304": {
         "Pre": {
             "Rank": 4,
-            "Name": "Heavy Lies the Crown",
-            "Desc": "When Luocha's Field is active, enemies become Weakened and deal <b><color style='color:#f29e38'>12.0%</color></b> less DMG.",
+            "Name": "가시관의 심판",
+            "Desc": "결계 효과 발동 시 적은 허약 상태에 빠지고, 가하는 피해가 <b><color style='color:#f29e38'>12.0%</color></b> 감소한다",
             "Icon": "SkillIcon_1203_Rank4"
         }
     },
     "120305": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cicatrix 'Neath the Pain",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "수난의 흔적",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1203_Ultra"
         }
     },
     "120306": {
         "Pre": {
             "Rank": 6,
-            "Name": "Reunion With the Dust",
-            "Desc": "When Ultimate is used, there is a <b><color style='color:#f29e38'>100.0%</color></b> fixed chance to reduce all enemies' All-Type RES by <b><color style='color:#f29e38'>20.0%</color></b> for <b><color style='color:#f29e38'>2.0</color></b> turn(s).",
+            "Name": "모두가 먼지로 돌아가리",
+            "Desc": "필살기 발동 시 <b><color style='color:#f29e38'>100.0%</color></b>의 고정 확률로 모든 적의 모든 속성 저항이 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다. 지속 시간: <b><color style='color:#f29e38'>2.0</color></b>턴",
             "Icon": "SkillIcon_1203_Rank6"
         }
     }

@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "130501": {
         "Pre": {
-            "Name": "Mind is Might",
+            "Name": "知識は力なり",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にDr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "130502": {
         "Pre": {
-            "Name": "Intellectual Midwifery",
+            "Name": "産婆術",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dr. Ratio's ATK to a single target enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にDr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。",
             "Params": [
                 [
                     0.75
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "130503": {
         "Pre": {
-            "Name": "Syllogistic Paradox",
+            "Name": "三段階のパラドックス",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Imaginary DMG equal to @ <b>#1[p]</b> # of Dr. Ratio's ATK to a single target enemy and applies Wiseman's Folly. When Dr. Ratio's allies attack a target afflicted with Wiseman's Folly, Dr. Ratio launches his Talent's <u>follow-up attack</u> for 1 time against this target.<br>Wiseman's Folly can be triggered for up to  <b>#2[f]</b>  times and only affects the most recent target of Dr. Ratio's Ultimate. This trigger count resets after Dr. Ratio's Ultimate is used.<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にDr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与え、「智者の短慮」を付与する。Dr.レイシオ以外の味方が「智者の短慮」を持つ敵に攻撃を行う時、Dr.レイシオはその敵に天賦の<u>追加攻撃</u>を1回行う。<br>「智者の短慮」の効果は <b>#2[f]</b> 回まで発動でき、Dr.レイシオの必殺技の最後のターゲットにのみ効果を発揮する。必殺技を発動した後にこの効果の発動可能回数がリセットされる。<br><br>@<b>追加攻撃</b>#<br>条件を満たした時に自動で発動し、さらにターゲットに攻撃を1回行う。",
             "Params": [
                 [
                     1.44,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "130504": {
         "Pre": {
-            "Name": "Cogito, Ergo Sum",
+            "Name": "我思う、故に我あり",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Single Target",
-            "Desc": "When using his Skill, Dr. Ratio has a  <b>#2[p]</b>  <u>fixed chance</u> of launching a <u>follow-up attack</u> against his target for 1 time, dealing Imaginary DMG equal to @ <b>#1[p]</b> # of Dr. Ratio's ATK. For each debuff the target enemy has, the <u>fixed chance</u> of launching <u>follow-up attack</u> increases by  <b>#3[p]</b> . If the target enemy is defeated before the <u>follow-up attack</u> triggers, the <u>follow-up attack</u> will be directed at a single random enemy instead.",
+            "Type": "天賦",
+            "Tag": "単体攻撃",
+            "Desc": "戦闘スキルを発動する時、 <b>#2[p]</b> の<u>固定確率</u>でターゲットに<u>追加攻撃</u>を1回行い、Dr.レイシオの攻撃力@ <b>#1[p]</b> #分の虚数属性ダメージを与える。敵にあるデバフ1つにつき、<u>追加攻撃</u>を行う<u>固定確率</u>+ <b>#3[p]</b> 。<u>追加攻撃</u>を行う前にターゲットが倒された場合、ランダムな敵単体に<u>追加攻撃</u>を行う。",
             "Params": [
                 [
                     1.35,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "130506": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "130507": {
         "Pre": {
-            "Name": "Mold of Idolatry",
+            "Name": "偶像の誕生",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Impair",
-            "Desc": "After using Technique, creates a special dimension that Taunts nearby enemies, lasting for  <b>#1[f]</b>  second(s). After entering battle with enemies in this special dimension, there is a  <b>#2[p]</b>  <u>base chance</u> to reduce each single enemy target's SPD by  <b>#3[p]</b>  for  <b>#4[f]</b>  turn(s). Only 1 dimension created by allies can exist at the same time.",
+            "Type": "秘技",
+            "Tag": "妨害",
+            "Desc": "秘技を使用した後、 <b>#1[f]</b> 秒間継続する敵を挑発できる特殊領域を作り出す。特殊領域内の敵と戦闘に入った後、 <b>#2[p]</b> の<u>基礎確率</u>で敵それぞれの速度- <b>#3[p]</b> 、 <b>#4[f]</b> ターン継続。味方が作り出した領域は1つまで存在できる。",
             "Params": [
                 [
                     10.0,
@@ -346,18 +346,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Summation",
-                "Desc": "When Dr. Ratio uses his Skill, for every debuff on the target, his CRIT Rate increases by  <b><color style='color:#f29e38'>2.5%</color></b>  and CRIT DMG by  <b><color style='color:#f29e38'>5.0%</color></b> . This effect can stack up to  <b><color style='color:#f29e38'>6.0</color></b>  time(s).",
+                "Name": "帰納",
+                "Desc": "戦闘スキルを発動する時、ターゲットにあるデバフ1つにつき、Dr.レイシオの会心率+ <b><color style='color:#f29e38'>2.5%</color></b> 、会心ダメージ+ <b><color style='color:#f29e38'>5.0%</color></b> 、最大で <b><color style='color:#f29e38'>6.0</color></b> 層累積できる。",
                 "Icon": "SkillIcon_1305_SkillTree1"
             },
             "Tree2": {
-                "Name": "Inference",
-                "Desc": "When Skill is used to attack an enemy target, there is a  <b><color style='color:#f29e38'>100.0%</color></b>  base chance to reduce the attacked target's Effect RES by  <b><color style='color:#f29e38'>10.0%</color></b>  for  <b><color style='color:#f29e38'>2.0</color></b>  turn(s).",
+                "Name": "演繹",
+                "Desc": "戦闘スキルを発動した後、 <b><color style='color:#f29e38'>100.0%</color></b> の基礎確率で攻撃を受けた敵の効果抵抗- <b><color style='color:#f29e38'>10.0%</color></b> 、 <b><color style='color:#f29e38'>2.0</color></b> ターン継続。",
                 "Icon": "SkillIcon_1305_SkillTree2"
             },
             "Tree3": {
-                "Name": "Deduction",
-                "Desc": "When dealing DMG to a target that has  <b><color style='color:#f29e38'>3.0</color></b>  or more debuff(s), for each debuff the target has, the DMG dealt by Dr. Ratio to this target increases by  <b><color style='color:#f29e38'>10.0%</color></b> , up to a maximum increase of  <b><color style='color:#f29e38'>50.0%</color></b> .",
+                "Name": "推論",
+                "Desc": "ダメージを与える時、敵にあるデバフが <b><color style='color:#f29e38'>3.0</color></b> つ以上の場合、デバフ1つにつき、その敵に対するDr.レイシオの与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 、最大で+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
                 "Icon": "SkillIcon_1305_SkillTree3"
             }
         }
@@ -368,48 +368,48 @@ var _avatarrank_ = {
     "130501": {
         "Pre": {
             "Rank": 1,
-            "Name": "Pride Comes Before a Fall",
-            "Desc": "The maximum stackable count for the Trace \"Summation\" increases by  <b><color style='color:#f29e38'>4.0</color></b> . When a battle begins, immediately obtains  <b><color style='color:#f29e38'>4.0</color></b>  stacks of Summation. Needs to unlock Summation first.",
+            "Name": "傲慢は災いを生む",
+            "Desc": "軌跡「帰納」の累積可能層数+ <b><color style='color:#f29e38'>4.0</color></b> 。戦闘開始時、「帰納」を <b><color style='color:#f29e38'>4.0</color></b> 層獲得する。先に軌跡「帰納」を覚醒する必要あり。",
             "Icon": "SkillIcon_1305_Rank1"
         }
     },
     "130502": {
         "Pre": {
             "Rank": 2,
-            "Name": "The Divine Is in the Details",
-            "Desc": "When his Talent's follow-up attack hits a target, for every debuff the target has, deals Imaginary Additional DMG equal to  <b><color style='color:#f29e38'>20.0%</color></b>  of Dr. Ratio's ATK. This effect can be triggered for a maximum of  <b><color style='color:#f29e38'>4.0</color></b>  time(s) during each follow-up attack.",
+            "Name": "微を顕にして幽を闡く",
+            "Desc": "天賦の追加攻撃が命中した時、敵にあるデバフ1つにつき、さらにDr.レイシオの攻撃力 <b><color style='color:#f29e38'>20.0%</color></b> の虚数属性付加ダメージを与える。この効果は1回の追加攻撃で <b><color style='color:#f29e38'>4.0</color></b> 回まで発動できる。",
             "Icon": "SkillIcon_1305_Rank2"
         }
     },
     "130503": {
         "Pre": {
             "Rank": 3,
-            "Name": "Know Thyself",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "己を知れ",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1305_Ultra"
         }
     },
     "130504": {
         "Pre": {
             "Rank": 4,
-            "Name": "Ignorance Is Blight",
-            "Desc": "When triggering the Talent, additionally regenerates  <b><color style='color:#f29e38'>15.0</color></b>  Energy for Dr. Ratio.",
+            "Name": "無知は愚者を造る",
+            "Desc": "天賦を発動する時、さらにDr.レイシオのEPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
             "Icon": "SkillIcon_1305_Rank4"
         }
     },
     "130505": {
         "Pre": {
             "Rank": 5,
-            "Name": "Sic Itur Ad Astra",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "櫂なき舟に海は渡れず",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1305_BP"
         }
     },
     "130506": {
         "Pre": {
             "Rank": 6,
-            "Name": "Vincit Omnia Veritas",
-            "Desc": "Additionally increases the triggerable count for Wiseman's Folly by  <b><color style='color:#f29e38'>1.0</color></b> . The DMG dealt by the Talent's follow-up attack increases by  <b><color style='color:#f29e38'>50.0%</color></b> .",
+            "Name": "ただ真理のみが永遠",
+            "Desc": "「智者の短慮」の効果の発動可能回数+ <b><color style='color:#f29e38'>1.0</color></b> 。天賦の追加攻撃の与ダメージ+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
             "Icon": "SkillIcon_1305_Rank6"
         }
     }

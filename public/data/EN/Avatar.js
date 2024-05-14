@@ -3,7 +3,7 @@
 var _avatar = [
     {
         "_id": 1310,
-        "Ver": "2.3v1",
+        "Ver": "2.3v2",
         "Name": "Firefly",
         "Desc": "A member of the Stellaron Hunters, wearing a set of mechanized armor known as \"SAM.\" Her character is marked by unwavering loyalty and determination.<br>Engineered as a weapon against the Swarm, she experiences accelerated growth, but a tragically shortened lifespan.<br>She joined the Stellaron Hunters in search of a way to defy her fated demise.",
         "Rarity": 5,
@@ -53,12 +53,13 @@ var _avatar = [
         "ISN": "",
         "ISD": "",
         "V": [
-            "v1"
+            "v1",
+            "v2"
         ]
     },
     {
         "_id": 1314,
-        "Ver": "2.3v1",
+        "Ver": "2.3v2",
         "Name": "Jade",
         "Desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts, known for her cornerstone \"Jade of Credit.\"<br>A cold and elegant moneylender, she is skilled at understanding the human heart, with a personal hobby called \"Bonajade Exchange.\"<br>She's willing to wait patiently for high-value acquisitions and adept at extracting value from seemingly destitute clients.",
         "Rarity": 5,
@@ -106,7 +107,8 @@ var _avatar = [
         "ISN": "",
         "ISD": "",
         "V": [
-            "v1"
+            "v1",
+            "v2"
         ]
     },
     {
@@ -3384,7 +3386,7 @@ var _item = {
         "Icon": "itemicon/110504.png"
     },
     "110505": {
-        "Name": "Boss Materials",
+        "Name": "Lost Echo of the Shared Wish",
         "Icon": "itemicon/110505.png"
     }
 }
@@ -3423,7 +3425,7 @@ var _propname = {
     "CriticalDamageBase": "CRIT DMG Boost",
     "PhysicalAddedRatio": "DMG Boost: Physical",
     "ThunderAddedRatio": "DMG Boost: Lightning",
-    "BreakDamageAddedRatioBase": "Break Enhance",
+    "BreakDamageAddedRatioBase": "Break Boost",
     "SpeedDelta": "SPD Boost"
 }
 
@@ -4172,10 +4174,13 @@ var _hidden = [
     }
 ]
 
-var cl_select = {}
+var cl_select = {
+    "v1 - v2": 1
+}
 
 var cl_vers = [
-    "v1"
+    "v1",
+    "v2"
 ]
 
 var _diff_avatar = [
@@ -6318,6 +6323,51 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1310_Normal"
+        },
+        "v2": {
+            "Name": "Order: Flare Propulsion",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
+            "Params": [
+                [
+                    0.5
+                ],
+                [
+                    0.6
+                ],
+                [
+                    0.7
+                ],
+                [
+                    0.8
+                ],
+                [
+                    0.9
+                ],
+                [
+                    1.0
+                ],
+                [
+                    1.1
+                ],
+                [
+                    1.2
+                ],
+                [
+                    1.3
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Normal"
         }
     },
     "131002": {
@@ -6398,10 +6448,197 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1310_BP"
+        },
+        "v2": {
+            "Name": "Order: Aerial Bombardment",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Single Target",
+            "Desc": "Consumes SAM's HP equal to <b>#2[p]</b> of SAM's Max HP and regenerates a fixed amount of Energy equal to <b>#2[p]</b> of SAM's Max Energy. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy. If the current HP is not sufficient, then SAM's HP is reduced to 1 when using this Skill.",
+            "Params": [
+                [
+                    1.25,
+                    0.5
+                ],
+                [
+                    1.375,
+                    0.5
+                ],
+                [
+                    1.5,
+                    0.5
+                ],
+                [
+                    1.625,
+                    0.5
+                ],
+                [
+                    1.75,
+                    0.5
+                ],
+                [
+                    1.875,
+                    0.5
+                ],
+                [
+                    2.03125,
+                    0.5
+                ],
+                [
+                    2.1875,
+                    0.5
+                ],
+                [
+                    2.34375,
+                    0.5
+                ],
+                [
+                    2.5,
+                    0.5
+                ],
+                [
+                    2.625,
+                    0.5
+                ],
+                [
+                    2.75,
+                    0.5
+                ],
+                [
+                    2.875,
+                    0.5
+                ],
+                [
+                    3.0,
+                    0.5
+                ],
+                [
+                    3.125,
+                    0.5
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_BP"
         }
     },
     "131003": {
         "v1": {
+            "Name": "Firefly Type-IV: Complete Combustion",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "Enhance",
+            "Desc": "Upon entering the Complete Combustion state, Advances SAM's Action by <b>100%</b> and gains Enhanced Basic ATK and Enhanced Skill. While in Complete Combustion, increases SPD by @<b>#3[f]</b>#, and when using the Enhanced Basic ATK or Enhanced Skill, increases SAM's Weakness Break efficiency by <b>#2[p]</b>, increases the DMG the <u>Weakness Broken</u> enemy target receives by @<b>#1[p]</b>#, lasting until the current attack ends.<br>A countdown timer for the Complete Combustion state appears on the Action Order. When the countdown turn starts, SAM exits the Complete Combustion state. The countdown has a fixed SPD of <b>#4[f]</b>.<br>SAM cannot use Ultimate while in Complete Combustion.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
+            "Params": [
+                [
+                    0.072,
+                    0.5,
+                    25.0,
+                    90.0
+                ],
+                [
+                    0.0768,
+                    0.5,
+                    27.5,
+                    90.0
+                ],
+                [
+                    0.0816,
+                    0.5,
+                    30.0,
+                    90.0
+                ],
+                [
+                    0.0864,
+                    0.5,
+                    32.5,
+                    90.0
+                ],
+                [
+                    0.0912,
+                    0.5,
+                    35.0,
+                    90.0
+                ],
+                [
+                    0.096,
+                    0.5,
+                    37.5,
+                    90.0
+                ],
+                [
+                    0.102,
+                    0.5,
+                    40.625,
+                    90.0
+                ],
+                [
+                    0.108,
+                    0.5,
+                    43.75,
+                    90.0
+                ],
+                [
+                    0.114,
+                    0.5,
+                    46.875,
+                    90.0
+                ],
+                [
+                    0.12,
+                    0.5,
+                    50.0,
+                    90.0
+                ],
+                [
+                    0.1248,
+                    0.5,
+                    52.5,
+                    90.0
+                ],
+                [
+                    0.1296,
+                    0.5,
+                    55.0,
+                    90.0
+                ],
+                [
+                    0.1344,
+                    0.5,
+                    57.5,
+                    90.0
+                ],
+                [
+                    0.1392,
+                    0.5,
+                    60.0,
+                    90.0
+                ],
+                [
+                    0.144,
+                    0.5,
+                    62.5,
+                    90.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 240.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Ultra"
+        },
+        "v2": {
             "Name": "Firefly Type-IV: Complete Combustion",
             "MaxLevel": 15,
             "Type": "Ultimate",
@@ -6618,6 +6855,113 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1310_Passive"
+        },
+        "v2": {
+            "Name": "Chrysalid Pyronexus",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Talent",
+            "Desc": "The lower the HP, the lower the DMG received. When HP is <b>#3[p]</b> or lower, the DMG Reduction reaches its maximum effect, reducing up to a maximum of @<b>#1[p]</b>#. During the Complete Combustion, the DMG Reduction remains at its maximum effect, and the Effect RES increases by @<b>#4[p]</b>#.<br>If Energy is lower than <b>#2[p]</b> when the battle starts, regenerates Energy to <b>#2[p]</b>. Once Energy is regenerated to its maximum, dispels all <u>debuffs</u> on SAM.<br><br>@<b>Debuff</b>#<br>Debuffs are negative status effects that render units weaker. Unless otherwise specified, debuffs can be dispelled.",
+            "Params": [
+                [
+                    0.2,
+                    0.5,
+                    0.2,
+                    0.1
+                ],
+                [
+                    0.22,
+                    0.5,
+                    0.2,
+                    0.115
+                ],
+                [
+                    0.24,
+                    0.5,
+                    0.2,
+                    0.13
+                ],
+                [
+                    0.26,
+                    0.5,
+                    0.2,
+                    0.145
+                ],
+                [
+                    0.28,
+                    0.5,
+                    0.2,
+                    0.16
+                ],
+                [
+                    0.3,
+                    0.5,
+                    0.2,
+                    0.175
+                ],
+                [
+                    0.325,
+                    0.5,
+                    0.2,
+                    0.19375
+                ],
+                [
+                    0.35,
+                    0.5,
+                    0.2,
+                    0.2125
+                ],
+                [
+                    0.375,
+                    0.5,
+                    0.2,
+                    0.23125
+                ],
+                [
+                    0.4,
+                    0.5,
+                    0.2,
+                    0.25
+                ],
+                [
+                    0.42,
+                    0.5,
+                    0.2,
+                    0.265
+                ],
+                [
+                    0.44,
+                    0.5,
+                    0.2,
+                    0.28
+                ],
+                [
+                    0.46,
+                    0.5,
+                    0.2,
+                    0.295
+                ],
+                [
+                    0.48,
+                    0.5,
+                    0.2,
+                    0.31
+                ],
+                [
+                    0.5,
+                    0.5,
+                    0.2,
+                    0.325
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Passive"
         }
     },
     "131006": {
@@ -6639,10 +6983,52 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1310_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Normal02"
         }
     },
     "131007": {
         "v1": {
+            "Name": "Δ Order: Meteoric Incineration",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "Leaps into the air and moves without restrictions for <b>#1[f]</b> seconds, which can be ended early by launching a Plunging Attack. When this duration ends, SAM descends and immediately attacks all enemies within a set area. At the start of each wave, applies a Fire Weakness to enemies without one, lasting for <b>#3[f]</b> turn(s). Then, deals Fire DMG equal to <b>#2[p]</b> of SAM's ATK to all enemies.",
+            "Params": [
+                [
+                    5.0,
+                    2.0,
+                    2.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                2.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Maze"
+        },
+        "v2": {
             "Name": "Δ Order: Meteoric Incineration",
             "MaxLevel": 1,
             "Type": "Technique",
@@ -6673,6 +7059,159 @@ var _avatarskill = {
             "Type": "Skill",
             "Tag": "Blast",
             "Desc": "Restores HP by an amount equal to <b>#3[p]</b> of this unit's Max HP. Applies Fire Weakness to a single target enemy if it does not already have one, lasting for <b>#4[f]</b> turn(s). Deals Fire DMG equal to <b>#5[f]</b> × Break Effect + @<b>#1[p]</b># of SAM's ATK to the target enemy. At the same time, deals Fire DMG equal to <b>#6[f]</b> × Break Effect + @<b>#2[p]</b># of SAM's ATK to adjacent targets. The Break Effect taken into the calculation is capped at <b>#7[p]</b>.",
+            "Params": [
+                [
+                    2.4,
+                    1.2,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    2.56,
+                    1.28,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    2.72,
+                    1.36,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    2.88,
+                    1.44,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.04,
+                    1.52,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.2,
+                    1.6,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.4,
+                    1.7,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.6,
+                    1.8,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    3.8,
+                    1.9,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.0,
+                    2.0,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.16,
+                    2.08,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.32,
+                    2.16,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.48,
+                    2.24,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.64,
+                    2.32,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ],
+                [
+                    4.8,
+                    2.4,
+                    0.35,
+                    2.0,
+                    0.5,
+                    0.25,
+                    3.6
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                3.0,
+                0.0,
+                1.5
+            ],
+            "Icon": "SkillIcon_1310_BP02"
+        },
+        "v2": {
+            "Name": "Firefly Type-IV: Deathstar Overload",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Blast",
+            "Desc": "Restores HP by <b>#3[p]</b> of Firefly's Max HP. Applies Fire Weakness to a single enemy if the target enemy does not already have it, lasting for <b>#4[f]</b> turn(s). Deals Fire DMG equal to <b>#5[f]</b> × Break Effect + @<b>#1[p]</b># of SAM's ATK to the target enemy. At the same time, deals Fire DMG equal to <b>#6[f]</b> × Break Effect + @<b>#2[p]</b># of SAM's ATK to adjacent enemies. A maximum of <b>#7[p]</b> Break Effect is calculated.",
             "Params": [
                 [
                     2.4,
@@ -6875,10 +7414,118 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1310_Normal02"
+        },
+        "v2": {
+            "Name": "Firefly Type-IV: Pyrogenic Decimation",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Single Target",
+            "Desc": "Restores HP by an amount equal to <b>#2[p]</b> of this unit's Max HP. Deals Fire DMG equal to @<b>#1[p]</b># of SAM's ATK to a single target enemy.",
+            "Params": [
+                [
+                    1.5,
+                    0.2
+                ],
+                [
+                    1.7,
+                    0.2
+                ],
+                [
+                    1.9,
+                    0.2
+                ],
+                [
+                    2.1,
+                    0.2
+                ],
+                [
+                    2.3,
+                    0.2
+                ],
+                [
+                    2.5,
+                    0.2
+                ],
+                [
+                    2.7,
+                    0.2
+                ],
+                [
+                    2.9,
+                    0.2
+                ],
+                [
+                    3.1,
+                    0.2
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.5,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1310_Normal02"
         }
     },
     "131401": {
         "v1": {
+            "Name": "Lash of Riches",
+            "MaxLevel": 9,
+            "Type": "Basic ATK",
+            "Tag": "Blast",
+            "Desc": "Deals Quantum DMG equal to @<b>#1[p]</b># of Jade's ATK to a single target enemy, and Quantum DMG equal to @<b>#2[p]</b># of Jade's ATK to adjacent enemies.",
+            "Params": [
+                [
+                    0.45,
+                    0.15
+                ],
+                [
+                    0.54,
+                    0.18
+                ],
+                [
+                    0.63,
+                    0.21
+                ],
+                [
+                    0.72,
+                    0.24
+                ],
+                [
+                    0.81,
+                    0.27
+                ],
+                [
+                    0.9,
+                    0.3
+                ],
+                [
+                    0.99,
+                    0.33
+                ],
+                [
+                    1.08,
+                    0.36
+                ],
+                [
+                    1.17,
+                    0.39
+                ]
+            ],
+            "BP": 1,
+            "SPAdd": 20.0,
+            "AttackType": "Normal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.5
+            ],
+            "Icon": "SkillIcon_1314_Normal"
+        },
+        "v2": {
             "Name": "Lash of Riches",
             "MaxLevel": 9,
             "Type": "Basic ATK",
@@ -7041,10 +7688,212 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1314_BP"
+        },
+        "v2": {
+            "Name": "Acquisition Surety",
+            "MaxLevel": 15,
+            "Type": "Skill",
+            "Tag": "Enhance",
+            "Desc": "Makes a single target ally become a Debt Collector and increases their SPD by <b>#1[f]</b>, lasting for <b>#4[f]</b> turn(s).<br>After a Debt Collector attacks, deals 1 instance of <u>Additional</u> Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to each enemy target hit, and consumes the Debt Collector's HP by an amount equal to <b>#2[p]</b> of their Max HP. If their current HP is insufficient, reduces their HP to 1.<br>If Jade becomes a Debt Collector, she cannot gain the SPD boost effect, and her attacks do not consume HP.<br>When a Debt Collector exists on the field, Jade cannot use her Skill. At the start of Jade's every turn, the Debt Collector's duration reduces by 1.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Params": [
+                [
+                    30.0,
+                    0.05,
+                    0.1,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.11,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.12,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.13,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.14,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.15,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.1625,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.175,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.1875,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.2,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.21,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.22,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.23,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.24,
+                    3.0
+                ],
+                [
+                    30.0,
+                    0.05,
+                    0.25,
+                    3.0
+                ]
+            ],
+            "BP": -1,
+            "SPAdd": 30.0,
+            "AttackType": "BPSkill",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1314_BP"
         }
     },
     "131403": {
         "v1": {
+            "Name": "Vow of the Deep",
+            "MaxLevel": 15,
+            "Type": "Ultimate",
+            "Tag": "AoE",
+            "Desc": "Deals Quantum DMG equal to @<b>#3[p]</b># of Jade's ATK to all enemies. At the same time, enhances <u>follow-up attack</u> from Jade's Talent, increasing the follow-up attack's DMG multiplier by @<b>#1[p]</b>#. This enhancing effect can activate <b>#2[f]</b> time(s).<br><br>@<b>Follow-Up Attack</b>#<br>Unleashes an extra attack on the target. This effect is triggered automatically when requirements are met.",
+            "Params": [
+                [
+                    0.4,
+                    2.0,
+                    1.2
+                ],
+                [
+                    0.44,
+                    2.0,
+                    1.32
+                ],
+                [
+                    0.48,
+                    2.0,
+                    1.44
+                ],
+                [
+                    0.52,
+                    2.0,
+                    1.56
+                ],
+                [
+                    0.56,
+                    2.0,
+                    1.68
+                ],
+                [
+                    0.6,
+                    2.0,
+                    1.8
+                ],
+                [
+                    0.65,
+                    2.0,
+                    1.95
+                ],
+                [
+                    0.7,
+                    2.0,
+                    2.1
+                ],
+                [
+                    0.75,
+                    2.0,
+                    2.25
+                ],
+                [
+                    0.8,
+                    2.0,
+                    2.4
+                ],
+                [
+                    0.84,
+                    2.0,
+                    2.52
+                ],
+                [
+                    0.88,
+                    2.0,
+                    2.64
+                ],
+                [
+                    0.92,
+                    2.0,
+                    2.76
+                ],
+                [
+                    0.96,
+                    2.0,
+                    2.88
+                ],
+                [
+                    1.0,
+                    2.0,
+                    3.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 5.0,
+            "SPNeed": 140.0,
+            "AttackType": "Ultra",
+            "Stance": [
+                0.0,
+                2.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1314_Ultra"
+        },
+        "v2": {
             "Name": "Vow of the Deep",
             "MaxLevel": 15,
             "Type": "Ultimate",
@@ -7261,6 +8110,128 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1314_Passive"
+        },
+        "v2": {
+            "Name": "Fang of Flare Flaying",
+            "MaxLevel": 15,
+            "Type": "Talent",
+            "Tag": "Talent",
+            "Desc": "After Jade or an ally that had become the Debt Collector attacks, Jade gains 1 Charge for each enemy target attacked. When the Charge reaches <b>#3[f]</b>, consume <b>#3[f]</b> Charges to launch <u>follow-up attack</u> 1 time, dealing Quantum DMG equal to @<b>#5[p]</b># of Jade's ATK to all enemies. This <u>follow-up attack</u> does not generate Charge.<br>Jade immediately gains <b>#4[f]</b> stack(s) of Pawned Asset when launching her Talent's <u>follow-up attack</u>, with each stack of Pawned Asset increasing her CRIT DMG by @<b>#1[p]</b>#. This effect can stack up to <b>#2[f]</b> times.",
+            "Params": [
+                [
+                    0.012,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.6
+                ],
+                [
+                    0.0132,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.66
+                ],
+                [
+                    0.0144,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.72
+                ],
+                [
+                    0.0156,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.78
+                ],
+                [
+                    0.0168,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.84
+                ],
+                [
+                    0.018,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.9
+                ],
+                [
+                    0.0195,
+                    50.0,
+                    8.0,
+                    5.0,
+                    0.975
+                ],
+                [
+                    0.021,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.05
+                ],
+                [
+                    0.0225,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.125
+                ],
+                [
+                    0.024,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.2
+                ],
+                [
+                    0.0252,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.26
+                ],
+                [
+                    0.0264,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.32
+                ],
+                [
+                    0.0276,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.38
+                ],
+                [
+                    0.0288,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.44
+                ],
+                [
+                    0.03,
+                    50.0,
+                    8.0,
+                    5.0,
+                    1.5
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 10.0,
+            "Stance": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1314_Passive"
         }
     },
     "131406": {
@@ -7282,10 +8253,52 @@ var _avatarskill = {
                 0.0
             ],
             "Icon": "SkillIcon_1314_Normal"
+        },
+        "v2": {
+            "Name": "Attack",
+            "MaxLevel": 1,
+            "Type": "",
+            "Tag": "",
+            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Params": [
+                []
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "MazeNormal",
+            "Stance": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1314_Normal"
         }
     },
     "131407": {
         "v1": {
+            "Name": "Visionary Predation",
+            "MaxLevel": 1,
+            "Type": "Technique",
+            "Tag": "",
+            "Desc": "After using the Technique, inflicts enemies within a set area with Blind Fealty for <b>#1[f]</b> second(s). Enemies inflicted with Blind Fealty will not actively attack allies. When entering battle via actively attacking enemies inflicted with Blind Fealty, all enemies with Blind Fealty will enter combat simultaneously. Deals Quantum DMG equal to <b>#2[p]</b> of Jade's ATK to all enemies, and immediately gains <b>#3[f]</b> stack(s) of Pawned Asset.",
+            "Params": [
+                [
+                    10.0,
+                    0.5,
+                    15.0
+                ]
+            ],
+            "BP": 0,
+            "SPAdd": 0,
+            "AttackType": "Maze",
+            "Stance": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Icon": "SkillIcon_1314_Maze"
+        },
+        "v2": {
             "Name": "Visionary Predation",
             "MaxLevel": 1,
             "Type": "Technique",
@@ -7334,10 +8347,54 @@ var _avatarskilltree = {
                 "Desc": "If SAM is in Complete Combustion with a Break Effect that is <b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b> or higher, additionally ignores <b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b> of the target's DEF when attacking.",
                 "Icon": "SkillIcon_1310_SkillTree3"
             }
+        },
+        "v2": {
+            "Add": {
+                "BreakDamageAddedRatioBase": 0.373,
+                "StatusResistanceBase": 0.18,
+                "SpeedDelta": 5.0
+            },
+            "Tree1": {
+                "Name": "Module α: Antilag Outburst",
+                "Desc": "While in Complete Combustion, attacking enemies without Fire Weakness can also reduce Toughness by an amount equal to <b><color style='color:#f29e38'>55.0%</color></b> of the original ability's Toughness Reduction.",
+                "Icon": "SkillIcon_1310_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Module β: Autoreactive Armor",
+                "Desc": "For every <b><color style='color:#f29e38'>100.0</color></b> of SAM's ATK that exceeds <b><color style='color:#f29e38'>2400.0</color></b>, increases SAM's Break Effect by <b><color style='color:#f29e38'>6.0%</color></b>, up to a maximum increase of <b><color style='color:#f29e38'>60.0%</color></b>.",
+                "Icon": "SkillIcon_1310_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Module γ: Core Overload",
+                "Desc": "If SAM is in Complete Combustion with a Break Effect that is <b><color style='color:#f29e38'>250.0%</color></b>/<b><color style='color:#f29e38'>360.0%</color></b> or higher, additionally ignores <b><color style='color:#f29e38'>30.0%</color></b>/<b><color style='color:#f29e38'>40.0%</color></b> of the target's DEF when attacking.",
+                "Icon": "SkillIcon_1310_SkillTree3"
+            }
         }
     },
     "1314": {
         "v1": {
+            "Add": {
+                "QuantumAddedRatio": 0.224,
+                "AttackAddedRatio": 0.18,
+                "StatusResistanceBase": 0.1
+            },
+            "Tree1": {
+                "Name": "Reverse Repo",
+                "Desc": "When enemy targets enter combat, Jade gains <b><color style='color:#f29e38'>1.0</color></b> stack(s) of Pawned Asset. When a Debt Collector ally's turn starts, Jade additionally gains <b><color style='color:#f29e38'>3.0</color></b> stack(s) of Pawned Asset.",
+                "Icon": "SkillIcon_1314_SkillTree1"
+            },
+            "Tree2": {
+                "Name": "Collateral Ticket",
+                "Desc": "When the battle starts, Jade's action is advanced forward by <b><color style='color:#f29e38'>50.0%</color></b>.",
+                "Icon": "SkillIcon_1314_SkillTree2"
+            },
+            "Tree3": {
+                "Name": "Asset Forfeiture",
+                "Desc": "Each stack of the Talent's Pawned Asset additionally increases Jade's ATK by <b><color style='color:#f29e38'>0.5%</color></b>.",
+                "Icon": "SkillIcon_1314_SkillTree3"
+            }
+        },
+        "v2": {
             "Add": {
                 "QuantumAddedRatio": 0.224,
                 "AttackAddedRatio": 0.18,
@@ -7369,10 +8426,22 @@ var _avatarrank = {
             "Name": "In Reddened Chrysalis, I Once Rest",
             "Desc": "When using the Enhanced Skill, ignores <b><color style='color:#f29e38'>15.0%</color></b> of the target's DEF. And the Enhanced Skill does not consume Skill Points.",
             "Icon": "SkillIcon_1310_Rank1"
+        },
+        "v2": {
+            "Rank": 1,
+            "Name": "In Reddened Chrysalis, I Once Rest",
+            "Desc": "When using the Enhanced Skill, ignores <b><color style='color:#f29e38'>15.0%</color></b> of the target's DEF. And the Enhanced Skill does not consume Skill Points.",
+            "Icon": "SkillIcon_1310_Rank1"
         }
     },
     "131002": {
         "v1": {
+            "Rank": 2,
+            "Name": "From Shattered Sky, I Free Fall",
+            "Desc": "When using the Enhanced Basic ATK or the Enhanced Skill in Complete Combustion state to defeat an enemy target or cause them to be Weakness Broken, SAM immediately gains 1 extra turn. This effect can trigger again after <b><color style='color:#f29e38'>1.0</color></b> turn(s).<br><br>Hidden Stat: 1.0",
+            "Icon": "SkillIcon_1310_Rank2"
+        },
+        "v2": {
             "Rank": 2,
             "Name": "From Shattered Sky, I Free Fall",
             "Desc": "When using the Enhanced Basic ATK or the Enhanced Skill in Complete Combustion state to defeat an enemy target or cause them to be Weakness Broken, SAM immediately gains 1 extra turn. This effect can trigger again after <b><color style='color:#f29e38'>1.0</color></b> turn(s).<br><br>Hidden Stat: 1.0",
@@ -7385,10 +8454,22 @@ var _avatarrank = {
             "Name": "Amidst Silenced Stars, I Deep Sleep",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1310_BP"
+        },
+        "v2": {
+            "Rank": 3,
+            "Name": "Amidst Silenced Stars, I Deep Sleep",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1310_BP"
         }
     },
     "131004": {
         "v1": {
+            "Rank": 4,
+            "Name": "Upon Lighted Firefly, I Soon Gaze",
+            "Desc": "While in Complete Combustion, SAM is immune to Crowd Control debuffs. This effect can only trigger <b><color style='color:#f29e38'>2.0</color></b> time(s) during each Complete Combustion.",
+            "Icon": "SkillIcon_1310_Rank4"
+        },
+        "v2": {
             "Rank": 4,
             "Name": "Upon Lighted Firefly, I Soon Gaze",
             "Desc": "While in Complete Combustion, SAM is immune to Crowd Control debuffs. This effect can only trigger <b><color style='color:#f29e38'>2.0</color></b> time(s) during each Complete Combustion.",
@@ -7401,10 +8482,22 @@ var _avatarrank = {
             "Name": "From Undreamt Night, I Thence Shine",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1310_Ultra"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "From Undreamt Night, I Thence Shine",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1310_Ultra"
         }
     },
     "131006": {
         "v1": {
+            "Rank": 6,
+            "Name": "In Finalized Morrow, I Full Bloom",
+            "Desc": "While in Complete Combustion, increases SAM's Fire RES PEN by <b><color style='color:#f29e38'>12.0%</color></b>. When using the Enhanced Basic ATK or Enhanced Skill, increases the Weakness Break efficiency by <b><color style='color:#f29e38'>50.0%</color></b>.",
+            "Icon": "SkillIcon_1310_Rank6"
+        },
+        "v2": {
             "Rank": 6,
             "Name": "In Finalized Morrow, I Full Bloom",
             "Desc": "While in Complete Combustion, increases SAM's Fire RES PEN by <b><color style='color:#f29e38'>12.0%</color></b>. When using the Enhanced Basic ATK or Enhanced Skill, increases the Weakness Break efficiency by <b><color style='color:#f29e38'>50.0%</color></b>.",
@@ -7417,10 +8510,22 @@ var _avatarrank = {
             "Name": "Altruism? Nevertheless Tradable",
             "Desc": "The follow-up attack DMG from Jade's Talent increases by <b><color style='color:#f29e38'>20.0%</color></b>. Every time Jade gets Charged, she additionally gains <b><color style='color:#f29e38'>1.0</color></b> point(s) of Charge.",
             "Icon": "SkillIcon_1314_Rank1"
+        },
+        "v2": {
+            "Rank": 1,
+            "Name": "Altruism? Nevertheless Tradable",
+            "Desc": "The follow-up attack DMG from Jade's Talent increases by <b><color style='color:#f29e38'>20.0%</color></b>. Every time Jade gets Charged, she additionally gains <b><color style='color:#f29e38'>1.0</color></b> point(s) of Charge.",
+            "Icon": "SkillIcon_1314_Rank1"
         }
     },
     "131402": {
         "v1": {
+            "Rank": 2,
+            "Name": "Morality? Herein Authenticated",
+            "Desc": "When there are <b><color style='color:#f29e38'>15.0</color></b> stacks of Pawned Asset, Jade's CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
+            "Icon": "SkillIcon_1314_Rank2"
+        },
+        "v2": {
             "Rank": 2,
             "Name": "Morality? Herein Authenticated",
             "Desc": "When there are <b><color style='color:#f29e38'>15.0</color></b> stacks of Pawned Asset, Jade's CRIT Rate increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
@@ -7433,10 +8538,22 @@ var _avatarrank = {
             "Name": "Honesty? Soon Mortgaged",
             "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
             "Icon": "SkillIcon_1314_BP"
+        },
+        "v2": {
+            "Rank": 3,
+            "Name": "Honesty? Soon Mortgaged",
+            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Icon": "SkillIcon_1314_BP"
         }
     },
     "131404": {
         "v1": {
+            "Rank": 4,
+            "Name": "Sincerity? Put Option Only",
+            "Desc": "When using Ultimate, the DMG Jade deals ignores <b><color style='color:#f29e38'>12.0%</color></b> of enemy targets' DEF, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
+            "Icon": "SkillIcon_1314_Rank4"
+        },
+        "v2": {
             "Rank": 4,
             "Name": "Sincerity? Put Option Only",
             "Desc": "When using Ultimate, the DMG Jade deals ignores <b><color style='color:#f29e38'>12.0%</color></b> of enemy targets' DEF, lasting for <b><color style='color:#f29e38'>3.0</color></b> turn(s).",
@@ -7449,10 +8566,22 @@ var _avatarrank = {
             "Name": "Hope? Hitherto Forfeited",
             "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
             "Icon": "SkillIcon_1314_Ultra"
+        },
+        "v2": {
+            "Rank": 5,
+            "Name": "Hope? Hitherto Forfeited",
+            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Icon": "SkillIcon_1314_Ultra"
         }
     },
     "131406": {
         "v1": {
+            "Rank": 6,
+            "Name": "Equity? Pending Sponsorship",
+            "Desc": "When there are Debt Collector allies on the field, Jade's Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>, and Jade gains the Debt Collector state.",
+            "Icon": "SkillIcon_1314_Rank6"
+        },
+        "v2": {
             "Rank": 6,
             "Name": "Equity? Pending Sponsorship",
             "Desc": "When there are Debt Collector allies on the field, Jade's Quantum RES PEN increases by <b><color style='color:#f29e38'>20.0%</color></b>, and Jade gains the Debt Collector state.",
@@ -7502,10 +8631,22 @@ var _weaponskill = {
             "Desc": [
                 "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . While the wearer is in battle, for every <b>20.0%</b> CRIT DMG that exceeds <b>120.0%</b>, the DMG of the wearer's follow-up attack is increased by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . This effect can stack up to <b>4.0</b> time(s). When the battle starts or after the wearer uses their Basic ATK, enables the Ultimate and the follow-up attack to ignore <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color>  of the target's DEF, lasting for <b>2.0</b> turn(s)."
             ]
+        },
+        "v2": {
+            "Name": "Promise",
+            "Desc": [
+                "Increases the wearer's CRIT Rate by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . While the wearer is in battle, for every <b>20.0%</b> CRIT DMG that exceeds <b>120.0%</b>, the DMG of the wearer's follow-up attack is increased by <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> . This effect can stack up to <b>4.0</b> time(s). When the battle starts or after the wearer uses their Basic ATK, enables the Ultimate and the follow-up attack to ignore <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color>  of the target's DEF, lasting for <b>2.0</b> turn(s)."
+            ]
         }
     },
     "23025": {
         "v1": {
+            "Name": "Metamorphosis",
+            "Desc": [
+                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer deals Break DMG to an enemy target, inflicts Routed on the enemy, lasting for <b>2.0</b> turn(s). Targets afflicted with Routed receive <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color>  increased DMG, and their SPD reduces by <b>15.0%</b>. Effects of the same type cannot stack."
+            ]
+        },
+        "v2": {
             "Name": "Metamorphosis",
             "Desc": [
                 "Increases the wearer's Break Effect by <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> . When the wearer deals Break DMG to an enemy target, inflicts Routed on the enemy, lasting for <b>2.0</b> turn(s). Targets afflicted with Routed receive <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color>  increased DMG, and their SPD reduces by <b>15.0%</b>. Effects of the same type cannot stack."
@@ -7518,10 +8659,22 @@ var _weaponskill = {
             "Desc": [
                 "Increases the wearer's ATK by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . After using an attack, for each enemy target hit, additionally increases ATK by <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> . This effect can stack 5 times and lasts until the next attack. If there are <b>3.0</b> or more enemy targets hit, this unit's SPD increases by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>1.0</b> turn(s)."
             ]
+        },
+        "v2": {
+            "Name": "Boundless Thought",
+            "Desc": [
+                "Increases the wearer's ATK by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>9.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>11.0%</color> / <color style='color:#f29e38;'>12.0%</color> . After using an attack, for each enemy target hit, additionally increases ATK by <color style='color:#f29e38;'>4.0%</color> / <color style='color:#f29e38;'>5.0%</color> / <color style='color:#f29e38;'>6.0%</color> / <color style='color:#f29e38;'>7.0%</color> / <color style='color:#f29e38;'>8.0%</color> . This effect can stack 5 times and lasts until the next attack. If there are <b>3.0</b> or more enemy targets hit, this unit's SPD increases by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>1.0</b> turn(s)."
+            ]
         }
     },
     "21045": {
         "v1": {
+            "Name": "Quiescence",
+            "Desc": [
+                "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . After the wearer uses their Ultimate, increases their SPD by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>2.0</b> turn(s)."
+            ]
+        },
+        "v2": {
             "Name": "Quiescence",
             "Desc": [
                 "Increases the wearer's Break Effect by <color style='color:#f29e38;'>28.0%</color> / <color style='color:#f29e38;'>35.0%</color> / <color style='color:#f29e38;'>42.0%</color> / <color style='color:#f29e38;'>49.0%</color> / <color style='color:#f29e38;'>56.0%</color> . After the wearer uses their Ultimate, increases their SPD by <color style='color:#f29e38;'>8.0%</color> / <color style='color:#f29e38;'>10.0%</color> / <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>14.0%</color> / <color style='color:#f29e38;'>16.0%</color> , lasting for <b>2.0</b> turn(s)."

@@ -88,28 +88,28 @@ var _chaos = [
                     "Gain 5200 points",
                     "Gain 6400 points"
                 ],
-                "HPSingle": 755290,
-                "HPMulti": 675786,
+                "HPSingle": 1258817,
+                "HPMulti": 1126310,
                 "Upper": [
                     {
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 624,
                             "ATK": 0.85,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 100401402,
-                                    "HP": 172259,
+                                    "HP": 287099,
                                     "HPCount": 2,
                                     "SPD": 158,
                                     "Stance": 8
                                 },
                                 {
                                     "ID": 100402602,
-                                    "HP": 79504,
+                                    "HP": 132507,
                                     "SPD": 138,
                                     "Stance": 14
                                 }
@@ -122,13 +122,13 @@ var _chaos = [
                         "Level": 70,
                         "EliteGroup": {
                             "ID": 621,
-                            "HP": 0.3
+                            "HP": 0.5
                         },
                         "Monsters": [
                             [
                                 {
                                     "ID": 302401302,
-                                    "HP": 165634,
+                                    "HP": 276056,
                                     "HPCount": 2,
                                     "SPD": 116,
                                     "Stance": 24
@@ -283,11 +283,11 @@ var _chaos = [
             },
             {
                 "Name": "Moment of Termination",
-                "Desc": "DMG caused by all allies' Ultimates increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
+                "Desc": "Increases DMG dealt by all allies' Ultimates by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
             },
             {
                 "Name": "Persistence of Decay",
-                "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Broken."
+                "Desc": "After the Boss enemy is Weakness Broken, they will receive <color style='color:#f29e38;'>170.0%</color> Additional DMG based on the total amount of DoT they received before they were Weakness Broken."
             }
         ],
         "LB": [
@@ -297,7 +297,7 @@ var _chaos = [
             },
             {
                 "Name": "Ashen Battleground",
-                "Desc": "DMG caused by all allies' Basic ATK and Skills increase by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
+                "Desc": "Increases DMG dealt by all allies' Basic ATK and Skills by <color style='color:#f29e38;'>50.0%</color>. After defeating an enemy target, the attack's action is immediately Advanced Forward by <color style='color:#f29e38;'>25.0%</color>."
             },
             {
                 "Name": "Pursuing Apocalypse",
@@ -310,11 +310,11 @@ var _chaos = [
                 "Desc": "Boss Mirage takes <color style='color:#f29e38;'>50.0%</color> less DMG. After <color style='color:#f29e38;'>Weakness is broken</color>, additionally delays action by <color style='color:#f29e38;'>100.0%</color> and additionally increases DMG taken by <color style='color:#f29e38;'>150.0%</color>."
             },
             {
-                "Name": "Battlefield Transition",
+                "Name": "Battlefield Transfer",
                 "Desc": "Gepard will join the battle and provide protection for the Boss Mirage. The Boss Mirage will <color style='color:#f29e38;'><u>transfer</u></color> its own Weakness Type to summons, but when those summons are defeated, the Boss Mirage's Toughness will be additionally reduced.<br><b>Transfer</b><br>Transfers Weakness Type to the target. The Weakness Type is returned after the target is defeated, additionally reducing Toughness."
             },
             {
-                "Name": "With Nowhere To Run",
+                "Name": "Nowhere to Escape",
                 "Desc": "The Boss Mirage's summons will mark 1 ally unit. After the Boss Mirage uses a single target ability, it will <color style='color:#f29e38;'><u>follow up with an ability attack</u></color> on the marked ally unit.<br><b>Follow-Up Usage</b><br>After using a single-target ability, the unit will re-select the target and use the ability again."
             },
             {
@@ -329,7 +329,7 @@ var _chaos = [
             },
             {
                 "Name": "Reversal of Fortune",
-                "Desc": "The Boss Mirage will change its <color style='color:#f29e38;'><u>battle stance</u></color> during battle, summoning different statues into combat. When allies defeat Soulfreed statues, DMG dealt by all allies for this battle is increased.<br><b>Combat Demeanor</b><br>The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
+                "Desc": "The Boss Mirage will change its <color style='color:#f29e38;'><u>battle stance</u></color> during battle, summoning different statues into combat. When allies defeat Soulfreed statues, DMG dealt by all allies for this battle is increased.<br><b>Combat Stance</b><br>The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
             },
             {
                 "Name": "Turn Back the Tide",
@@ -371,10 +371,10 @@ var _chaoshp = {
             "Stormwind Knight (2.3)"
         ],
         "Single": [
-            755290
+            1258817
         ],
         "Multi": [
-            675786
+            1126310
         ],
         "Index": {
             "3001": 0

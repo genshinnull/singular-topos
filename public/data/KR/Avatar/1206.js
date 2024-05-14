@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "120601": {
         "Pre": {
-            "Name": "Cloudfencer Art: Starshine",
+            "Name": "운기검경 • 소예",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 소상 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "120602": {
         "Pre": {
-            "Name": "Cloudfencer Art: Mountainfall",
+            "Name": "운기검경 • 산경",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy. In addition, there is a <b>#3[p]</b> chance to trigger Sword Stance on the final hit, dealing <u>Additional</u> Physical DMG equal to @<b>#2[p]</b># of Sushang's ATK to the enemy.<br>If the enemy is inflicted with <u>Weakness Break</u>, Sword Stance is guaranteed to trigger.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.<br><br>@<b>Weakness Break State</b>#<br>When enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions.",
+            "Type": "전투 스킬",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 소상 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 준다. 동시에 마지막 일격 후 <b>#3[p]</b> 확률로 [검세]를 발동해 적에게 소상 공격력 @<b>#2[p]</b>#만큼의 물리 속성 <u>추가 피해</u>를 준다.<br>해당 목표가 <u>약점 격파 상태</u>일 경우 [검세]는 반드시 발동한다<br><br>@<b>추가 피해</b>#<br>피격자에게 추가로 1회 피해를 가한다. 이번 피해는 1회 공격을 가한 것으로 간주하지 않는다<br><br>@<b>약점 격파 상태</b>#<br>적의 강인성이 소모되어 0이 됐을 시 진입하는 특수한 상태. 해당 상태에 진입한 목표는 행동 게이지가 감소한다",
             "Params": [
                 [
                     1.05,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "120603": {
         "Pre": {
-            "Name": "Shape of Taixu: Dawn Herald",
+            "Name": "태허형온 • 촉야",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Deals Physical DMG equal to @<b>#1[p]</b># of Sushang's ATK to a single enemy target, and she immediately takes action again. In addition, Sushang's ATK increases by @<b>#4[p]</b># and using her Skill has 2 extra chances to trigger Sword Stance for <b>#2[f]</b> turn(s).<br>Sword Stance triggered from the extra chances deals <b>#3[p]</b> of the original DMG.",
+            "Type": "필살기",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 소상 공격력 @<b>#1[p]</b>#만큼의 물리 속성 피해를 주고 소상은 즉시 행동한다. 동시에 소상의 공격력이 @<b>#4[p]</b># 증가하고 전투 스킬 발동 시 [검세]의 발동 판정이 추가로 2회 증가한다. 지속 시간: <b>#2[f]</b>턴.<br>추가 판정으로 발동된 [검세]의 피해는 기존 피해의 <b>#3[p]</b>이다",
             "Params": [
                 [
                     1.92,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "120604": {
         "Pre": {
-            "Name": "Dancing Blade",
+            "Name": "자유자재의 칼날",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "When an enemy has their Weakness Broken on the field, Sushang's SPD increases by @<b>#1[p]</b># for <b>#2[f]</b> turn(s).",
+            "Type": "특성",
+            "Tag": "강화",
+            "Desc": "필드 위 적의 약점이 격파될 시 소상의 속도가 @<b>#1[p]</b># 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     0.15,
@@ -335,11 +335,11 @@ var _avatarskill_ = {
     },
     "120606": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -356,11 +356,11 @@ var _avatarskill_ = {
     },
     "120607": {
         "Pre": {
-            "Name": "Cloudfencer Art: Warcry",
+            "Name": "운기검경 • 함성",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. Upon entering battle, Sushang deals Physical DMG equal to <b>#1[p]</b> of her ATK to all enemies.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 소상 공격력 <b>#1[p]</b>만큼의 물리 속성 피해를 준다",
             "Params": [
                 [
                     0.8
@@ -388,18 +388,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Guileless",
-                "Desc": "When current HP percentage is <b><color style='color:#f29e38'>50.0%</color></b> or lower, reduces the chance of being attacked by enemies.",
+                "Name": "순수",
+                "Desc": "현재 HP 백분율이 <b><color style='color:#f29e38'>50.0%</color></b> 이하인 경우, 적에게 피격될 확률이 감소한다",
                 "Icon": "SkillIcon_1206_SkillTree1"
             },
             "Tree2": {
-                "Name": "Riposte",
-                "Desc": "For every Sword Stance triggered, the DMG dealt by Sword Stance increases by <b><color style='color:#f29e38'>2.5%</color></b>. Stacks up to <b><color style='color:#f29e38'>10.0</color></b> time(s).",
+                "Name": "응수",
+                "Desc": "[검세]를 1회 발동할 때마다 [검세]가 가하는 피해가 <b><color style='color:#f29e38'>2.5%</color></b> 증가한다. 해당 효과 최대 중첩수: <b><color style='color:#f29e38'>10.0</color></b>스택",
                 "Icon": "SkillIcon_1206_SkillTree2"
             },
             "Tree3": {
-                "Name": "Vanquisher",
-                "Desc": "After using Basic ATK or Skill, if there are enemies on the field with Weakness Break, Sushang's action is Advanced Forward by <b><color style='color:#f29e38'>15.0%</color></b>.",
+                "Name": "섬멸",
+                "Desc": "일반 공격 혹은 전투 스킬 발동 후 필드 위의 적이 약점 격파 상태일 경우 소상의 행동 게이지가 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1206_SkillTree3"
             }
         }
@@ -410,48 +410,48 @@ var _avatarrank_ = {
     "120601": {
         "Pre": {
             "Rank": 1,
-            "Name": "Cut With Ease",
-            "Desc": "After using Skill against a Weakness Broken enemy, regenerates 1 Skill Point.",
+            "Name": "여유만만",
+            "Desc": "약점 격파 상태의 적에게 전투 스킬 발동 후 전투 스킬 포인트를 1pt 회복한다",
             "Icon": "SkillIcon_1206_Rank1"
         }
     },
     "120602": {
         "Pre": {
             "Rank": 2,
-            "Name": "Refine in Toil",
-            "Desc": "After Sword Stance is triggered, the DMG taken by Sushang is reduced by <b><color style='color:#f29e38'>20.0%</color></b> for 1 turn.",
+            "Name": "단련된 신체",
+            "Desc": "[검세] 발동 후 소상이 받는 피해가 <b><color style='color:#f29e38'>20.0%</color></b> 감소한다. 지속 시간: 1턴",
             "Icon": "SkillIcon_1206_Rank2"
         }
     },
     "120603": {
         "Pre": {
             "Rank": 3,
-            "Name": "Rise From Fame",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "전설의 검류",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1206_Ultra"
         }
     },
     "120604": {
         "Pre": {
             "Rank": 4,
-            "Name": "Cleave With Heart",
-            "Desc": "Sushang's Break Effect increases by <b><color style='color:#f29e38'>40.0%</color></b>.",
+            "Name": "넓은 아량",
+            "Desc": "소상의 격파 특수효과가 <b><color style='color:#f29e38'>40.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1206_Rank4"
         }
     },
     "120605": {
         "Pre": {
             "Rank": 5,
-            "Name": "Prevail via Taixu",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "태공의 신의",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1206_BP"
         }
     },
     "120606": {
         "Pre": {
             "Rank": 6,
-            "Name": "Dwell Like Water",
-            "Desc": "Talent's SPD Boost is stackable and can stack up to 2 times. Additionally, after entering battle, Sushang immediately gains 1 stack of her Talent's SPD Boost.",
+            "Name": "상선약수",
+            "Desc": "특성의 가속 효과는 최대 2스택 중첩 가능하고 전투 진입 후 소상은 즉시 특성의 가속 효과를 1스택 획득한다",
             "Icon": "SkillIcon_1206_Rank6"
         }
     }

@@ -6298,7 +6298,7 @@ var _elitegroup = {
         "EliteGroup": 621,
         "AttackRatio": 1.0,
         "DefenceRatio": 1.0,
-        "HPRatio": 0.3,
+        "HPRatio": 0.5,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
@@ -6322,7 +6322,7 @@ var _elitegroup = {
         "EliteGroup": 624,
         "AttackRatio": 0.85,
         "DefenceRatio": 1.0,
-        "HPRatio": 0.3,
+        "HPRatio": 0.5,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
@@ -9120,401 +9120,401 @@ var _elitegroup = {
     },
     "42100": {
         "EliteGroup": 42100,
-        "AttackRatio": 1.02,
+        "AttackRatio": 0.91,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.09,
+        "HPRatio": 0.87,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42101": {
         "EliteGroup": 42101,
-        "AttackRatio": 1.04,
+        "AttackRatio": 0.93,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.21,
+        "HPRatio": 0.96,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42102": {
         "EliteGroup": 42102,
-        "AttackRatio": 1.06,
+        "AttackRatio": 0.9,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.4,
+        "HPRatio": 1.12,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42103": {
         "EliteGroup": 42103,
-        "AttackRatio": 1.08,
+        "AttackRatio": 0.97,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.89,
+        "HPRatio": 0.94,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42104": {
         "EliteGroup": 42104,
-        "AttackRatio": 1.16,
+        "AttackRatio": 1.0,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.39,
+        "HPRatio": 1.65,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42105": {
         "EliteGroup": 42105,
-        "AttackRatio": 1.18,
+        "AttackRatio": 1.06,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.91,
+        "HPRatio": 1.93,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42106": {
         "EliteGroup": 42106,
-        "AttackRatio": 1.19,
+        "AttackRatio": 1.08,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.95,
+        "HPRatio": 2.15,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42107": {
         "EliteGroup": 42107,
-        "AttackRatio": 1.33,
+        "AttackRatio": 1.09,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.85,
+        "HPRatio": 1.81,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42108": {
         "EliteGroup": 42108,
-        "AttackRatio": 1.34,
+        "AttackRatio": 1.15,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.09,
+        "HPRatio": 2.99,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42109": {
         "EliteGroup": 42109,
-        "AttackRatio": 0.97,
+        "AttackRatio": 0.82,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.35,
+        "HPRatio": 2.16,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42200": {
         "EliteGroup": 42200,
-        "AttackRatio": 1.02,
+        "AttackRatio": 0.92,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.15,
+        "HPRatio": 0.92,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42201": {
         "EliteGroup": 42201,
-        "AttackRatio": 1.04,
+        "AttackRatio": 0.93,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.25,
+        "HPRatio": 0.99,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42202": {
         "EliteGroup": 42202,
-        "AttackRatio": 1.06,
+        "AttackRatio": 0.96,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.5,
+        "HPRatio": 1.2,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42203": {
         "EliteGroup": 42203,
-        "AttackRatio": 1.14,
+        "AttackRatio": 0.98,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.0,
+        "HPRatio": 1.0,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42204": {
         "EliteGroup": 42204,
-        "AttackRatio": 1.23,
+        "AttackRatio": 1.05,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.75,
+        "HPRatio": 1.91,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42205": {
         "EliteGroup": 42205,
-        "AttackRatio": 1.32,
+        "AttackRatio": 1.13,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.62,
+        "HPRatio": 2.43,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42206": {
         "EliteGroup": 42206,
-        "AttackRatio": 1.34,
+        "AttackRatio": 1.15,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.98,
+        "HPRatio": 2.8,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42207": {
         "EliteGroup": 42207,
-        "AttackRatio": 1.43,
+        "AttackRatio": 1.23,
         "DefenceRatio": 1.0,
-        "HPRatio": 5.13,
+        "HPRatio": 2.44,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42208": {
         "EliteGroup": 42208,
-        "AttackRatio": 1.54,
+        "AttackRatio": 1.33,
         "DefenceRatio": 1.0,
-        "HPRatio": 5.47,
+        "HPRatio": 4.11,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42209": {
         "EliteGroup": 42209,
-        "AttackRatio": 1.11,
+        "AttackRatio": 0.98,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.43,
+        "HPRatio": 2.81,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42300": {
         "EliteGroup": 42300,
-        "AttackRatio": 1.0,
+        "AttackRatio": 0.9,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.08,
+        "HPRatio": 0.86,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42301": {
         "EliteGroup": 42301,
-        "AttackRatio": 1.03,
+        "AttackRatio": 0.93,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.31,
+        "HPRatio": 1.0,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42302": {
         "EliteGroup": 42302,
-        "AttackRatio": 1.05,
+        "AttackRatio": 0.95,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.6,
+        "HPRatio": 1.21,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42303": {
         "EliteGroup": 42303,
-        "AttackRatio": 1.2,
+        "AttackRatio": 1.03,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.22,
+        "HPRatio": 1.11,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42304": {
         "EliteGroup": 42304,
-        "AttackRatio": 1.28,
+        "AttackRatio": 1.1,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.18,
+        "HPRatio": 2.13,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42305": {
         "EliteGroup": 42305,
-        "AttackRatio": 1.37,
+        "AttackRatio": 1.18,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.41,
+        "HPRatio": 2.86,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42306": {
         "EliteGroup": 42306,
-        "AttackRatio": 1.4,
+        "AttackRatio": 1.2,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.78,
+        "HPRatio": 3.57,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42307": {
         "EliteGroup": 42307,
-        "AttackRatio": 1.56,
+        "AttackRatio": 1.35,
         "DefenceRatio": 1.0,
-        "HPRatio": 6.05,
+        "HPRatio": 3.02,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42308": {
         "EliteGroup": 42308,
-        "AttackRatio": 1.66,
+        "AttackRatio": 1.43,
         "DefenceRatio": 1.0,
-        "HPRatio": 6.26,
+        "HPRatio": 4.8,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42309": {
         "EliteGroup": 42309,
-        "AttackRatio": 1.24,
+        "AttackRatio": 1.06,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.92,
+        "HPRatio": 3.13,
         "SpeedRatio": 1.0,
         "StanceRatio": 1.0
     },
     "42400": {
         "EliteGroup": 42400,
-        "AttackRatio": 0.96,
+        "AttackRatio": 0.87,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.09,
+        "HPRatio": 0.88,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42401": {
         "EliteGroup": 42401,
-        "AttackRatio": 0.98,
+        "AttackRatio": 0.88,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.32,
+        "HPRatio": 1.06,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42402": {
         "EliteGroup": 42402,
-        "AttackRatio": 1.05,
+        "AttackRatio": 0.95,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.6,
+        "HPRatio": 1.29,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42403": {
         "EliteGroup": 42403,
-        "AttackRatio": 1.12,
+        "AttackRatio": 1.02,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.41,
+        "HPRatio": 1.18,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42404": {
         "EliteGroup": 42404,
-        "AttackRatio": 1.26,
+        "AttackRatio": 1.09,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.56,
+        "HPRatio": 2.41,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42405": {
         "EliteGroup": 42405,
-        "AttackRatio": 1.34,
+        "AttackRatio": 1.17,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.91,
+        "HPRatio": 3.33,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42406": {
         "EliteGroup": 42406,
-        "AttackRatio": 1.37,
+        "AttackRatio": 1.24,
         "DefenceRatio": 1.0,
-        "HPRatio": 5.33,
+        "HPRatio": 3.94,
         "SpeedRatio": 1.05,
         "StanceRatio": 1.0
     },
     "42407": {
         "EliteGroup": 42407,
-        "AttackRatio": 1.52,
+        "AttackRatio": 1.27,
         "DefenceRatio": 1.0,
-        "HPRatio": 6.18,
+        "HPRatio": 3.19,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42408": {
         "EliteGroup": 42408,
-        "AttackRatio": 1.62,
+        "AttackRatio": 1.4,
         "DefenceRatio": 1.0,
-        "HPRatio": 6.18,
+        "HPRatio": 4.84,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42409": {
         "EliteGroup": 42409,
-        "AttackRatio": 1.22,
+        "AttackRatio": 1.06,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.64,
+        "HPRatio": 3.11,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42500": {
         "EliteGroup": 42500,
-        "AttackRatio": 0.9,
+        "AttackRatio": 0.82,
         "DefenceRatio": 1.0,
-        "HPRatio": 0.98,
+        "HPRatio": 0.79,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42501": {
         "EliteGroup": 42501,
-        "AttackRatio": 0.97,
+        "AttackRatio": 0.88,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.23,
+        "HPRatio": 1.0,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42502": {
         "EliteGroup": 42502,
-        "AttackRatio": 1.0,
+        "AttackRatio": 0.9,
         "DefenceRatio": 1.0,
-        "HPRatio": 1.55,
+        "HPRatio": 1.25,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42503": {
         "EliteGroup": 42503,
-        "AttackRatio": 1.12,
+        "AttackRatio": 0.97,
         "DefenceRatio": 1.0,
-        "HPRatio": 2.42,
+        "HPRatio": 1.71,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42504": {
         "EliteGroup": 42504,
-        "AttackRatio": 1.26,
+        "AttackRatio": 1.09,
         "DefenceRatio": 1.0,
-        "HPRatio": 3.52,
+        "HPRatio": 2.4,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42505": {
         "EliteGroup": 42505,
-        "AttackRatio": 1.35,
+        "AttackRatio": 1.21,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.94,
+        "HPRatio": 3.56,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42506": {
         "EliteGroup": 42506,
-        "AttackRatio": 1.45,
+        "AttackRatio": 1.31,
         "DefenceRatio": 1.0,
-        "HPRatio": 5.22,
+        "HPRatio": 4.1,
         "SpeedRatio": 1.1,
         "StanceRatio": 1.0
     },
     "42507": {
         "EliteGroup": 42507,
-        "AttackRatio": 1.54,
+        "AttackRatio": 1.33,
         "DefenceRatio": 1.0,
-        "HPRatio": 5.74,
+        "HPRatio": 3.16,
         "SpeedRatio": 1.2,
         "StanceRatio": 1.0
     },
     "42508": {
         "EliteGroup": 42508,
-        "AttackRatio": 1.64,
+        "AttackRatio": 1.43,
         "DefenceRatio": 1.0,
-        "HPRatio": 5.76,
+        "HPRatio": 4.57,
         "SpeedRatio": 1.2,
         "StanceRatio": 1.0
     },
     "42509": {
         "EliteGroup": 42509,
-        "AttackRatio": 1.28,
+        "AttackRatio": 1.14,
         "DefenceRatio": 1.0,
-        "HPRatio": 4.16,
+        "HPRatio": 2.79,
         "SpeedRatio": 1.2,
         "StanceRatio": 1.0
     },

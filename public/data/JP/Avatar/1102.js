@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110201": {
         "Pre": {
-            "Name": "Thwack",
+            "Name": "強襲",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Quantum DMG equal to @ <b>#1[p]</b> # of Seele's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にゼーレの攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110202": {
         "Pre": {
-            "Name": "Sheathed Blade",
+            "Name": "還刃",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Increases Seele's SPD by  <b>#2[p]</b>  for  <b>#3[f]</b>  turn(s) and deals Quantum DMG equal to @ <b>#1[p]</b> # of Seele's ATK to a single enemy.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "ゼーレの速度+ <b>#2[p]</b> 、 <b>#3[f]</b> ターン継続。指定した敵単体にゼーレの攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     1.1,
@@ -145,11 +145,11 @@ var _avatarskill_ = {
     },
     "110203": {
         "Pre": {
-            "Name": "Butterfly Flurry",
+            "Name": "乱れ蝶",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Single Target",
-            "Desc": "Seele enters the buffed state and deals Quantum DMG equal to @ <b>#1[p]</b> # of her ATK to a single enemy.",
+            "Type": "必殺技",
+            "Tag": "単体攻撃",
+            "Desc": "増幅状態に入り、指定した敵単体にゼーレの攻撃力@ <b>#1[p]</b> #分の量子属性ダメージを与える。",
             "Params": [
                 [
                     2.55
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "110204": {
         "Pre": {
-            "Name": "Resurgence",
+            "Name": "再現",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Enters the buffed state upon defeating an enemy with Basic ATK, Skill, or Ultimate, and receives an <u>extra turn</u>. While in the buffed state, the DMG of Seele's attacks increases by @ <b>#1[p]</b> # for  <b>#2[f]</b>  turn(s).<br>Enemies defeated in the <u>extra turn</u> provided by \"Resurgence\" will not trigger another \"Resurgence.\"<br><br>@<b>Extra Turn</b>#<br>Gain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "通常攻撃、戦闘スキル、必殺技で敵を倒すと<u>追加ターン</u>を1獲得し、増幅状態に入る。増幅状態のゼーレの与ダメージ+@ <b>#1[p]</b> #、 <b>#2[f]</b> ターン継続。<br>ゼーレの天賦「再現」で獲得した<u>追加ターン</u>の間に敵を倒した場合、この天賦は発動しない。<br><br>@<b>追加ターン</b>#<br>ターン数を消費しない追加ターンを1回獲得する。このターンでは、必殺技を発動できない。",
             "Params": [
                 [
                     0.4,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "110206": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "110207": {
         "Pre": {
-            "Name": "Phantom Illusion",
+            "Name": "幻身",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Enhance",
-            "Desc": "After using her Technique, Seele gains Stealth for  <b>#1[f]</b>  second(s). While Stealth is active, Seele cannot be detected by enemies. And when entering battle by attacking enemies, Seele will immediately enter the buffed state.",
+            "Type": "秘技",
+            "Tag": "強化",
+            "Desc": "秘技を使用した後、 <b>#1[f]</b> 秒のステルス状態になる。ステルス状態になると敵に発見されず、敵を先制攻撃して戦闘に入る時、ゼーレが増幅状態になる。",
             "Params": [
                 [
                     20.0
@@ -343,18 +343,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Nightshade",
-                "Desc": "When current HP percentage is  <b><color style='color:#f29e38'>50.0%</color></b>  or lower, reduces the chance of being attacked by enemies.",
+                "Name": "夜行",
+                "Desc": "残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の場合、敵に攻撃される確率ダウン。",
                 "Icon": "SkillIcon_1102_SkillTree1"
             },
             "Tree2": {
-                "Name": "Lacerate",
-                "Desc": "While Seele is in the buffed state, her Quantum RES PEN increases by  <b><color style='color:#f29e38'>20.0%</color></b> .",
+                "Name": "斬裂",
+                "Desc": "増幅状態の時、ゼーレの量子属性耐性貫通+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
                 "Icon": "SkillIcon_1102_SkillTree2"
             },
             "Tree3": {
-                "Name": "Rippling Waves",
-                "Desc": "After using a Basic ATK, Seele's next action will be Advanced Forward by  <b><color style='color:#f29e38'>20.0%</color></b> .",
+                "Name": "さざ波",
+                "Desc": "通常攻撃を行った後、ゼーレの次の行動順が <b><color style='color:#f29e38'>20.0%</color></b> 早まる。",
                 "Icon": "SkillIcon_1102_SkillTree3"
             }
         }
@@ -365,48 +365,48 @@ var _avatarrank_ = {
     "110201": {
         "Pre": {
             "Rank": 1,
-            "Name": "Extirpating Slash",
-            "Desc": "When dealing DMG to an enemy whose HP percentage is  <b><color style='color:#f29e38'>80.0%</color></b>  or lower, CRIT Rate increases by  <b><color style='color:#f29e38'>15.0%</color></b> .",
+            "Name": "斬尽",
+            "Desc": "残りHPが <b><color style='color:#f29e38'>80.0%</color></b> 以下の敵にダメージを与える時、会心率+ <b><color style='color:#f29e38'>15.0%</color></b> 。",
             "Icon": "SkillIcon_1102_Rank1"
         }
     },
     "110202": {
         "Pre": {
             "Rank": 2,
-            "Name": "Dancing Butterfly",
-            "Desc": "The SPD Boost effect of Seele's Skill can stack up to  <b><color style='color:#f29e38'>2.0</color></b>  time(s).",
+            "Name": "蝶舞",
+            "Desc": "戦闘スキルの加速効果が累積できるようになる、最大で <b><color style='color:#f29e38'>2.0</color></b> 層累積できる。",
             "Icon": "SkillIcon_1102_Rank2"
         }
     },
     "110203": {
         "Pre": {
             "Rank": 3,
-            "Name": "Dazzling Tumult",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "繚乱",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1102_BP"
         }
     },
     "110204": {
         "Pre": {
             "Rank": 4,
-            "Name": "Flitting Phantasm",
-            "Desc": "Seele regenerates  <b><color style='color:#f29e38'>15.0</color></b>  Energy when she defeats an enemy.",
+            "Name": "掠影",
+            "Desc": "ゼーレが敵を倒した時、EPを <b><color style='color:#f29e38'>15.0</color></b> 回復する。",
             "Icon": "SkillIcon_1102_Rank4"
         }
     },
     "110205": {
         "Pre": {
             "Rank": 5,
-            "Name": "Piercing Shards",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "鋒鋭",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1102_Ultra"
         }
     },
     "110206": {
         "Pre": {
             "Rank": 6,
-            "Name": "Shattering Shambles",
-            "Desc": "After Seele uses her Ultimate, inflict the target enemy with Butterfly Flurry for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s). Enemies suffering from Butterfly Flurry will take Additional Quantum DMG equal to  <b><color style='color:#f29e38'>15.0%</color></b>  of Seele's Ultimate DMG every time they are attacked. If the target enemy is defeated by the Butterfly Flurry DMG triggered by other allies' attacks, Seele's Talent will not be triggered.<br>When Seele is knocked down, the Butterfly Flurry inflicted on the enemies will be removed.",
+            "Name": "離析",
+            "Desc": "必殺技を発動した後、攻撃を受けた敵単体を「乱れ蝶」状態にする、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。乱れ蝶状態の敵が攻撃を受けた後、ゼーレの必殺技ダメージ <b><color style='color:#f29e38'>15.0%</color></b> 分の量子属性付加ダメージを1回受ける。その敵が、他の味方に「乱れ蝶」の付加ダメージを触発され倒された時、ゼーレの天賦は発動しない。<br>ゼーレが戦闘不能状態になった時、敵の「乱れ蝶」状態が解除される。",
             "Icon": "SkillIcon_1102_Rank6"
         }
     }

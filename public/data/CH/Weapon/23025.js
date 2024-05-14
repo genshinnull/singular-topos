@@ -11,6 +11,12 @@ var _weaponskill_ = {
             "Desc": [
                 "使装备者的击破特攻提高 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 。当装备者对敌方目标造成击破伤害时，使敌方陷入【溃败】状态，持续 <b>2.0</b> 回合。【溃败】状态下目标受到的伤害提高 <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color> ，速度降低 <b>15.0%</b> 。同类技能无法重复生效。"
             ]
+        },
+        "v2": {
+            "Name": "蜕变",
+            "Desc": [
+                "使装备者的击破特攻提高 <color style='color:#f29e38;'>60.0%</color> / <color style='color:#f29e38;'>70.0%</color> / <color style='color:#f29e38;'>80.0%</color> / <color style='color:#f29e38;'>90.0%</color> / <color style='color:#f29e38;'>100.0%</color> 。当装备者对敌方目标造成击破伤害时，使敌方陷入【溃败】状态，持续 <b>2.0</b> 回合。【溃败】状态下目标受到的伤害提高 <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>17.5%</color> / <color style='color:#f29e38;'>20.0%</color> / <color style='color:#f29e38;'>22.5%</color> / <color style='color:#f29e38;'>25.0%</color> ，速度降低 <b>15.0%</b> 。同类技能无法重复生效。"
+            ]
         }
     }
 }

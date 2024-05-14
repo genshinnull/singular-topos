@@ -385,9 +385,9 @@ var _monster = {
         ],
         "RESBase": {
             "Phys": 0.2,
+            "Fire": 0.2,
             "Ice": 0.2,
             "Elec": 0.2,
-            "Wind": 0.2,
             "Imaginary": 0.2
         },
         "StatusRESBase": 0.2,
@@ -3535,7 +3535,7 @@ var _monster = {
     "2004021": {
         "_id": 2004021,
         "Key": "Monster_W2_Yanqing_00_Config_RL",
-        "Name": "Cloud Knight Lieutenant: Yanqing (Complete)",
+        "Name": "",
         "Desc": "...",
         "Stats": {
             "HP": 10.0,
@@ -4892,7 +4892,7 @@ var _monster = {
         "_id": 2024011,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
         "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being to the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -4949,7 +4949,7 @@ var _monster = {
         "_id": 2024012,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
         "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being to the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -5103,7 +5103,7 @@ var _monster = {
         "_id": 2024015,
         "Key": "Monster_W2_Xuanlu_10_Config_RL",
         "Name": "Abundant Ebon Deer (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+        "Desc": "A complete projection produced by compromised codes. The referenced entity is an auspicious spiritual beast wrought into being by the Ambrosial Arbor to protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.<br>Once destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
         "Stats": {
             "HP": 7.5,
             "ATK": 18.0,
@@ -5198,6 +5198,7 @@ var _monster = {
         "DebuffRES": {
             "CTRL": 1.0
         },
+        "HPCount": 3,
         "Skills": [
             202402101,
             202402102,
@@ -5818,7 +5819,8 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003030.png",
-        "Figure": "monsterfigure/Monster_3003030.png"
+        "Figure": "monsterfigure/Monster_3003030.png",
+        "Csxylic": "SCDreamjoltTroupe/3003030"
     },
     "3003031": {
         "_id": 3003031,
@@ -5860,7 +5862,8 @@ var _monster = {
         "HPForTrend": [
             0,
             0
-        ]
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3003031"
     },
     "3003032": {
         "_id": 3003032,
@@ -5981,7 +5984,8 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003040.png",
-        "Figure": "monsterfigure/Monster_3003040.png"
+        "Figure": "monsterfigure/Monster_3003040.png",
+        "Csxylic": "SCDreamjoltTroupe/3003040"
     },
     "3003041": {
         "_id": 3003041,
@@ -6023,7 +6027,8 @@ var _monster = {
         "HPForTrend": [
             0,
             0
-        ]
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3003041"
     },
     "3003042": {
         "_id": 3003042,
@@ -6146,7 +6151,8 @@ var _monster = {
         "Rank": "Elite",
         "Camp": 10,
         "Icon": "mostericon/Monster_3003050.png",
-        "Figure": "monsterfigure/Monster_3003050.png"
+        "Figure": "monsterfigure/Monster_3003050.png",
+        "Csxylic": "SCDreamjoltTroupe/3003050"
     },
     "3003051": {
         "_id": 3003051,
@@ -6188,7 +6194,8 @@ var _monster = {
         "HPForTrend": [
             0,
             0
-        ]
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3003051"
     },
     "3003052": {
         "_id": 3003052,
@@ -6303,13 +6310,14 @@ var _monster = {
         "HPForTrend": [
             33,
             11
-        ]
+        ],
+        "Csxylic": "SCDreamjoltTroupe/3004010"
     },
     "3004011": {
         "_id": 3004011,
         "Key": "Monster_W3_FigureBoss_00_Config_RLBOSS",
         "Name": "The Past, Present, and Eternal Show (Complete)",
-        "Desc": "A complete projection produced by compromised codes. The original reference entity is the actors of the Sweet Dreams Troupe have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+        "Desc": "A complete projection produced by compromised codes. The original reference entity is the actors of the Sweet Dreams Troupe who have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
         "Stats": {
             "HP": 24.0,
             "ATK": 18.0,
@@ -6549,7 +6557,8 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 11,
         "Icon": "mostericon/Monster_3012040.png",
-        "Figure": "monsterfigure/Monster_3012040.png"
+        "Figure": "monsterfigure/Monster_3012040.png",
+        "Csxylic": "SCMemoryZoneMeme/3012040"
     },
     "3013010": {
         "_id": 3013010,
@@ -7166,7 +7175,8 @@ var _monster = {
         "Rank": "MinionLv2",
         "Camp": 0,
         "Icon": "mostericon/Monster_3022010.png",
-        "Figure": "monsterfigure/Monster_3022010.png"
+        "Figure": "monsterfigure/Monster_3022010.png",
+        "Csxylic": "SCNonCategorized/3022010"
     },
     "3024010": {
         "_id": 3024010,
@@ -7594,7 +7604,8 @@ var _monster = {
             302402307,
             302402308,
             302402309,
-            302402310
+            302402310,
+            302402311
         ],
         "Rank": "LittleBoss",
         "Camp": 0,
@@ -7746,7 +7757,8 @@ var _monster = {
         "Figure": "monsterfigure/Monster_3025010.png",
         "Status": [
             230250105
-        ]
+        ],
+        "Csxylic": "SCCosmos/3025012"
     },
     "8001010": {
         "_id": 8001010,
@@ -12839,7 +12851,7 @@ var _status = {
     "220240101": {
         "Name": "Hardy Leaf Sheath",
         "Modifier": "MMonster_W2_Xuanlu_00_Skill07_NoWeakness",
-        "Desc": "DEF increases, Toughness cannot be reduced.",
+        "Desc": "DEF increases. Toughness cannot be reduced.",
         "Type": "Buff"
     },
     "220240111": {

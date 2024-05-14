@@ -1797,7 +1797,7 @@ var _blessing = [
         "Name": "<i>Auto-Harmonica: Whitest Night</i>",
         "Desc": [
             "After a character launches a follow-up attack, they deal <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'>55.0%</color> of their ATK for <color style='color:#f29e38;'>1.0</color> to <color style='color:#f29e38;'>3.0</color> time(s).",
-            "After a character launches a follow-up attack, they deal <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'>60.0%</color> of their ATK for <color style='color:#f29e38;'>1.0</color> – <color style='color:#f29e38;'>3.0</color> time(s). And increases <u class='infou'>Aftertaste</u> DMG by <color style='color:#f29e38;'>35.0%</color>."
+            "After a character launches a follow-up attack, they deal <u class='infou'>Aftertaste</u> DMG equal to <color style='color:#f29e38;'>60.0%</color> of their ATK for <color style='color:#f29e38;'>1.0</color> – <color style='color:#f29e38;'>3.0</color> time(s). Moreover, increases <u class='infou'>Aftertaste</u> DMG by <color style='color:#f29e38;'>35.0%</color>."
         ],
         "SimpleDesc": [
             "After characters launch follow-up attacks, deal <u class='infou'>Aftertaste</u> DMG <color style='color:#f29e38;'>1.0</color> — <color style='color:#f29e38;'>3.0</color> time(s).",
@@ -4307,7 +4307,7 @@ var _blessingextra = {
         "Desc": "After using a single-target ability, the unit will re-select the target and use the ability again."
     },
     "70000303": {
-        "Name": "Combat Demeanor",
+        "Name": "Combat Stance",
         "Desc": "The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
     },
     "70000304": {
@@ -4337,5 +4337,9 @@ var _blessingextra = {
     "280340113": {
         "Name": "Fenge's Curse",
         "Desc": "Each stack increases DMG received."
+    },
+    "230240231": {
+        "Name": "",
+        "Desc": ""
     }
 }

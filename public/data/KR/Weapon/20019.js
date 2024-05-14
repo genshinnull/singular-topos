@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20019": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate. <br><br><i>\"What can be more joyous than purging disharmony?\"</i>"
+    "20019": "세월에서 추출한 희박한 힘. 보잘것없는 찰나의 순간들이 모여 엮어진 장렬한 운명.<br><br><i>「불협화음을 없애는 것보다 유쾌한 일이 또 있을까?」</i>"
 }
 
 var _weaponskill_ = {
     "20019": {
         "Live": {
-            "Name": "Family",
+            "Name": "가족",
             "Desc": [
-                "Upon entering battle, increases SPD of all allies by <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> / <color style='color:#f29e38;'>18.0</color> / <color style='color:#f29e38;'>20.0</color>  points for <b>1.0</b> turn(s)."
+                "전투 진입 시, 모든 아군의 속도가  <color style='color:#f29e38;'>12.0</color> / <color style='color:#f29e38;'>14.0</color> / <color style='color:#f29e38;'>16.0</color> / <color style='color:#f29e38;'>18.0</color> / <color style='color:#f29e38;'>20.0</color> pt 증가한다. 지속 시간: <b>1.0</b>턴"
             ]
         }
     }

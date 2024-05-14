@@ -3,23 +3,23 @@
 var _fiction_2 = [
     {
         "_id": 2003,
-        "Name": "An Expression of Eloquence",
+        "Name": "찬란한 감언",
         "Blessing": {
-            "Name": "Devious Flattery",
-            "Desc": "Accumulate the amount of DMG dealt by allies' follow-up attacks. When this DMG amount reaches 100%, deal a set amount of DMG to all enemies."
+            "Name": "교언영색",
+            "Desc": "아군이 발동한 추가 공격이 피해를 가하면 피해량이 누적된다. 피해량이 100%까지 누적되면 모든 적에게 고정 수치 피해를 가한다"
         },
         "Buffs": [
             {
-                "Name": "Blarney",
-                "Desc": "Characters' follow-up attacks deal <color style='color:#f29e38;'>50.0%</color> increased DMG, and this effect will be triggered 1 additional time after triggering Whimsicality's effect."
+                "Name": "아첨",
+                "Desc": "캐릭터의 추가 공격으로 가하는 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다. [기이한 일화] 효과 발동 후 효과가 추가로 1회 발동된다"
             },
             {
-                "Name": "Flattery",
-                "Desc": "When Ultimate deals DMG to the enemy target, it will be considered as a follow-up attack."
+                "Name": "알랑",
+                "Desc": "필살기를 발동해 적에게 피해를 가하면 추가 공격을 발동한 것으로 간주한다"
             },
             {
-                "Name": "Spiel",
-                "Desc": "Whenever a character hits an enemy with a follow-up attack, all allies' actions are Advanced Forward by <color style='color:#f29e38;'>14.0%</color>. This effect can only be triggered once for each attack."
+                "Name": "아부",
+                "Desc": "캐릭터가 발동한 추가 공격이 적을 명중하면 모든 아군의 행동 게이지가 <color style='color:#f29e38;'>14.0%</color> 증가한다. 해당 효과는 공격마다 1회만 발동할 수 있다"
             }
         ],
         "Floors": [
@@ -34,9 +34,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 5,
                 "Upper": [
@@ -295,9 +295,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 5,
                 "Upper": [
@@ -556,9 +556,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 4,
                 "Upper": [
@@ -817,9 +817,9 @@ var _fiction_2 = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1063,23 +1063,23 @@ var _fiction_2 = [
     },
     {
         "_id": 2002,
-        "Name": "Tales of a Tethered Bird",
+        "Name": "새장 속 새 이야기",
         "Blessing": {
-            "Name": "Sharp Words, Blunt Knife",
-            "Desc": "Increases DoT taken by enemy targets by <color style='color:#f29e38;'>50.0%</color>. Enemy targets that receive DoT have their DMG dealt reduced by <color style='color:#f29e38;'>35.0%</color>. After they are attacked, their action is Advanced Forward by <color style='color:#f29e38;'>35.0%</color>."
+            "Name": "무딘 악담의 날",
+            "Desc": "적이 받는 지속 피해가 <color style='color:#f29e38;'>50.0%</color> 증가한다. 지속 피해를 받은 적이 가하는 피해가 <color style='color:#f29e38;'>35.0%</color> 감소하고, 피격 후 행동 게이지가 <color style='color:#f29e38;'>35.0%</color> 증가한다"
         },
         "Buffs": [
             {
-                "Name": "Libel",
-                "Desc": "When an enemy takes DoT, adjacent targets also take DoT of the same type by an amount equal to <color style='color:#f29e38;'>60.0%</color> of the original DMG dealt."
+                "Name": "비방",
+                "Desc": "적이 지속 피해를 받을 시 인접한 목표에게 기존 피해의 <color style='color:#f29e38;'>60.0%</color>만큼 동일 속성의 지속 피해를 가한다"
             },
             {
-                "Name": "Rumor",
-                "Desc": "After allies attack enemies, inflicts Wind Shear on the target, causing the target to take a set amount of Wind DoT at the start of every turn."
+                "Name": "헛소문",
+                "Desc": "아군이 적을 공격한 후 목표를 풍화 상태에 빠트리고, 풍화 상태의 적은 턴이 시작될 때마다 고정 수치의 바람 속성 지속 피해를 받는다"
             },
             {
-                "Name": "Defamation",
-                "Desc": "When an enemy takes DoT, the ally with the lowest HP percentage will heal for <color style='color:#f29e38;'>10.0%</color> of their Max HP, and their action will be Advanced Forward by <color style='color:#f29e38;'>8.0%</color>."
+                "Name": "험담",
+                "Desc": "적이 지속 피해를 받을 시 현재 HP 백분율이 가장 낮은 아군의 HP가 HP 최대치의 <color style='color:#f29e38;'>10.0%</color>만큼 회복하고, 해당 아군의 행동 게이지가 <color style='color:#f29e38;'>8.0%</color> 증가한다"
             }
         ],
         "Floors": [
@@ -1094,9 +1094,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1363,9 +1363,9 @@ var _fiction_2 = [
                     "Quantum"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 5,
                 "Upper": [
@@ -1632,9 +1632,9 @@ var _fiction_2 = [
                     "Imaginary"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 4,
                 "Upper": [
@@ -1893,9 +1893,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2140,23 +2140,23 @@ var _fiction_2 = [
     },
     {
         "_id": 2001,
-        "Name": "Youci's Wandering Words",
+        "Name": "유사의 허황된 이야기",
         "Blessing": {
-            "Name": "Word Shatter",
-            "Desc": "When allies use their Ultimate to attack an enemy target, inflicts the target with Shatter, stacking up to <color style='color:#f29e38;'>6.0</color> time(s). At the start of the target's turn or when the target is defeated, deals a set amount of DMG to the target and adjacent targets based on the number of Shatter stacks."
+            "Name": "단어 폭발",
+            "Desc": "아군이 필살기로 적 공격 시 목표에게 [폭발]을 부여한다. 최대 중첩수: <color style='color:#f29e38;'>6.0</color>스택. 목표의 턴 시작 또는 목표가 처치될 시 [폭발] 스택 수에 따라 해당 목표 및 인접한 목표에게 고정 수치 피해를 가한다"
         },
         "Buffs": [
             {
-                "Name": "Erupt",
-                "Desc": "When allies use an Ultimate to attack targets, inflicts 2 stacks of Shatter to the target."
+                "Name": "분출",
+                "Desc": "아군이 필살기를 발동해 적을 공격한 후 목표에게 [폭발]을 2스택 부여한다"
             },
             {
-                "Name": "Excitation",
-                "Desc": "When enemies enter battle, there is a <color style='color:#f29e38;'>80.0%</color> chance to instantly receive 1 stack of Shatter."
+                "Name": "격앙",
+                "Desc": "적이 전투 진입 시 <color style='color:#f29e38;'>80.0%</color>의 확률로 즉시 [폭발]이 1스택 중첩된다"
             },
             {
-                "Name": "Rupture",
-                "Desc": "When enemy targets with Shatter are defeated, increases Ultimate DMG for all allies in this battle by <color style='color:#f29e38;'>15.0%</color>, stacking up to <color style='color:#f29e38;'>20.0</color> times."
+                "Name": "붕렬",
+                "Desc": "[폭발]을 보유한 적이 처치될 시 모든 아군이 이번 전투에서 필살기로 가하는 피해가 <color style='color:#f29e38;'>15.0%</color> 증가한다. 최대 중첩수: <color style='color:#f29e38;'>20.0</color>스택"
             }
         ],
         "Floors": [
@@ -2171,9 +2171,9 @@ var _fiction_2 = [
                     "Wind"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2440,9 +2440,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 5,
                 "Upper": [
@@ -2709,9 +2709,9 @@ var _fiction_2 = [
                     "Ice"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 4,
                 "Upper": [
@@ -2970,9 +2970,9 @@ var _fiction_2 = [
                     "Elec"
                 ],
                 "Targets": [
-                    "Gain 40000 points",
-                    "Gain 50000 points",
-                    "Gain 60000 points"
+                    "40000점 획득",
+                    "50000점 획득",
+                    "60000점 획득"
                 ],
                 "T": 4,
                 "Upper": [

@@ -12793,7 +12793,7 @@ var _monsterskill = {
     "202401312": {
         "Key": "Skill12",
         "Name": "Glorious Blooms",
-        "Desc": "Summons an Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion). Twig of Glorious Blooms (Illusion) prevents friendly units' Toughness from being reduced. This effect is removed when Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion) is defeated.",
+        "Desc": "Summons an Ambrosial Arbor Branch: \"Twig of Glorious Blooms (Illusion)\". Twig of Glorious Blooms (Illusion) prevents friendly units' Toughness from being reduced. This effect is removed when Ambrosial Arbor Branch: Twig of Glorious Blooms (Illusion) is defeated.",
         "P": "",
         "SP": 0,
         "S": [
@@ -16033,7 +16033,7 @@ var _monsterskill = {
             280340111
         ],
         "S": [
-            0.5,
+            1.5,
             15.0
         ]
     },
@@ -16045,7 +16045,7 @@ var _monsterskill = {
         "SP": 10.0,
         "Elem": "Imaginary",
         "S": [
-            3.0
+            2.5
         ]
     },
     "803401102": {
@@ -16056,7 +16056,7 @@ var _monsterskill = {
         "SP": 5.0,
         "Elem": "Imaginary",
         "S": [
-            1.1,
+            1.0,
             5.0,
             8.0
         ]
@@ -16716,7 +16716,7 @@ var _monsterskill = {
     "100401411": {
         "Key": "SkillEX02",
         "Name": "Desolation Mistral",
-        "Desc": "The Annihilator of Desolation Mistral will <u>transfer</u> their own Weakness-Type to Ice Edge. When Ice Edge is defeated, Annihilator of Desolation Mistral will take additional Toughness Reduction.",
+        "Desc": "The Annihilator of Desolation Mistral will <u>transfer</u> their own Weakness-Type to \"Ice Edge.\" When \"Ice Edge\" is defeated, Annihilator of Desolation Mistral will take additional Toughness Reduction.",
         "P": "",
         "SP": 0,
         "EE": [
@@ -16953,7 +16953,7 @@ var _monsterskill = {
         "SP": 0,
         "Threat": true,
         "DMG": [
-            2.1
+            2.0
         ],
         "EE": [
             23025011,
@@ -16964,7 +16964,7 @@ var _monsterskill = {
     "302401322": {
         "Key": "SkillEX01",
         "Name": "Unstoppable Momentum",
-        "Desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering allies' Skill Points and activating all allies' Ultimates.",
+        "Desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering all targets' Skill Points and activating all targets' Ultimates.",
         "P": "",
         "SP": 0,
         "S": [
@@ -16976,7 +16976,7 @@ var _monsterskill = {
     "302401323": {
         "Key": "SkillEX02",
         "Name": "Reversal of Fortune",
-        "Desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>combat stance</u> in battle and summon different statues to fight. When allies defeat statues in the Soulfreed state, DMG dealt by all allies in this battle will be increased.",
+        "Desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>Combat Stance</u> in battle and summon different statues to fight. When characters defeat statues in the Soulfreed state, DMG dealt by the team in this battle will be increased.",
         "P": "",
         "SP": 0,
         "EE": [
@@ -17239,7 +17239,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "BHF: Fiery Advance",
         "Desc": "Deals minor Fire DMG to a single target.",
-        "P": "1 2 3",
+        "P": "1",
         "SP": 10.0,
         "Elem": "Fire",
         "S": [
@@ -17247,9 +17247,20 @@ var _monsterskill = {
         ]
     },
     "302402302": {
-        "Key": "Skill02",
+        "Key": "Skill08",
         "Name": "BHF: Heavenly Fire",
         "Desc": "Deals minor Fire DMG to a single target and any adjacent targets.",
+        "P": "2 3",
+        "SP": 10.0,
+        "Elem": "Fire",
+        "S": [
+            2.0
+        ]
+    },
+    "302402303": {
+        "Key": "Skill02",
+        "Name": "BBHF: Scorched Earth",
+        "Desc": "Deals minor Fire DMG to all targets.",
         "P": "1 2 3",
         "SP": 10.0,
         "Elem": "Fire",
@@ -17260,10 +17271,10 @@ var _monsterskill = {
             1.6
         ]
     },
-    "302402303": {
+    "302402304": {
         "Key": "Skill03",
-        "Name": "BBHF: Scorched Earth",
-        "Desc": "Deals minor Fire DMG to all targets.",
+        "Name": "DHGDR: Secondary Combustion",
+        "Desc": "Consumes HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful in this state, but all attacks consume HP.",
         "P": "1 2 3",
         "SP": 15.0,
         "Elem": "Fire",
@@ -17271,10 +17282,10 @@ var _monsterskill = {
             1.8
         ]
     },
-    "302402304": {
+    "302402305": {
         "Key": "Skill04",
-        "Name": "DHGDR: Secondary Combustion",
-        "Desc": "Consumes HP to enter the Secondary Combustion state and dispels the Weakness Protected effect. Becomes significantly more powerful in this state, but all attacks consume HP.",
+        "Name": "DHGDR: Supernova Overload",
+        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
         "P": "1 2 3",
         "SP": 0,
         "Threat": true,
@@ -17287,10 +17298,10 @@ var _monsterskill = {
             5.0
         ]
     },
-    "302402305": {
+    "302402306": {
         "Key": "Skill05",
-        "Name": "DHGDR: Supernova Overload",
-        "Desc": "Deals Fire DMG to all targets, with a high chance to Burn them.",
+        "Name": "SGE: Molten Core",
+        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
         "P": "1 2 3",
         "SP": 20.0,
         "Elem": "Fire",
@@ -17302,10 +17313,10 @@ var _monsterskill = {
             0.8
         ]
     },
-    "302402306": {
+    "302402307": {
         "Key": "PassiveSkill01",
-        "Name": "SGE: Molten Core",
-        "Desc": "After entering Secondary Combustion, Combusts both the area and targets' Skill Points. When consuming Combusted Skill Points, targets lose HP and additionally deal a set amount of Fire DMG equal to a certain percentage of the original DMG. When they receive healing from other characters, the amount of HP restored is massively reduced.",
+        "Name": "SGE: Molten Engine",
+        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17316,10 +17327,10 @@ var _monsterskill = {
             0.9
         ]
     },
-    "302402307": {
+    "302402308": {
         "Key": "Skill06",
-        "Name": "SGE: Molten Engine",
-        "Desc": "While in Secondary Combustion, Sam possesses Molten Energy. When Sam is attacked and the attack consumes Skill Points, a corresponding amount of Molten Energy is reduced. When Molten Energy is depleted or when the Weakness is Broken, dispels Secondary Combustion. When Secondary Combustion is dispelled, Sam receives increased DMG, and recovers all Skill Points for the targets.",
+        "Name": "DHGDR: Fire and Cinders",
+        "Desc": "Deals Fire DMG to a single target. When using the ability, the more Molten Energy stacks there are, the higher the damage dealt.",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17327,10 +17338,10 @@ var _monsterskill = {
             1.3
         ]
     },
-    "302402308": {
+    "302402309": {
         "Key": "Skill07",
-        "Name": "DHGDR: Fire and Cinders",
-        "Desc": "Deals Fire DMG to a single target. When using the ability, the more Molten Energy stacks there are, the higher the damage dealt.",
+        "Name": "SEG: Heat Trap Upgrade",
+        "Desc": "Whenever Sam loses HP due to the \"Secondary Combustion\" effect while attacking, increases the DMG they deal.",
         "P": "2 3",
         "SP": 0,
         "Threat": true,
@@ -17339,25 +17350,14 @@ var _monsterskill = {
             0.4
         ]
     },
-    "302402309": {
+    "302402310": {
         "Key": "PassiveSkill02",
-        "Name": "SEG: Heat Trap Upgrade",
-        "Desc": "Whenever Sam loses HP due to the \"Secondary Combustion\" effect while attacking, increases the DMG they deal.",
+        "Name": "SEG: Thermobaric Field",
+        "Desc": "When a friendly unit uses Combusted Skill Points or receives Burn DMG, inflicts Immolation on the friendly unit. When Sam dispels the Secondary Combustion, the Immolation effect is removed.",
         "P": "1 2 3",
         "SP": 0,
         "S": [
             0.03
-        ]
-    },
-    "302402310": {
-        "Key": "PassiveSkill03",
-        "Name": "SEG: Thermobaric Field",
-        "Desc": "When a friendly unit uses Combusted Skill Points or receives Burn DMG, inflicts Immolation on the friendly unit. When Sam dispels the Secondary Combustion, the Immolation effect is removed.",
-        "P": "3",
-        "SP": 0,
-        "S": [
-            0.05,
-            0.5
         ]
     },
     "300202002": {
@@ -17548,7 +17548,7 @@ var _monsterskill = {
     "301402403": {
         "Key": "Skill03",
         "Name": "Biting Obituary",
-        "Desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+        "Desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit's Weakness is Broken.",
         "P": "1 2",
         "SP": 0,
         "S": [
@@ -17559,7 +17559,7 @@ var _monsterskill = {
     "301402404": {
         "Key": "Skill04",
         "Name": "Fading Radiance",
-        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+        "Desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light 1 time or after this unit's Weakness is Broken.",
         "P": "1",
         "SP": 0,
         "Threat": true
@@ -17618,7 +17618,7 @@ var _monsterskill = {
         "Key": "SkillP01",
         "Name": "Soulsplit",
         "Desc": "Cannot be selected or attacked directly. Loses some HP when other enemies on the field are eliminated.",
-        "P": "1",
+        "P": "1 2 3",
         "SP": 0,
         "S": [
             0.1
@@ -17628,7 +17628,7 @@ var _monsterskill = {
         "Key": "Skill01",
         "Name": "Rapid Gambit",
         "Desc": "Causes all friendly units to immediately take action and become Enhanced.",
-        "P": "1",
+        "P": "1 2 3",
         "SP": 0,
         "S": [
             0.15,
@@ -17639,7 +17639,7 @@ var _monsterskill = {
         "Key": "Skill02",
         "Name": "Hesitation",
         "Desc": "Tries to use an ability, but nothing happens.",
-        "P": "1",
+        "P": "1 2 3",
         "SP": 0
     },
     "803203201": {
@@ -17652,7 +17652,7 @@ var _monsterskill = {
             280340111
         ],
         "S": [
-            0.5,
+            1.5,
             15.0
         ]
     },
@@ -17868,7 +17868,7 @@ var _monsterskill = {
     "202401514": {
         "Key": "Skill14",
         "Name": "Vigor Overflow",
-        "Desc": "For every buff the Abundant Ebon Deer gains, the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches increases slightly.",
+        "Desc": "For every buff the Abundant Ebon Deer gains, slightly increases the DMG dealt by the Abundant Ebon Deer and all Ambrosial Arbor Branches.",
         "P": "1 2 3",
         "SP": 0,
         "S": [
@@ -17914,6 +17914,20 @@ var _monsterskill = {
             20.0,
             4.0,
             0.1
+        ]
+    },
+    "302402311": {
+        "Key": "PassiveSkill03",
+        "Name": "",
+        "Desc": "",
+        "P": "3",
+        "SP": 0,
+        "EE": [
+            230240231
+        ],
+        "S": [
+            0.05,
+            0.5
         ]
     },
     "104201": {
@@ -18020,6 +18034,10 @@ var _monsterskill = {
 }
 
 var _ee = {
+    "230240231": {
+        "N": "",
+        "D": ""
+    },
     "23003051": {
         "N": "Carousal of Wantonness",
         "D": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked."
@@ -18053,7 +18071,7 @@ var _ee = {
         "D": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the Alien Dream state."
     },
     "70000303": {
-        "N": "Combat Demeanor",
+        "N": "Combat Stance",
         "D": "The Silver Knight of Virtuous Gallantry will change their status throughout the fight:<br>Chivalric Wrath: Summons Speartip statues and takes less DMG from all sources. When 4 statues are on the field, the knight enters the Toughness Protection state.<br>Golden Harvest: Summons Shield statues and increases the knights DMG dealt from all sources.<br>Medal of Elegance: Summons The Honored statues. When statues exist on the field, the knight cannot be selected as a target."
     },
     "23025014": {

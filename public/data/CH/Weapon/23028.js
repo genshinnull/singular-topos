@@ -11,6 +11,12 @@ var _weaponskill_ = {
             "Desc": [
                 "使装备者的暴击率提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 。当装备者在战斗中暴击伤害大于 <b>120.0%</b> 时，每超过 <b>20.0%</b> ，追加攻击造成的伤害提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> ，该效果可叠加 <b>4.0</b> 层。战斗开始时和装备者施放普攻后，使终结技和追加攻击无视目标 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 的防御，持续 <b>2.0</b> 回合。"
             ]
+        },
+        "v2": {
+            "Name": "承诺",
+            "Desc": [
+                "使装备者的暴击率提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 。当装备者在战斗中暴击伤害大于 <b>120.0%</b> 时，每超过 <b>20.0%</b> ，追加攻击造成的伤害提高 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> ，该效果可叠加 <b>4.0</b> 层。战斗开始时和装备者施放普攻后，使终结技和追加攻击无视目标 <color style='color:#f29e38;'>16.0%</color> / <color style='color:#f29e38;'>19.0%</color> / <color style='color:#f29e38;'>22.0%</color> / <color style='color:#f29e38;'>25.0%</color> / <color style='color:#f29e38;'>28.0%</color> 的防御，持续 <b>2.0</b> 回合。"
+            ]
         }
     }
 }

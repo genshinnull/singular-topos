@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "110401": {
         "Pre": {
-            "Name": "Fist of Conviction",
+            "Name": "一意の拳",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Gepard's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にジェパードの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "110402": {
         "Pre": {
-            "Name": "Daunting Smite",
+            "Name": "震撼の一撃",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Deals Ice DMG equal to @ <b>#1[p]</b> # of Gepard's ATK to a single enemy, with a  <b>#2[p]</b>  <u>base chance</u> to Freeze the enemy for  <b>#3[f]</b>  turn(s).<br>While Frozen, the enemy cannot take action and will take <u>Additional</u> Ice DMG equal to @ <b>#4[p]</b> # of Gepard's ATK at the beginning of each turn.<br><br>@<b>Additional DMG</b>#<br>Causes the target being hit to take extra DMG, which is not considered an attack.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にジェパードの攻撃力@ <b>#1[p]</b> #分の氷属性ダメージを与え、 <b>#2[p]</b> の<u>基礎確率</u>で攻撃を受けた敵を凍結状態にする、 <b>#3[f]</b> ターン継続。<br>凍結状態の敵は行動できず、ターンが回ってくるたびにジェパードの攻撃力@ <b>#4[p]</b> #分の氷属性<u>付加ダメージ</u>を受ける。<br><br>@<b>付加ダメージ</b>#<br>攻撃を受けたターゲットがさらにダメージを1回受ける。このダメージは攻撃とは見なされない。",
             "Params": [
                 [
                     1.0,
@@ -160,11 +160,11 @@ var _avatarskill_ = {
     },
     "110403": {
         "Pre": {
-            "Name": "Enduring Bulwark",
+            "Name": "永屹の壁",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Defense",
-            "Desc": "Applies a Shield to all allies, absorbing DMG equal to @ <b>#1[p]</b> # of Gepard's DEF plus @ <b>#3[f]</b> # for  <b>#2[f]</b>  turn(s).",
+            "Type": "必殺技",
+            "Tag": "防御",
+            "Desc": "味方全体にジェパードの防御力@ <b>#1[p]</b> #+@ <b>#3[f]</b> #の耐久値を持つバリアを付与する、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.3,
@@ -256,11 +256,11 @@ var _avatarskill_ = {
     },
     "110404": {
         "Pre": {
-            "Name": "Unyielding Will",
+            "Name": "不屈の体躯",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Restore",
-            "Desc": "When struck with a killing blow, instead of becoming <u>knocked down</u>, Gepard's HP immediately restores to @ <b>#1[p]</b> # of his Max HP. This effect can only trigger once per battle.<br><br>@<b>Downed State</b>#<br>An ally will be incapacitated once their HP is reduced to 0.",
+            "Type": "天賦",
+            "Tag": "回復",
+            "Desc": "ジェパードはHPが0になる攻撃を受けても<u>戦闘不能状態</u>にならず、HPを最大HP@ <b>#1[p]</b> #分回復する。この効果は一度の戦闘で1回まで発動できる。<br><br>@<b>戦闘不能状態</b>#<br>味方の残りHPが0になるとこの特殊状態に入る。この状態のキャラは戦闘を続けることができない。",
             "Params": [
                 [
                     0.25
@@ -320,11 +320,11 @@ var _avatarskill_ = {
     },
     "110406": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -341,11 +341,11 @@ var _avatarskill_ = {
     },
     "110407": {
         "Pre": {
-            "Name": "Comradery",
+            "Name": "仁心の証",
             "MaxLevel": 1,
-            "Type": "Technique",
-            "Tag": "Defense",
-            "Desc": "After Gepard uses his Technique, when the next battle begins, a Shield will be applied to all allies, absorbing DMG equal to  <b>#1[p]</b>  of Gepard's DEF plus  <b>#3[f]</b>  for  <b>#2[f]</b>  turn(s).",
+            "Type": "秘技",
+            "Tag": "防御",
+            "Desc": "秘技を使用した後、次の戦闘開始時、味方全体にジェパードの防御力 <b>#1[p]</b> + <b>#3[f]</b> の耐久値を持つバリアを付与する、 <b>#2[f]</b> ターン継続。",
             "Params": [
                 [
                     0.24,
@@ -375,18 +375,18 @@ var _avatarskilltree_ = {
                 "DefenceAddedRatio": 0.125
             },
             "Tree1": {
-                "Name": "Integrity",
-                "Desc": "Gepard has a higher chance to be attacked by enemies.",
+                "Name": "剛直",
+                "Desc": "ジェパードが敵に攻撃される確率がアップする。",
                 "Icon": "SkillIcon_1104_SkillTree1"
             },
             "Tree2": {
-                "Name": "Commander",
-                "Desc": "When \"Unyielding Will\" is triggered, Gepard's Energy will be restored to  <b><color style='color:#f29e38'>100%</color></b> .",
+                "Name": "統率",
+                "Desc": "「不屈の体躯」を発動した後、ジェパードのEPを <b><color style='color:#f29e38'>100%</color></b> まで回復する。",
                 "Icon": "SkillIcon_1104_SkillTree2"
             },
             "Tree3": {
-                "Name": "Grit",
-                "Desc": "Gepard's ATK increases by  <b><color style='color:#f29e38'>35.0%</color></b>  of his current DEF. This effect will refresh at the start of each turn.",
+                "Name": "戦意",
+                "Desc": "ジェパードの攻撃力が自身の防御力 <b><color style='color:#f29e38'>35.0%</color></b> 分アップ、ターンが回ってくるたびに更新される。",
                 "Icon": "SkillIcon_1104_SkillTree3"
             }
         }
@@ -397,48 +397,48 @@ var _avatarrank_ = {
     "110401": {
         "Pre": {
             "Rank": 1,
-            "Name": "Due Diligence",
-            "Desc": "When using Skill, increases the base chance to Freeze target enemy by  <b><color style='color:#f29e38'>35.0%</color></b> .",
+            "Name": "忠実篤厚",
+            "Desc": "戦闘スキルを発動した時、攻撃を受けた敵が凍結状態になる基礎確率+ <b><color style='color:#f29e38'>35.0%</color></b> 。",
             "Icon": "SkillIcon_1104_Rank1"
         }
     },
     "110402": {
         "Pre": {
             "Rank": 2,
-            "Name": "Lingering Cold",
-            "Desc": "After an enemy Frozen by Skill is unfrozen, their SPD is reduced by  <b><color style='color:#f29e38'>20.0%</color></b>  for  <b><color style='color:#f29e38'>1.0</color></b>  turn(s).",
+            "Name": "余寒",
+            "Desc": "戦闘スキルで敵に与えた凍結状態が解除された後、敵の速度- <b><color style='color:#f29e38'>20.0%</color></b> 、 <b><color style='color:#f29e38'>1.0</color></b> ターン継続。",
             "Icon": "SkillIcon_1104_Rank2"
         }
     },
     "110403": {
         "Pre": {
             "Rank": 3,
-            "Name": "Never Surrender",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "永劫不落",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1104_Ultra"
         }
     },
     "110404": {
         "Pre": {
             "Rank": 4,
-            "Name": "Faith Moves Mountains",
-            "Desc": "When Gepard is in battle, all allies' Effect RES increases by  <b><color style='color:#f29e38'>20.0%</color></b> .",
+            "Name": "確固たる意志",
+            "Desc": "ジェパードがフィールド上にいる時、味方全体の効果抵抗+ <b><color style='color:#f29e38'>20.0%</color></b> 。",
             "Icon": "SkillIcon_1104_Rank4"
         }
     },
     "110405": {
         "Pre": {
             "Rank": 5,
-            "Name": "Cold Iron Fist",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "寒鉄の如く拳",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1104_BP"
         }
     },
     "110406": {
         "Pre": {
             "Rank": 6,
-            "Name": "Unyielding Resolve",
-            "Desc": "When his Talent is triggered, Gepard immediately takes action again and restores extra HP equal to  <b><color style='color:#f29e38'>50.0%</color></b>  of his Max HP.",
+            "Name": "不屈の決意",
+            "Desc": "天賦発動時、ジェパードが即座に行動し、HPの回復量がさらに自身の最大HP <b><color style='color:#f29e38'>50.0%</color></b> 分アップする。",
             "Icon": "SkillIcon_1104_Rank6"
         }
     }

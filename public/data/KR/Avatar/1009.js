@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100901": {
         "Pre": {
-            "Name": "Spectrum Beam",
+            "Name": "스펙트럼 빔",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a single enemy.",
+            "Type": "일반 공격",
+            "Tag": "단일 공격",
+            "Desc": "지정된 단일 적에게 아스타 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100902": {
         "Pre": {
-            "Name": "Meteor Storm",
+            "Name": "메테오 스톰",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Bounce",
-            "Desc": "Deals Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a single enemy and further deals DMG for 4 extra times, with each time dealing Fire DMG equal to @<b>#1[p]</b># of Asta's ATK to a random enemy.",
+            "Type": "전투 스킬",
+            "Tag": "바운스",
+            "Desc": "지정된 단일 적에게 아스타 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 주며, 추가로 피해를 4회 가한다. 피해를 가할 때마다 임의의 단일 적에게 아스타 공격력 @<b>#1[p]</b>#만큼의 화염 속성 피해를 준다",
             "Params": [
                 [
                     0.25
@@ -115,11 +115,11 @@ var _avatarskill_ = {
     },
     "100903": {
         "Pre": {
-            "Name": "Astral Blessing",
+            "Name": "별하늘의 축언",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Support",
-            "Desc": "Increases SPD of all allies by @<b>#1[f]</b># for <b>#2[f]</b> turn(s).",
+            "Type": "필살기",
+            "Tag": "서포트",
+            "Desc": "모든 아군의 속도가 @<b>#1[f]</b>#pt 증가한다. 지속 시간: <b>#2[f]</b>턴",
             "Params": [
                 [
                     36.0,
@@ -196,11 +196,11 @@ var _avatarskill_ = {
     },
     "100904": {
         "Pre": {
-            "Name": "Astrometry",
+            "Name": "천체학",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Support",
-            "Desc": "Gains 1 stack of Charging for every different enemy hit by Asta plus an extra stack if the enemy hit has Fire Weakness.<br>For every stack of Charging Asta has, all allies' ATK increases by @<b>#1[p]</b>#, up to <b>#2[f]</b> time(s).<br>Starting from her second turn, Asta's Charging stack count is reduced by <b>#3[f]</b> at the beginning of every turn.",
+            "Type": "특성",
+            "Tag": "서포트",
+            "Desc": "다른 적을 명중할 때마다 에너지 충전을 1스택 획득하며 피격된 적의 약점이 화염 속성일 경우 추가로 에너지 충전 1스택을 획득한다.<br>아스타가 에너지 충전을 1스택 보유할 때마다 모든 아군의 공격력이 @<b>#1[p]</b># 증가한다. 해당 효과 최대 중첩수: <b>#2[f]</b>스택.<br>자신의 2번째 턴부터 새로운 턴이 시작될 때마다 충전 스택이 <b>#3[f]</b>스택 감소한다",
             "Params": [
                 [
                     0.07,
@@ -290,11 +290,11 @@ var _avatarskill_ = {
     },
     "100906": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "공격",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "적을 공격하며, 전투 진입 후 적에게 대응하는 속성의 강인성을 소모시킨다",
             "Params": [
                 []
             ],
@@ -311,11 +311,11 @@ var _avatarskill_ = {
     },
     "100907": {
         "Pre": {
-            "Name": "Miracle Flash",
+            "Name": "미라클 플래쉬",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "비술",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Fire DMG equal to <b>#1[p]</b> of Asta's ATK to all enemies.",
+            "Desc": "적을 바로 공격하며, 전투 진입 후 모든 적에게 아스타 공격력 <b>#1[p]</b>만큼의 화염 속성 피해를 가한다",
             "Params": [
                 [
                     0.5
@@ -343,18 +343,18 @@ var _avatarskilltree_ = {
                 "CriticalChanceBase": 0.067
             },
             "Tree1": {
-                "Name": "Sparks",
-                "Desc": "Asta's Basic ATK has a <b><color style='color:#f29e38'>80.0%</color></b> base chance to Burn an enemy target for <b><color style='color:#f29e38'>3.0</color></b> turn(s).<br>Burned enemies take Fire DoT equal to <b><color style='color:#f29e38'>50.0%</color></b> of DMG dealt by Asta's Basic ATK at the start of each turn.",
+                "Name": "불꽃",
+                "Desc": "일반 공격 발동 시 <b><color style='color:#f29e38'>80.0%</color></b>의 기본 확률로 적을 연소 상태에 빠트린다. 지속 시간: <b><color style='color:#f29e38'>3.0</color></b>턴.<br>연소 상태의 적은 턴이 시작될 때마다 아스타 일반 공격 <b><color style='color:#f29e38'>50.0%</color></b>만큼의 화염 속성 지속 피해를 받는다",
                 "Icon": "SkillIcon_1009_SkillTree1"
             },
             "Tree2": {
-                "Name": "Ignite",
-                "Desc": "When Asta is on the field, all allies' Fire DMG increases by <b><color style='color:#f29e38'>18.0%</color></b>.",
+                "Name": "연소",
+                "Desc": "아스타가 필드에 있으면 모든 아군이 가하는 화염 속성 피해가 <b><color style='color:#f29e38'>18.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1009_SkillTree2"
             },
             "Tree3": {
-                "Name": "Constellation",
-                "Desc": "Asta's DEF increases by <b><color style='color:#f29e38'>6.0%</color></b> for every current Charging stack she possesses.",
+                "Name": "별자리",
+                "Desc": "아스타가 에너지 충전 1스택을 보유할 때마다 자신의 방어력이 <b><color style='color:#f29e38'>6.0%</color></b> 증가한다",
                 "Icon": "SkillIcon_1009_SkillTree3"
             }
         }
@@ -365,48 +365,48 @@ var _avatarrank_ = {
     "100901": {
         "Pre": {
             "Rank": 1,
-            "Name": "Star Sings Sans Verses or Vocals",
-            "Desc": "When using Skill, deals DMG for 1 extra time to a random enemy.",
+            "Name": "별의 가사 없는 노래",
+            "Desc": "전투 스킬 발동 시 임의의 단일 적에게 추가로 1회 피해를 가한다",
             "Icon": "SkillIcon_1009_Rank1"
         }
     },
     "100902": {
         "Pre": {
             "Rank": 2,
-            "Name": "Moon Speaks in Wax and Wane",
-            "Desc": "After using her Ultimate, Asta's Charging stacks will not be reduced in the next turn.",
+            "Name": "차고 기운 달의 뜻",
+            "Desc": "필살기 발동 시 다음 턴에서 아스타의 에너지 충전 스택이 감소하지 않는다",
             "Icon": "SkillIcon_1009_Rank2"
         }
     },
     "100903": {
         "Pre": {
             "Rank": 3,
-            "Name": "Meteor Showers for Wish and Want",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Talent Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.",
+            "Name": "황도 운석의 변화",
+            "Desc": "전투 스킬 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 특성 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>",
             "Icon": "SkillIcon_1009_BP"
         }
     },
     "100904": {
         "Pre": {
             "Rank": 4,
-            "Name": "Aurora Basks in Beauty and Bliss",
-            "Desc": "Asta's Energy Regeneration Rate increases by <b><color style='color:#f29e38'>15.0%</color></b> when she has <b><color style='color:#f29e38'>2.0</color></b> or more Charging stacks.",
+            "Name": "오로라가 나타날 때",
+            "Desc": "특성 에너지 충전 스택이 <b><color style='color:#f29e38'>2.0</color></b> 이상일 경우 아스타의 에너지 회복효율이 <b><color style='color:#f29e38'>15.0%</color></b> 증가한다",
             "Icon": "SkillIcon_1009_Rank4"
         }
     },
     "100905": {
         "Pre": {
             "Rank": 5,
-            "Name": "Nebula Secludes in Runes and Riddles",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv. <b><color style='color:#f29e38'>15</color></b>.<br>Basic ATK Lv. +1, up to a maximum of Lv. <b><color style='color:#f29e38'>10</color></b>.",
+            "Name": "천체의 수수께끼",
+            "Desc": "필살기 레벨+2, 최대 Lv.<b><color style='color:#f29e38'>15</color></b>. 일반 공격 레벨+1, 최대 Lv.<b><color style='color:#f29e38'>10</color></b>",
             "Icon": "SkillIcon_1009_Ultra"
         }
     },
     "100906": {
         "Pre": {
             "Rank": 6,
-            "Name": "Cosmos Dreams in Calm and Comfort",
-            "Desc": "Charging stack(s) lost in each turn is reduced by <b><color style='color:#f29e38'>1.0</color></b>.",
+            "Name": "은하 아래에서의 단잠",
+            "Desc": "특성의 턴마다 감소하는 에너지 충전 스택 수가 <b><color style='color:#f29e38'>1.0</color></b> 감소한다",
             "Icon": "SkillIcon_1009_Rank6"
         }
     }

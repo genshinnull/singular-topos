@@ -1,15 +1,15 @@
 // Auto Generated
 
 var _weapondesc_ = {
-    "20001": "A drop of strength condensed from time itself. All the seemingly insignificant moments come together to form the magnificent choir of fate.<br><br><i>\"Life is the existence of order beyond a certain threshold. Its birth is the final answer to the silent universe, declaring the end to the era of old chaos.\"</i>"
+    "20001": "凝縮された時間から得られる希薄な力。一瞬にも満たない刹那が、壮絶な運命を織りなす。<br><br><i>「生命とは、ある秩序のしきい値を超えた存在。その誕生は、静寂な宇宙に対する終極の答えであり、古き混沌の時代の終わりを告げる出来事」</i>"
 }
 
 var _weaponskill_ = {
     "20001": {
         "Live": {
-            "Name": "Prosperity",
+            "Name": "繁盛",
             "Desc": [
-                "When the wearer uses their Skill or Ultimate, their Outgoing Healing increases by <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> ."
+                "装備キャラが戦闘スキル、または必殺技を発動した時、治癒量+ <color style='color:#f29e38;'>12.0%</color> / <color style='color:#f29e38;'>15.0%</color> / <color style='color:#f29e38;'>18.0%</color> / <color style='color:#f29e38;'>21.0%</color> / <color style='color:#f29e38;'>24.0%</color> 。"
             ]
         }
     }

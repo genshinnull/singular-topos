@@ -3,11 +3,11 @@
 var _avatarskill_ = {
     "100801": {
         "Pre": {
-            "Name": "Lightning Rush",
+            "Name": "疾行する雷の如し",
             "MaxLevel": 9,
-            "Type": "Basic ATK",
-            "Tag": "Single Target",
-            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Arlan's ATK to a single enemy.",
+            "Type": "通常攻撃",
+            "Tag": "単体攻撃",
+            "Desc": "指定した敵単体にアーランの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.5
@@ -50,11 +50,11 @@ var _avatarskill_ = {
     },
     "100802": {
         "Pre": {
-            "Name": "Shackle Breaker",
+            "Name": "禁錮解除",
             "MaxLevel": 15,
-            "Type": "Skill",
-            "Tag": "Single Target",
-            "Desc": "Consumes Arlan's HP equal to  <b>#1[p]</b>  of his Max HP to deal Lightning DMG equal to @ <b>#2[p]</b> # of Arlan's ATK to a single enemy. If Arlan does not have sufficient HP, his HP will be reduced to 1 after using his Skill.",
+            "Type": "戦闘スキル",
+            "Tag": "単体攻撃",
+            "Desc": "アーランのHPを最大HP <b>#1[p]</b> 分消費して、指定した敵単体にアーランの攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。残りHPが足りない場合、戦闘スキルを発動する時、アーランの残りHPが1になる。",
             "Params": [
                 [
                     0.15,
@@ -130,11 +130,11 @@ var _avatarskill_ = {
     },
     "100803": {
         "Pre": {
-            "Name": "Frenzied Punishment",
+            "Name": "狂者の制裁",
             "MaxLevel": 15,
-            "Type": "Ultimate",
-            "Tag": "Blast",
-            "Desc": "Deals Lightning DMG equal to @ <b>#1[p]</b> # of Arlan's ATK to a single enemy and Lightning DMG equal to @ <b>#2[p]</b> # of Arlan's ATK to enemies adjacent to it.",
+            "Type": "必殺技",
+            "Tag": "拡散攻撃",
+            "Desc": "指定した敵単体にアーランの攻撃力@ <b>#1[p]</b> #分の雷属性ダメージを与え、隣接する敵にアーランの攻撃力@ <b>#2[p]</b> #分の雷属性ダメージを与える。",
             "Params": [
                 [
                     1.92,
@@ -211,11 +211,11 @@ var _avatarskill_ = {
     },
     "100804": {
         "Pre": {
-            "Name": "Pain and Anger",
+            "Name": "痛みと怒りの極み",
             "MaxLevel": 15,
-            "Type": "Talent",
-            "Tag": "Enhance",
-            "Desc": "Increases Arlan's DMG for every percent of HP below his Max HP, up to a max of @ <b>#1[p]</b> # more DMG.",
+            "Type": "天賦",
+            "Tag": "強化",
+            "Desc": "アーランの失ったHPの割合に応じて与ダメージアップ、最大でアーランの与ダメージ+@ <b>#1[p]</b> #",
             "Params": [
                 [
                     0.36
@@ -275,11 +275,11 @@ var _avatarskill_ = {
     },
     "100806": {
         "Pre": {
-            "Name": "Attack",
+            "Name": "攻撃",
             "MaxLevel": 1,
             "Type": "",
             "Tag": "",
-            "Desc": "Attacks an enemy, and when the battle starts, reduces their Toughness of the corresponding Type.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵の対応する属性の靭性を削る。",
             "Params": [
                 []
             ],
@@ -296,11 +296,11 @@ var _avatarskill_ = {
     },
     "100807": {
         "Pre": {
-            "Name": "Swift Harvest",
+            "Name": "特急ハーベスト",
             "MaxLevel": 1,
-            "Type": "Technique",
+            "Type": "秘技",
             "Tag": "",
-            "Desc": "Immediately attacks the enemy. After entering battle, deals Lightning DMG equal to  <b>#1[p]</b>  of Arlan's ATK to all enemies.",
+            "Desc": "敵を攻撃。戦闘に入った後、敵全体にアーランの攻撃力 <b>#1[p]</b> 分の雷属性ダメージを与える。",
             "Params": [
                 [
                     0.8
@@ -328,18 +328,18 @@ var _avatarskilltree_ = {
                 "HPAddedRatio": 0.1
             },
             "Tree1": {
-                "Name": "Revival",
-                "Desc": "If the current HP percentage is  <b><color style='color:#f29e38'>30.0%</color></b>  or lower when defeating an enemy, immediately restores HP equal to  <b><color style='color:#f29e38'>20.0%</color></b>  of Max HP.",
+                "Name": "蘇生",
+                "Desc": "敵を倒した時、残りHPが <b><color style='color:#f29e38'>30.0%</color></b> 以下の場合、自身の最大HP <b><color style='color:#f29e38'>20.0%</color></b> 分のHPを回復する。",
                 "Icon": "SkillIcon_1008_SkillTree1"
             },
             "Tree2": {
-                "Name": "Endurance",
-                "Desc": "The chance to resist DoT Debuffs increases by  <b><color style='color:#f29e38'>50.0%</color></b> .",
+                "Name": "堅忍",
+                "Desc": "持続ダメージ系デバフに抵抗する確率+ <b><color style='color:#f29e38'>50.0%</color></b> 。",
                 "Icon": "SkillIcon_1008_SkillTree2"
             },
             "Tree3": {
-                "Name": "Repel",
-                "Desc": "Upon entering battle, if Arlan's HP is less than or equal to  <b><color style='color:#f29e38'>50.0%</color></b> , he can nullify all DMG received except for DoTs until he is attacked.",
+                "Name": "抗拒",
+                "Desc": "戦闘に入る時、残りHPが <b><color style='color:#f29e38'>50.0%</color></b> 以下の場合、アーランは持続ダメージ以外のすべてのダメージを防ぐ。アーランが攻撃を受けた後、この効果は解除される。",
                 "Icon": "SkillIcon_1008_SkillTree3"
             }
         }
@@ -350,48 +350,48 @@ var _avatarrank_ = {
     "100801": {
         "Pre": {
             "Rank": 1,
-            "Name": "To the Bitter End",
-            "Desc": "When HP is lower than or equal to  <b><color style='color:#f29e38'>50%</color></b>  of Max HP, increases Skill's DMG by  <b><color style='color:#f29e38'>10.0%</color></b> .",
+            "Name": "万死も辞さぬ決意",
+            "Desc": "残りHPが <b><color style='color:#f29e38'>50%</color></b> 以下の敵に対する戦闘スキルの与ダメージ+ <b><color style='color:#f29e38'>10.0%</color></b> 。",
             "Icon": "SkillIcon_1008_Rank1"
         }
     },
     "100802": {
         "Pre": {
             "Rank": 2,
-            "Name": "Breaking Free",
-            "Desc": "Using Skill or Ultimate removes 1 debuff from oneself.",
+            "Name": "縛りより放たれし心",
+            "Desc": "戦闘スキルまたは必殺技を発動した時、自身のデバフを1つ解除する。",
             "Icon": "SkillIcon_1008_Rank2"
         }
     },
     "100803": {
         "Pre": {
             "Rank": 3,
-            "Name": "Power Through",
-            "Desc": "Skill Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Basic ATK Lv. +1, up to a maximum of Lv.  <b><color style='color:#f29e38'>10</color></b> .",
+            "Name": "重剣強攻",
+            "Desc": "戦闘スキルのLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。通常攻撃のLv.+1、最大Lv. <b><color style='color:#f29e38'>10</color></b> まで。",
             "Icon": "SkillIcon_1008_BP"
         }
     },
     "100804": {
         "Pre": {
             "Rank": 4,
-            "Name": "Turn the Tables",
-            "Desc": "When struck by a killing blow after entering battle, instead of becoming knocked down, Arlan immediately restores his HP to  <b><color style='color:#f29e38'>25.0%</color></b>  of his Max HP. This effect is automatically removed after it is triggered once or after  <b><color style='color:#f29e38'>2.0</color></b>  turn(s) have elapsed.",
+            "Name": "絶境の反撃",
+            "Desc": "戦闘に入った後、アーランはHPが0になる攻撃を受けても戦闘不能状態にならず、HPを <b><color style='color:#f29e38'>25.0%</color></b> まで回復する。この効果は1回発動した後、または <b><color style='color:#f29e38'>2.0</color></b> ターン以降に自動解除される。",
             "Icon": "SkillIcon_1008_Rank4"
         }
     },
     "100805": {
         "Pre": {
             "Rank": 5,
-            "Name": "Hammer and Tongs",
-            "Desc": "Ultimate Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .<br>Talent Lv. +2, up to a maximum of Lv.  <b><color style='color:#f29e38'>15</color></b> .",
+            "Name": "全力傾注",
+            "Desc": "必殺技のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。天賦のLv.+2、最大Lv. <b><color style='color:#f29e38'>15</color></b> まで。",
             "Icon": "SkillIcon_1008_Ultra"
         }
     },
     "100806": {
         "Pre": {
             "Rank": 6,
-            "Name": "Self-Sacrifice",
-            "Desc": "When HP drops to  <b><color style='color:#f29e38'>50%</color></b>  or below, Ultimate deals  <b><color style='color:#f29e38'>20.0%</color></b>  more DMG. The DMG multiplier of DMG taken by the target enemy now applies to adjacent enemies as well.",
+            "Name": "献身的な先導",
+            "Desc": "残りHPが <b><color style='color:#f29e38'>50%</color></b> 以下の時、必殺技の与ダメージ+ <b><color style='color:#f29e38'>20.0%</color></b> 、隣接する敵に対するダメージ倍率がメインターゲットと同じになる。",
             "Icon": "SkillIcon_1008_Rank6"
         }
     }

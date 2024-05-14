@@ -771,11 +771,11 @@ var _fiction = [
                                 },
                                 "Monsters": [
                                     {
-                                        "ID": 3012010,
+                                        "ID": 2022020,
                                         "Num": 6,
                                         "Score": 500,
-                                        "HP": 39219,
-                                        "SPD": 144,
+                                        "HP": 29414,
+                                        "SPD": 120,
                                         "Stance": 2
                                     },
                                     {
@@ -3914,7 +3914,7 @@ var _fictionhp = {
             8000691,
             8358565,
             9126138,
-            8719590
+            8660762
         ],
         "Index": {
             "2001": 0,
@@ -5273,16 +5273,6 @@ var _monster = {
         ],
         "3": 1,
         "4": "\"Present Inebriated in Revelry\""
-    },
-    "3012010": {
-        "1": "mostericon/Monster_3012010.png",
-        "2": [
-            "Phys",
-            "Wind",
-            "Imaginary"
-        ],
-        "3": 1,
-        "4": "Memory Zone Meme \"Something In The Mirror\""
     },
     "8022020": {
         "1": "mostericon/Monster_8022020.png",
