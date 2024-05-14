@@ -29,6 +29,7 @@ var _AvatarDataConfig_ = {
         ],
         "WindZoneList": [],
         "OtherDataList": [
+            "Elemental Skill's Swift Hunt counts as Normal Attack animation, but Impale the Night does not, even though they both deal Normal Attack DMG.<br>Some Normal Attack animation-triggered effects are Xingqiu's Burst and Fischl's C6. On the other hand, Beidou's Burst is triggered by Normal Attack DMG.",
             "Q damage AoE ≈ Raiden Q opening damage AoE<br>C1 damage AoE ≈ Raiden Q Normal ATK AoE<br>C6 damage AoE ≈ Raiden Q Charged ATK AoE",
             "Q damage and Impale Lv2~3 damage will <b>knock back enemies towards Clorinde herself</b>. ",
             "<b>Particle Generation:</b><br>- When Swift Hunt / Impale / C1 / C6 hits a monster, generate 1 Electro Particle, CD 2s.",
