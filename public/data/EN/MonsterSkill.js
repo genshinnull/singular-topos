@@ -18036,7 +18036,7 @@ var _monsterskill = {
 var _ee = {
     "230240231": {
         "N": "",
-        "D": ""
+        "D": "Revivable Max HP is decreased. The amount of HP lost from using Combusted Skill Points or Burn is converted into the non-revivable Max HP of this effect."
     },
     "23003051": {
         "N": "Carousal of Wantonness",
