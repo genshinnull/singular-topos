@@ -1350,7 +1350,7 @@ var _notes_ = {
 var _adiff_ = {
     "1310": {
         "v2": [
-            "``Eidolon $2`Fixed the bug where the extra turn can be gained from triggering a Break or Kill by methods other than Enhanced Basic ATK and Enhanced Skill."
+            "``Eidolon $2`Fixed the bug where the extra turn can still be gained from triggering a Break or Kill while not performing Enhanced Basic ATK and Enhanced Skill."
         ]
     }
 }
