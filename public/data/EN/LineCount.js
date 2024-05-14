@@ -4,7 +4,7 @@ var _data = [
     {
         "Ver": "2.3",
         "Talk": {
-            "Talk Options": 1547,
+            "Talk Options": 1521,
             "Divergent Universe": 140,
             "Firefly": 139,
             "Robin": 86,
@@ -44,6 +44,7 @@ var _data = [
             "Clockie": 25,
             "\"Mini Captain\"": 24,
             "Family Attendant": 23,
+            "Amsella": 22,
             "Dream-Chasing Can": 20,
             "Enlightened Can": 20,
             "Lost Can": 20,
@@ -96,6 +97,7 @@ var _data = [
             "Overseer Bird": 4,
             "Luxury Speedster (Black)": 4,
             "Unicycler": 4,
+            "Newly Recruited Crew Member": 4,
             "Introverted Bird": 4,
             "Enthused Male Guest": 4,
             "Lethargic Lodger": 4,
