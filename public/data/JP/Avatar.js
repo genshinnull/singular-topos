@@ -4033,8 +4033,16 @@ var _search_relic = {
 }
 
 var _changelog_avatar = {
-    "1310": {},
-    "1314": {}
+    "1310": {
+        "v2": [
+            "``Eidolon $2`Fixed the bug where the extra turn can be gained from triggering a Break or Kill by methods other than Enhanced Basic ATK and Enhanced Skill."
+        ]
+    },
+    "1314": {
+        "v2": [
+            "``Eidolon $1`When gaining Charges from Technique's DMG, this Eidolon's extra 1 Charge will also take effect."
+        ]
+    }
 }
 
 var _changelog_veradd = {

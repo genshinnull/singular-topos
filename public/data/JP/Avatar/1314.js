@@ -1008,5 +1008,9 @@ var _notes_ = {
 }
 
 var _adiff_ = {
-    "1314": {}
+    "1314": {
+        "v2": [
+            "``Eidolon $1`When gaining Charges from Technique's DMG, this Eidolon's extra 1 Charge will also take effect."
+        ]
+    }
 }
