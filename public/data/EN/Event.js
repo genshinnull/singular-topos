@@ -81,7 +81,7 @@ var _event = [
     {
         "_id": 60011,
         "Icon": "BtnRogueTourntBannerSmall1.png",
-        "Name": "Divergent Universe: The Human Comedy",
+        "Name": "Divergent Universe:<br>The Human Comedy",
         "Desc": "With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.",
         "Story": "◆ Introduction ◆<br>With Planet Screwllum's technology as its medium, Screwllum created a completely standalone project branch for the Simulated Universe. He has updated it with new Blessings, Curios and random Occurrences, and even configured a totally new testing ground, Equations and Weighted Curios. Who knows, there could be even more hidden surprises within.<br><br>◆ Gameplay Goal ◆<br>● Clear Ordinary Extrapolation and Cyclical Extrapolation to obtain Synchronicity Points and raise the Synchronicity Level, after which rewards can be earned.<br><br>◆ Gameplay Rewards ◆<br>● Collect Blessings, Equations, Occurrences, Curios and Weighted Curios in the Divergent Universe to earn collection rewards.<br>● Clear the various Ordinary Extrapolation difficulties to earn challenge rewards.<br>● First-time clearances of Weekly Extrapolation each week yield bonus rewards.<br>● Complete specific Stable Computing Array objectives to earn the corresponding rewards.<br><br>◆ Ordinary Extrapolation ◆<br>● Clear Ordinary Extrapolation to unlock new difficulties. Clear new difficulties for the first time to earn bonus rewards.<br>● After clearing Difficulty 5, a Threshold Protocol system will be added to it.<br>● After enabling the Threshold Protocol, Ordinary Extrapolation difficulties will be greatly increased. Trailblazers can select and challenge a Protocol level suited to their own circumstances.<br>● Stages must be cleared in Ordinary Extrapolation to unlock more advanced Threshold Protocols.<br>● Bonus rewards can be earned for each Threshold Protocol level when it is cleared for the first time.<br><br>◆ Cyclical Extrapolation ◆<br>● Special gameplay content is updated in Cyclical Extrapolation every week. First-time clearances every week yield bonus rewards.<br>● Clear Weekly Extrapolation to earn bonus Synchronicity Points, of which there is a weekly limit. When that limit is reached, clearing Weekly Extrapolation still yields Synchronicity Points.<br>● In Cyclical Extrapolation, players can choose their unlocked difficulties and Threshold Protocols in Ordinary Extrapolation.<br>● Cyclical Extrapolation will be updated every Monday at 04:00 (Server time).<br><br>◆ Arithmetic Mapping ◆<br>● In the Divergent Universe,  character levels, Light Cone levels, Traces and Relics will be enhanced with the right conditions. These enhancements are only effective in the Divergent Universe.<br>● When a character level is below the character's max level for the current Equilibrium Level, it will be increased to the character's max level for that Equilibrium Level.<br>● When a character's unlocked Traces are inactive, or if their Trace Level is lower than the current Equilibrium Level requirement, their Traces will be activated or their Trace Level will be increased to match the suitable level for the current Equilibrium Level.<br>● When a character's equipped Relics' total enhancement level is lower than the current Equilibrium Level requirement, their Relics will be replaced with temporary Relics that meet the current Equilibrium Level.<br><br>◆ Synchronicity Level Reward Extension ◆<br>●The Divergent Universe's Synchronicity Level will be regularly extended to provide new rewards.<br>● If the player's Synchronicity Level reaches max level before the Synchronicity Level is extended, they will not be able to obtain Synchronicity Points in the Divergent Universe.<br><br>◆ Simulated Universe Points ◆<br>● Clearing Cyclical Extrapolation and Ordinary Extrapolation will yield Simulated Universe Points.",
         "Reward": [
@@ -955,6 +955,18 @@ var _event = [
         "Story": "When logging into the game during the event period, Trailblazers can obtain rewards from the Travel Log: Star Rail Special Pass ×10",
         "Reward": [],
         "Ver": "1.x"
+    },
+    {
+        "_id": 10068,
+        "Icon": "BtnQuestHarmonyHero.png",
+        "Name": "",
+        "Desc": "",
+        "Story": "",
+        "Reward": [
+            1,
+            236
+        ],
+        "Ver": "2.3"
     },
     {
         "_id": 10062,
@@ -2158,7 +2170,7 @@ var _tut = {
                 "Img": "TutorialPage_814702.png"
             },
             {
-                "Desc": "The final score will be calculated based on the @total points scored# in the Node 1 and Node 2 battles.",
+                "Desc": "The final points will be calculated based on the @total points scored# in the Node 1 and Node 2 battles.",
                 "Img": "TutorialPage_814703.png"
             }
         ]
@@ -2236,19 +2248,14 @@ var _tut = {
         ]
     },
     "9307": {
-        "Name": "Divergent Universe: Weighted Curio",
-        "Tuts": [
-            {
-                "Desc": "Weighted Curios can @change a character's functional role#. Try reforming your team after getting one.",
-                "Img": "TutorialPage_930701.png"
-            }
-        ]
+        "Name": "",
+        "Tuts": []
     },
     "9308": {
         "Name": "Divergent Universe: Workbench of Creation",
         "Tuts": [
             {
-                "Desc": "Each of Ruan Mei's creations in Workbench of Creation has a corresponding creation function.",
+                "Desc": "Each of Ruan Mei's creations in the Workbench of Creation has a corresponding creation function.",
                 "Img": "TutorialPage_930808.png"
             },
             {
@@ -2288,13 +2295,8 @@ var _tut = {
         ]
     },
     "9311": {
-        "Name": "Divergent Universe: Trait",
-        "Tuts": [
-            {
-                "Desc": "",
-                "Img": ""
-            }
-        ]
+        "Name": "",
+        "Tuts": []
     },
     "9312": {
         "Name": "Divergent Universe: Excessive Conversion",
@@ -2308,11 +2310,11 @@ var _tut = {
                 "Img": "TutorialPage_931202.png"
             },
             {
-                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete,the better the rewards.",
+                "Desc": "Complete the Objectives to obtain @treasure chests#. The more Objectives you complete, the better the rewards.",
                 "Img": "TutorialPage_931203.png"
             },
             {
-                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, you will still be considered as winning the battle, but you will not receive any rewards.",
+                "Desc": "If you are defeated by an enemy in an Excessive Conversion challenge, it will still count as a victory, but you will not receive any rewards.",
                 "Img": "TutorialPage_931204.png"
             }
         ]
@@ -2321,7 +2323,7 @@ var _tut = {
         "Name": "Divergent Universe: Collections",
         "Tuts": [
             {
-                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and lay out @collections#.",
+                "Desc": "There are collection display areas on Radiant Feldspar, which can be used to preview and display arranged @collections#.",
                 "Img": "TutorialPage_931101.png"
             },
             {
@@ -2338,7 +2340,7 @@ var _tut = {
         "Name": "Divergent Universe: Artworks",
         "Tuts": [
             {
-                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and lay out @artworks#.",
+                "Desc": "There are several artwork display areas on Radiant Feldspar, which can be used to preview and display arranged @artworks#.",
                 "Img": "TutorialPage_931101.png"
             },
             {
@@ -2440,7 +2442,7 @@ var _tut = {
                 "Img": "TutorialPage_932001.png"
             },
             {
-                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait",
+                "Desc": "Obtain any @Blessings# or @Equations# with the @keyword# to activate the corresponding Trait.",
                 "Img": "TutorialPage_932002.png"
             },
             {
@@ -2758,7 +2760,7 @@ var _tut = {
                 "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Desc": "Clear @specific fruits# to charge the bird. After @fully charging#, the bird will release a powerful skill to help eliminate the opponent.",
                 "Img": "TutorialPage_813605.png"
             }
         ]
@@ -2837,20 +2839,20 @@ var _tut = {
                 "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Desc": "Clear @specific fruits# to charge the bird. After @fully charging#, the bird will release a powerful skill to help eliminate the opponent.",
                 "Img": "TutorialPage_813605.png"
             }
         ]
     },
     "8138": {
-        "Name": "Multiplayer Mayhem Mode",
+        "Name": "Multiplayer Bonanza Mode",
         "Tuts": [
             {
-                "Desc": "In Multiplayer Mayhem mode, every match has @6# players participating. Players will @draw a remaining opponent# from each round to battle.",
+                "Desc": "In Multiplayer Bonanza mode, every match will have @6# participating players. Players will @draw a remaining opponent# from each round to battle.",
                 "Img": "TutorialPage_813801.png"
             },
             {
-                "Desc": "Please clear within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!",
+                "Desc": "Please make eliminations within the allotted @time# and @moves#. Increase your bird's combat power, and try to stay alive!",
                 "Img": "TutorialPage_813802.png"
             },
             {
@@ -2879,7 +2881,7 @@ var _tut = {
                 "Img": "TutorialPage_813604.png"
             },
             {
-                "Desc": "Clear @specific fruit# to charge the bird. After @fully charging#, the bird will release a powerful skill to help in eliminating the opponent.",
+                "Desc": "Clear @specific fruits# to charge the bird. After @fully charging#, the bird will release a powerful skill to help eliminate the opponent.",
                 "Img": "TutorialPage_813605.png"
             }
         ]
