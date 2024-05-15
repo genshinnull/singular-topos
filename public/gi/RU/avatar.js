@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "Lee Bo-hee"
         },
         "NA": [
-            "Clorinde",
+            "Sethos",
             "Sigewinne",
-            "Sethos"
+            "Clorinde"
         ],
         "NW": [
             15513,
@@ -190,7 +190,7 @@ var __AvatarInfoConfig = [
         "Type": "Loli",
         "Weapon": "Bow",
         "Element": "Water",
-        "Birthday": "1/1",
+        "Birthday": "5/12",
         "Icon": "UI_AvatarIcon_Sigewinne",
         "Poise": "Range",
         "CommonMatt": 112082,

@@ -224,7 +224,7 @@ var _events = [
     {
         "_id": 3002,
         "Name": "Prize: Try Your Luck",
-        "Desc": "There is a chance to gain <color style='color:#f39001'>0</color> Fantasia Flowers.",
+        "Desc": "There is a chance to gain <color style='color:#f39001'>67</color> Fantasia Flowers.",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {

@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "李甫熙"
         },
         "NA": [
-            "Clorinde",
+            "Sethos",
             "Sigewinne",
-            "Sethos"
+            "Clorinde"
         ],
         "NW": [
             15513,
@@ -185,12 +185,12 @@ var __AvatarInfoConfig = [
         "Title": "龙女妙变",
         "Constellation": "海精座",
         "Nation": "Fontaine",
-        "Belong": "？？？",
+        "Belong": "梅洛彼得堡",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Bow",
         "Element": "Water",
-        "Birthday": "1/1",
+        "Birthday": "5/12",
         "Icon": "UI_AvatarIcon_Sigewinne",
         "Poise": "Range",
         "CommonMatt": 112082,

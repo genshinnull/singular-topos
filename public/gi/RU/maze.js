@@ -224,7 +224,7 @@ var _events = [
     {
         "_id": 3002,
         "Name": "Подарок: Испытай удачу",
-        "Desc": "Есть шанс получить Цветков фантазии: <color style='color:#f39001'>0</color>.",
+        "Desc": "Есть шанс получить Цветков фантазии: <color style='color:#f39001'>67</color>.",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {

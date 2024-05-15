@@ -224,7 +224,7 @@ var _events = [
     {
         "_id": 3002,
         "Name": "プレゼント·運試しJP0B",
-        "Desc": "一定の確率で「幻戯の花」を<color style='color:#f39001'>0</color>獲得するJP0B",
+        "Desc": "一定の確率で「幻戯の花」を<color style='color:#f39001'>67</color>獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
