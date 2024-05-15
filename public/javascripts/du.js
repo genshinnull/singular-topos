@@ -39,7 +39,7 @@ $(function () {
     }
 
     function begin() {
-        cur_star = 1
+        cur_star = 4
         cur_path = _blessingtypes[_blessingtypes.length - 1]._id
         ml = 1
 
@@ -89,8 +89,7 @@ $(function () {
                                 schedule: '★',
                                 a: {
                                     'data-id': 1
-                                },
-                                class: 'active'
+                                }
                             },
                             {
                                 schedule: '★★',
@@ -108,7 +107,8 @@ $(function () {
                                 schedule: '★★★★',
                                 a: {
                                     'data-id': 4
-                                }
+                                },
+                                class: 'active'
                             }
                         ],
                         class: 'star'
