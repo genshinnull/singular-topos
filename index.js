@@ -303,6 +303,26 @@ app.get('/sr/blessing', async (req, res) => {
     res.render('blessing', result);
 });
 
+
+
+app.get('/sr/du/', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../../'
+    result.title = 'HomDGCat Wiki';
+    res.render('du', result);
+});
+
+app.get('/sr/du', async (req, res) => {
+    let result = {};
+    let { lang = '' } = req.query;
+    result.lang = lang;
+    result.imgpre = '../'
+    result.title = 'HomDGCat Wiki';
+    res.render('du', result);
+});
+
 app.get('/sr/curio/', async (req, res) => {
     let result = {};
     let { lang = '' } = req.query;
