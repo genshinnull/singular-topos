@@ -379,6 +379,17 @@ var SR = [
     },
     {
         "Title": {
+            "CH": "差分宇宙",
+            "EN": "Divergent Universe"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/du",
+            "EN": "/sr/du"
+        }
+    },
+    {
+        "Title": {
             "CH": "教程",
             "EN": "Tutorials",
         },
@@ -463,17 +474,6 @@ var SR = [
         "Href": {
             "CH": "/sr/msg",
             "EN": "/sr/msg"
-        }
-    },
-    {
-        "Title": {
-            "CH": "差分宇宙",
-            "EN": "Divergent Universe"
-        },
-        "Features": [],
-        "Href": {
-            "CH": "/sr/du",
-            "EN": "/sr/du"
         }
     },
     {

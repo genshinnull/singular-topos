@@ -813,6 +813,13 @@ var links = {
         },
         {
             "Name": {
+                "CH": "差分宇宙",
+                "EN": "Divergent Universe"
+            },
+            "Link": "/sr/du",
+        },
+        {
+            "Name": {
                 "CH": "教程",
                 "EN": "Tutorials"
             },
@@ -866,13 +873,6 @@ var links = {
                 "EN": "Messages"
             },
             "Link" : "/sr/msg"
-        },
-        {
-            "Name": {
-                "CH": "差分宇宙",
-                "EN": "Divergent Universe"
-            },
-            "Link": "/sr/du",
         },
         {
             "Name": {
