@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "이보희"
         },
         "NA": [
+            "Clorinde",
             "Sethos",
-            "Sigewinne",
-            "Clorinde"
+            "Sigewinne"
         ],
         "NW": [
             15513,
@@ -75,7 +75,7 @@ var __AvatarInfoConfig = [
         "_name": "Clorinde",
         "_id": 98,
         "Name": "クロリンデ",
-        "Desc": "その手に握る剣でフォンテーヌ廷の「正義」を守る、無敗の決闘代理人。",
+        "Desc": "その手に握る剣でフォンテーヌ廷の「正義」を守る、無敗の決闘代理人。JP0B",
         "Title": "燭火を携えた影の狩人",
         "Constellation": "レイピア座",
         "Nation": "Fontaine",
@@ -128,7 +128,7 @@ var __AvatarInfoConfig = [
         "_name": "Sethos",
         "_id": 97,
         "Name": "セトス",
-        "Desc": "",
+        "Desc": "？？？",
         "Title": "知恵のはかり手",
         "Constellation": "バシレウス · デルタ座",
         "Nation": "Sumeru",
@@ -181,7 +181,7 @@ var __AvatarInfoConfig = [
         "_name": "Sigewinne",
         "_id": 95,
         "Name": "シグウィン",
-        "Desc": "",
+        "Desc": "？？？",
         "Title": "龍の愛娘",
         "Constellation": "ネレイス座",
         "Nation": "Fontaine",
@@ -3719,7 +3719,7 @@ var __AvatarInfoConfig = [
         "_name": "Chongyun",
         "_id": 36,
         "Name": "重雲",
-        "Desc": "妖魔退治一族の少年方士。自身の「純陽の体」を抑えるために色々と苦労している。",
+        "Desc": "妖魔退治一族の方士少年、自身の「純陽の体」を抑えるためにいろいろ苦労している。",
         "Title": "雪消の跡",
         "Constellation": "乾坤鋒座",
         "Nation": "Liyue",
@@ -4196,7 +4196,7 @@ var __AvatarInfoConfig = [
         "_name": "Xiangling",
         "_id": 23,
         "Name": "香菱",
-        "Desc": "璃月出身で、ちょっと有名な料理人。料理に対する情熱を持っており、激辛料理が大の得意。",
+        "Desc": "璃月出身で少し有名な料理人。料理に対して情熱があり、激辛料理が大の得意。",
         "Title": "万民百味",
         "Constellation": "長杓座",
         "Nation": "Liyue",

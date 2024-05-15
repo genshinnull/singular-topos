@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "Lee Bo-hee"
         },
         "NA": [
+            "Clorinde",
             "Sethos",
-            "Sigewinne",
-            "Clorinde"
+            "Sigewinne"
         ],
         "NW": [
             15513,
@@ -128,7 +128,7 @@ var __AvatarInfoConfig = [
         "_name": "Sethos",
         "_id": 97,
         "Name": "Sethos",
-        "Desc": "",
+        "Desc": "???",
         "Title": "Wisdom's Measure",
         "Constellation": "Basileos Delta",
         "Nation": "Sumeru",
@@ -181,7 +181,7 @@ var __AvatarInfoConfig = [
         "_name": "Sigewinne",
         "_id": 95,
         "Name": "Sigewinne",
-        "Desc": "",
+        "Desc": "???",
         "Title": "Wondrous Dragonheir",
         "Constellation": "Nereides",
         "Nation": "Fontaine",
@@ -2045,7 +2045,7 @@ var __AvatarInfoConfig = [
         "_name": "Shinobu",
         "_id": 65,
         "Name": "Kuki Shinobu",
-        "Desc": "The capable and reliable Arataki Gang deputy leader. Please note: capable and reliable are not appellations for the \"Arataki Gang,\" but for their deputy leader in specific.",
+        "Desc": "The capable and reliable Arataki Gang deputy leader - Please note: capable and reliable are not appellations for the \"Arataki Gang,\" but for their deputy leader in specific.",
         "Title": "Mender of Tribulations",
         "Constellation": "Tribulatio Demptio",
         "Nation": "Inazuma",
@@ -2734,7 +2734,7 @@ var __AvatarInfoConfig = [
         "_name": "Sayu",
         "_id": 53,
         "Name": "Sayu",
-        "Desc": "A pint-sized ninja attached to the Shuumatsuban, who always seems sleep-deprived.",
+        "Desc": "A pint-sized ninja attached to the Shuumatsuban, who always seems to be lacking sleep.",
         "Title": "Mujina Ninja",
         "Constellation": "Nyctereutes Minor",
         "Nation": "Inazuma",
