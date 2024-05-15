@@ -379,17 +379,6 @@ var SR = [
     },
     {
         "Title": {
-            "CH": "任务剧情",
-            "EN": "Missions Stories"
-        },
-        "Features": [],
-        "Href": {
-            "CH": "/sr/mission",
-            "EN": "/sr/mission"
-        }
-    },
-    {
-        "Title": {
             "CH": "教程",
             "EN": "Tutorials",
         },
@@ -474,6 +463,17 @@ var SR = [
         "Href": {
             "CH": "/sr/msg",
             "EN": "/sr/msg"
+        }
+    },
+    {
+        "Title": {
+            "CH": "差分宇宙",
+            "EN": "Divergent Universe"
+        },
+        "Features": [],
+        "Href": {
+            "CH": "/sr/du",
+            "EN": "/sr/du"
         }
     },
     {

@@ -29,6 +29,7 @@ var _AvatarDataConfig_ = {
         ],
         "WindZoneList": [],
         "OtherDataList": [
+            "Elemental Skill's Swift Hunt counts as Normal Attack animation, but Impale the Night does not, even though they both deal Normal Attack DMG.<br>Some Normal Attack animation-triggered effects are Xingqiu's Burst and Fischl's C6. On the other hand, Beidou's Burst is triggered by Normal Attack DMG.",
             "Q damage AoE ≈ Raiden Q opening damage AoE<br>C1 damage AoE ≈ Raiden Q Normal ATK AoE<br>C6 damage AoE ≈ Raiden Q Charged ATK AoE",
             "Q damage and Impale Lv2~3 damage will <b>knock back enemies towards Clorinde herself</b>. ",
             "<b>Particle Generation:</b><br>- When Swift Hunt / Impale / C1 / C6 hits a monster, generate 1 Electro Particle, CD 2s.",
@@ -1334,21 +1335,21 @@ var _AvatarSkillPConfig_ = {
                             {
                                 "Desc": "穿夜のダメージ",
                                 "ParamLevelList": [
-                                    "32.972%/43.963%/23.392%*3",
-                                    "35.656%/47.542%/25.296%*3",
-                                    "38.34%/51.12%/27.2%*3",
-                                    "42.174%/56.232%/29.92%*3",
-                                    "44.858%/59.81%/31.824%*3",
-                                    "47.925%/63.9%/34.0%*3",
-                                    "52.142%/69.523%/36.992%*3",
-                                    "56.36%/75.146%/39.984%*3",
-                                    "60.577%/80.77%/42.976%*3",
-                                    "65.178%/86.904%/46.24%*3",
-                                    "69.779%/93.038%/49.504%*3",
-                                    "74.38%/99.173%/52.768%*3",
-                                    "78.98%/105.307%/56.032%*3",
-                                    "83.581%/111.442%/59.296%*3",
-                                    "88.182%/117.576%/62.56%*3"
+                                    "32.972%/43.963%/25.112%*3",
+                                    "35.656%/47.542%/27.156%*3",
+                                    "38.34%/51.12%/29.2%*3",
+                                    "42.174%/56.232%/32.12%*3",
+                                    "44.858%/59.81%/34.164%*3",
+                                    "47.925%/63.9%/36.5%*3",
+                                    "52.142%/69.523%/39.712%*3",
+                                    "56.36%/75.146%/42.924%*3",
+                                    "60.577%/80.77%/46.136%*3",
+                                    "65.178%/86.904%/49.64%*3",
+                                    "69.779%/93.038%/53.144%*3",
+                                    "74.38%/99.173%/56.648%*3",
+                                    "78.98%/105.307%/60.152%*3",
+                                    "83.581%/111.442%/63.656%*3",
+                                    "88.182%/117.576%/67.16%*3"
                                 ]
                             },
                             {
@@ -1434,21 +1435,21 @@ var _AvatarSkillPConfig_ = {
                             {
                                 "Desc": "夜巡り状態の継続時間",
                                 "ParamLevelList": [
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒",
-                                    "9.0秒"
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒"
                                 ]
                             },
                             {

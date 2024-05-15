@@ -224,7 +224,7 @@ var _events = [
     {
         "_id": 3002,
         "Name": "선물·랜덤",
-        "Desc": "일정 확률로 <color style='color:#f39001'>0</color>개의 「환상극의 꽃」 획득 가능",
+        "Desc": "일정 확률로 <color style='color:#f39001'>67</color>개의 「환상극의 꽃」 획득 가능",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {

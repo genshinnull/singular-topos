@@ -193,6 +193,9 @@ $(function () {
                                 {
                                     div: [],
                                     class: 'cl_data',
+                                    style: {
+                                        'margin-top': '16px'
+                                    }
                                 }
                             ],
                             class: 'cl_all',
@@ -206,7 +209,7 @@ $(function () {
                                     div: [],
                                     class: 'up_data',
                                     style: {
-                                        'margin-top': '-10px'
+                                        'margin-top': '-4px'
                                     }
                                 }
                             ],
@@ -221,7 +224,7 @@ $(function () {
                                     div: [],
                                     class: 'hn_data',
                                     style: {
-                                        'margin-top': '-10px'
+                                        'margin-top': '-4px'
                                     }
                                 }
                             ],
@@ -233,7 +236,7 @@ $(function () {
                         {
                             hr: '',
                             style: {
-                                margin: '20px 0px',
+                                margin: '0 0 20px',
                             },
                             id: 'point1'
                         },

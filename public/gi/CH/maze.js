@@ -224,7 +224,7 @@ var _events = [
     {
         "_id": 3002,
         "Name": "礼物 · 碰碰运气",
-        "Desc": "有<color style='color:#f39001'>0</color>概率获得<color style='color:#f39001'>90</color>「幻剧之花」",
+        "Desc": "有<color style='color:#f39001'>67%</color>概率获得<color style='color:#f39001'>90</color>「幻剧之花」",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {

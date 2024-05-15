@@ -4093,6 +4093,10 @@ var _hidden = [
                 "Desc": "Granddaughter of General Huaiyan of Xianzhou Zhuming. Of similar age as Yanqing, loves collecting all manner of swords, and has studied swordsmanship since her youth."
             },
             {
+                "Title": "Overview",
+                "Desc": "Character ID: 1221 (12xx - Xianzhou character series)"
+            },
+            {
                 "Title": "Technique",
                 "Desc": "Provides protection to the on-field character. When attacked by an enemy, the on-field character will automatically retreat one step, and Yunli's weapon will appear to block the hit."
             },
@@ -4160,7 +4164,7 @@ var _hidden = [
             },
             {
                 "Title": "Talent",
-                "Desc": "<b>Flavour: </b>Decreases DEF, stackable, has upper limit. When stacking more than 1 stack, the increase in DEF reduction will be lower than the DEF reduction of the first stack.<br><b>Aura: </b>The remaining duration decreases by 1 at the start of Jiaoqiu's turn. During Aura, at the start of every ally's turn, this ally heals a percentage of their Max HP plus a fixed amount of HP. During Aura, all enemies take increased Ultimate DMG.<br><b>Extra Effect: </b>When Jiaoqiu is on field, all enemies will be inflicted with an unknown debuff."
+                "Desc": "<b>Flavour: </b>Decreases DEF, stackable, has upper limit. When stacking more than 1 stack, the increase in DEF reduction will be lower than the DEF reduction of the first stack.<br><b>Aura: </b>The remaining duration decreases by 1 at the start of Jiaoqiu's turn. When Aura is active, at the start of every ally's turn, this ally heals an amount of HP <color style='color:#ff77ff'>[Correction] based on Jiaoqiu's ATK</color>. During Aura, all enemies take increased Ultimate DMG.<br><b>Extra Effect: </b>When Jiaoqiu is on field, all enemies will be inflicted with an unknown debuff."
             },
             {
                 "Title": "Trace #1",
